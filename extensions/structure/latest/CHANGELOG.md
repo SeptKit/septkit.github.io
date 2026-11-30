@@ -7,6 +7,13 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## [UNRELEASED]
 
+## [133] - 2026-11-30
+
+### Added
+
+- Cut and Paste in the structure: Cut an element (right-click, or Ctrl+X / ⌘X), then Paste it on another parent of the same file (Ctrl+V / ⌘V). The move is reviewed before it is written: where the element goes, its name there (numbered when taken, or the one you type), the references that follow it, and what the move removes. While an element is cut, a bar over the diagram names it; Escape or its Clear button clears the cut, and a cut is dropped when you switch file or project.
+- Context menu entries show their keyboard shortcut, and a disabled Paste says why.
+
 ## [130] - 2026-11-26
 
 ### Changed
