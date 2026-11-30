@@ -1,185 +1,185 @@
-import { A as e, C as t, D as n, Dt as r, E as i, F as a, H as o, I as s, J as c, K as l, L as u, M as d, O as f, P as p, Q as m, S as h, T as g, U as _, V as v, Vt as y, W as b, X as x, Y as ee, Z as S, _ as C, a as w, at as te, b as ne, c as re, d as ie, f as ae, g as oe, gt as T, h as E, j as se, k as D, l as ce, m as O, n as le, o as ue, p as de, q as fe, s as k, u as pe, v as A, w as j, x as me, y as M, yt as he, z as ge } from "./main-CqcXRvD1.js";
+import { $ as e, B as t, C as n, Ct as r, D as i, E as a, G as o, Gt as s, H as c, I as l, J as u, K as d, M as f, N as p, O as m, P as h, Q as g, T as _, U as v, V as y, W as b, X as x, Y as S, Z as C, _ as ee, a as w, b as te, bt as ne, c as T, d as re, et as ie, f as ae, g as E, h as D, j as oe, jt as O, k as se, l as k, lt as ce, m as le, n as ue, nt as de, o as A, p as fe, q as j, s as M, tt as pe, u as N, v as me, w as he, x as ge, y as _e } from "./main-8Vk12Tt7.js";
 //#region src/nsd/icons/close-icon.vue
-var _e = {}, ve = {
+var ve = {}, ye = {
 	viewBox: "0 0 64 64",
 	"aria-hidden": "true",
 	focusable: "false"
 };
-function ye(e, t) {
-	return r(), he("svg", ve, [...t[0] ||= [T("path", {
+function be(e, t) {
+	return O(), r("svg", ye, [...t[0] ||= [ne("path", {
 		fill: "currentColor",
 		d: "M 16 14 C 15.488 14 14.976938 14.194937 14.585938 14.585938 C 13.804937 15.366937 13.804937 16.633063 14.585938 17.414062 L 29.171875 32 L 14.585938 46.585938 C 13.804938 47.366938 13.804937 48.633063 14.585938 49.414062 C 14.976937 49.805062 15.488 50 16 50 C 16.512 50 17.023062 49.805062 17.414062 49.414062 L 32 34.828125 L 46.585938 49.414062 C 47.366938 50.195063 48.633063 50.195062 49.414062 49.414062 C 50.195063 48.633062 50.195062 47.366937 49.414062 46.585938 L 34.828125 32 L 49.414062 17.414062 C 50.195063 16.633063 50.195062 15.366938 49.414062 14.585938 C 48.633062 13.804938 47.366937 13.804938 46.585938 14.585938 L 32 29.171875 L 17.414062 14.585938 C 17.023062 14.194938 16.512 14 16 14 z"
 	}, null, -1)]]);
 }
-var be = /* @__PURE__ */ te(_e, [["render", ye]]), xe = {}, Se = {
+var xe = /* @__PURE__ */ ce(ve, [["render", be]]), Se = {}, Ce = {
 	viewBox: "0 -960 960 960",
 	"aria-hidden": "true",
 	focusable: "false"
 };
-function Ce(e, t) {
-	return r(), he("svg", Se, [...t[0] ||= [T("path", {
+function we(e, t) {
+	return O(), r("svg", Ce, [...t[0] ||= [ne("path", {
 		fill: "currentColor",
 		d: "M280-120q-33 0-56.5-23.5T200-200v-520h-40v-80h200v-40h240v40h200v80h-40v520q0 33-23.5 56.5T680-120H280Zm400-600H280v520h400v-520ZM360-280h80v-360h-80v360Zm160 0h80v-360h-80v360ZM280-720v520-520Z"
 	}, null, -1)]]);
 }
-var we = /* @__PURE__ */ te(xe, [["render", Ce]]);
+var Te = /* @__PURE__ */ ce(Se, [["render", we]]);
 //#endregion
-//#region node_modules/.pnpm/@dialecte+core@0.14.0/node_modules/@dialecte/core/dist/qname-definition-Cnw9CbiG.js
-function Te(e) {
-	let { dialecteConfig: t, record: n } = e, r = O({
+//#region node_modules/.pnpm/@dialecte+core@0.17.1/node_modules/@dialecte/core/dist/qname-definition--G1MKG6S.js
+function Ee(e) {
+	let { dialecteConfig: t, record: n } = e, r = D({
 		dialecteConfig: t,
 		record: n
 	});
 	if (r !== void 0 && r.namespace.uri === n.namespace?.uri) return r;
 }
-function Ee(e) {
+function De(e) {
 	let { definition: t, attribute: n } = e, r = t.attributes.details[n.name];
 	if (r !== void 0 && r.namespace?.uri === n.namespace?.uri) return r.type;
 }
-function De(t) {
-	let { dialecteConfig: n, record: r, lexicalOnly: i } = t;
-	if (!e({
-		dialecteConfig: n,
-		tagName: r.tagName
-	})) return r;
-	let a = Te({
-		dialecteConfig: n,
-		record: r
+function Oe(e) {
+	let { dialecteConfig: t, record: n, lexicalOnly: r } = e;
+	if (!p({
+		dialecteConfig: t,
+		tagName: n.tagName
+	})) return n;
+	let i = Ee({
+		dialecteConfig: t,
+		record: n
 	});
-	if (a === void 0) return r;
-	let o = t.namespaceOf(), s = a.textContent?.type, c = s !== void 0 && r.value !== "" ? pe({
-		dialecteConfig: n,
-		type: s,
-		value: r.value,
-		namespaceOf: o,
-		lexicalOnly: i
-	}) : r.value, l = r.attributes.map((e) => {
-		let t = Ee({
-			definition: a,
+	if (i === void 0) return n;
+	let a = e.namespaceOf(), o = i.textContent?.type, s = o !== void 0 && n.value !== "" ? re({
+		dialecteConfig: t,
+		type: o,
+		value: n.value,
+		namespaceOf: a,
+		lexicalOnly: r
+	}) : n.value, c = n.attributes.map((e) => {
+		let n = De({
+			definition: i,
 			attribute: e
 		});
-		if (t === void 0 || typeof e.value != "string") return e;
-		let r = pe({
-			dialecteConfig: n,
-			type: t,
+		if (n === void 0 || typeof e.value != "string") return e;
+		let o = re({
+			dialecteConfig: t,
+			type: n,
 			value: e.value,
-			namespaceOf: o,
-			lexicalOnly: i
+			namespaceOf: a,
+			lexicalOnly: r
 		});
-		return r === e.value ? e : {
+		return o === e.value ? e : {
 			...e,
-			value: r
+			value: o
 		};
 	});
 	return {
-		...r,
-		attributes: l,
-		value: c
+		...n,
+		attributes: c,
+		value: s
 	};
 }
-function Oe(t) {
-	let { dialecteConfig: n, record: r, authored: i } = t;
-	if (!e({
-		dialecteConfig: n,
-		tagName: r.tagName
+function ke(e) {
+	let { dialecteConfig: t, record: n, authored: r } = e;
+	if (!p({
+		dialecteConfig: t,
+		tagName: n.tagName
 	})) return;
-	let a = Te({
-		dialecteConfig: n,
-		record: r
+	let i = Ee({
+		dialecteConfig: t,
+		record: n
 	});
-	if (a === void 0) return;
-	let o = a.textContent?.type;
-	o !== void 0 && (i?.text ?? !0) && de({
-		dialecteConfig: n,
-		type: o,
-		value: r.value,
+	if (i === void 0) return;
+	let a = i.textContent?.type;
+	a !== void 0 && (r?.text ?? !0) && le({
+		dialecteConfig: t,
+		type: a,
+		value: n.value,
 		what: "text",
-		tagName: r.tagName
+		tagName: n.tagName
 	});
-	for (let e of r.attributes) {
-		if (i !== void 0 && !i.attributes.has(e.name)) continue;
-		let t = Ee({
-			definition: a,
+	for (let e of n.attributes) {
+		if (r !== void 0 && !r.attributes.has(e.name)) continue;
+		let a = De({
+			definition: i,
 			attribute: e
 		});
-		t !== void 0 && typeof e.value == "string" && de({
-			dialecteConfig: n,
-			type: t,
+		a !== void 0 && typeof e.value == "string" && le({
+			dialecteConfig: t,
+			type: a,
 			value: e.value,
 			what: `value of '${e.name}'`,
-			tagName: r.tagName
+			tagName: n.tagName
 		});
 	}
-}
-function ke(e, t) {
-	return e.tagName === t;
 }
 function Ae(e, t) {
 	return e.tagName === t;
 }
 function je(e, t) {
+	return e.tagName === t;
+}
+function Me(e, t) {
 	return t.elements.includes(e);
 }
-function Me(e) {
+function Ne(e) {
 	let { attribute: t, tagName: n } = e, { name: r, namespace: i } = t;
-	(r === "xmlns" || r.startsWith("xmlns:") || typeof i == "object" && (i?.uri === "http://www.w3.org/2000/xmlns/" || i?.prefix === "xmlns")) && p("NAMESPACE_DECLARATION_NOT_ALLOWED", {
+	(r === "xmlns" || r.startsWith("xmlns:") || typeof i == "object" && (i?.uri === "http://www.w3.org/2000/xmlns/" || i?.prefix === "xmlns")) && l("NAMESPACE_DECLARATION_NOT_ALLOWED", {
 		detail: `Attribute '${r}' on '${n}' is a namespace declaration - remove it; give a name its namespace in full: { name, namespace: { prefix, uri } }.`,
 		ref: { tagName: n }
 	});
 }
-function Ne(e) {
-	let { dialecteConfig: t, attribute: r, tagName: i, authored: a } = e;
-	Me({
-		attribute: r,
-		tagName: i
-	}), a && Pe({
-		attribute: r,
-		tagName: i
+function Pe(e) {
+	let { dialecteConfig: t, attribute: n, tagName: r, authored: i } = e;
+	Ne({
+		attribute: n,
+		tagName: r
+	}), i && Fe({
+		attribute: n,
+		tagName: r
 	});
-	let o = Fe({
+	let a = Ie({
 		dialecteConfig: t,
-		attribute: r,
-		tagName: i
+		attribute: n,
+		tagName: r
 	});
-	return o && o.prefix ? {
-		name: `${o.prefix}:${n(r.name)}`,
-		namespace: o
+	return a && a.prefix ? {
+		name: `${a.prefix}:${y(n.name)}`,
+		namespace: a
 	} : {
-		name: r.name,
-		namespace: o
+		name: n.name,
+		namespace: a
 	};
 }
-function Pe(e) {
-	let { attribute: t, tagName: r } = e, { name: i, namespace: a } = t;
-	i.includes(":") && (typeof a != "object" || a?.prefix !== i.slice(0, i.indexOf(":"))) && p("PREFIXED_ATTRIBUTE_NAME", {
-		detail: `Attribute '${i}' on '${r}' is prefixed — pass a local name plus its namespace instead: { name: '${n(i)}', namespace }.`,
-		ref: { tagName: r }
+function Fe(e) {
+	let { attribute: t, tagName: n } = e, { name: r, namespace: i } = t;
+	r.includes(":") && (typeof i != "object" || i?.prefix !== r.slice(0, r.indexOf(":"))) && l("PREFIXED_ATTRIBUTE_NAME", {
+		detail: `Attribute '${r}' on '${n}' is prefixed — pass a local name plus its namespace instead: { name: '${y(r)}', namespace }.`,
+		ref: { tagName: n }
 	});
 }
-function Fe(e) {
+function Ie(e) {
 	let { dialecteConfig: t, attribute: n, tagName: r } = e, i;
-	typeof n.namespace == "string" ? (i = ee(t, n.namespace), i || p("UNKNOWN_NAMESPACE_PREFIX", {
+	typeof n.namespace == "string" ? (i = de(t, n.namespace), i || l("UNKNOWN_NAMESPACE_PREFIX", {
 		detail: `Unknown namespace '${n.namespace}' on attribute '${n.name}' — use a registered namespace key or pass a full { name, namespace: { prefix, uri } }.`,
 		ref: { tagName: r }
 	})) : i = n.namespace;
 	let a = n.name.indexOf(":");
 	if (!i && a !== -1) {
 		let e = n.name.slice(0, a);
-		i = se(e) ?? C(t, e), i || p("UNKNOWN_NAMESPACE_PREFIX", {
+		i = te(e) ?? C(t, e), i || l("UNKNOWN_NAMESPACE_PREFIX", {
 			detail: `Unknown namespace prefix '${e}' on attribute '${n.name}' — pass it explicitly as { name, namespace: { prefix, uri } }.`,
 			ref: { tagName: r }
 		});
 	}
-	return i && i.prefix ? Ie({
+	return i && i.prefix ? P({
 		dialecteConfig: t,
 		uri: i.uri
 	}) ?? i : i;
 }
-function Ie(e) {
+function P(e) {
 	let { dialecteConfig: t, uri: n } = e;
 	return Object.values(t.namespaces).find((e) => e.uri === n && e.prefix !== "");
 }
-function N(e) {
+function Le(e) {
 	return {
 		id: e.id,
 		tagName: e.tagName,
@@ -190,43 +190,43 @@ function N(e) {
 		children: e.children
 	};
 }
-function P(e) {
+function Re(e) {
 	return e;
 }
-function Le(e) {
+function ze(e) {
 	let { record: t, status: n } = e, r = n ?? ("status" in t ? t.status : "unchanged");
 	return {
-		...N(t),
+		...Le(t),
 		status: r
 	};
 }
-function Re(e) {
+function F(e) {
 	let { record: t, status: n, tree: r } = e, i = r ?? ("tree" in t ? t.tree : []);
 	return {
-		...Le({
+		...ze({
 			record: t,
 			status: n
 		}),
 		tree: i
 	};
 }
-function ze(e) {
+function Be(e) {
 	let { dialecteConfig: t, tagName: n, attributes: r, stored: i = [] } = e;
 	return (Array.isArray(r) ? r : Object.entries(r).map(([e, r]) => ({
 		name: e,
 		value: r,
-		namespace: F({
+		namespace: Ve({
 			dialecteConfig: t,
 			tagName: n,
 			name: e
 		}) ?? i.find((t) => t.name === e)?.namespace
-	}))).map((e) => Be({
+	}))).map((e) => He({
 		attribute: e,
 		dialecteConfig: t,
 		tagName: n
 	}));
 }
-function F(e) {
+function Ve(e) {
 	let { dialecteConfig: t, tagName: n, name: r } = e, i = t.definition[n];
 	if (i === void 0) return;
 	let a = Object.values(i.declarations ?? {}), o = [i, ...a].flatMap((e) => e.variants ?? []), s = [
@@ -239,8 +239,8 @@ function F(e) {
 		if (t) return t;
 	}
 }
-function Be(e) {
-	let { attribute: t, dialecteConfig: n, tagName: r } = e, { name: i, namespace: a } = Ne({
+function He(e) {
+	let { attribute: t, dialecteConfig: n, tagName: r } = e, { name: i, namespace: a } = Pe({
 		dialecteConfig: n,
 		attribute: t,
 		tagName: r,
@@ -253,15 +253,15 @@ function Be(e) {
 	};
 }
 function I(e) {
-	return g(e, { detail: "The record or ref is undefined" }), {
+	return m(e, { detail: "The record or ref is undefined" }), {
 		id: e.id,
 		tagName: e.tagName
 	};
 }
-function Ve(e) {
-	let { dialecteConfig: t, hooks: n, record: r } = e, { id: i, tagName: a, attributes: o, namespace: s, value: c } = r, l = i ?? crypto.randomUUID(), u = He({
+function Ue(e) {
+	let { dialecteConfig: t, hooks: n, record: r } = e, { id: i, tagName: a, attributes: o, namespace: s, value: c } = r, l = i ?? crypto.randomUUID(), u = We({
 		dialecteConfig: t,
-		attributes: o ? ze({
+		attributes: o ? Be({
 			tagName: a,
 			attributes: o,
 			dialecteConfig: t
@@ -279,13 +279,13 @@ function Ve(e) {
 		children: r.children ?? []
 	}, f = Object.values(t.namespaces).map(({ uri: e }) => e), p = s?.uri != null && !f.includes(s.uri);
 	if (!t.elements.includes(a) || p) return d;
-	let m = O({
+	let m = D({
 		dialecteConfig: t,
 		record: {
 			...d,
 			namespace: s
 		}
-	}), h = m?.attributes.sequence ?? [], g = ne({
+	}), h = m?.attributes.sequence ?? [], g = M({
 		wildcard: m?.attributes.any,
 		namespaceUri: ""
 	}), _ = u.filter((e) => {
@@ -302,71 +302,71 @@ function Ve(e) {
 			return n;
 		}
 		return e;
-	}), b = t.definition[a], ee = [m?.namespace ?? b.namespace, ...Object.values(b.declarations ?? {}).map((e) => e.namespace)], S = ee.find((e) => e.uri === s?.uri), C = {
+	}), b = t.definition[a], x = [m?.namespace ?? b.namespace, ...Object.values(b.declarations ?? {}).map((e) => e.namespace)], S = x.find((e) => e.uri === s?.uri), C = {
 		...d,
-		namespace: S ?? s ?? ee[0],
-		attributes: x(y, h)
+		namespace: S ?? s ?? x[0],
+		attributes: ge(y, h)
 	};
-	if (C = De({
+	if (C = Oe({
 		dialecteConfig: t,
 		record: C,
 		namespaceOf: function() {
-			return e.namespaceOf ?? k({ dialecteConfig: t });
+			return e.namespaceOf ?? T({ dialecteConfig: t });
 		},
 		lexicalOnly: e.namespaceOf !== void 0
 	}), n?.afterStandardizedRecord) {
 		C = n.afterStandardizedRecord({ record: C });
-		for (let e of C.attributes) Me({
+		for (let e of C.attributes) Ne({
 			attribute: e,
 			tagName: a
 		});
-		C = De({
+		C = Oe({
 			dialecteConfig: t,
 			record: {
 				...C,
-				attributes: x(He({
+				attributes: ge(We({
 					dialecteConfig: t,
 					attributes: C.attributes
 				}), h)
 			},
 			namespaceOf: function() {
-				return k({ dialecteConfig: t });
+				return T({ dialecteConfig: t });
 			},
 			lexicalOnly: !1
 		});
 	}
 	return C;
 }
-function He(e) {
-	let { dialecteConfig: n, attributes: r } = e;
-	return t({
-		dialecteConfig: n,
-		attributes: r,
-		namespaceOf: k({ dialecteConfig: n })
+function We(e) {
+	let { dialecteConfig: t, attributes: n } = e;
+	return _({
+		dialecteConfig: t,
+		attributes: n,
+		namespaceOf: T({ dialecteConfig: t })
 	});
 }
-function Ue(e) {
+function Ge(e) {
 	let { dialecteConfig: t, record: n, attributes: r } = e;
 	for (let e of r) {
-		let r = j({
+		let r = a({
 			dialecteConfig: t,
 			record: n,
 			attributeName: e.name
 		});
-		r.fixed !== void 0 && e.value !== r.fixed && p("FIXED_VALUE_VIOLATION", {
+		r.fixed !== void 0 && e.value !== r.fixed && l("FIXED_VALUE_VIOLATION", {
 			detail: `Attribute '${e.name}' on '${n.tagName}' is fixed to '${r.fixed}' but was set to '${String(e.value)}'.`,
 			ref: { tagName: n.tagName }
 		});
 	}
 }
-function We(e) {
-	let { dialecteConfig: t, record: n } = e, r = n.attributes.find(ie);
+function Ke(e) {
+	let { dialecteConfig: t, record: n } = e, r = n.attributes.find(ae);
 	if (r === void 0) {
-		O({
+		D({
 			dialecteConfig: t,
 			record: n
-		})?.abstractType && p("XSI_TYPE_REQUIRED", {
-			detail: `'${n.tagName}' is declared with an abstract type: name one of its variants with xsi:type (${b({
+		})?.abstractType && l("XSI_TYPE_REQUIRED", {
+			detail: `'${n.tagName}' is declared with an abstract type: name one of its variants with xsi:type (${fe({
 				dialecteConfig: t,
 				record: n
 			}).join(", ")}).`,
@@ -374,38 +374,38 @@ function We(e) {
 		});
 		return;
 	}
-	if (O({
+	if (D({
 		dialecteConfig: t,
 		record: n
 	}) === void 0) return;
-	let i = ce({
+	let a = N({
 		dialecteConfig: t,
 		record: n
 	});
-	if (i !== void 0 && ae({
+	if (a !== void 0 && i({
 		dialecteConfig: t,
 		record: n,
-		typeName: i.clark
+		typeName: a.clark
 	})) return;
-	let a = b({
+	let o = fe({
 		dialecteConfig: t,
 		record: n
 	});
-	p("XSI_TYPE_NOT_ADMITTED", {
-		detail: `'${n.tagName}' may not name the type '${String(r.value)}' with xsi:type; it admits ${a.join(", ") || "none"}.`,
+	l("XSI_TYPE_NOT_ADMITTED", {
+		detail: `'${n.tagName}' may not name the type '${String(r.value)}' with xsi:type; it admits ${o.join(", ") || "none"}.`,
 		ref: { tagName: n.tagName },
 		meta: {
 			value: r.value,
-			admitted: a
+			admitted: o
 		}
 	});
 }
-function Ge(e) {
-	let { dialecteConfig: t, merged: n, record: r } = e, i = new Set(r.attributes.map((e) => e.name)), a = n.filter((e) => e.value !== "" && !i.has(e.name)).map((e) => e.name), o = O({
+function qe(e) {
+	let { dialecteConfig: t, merged: n, record: r } = e, i = new Set(r.attributes.map((e) => e.name)), a = n.filter((e) => e.value !== "" && !i.has(e.name)).map((e) => e.name), o = D({
 		dialecteConfig: t,
 		record: r
 	}), s = new Set(o?.children.sequence ?? []), c = o?.children.any ? [] : [...new Set(r.children.map((e) => e.tagName))].filter((e) => !s.has(e));
-	(a.length !== 0 || c.length !== 0) && p("XSI_TYPE_CHANGE_LEAVES_CONTENT", {
+	(a.length !== 0 || c.length !== 0) && l("XSI_TYPE_CHANGE_LEAVES_CONTENT", {
 		detail: `'${r.tagName}' now names a type that does not admit ` + [a.length > 0 ? `the attributes ${a.join(", ")} (clear them in the same update)` : "", c.length > 0 ? `the children ${c.join(", ")} (delete them first)` : ""].filter(Boolean).join(" nor ") + ".",
 		ref: { tagName: r.tagName },
 		meta: {
@@ -414,20 +414,20 @@ function Ge(e) {
 		}
 	});
 }
-function Ke(e, t, n, r) {
+function Je(e, t, n, r) {
 	if (!e || !t) return;
 	let i = Object.keys(t).filter((t) => t in e);
-	g(i.length === 0, {
+	m(i.length === 0, {
 		key: "EXTENSION_METHOD_COLLISION",
 		detail: `Module "${n}" has conflicting ${r} method(s): ${i.map((e) => `"${e}"`).join(", ")}`
 	});
 }
-function qe(e) {
+function Ye(e) {
 	let t = {}, n = {}, r = [...Object.entries(e.base ?? {}), ...Object.entries(e.custom ?? {})];
-	for (let [e, i] of r) i.query && (Ke(t[e], i.query, e, "query"), t[e] = {
+	for (let [e, i] of r) i.query && (Je(t[e], i.query, e, "query"), t[e] = {
 		...t[e],
 		...i.query
-	}), i.transaction && (Ke(n[e], i.transaction, e, "transaction"), n[e] = {
+	}), i.transaction && (Je(n[e], i.transaction, e, "transaction"), n[e] = {
 		...n[e],
 		...i.transaction
 	});
@@ -436,55 +436,55 @@ function qe(e) {
 		transaction: n
 	};
 }
-function Je(e, t) {
+function L(e, t) {
 	let n = new Set(t), r = {
 		...e,
 		attributes: e.attributes.filter((e) => !n.has(e.name))
 	};
 	return "tree" in e ? {
 		...r,
-		tree: e.tree.map((e) => Je(e, t))
+		tree: e.tree.map((e) => L(e, t))
 	} : r;
 }
-function Ye(e) {
-	let { record: t, dialecteConfig: n, name: r, namespace: i, fullObject: a, defaults: o = "optional" } = e, s = L({
+function R(e) {
+	let { record: t, dialecteConfig: n, name: r, namespace: i, fullObject: o, defaults: s = "optional" } = e, c = Xe({
 		dialecteConfig: n,
 		name: r,
 		namespace: i
-	}), c = t.attributes.find((e) => e.name === s);
-	if (c) return a ? c : c.value;
-	let l = ge({
+	}), l = t.attributes.find((e) => e.name === c);
+	if (l) return o ? l : l.value;
+	let u = d({
 		dialecteConfig: n,
 		record: t,
-		attributeName: s,
-		defaults: o
+		attributeName: c,
+		defaults: s
 	});
-	if (!a) return l ?? "";
-	if (l === void 0) return;
-	let { namespace: u } = j({
+	if (!o) return u ?? "";
+	if (u === void 0) return;
+	let { namespace: f } = a({
 		dialecteConfig: n,
 		record: t,
-		attributeName: s
+		attributeName: c
 	});
 	return {
-		name: s,
-		value: l,
-		namespace: u
+		name: c,
+		value: u,
+		namespace: f
 	};
 }
-function L(e) {
+function Xe(e) {
 	let { dialecteConfig: t, name: n, namespace: r } = e;
 	if (r === void 0) return n;
-	let i = m(t, r);
+	let i = oe(t, r);
 	return i ? `${i}:${n}` : n;
 }
-function R(e) {
-	return e.fullObject ? Ze(e) : Xe(e);
+function Ze(e) {
+	return e.fullObject ? $e(e) : Qe(e);
 }
-function Xe(e) {
-	let { record: t, dialecteConfig: n, namespace: r, defaults: i = "optional" } = e, a = r === void 0 ? void 0 : m(n, r), o = {};
+function Qe(e) {
+	let { record: t, dialecteConfig: n, namespace: r, defaults: i = "optional" } = e, a = r === void 0 ? void 0 : oe(n, r), o = {};
 	for (let e of t.attributes) {
-		let t = $e({
+		let t = tt({
 			name: e.name,
 			namespace: e.namespace,
 			targetPrefix: a
@@ -492,16 +492,16 @@ function Xe(e) {
 		t !== void 0 && (o[t] = e.value ?? "");
 	}
 	if (i === "none") return o;
-	for (let e of Qe({
+	for (let e of et({
 		dialecteConfig: n,
 		record: t
 	})) {
-		let r = $e({
+		let r = tt({
 			name: e,
 			targetPrefix: a
 		});
 		if (r === void 0 || r in o) continue;
-		let s = ge({
+		let s = d({
 			dialecteConfig: n,
 			record: t,
 			attributeName: e,
@@ -511,47 +511,47 @@ function Xe(e) {
 	}
 	return o;
 }
-function Ze(e) {
+function $e(e) {
 	let { record: t, dialecteConfig: n, defaults: r = "optional" } = e, i = [...t.attributes];
 	if (r === "none") return i;
-	let a = new Set(i.map((e) => e.name));
-	for (let e of Qe({
+	let o = new Set(i.map((e) => e.name));
+	for (let e of et({
 		dialecteConfig: n,
 		record: t
 	})) {
-		if (a.has(e)) continue;
-		let o = ge({
+		if (o.has(e)) continue;
+		let s = d({
 			dialecteConfig: n,
 			record: t,
 			attributeName: e,
 			defaults: r
 		});
-		if (o === void 0) continue;
-		let { namespace: s } = j({
+		if (s === void 0) continue;
+		let { namespace: c } = a({
 			dialecteConfig: n,
 			record: t,
 			attributeName: e
 		});
 		i.push({
 			name: e,
-			value: o,
-			namespace: s
+			value: s,
+			namespace: c
 		});
 	}
 	return i;
 }
-function Qe(e) {
+function et(e) {
 	let { dialecteConfig: t, record: n } = e;
-	return O({
+	return D({
 		dialecteConfig: t,
 		record: n
 	})?.attributes.sequence ?? [];
 }
-function $e(e) {
-	let { name: t, namespace: n, targetPrefix: r } = e, { prefix: i, local: a, isXmlns: o } = et(t);
+function tt(e) {
+	let { name: t, namespace: n, targetPrefix: r } = e, { prefix: i, local: a, isXmlns: o } = nt(t);
 	if (!(o || n?.uri === "http://www.w3.org/2000/xmlns/")) return r === void 0 ? t : i === r ? a : void 0;
 }
-function et(e) {
+function nt(e) {
 	if (e === "xmlns" || e.startsWith("xmlns:")) return {
 		prefix: "",
 		local: e,
@@ -569,20 +569,20 @@ function et(e) {
 	};
 }
 //#endregion
-//#region node_modules/.pnpm/@dialecte+core@0.14.0/node_modules/@dialecte/core/dist/rolldown-runtime-CYdcPHCu.js
-var tt = Object.create, nt = Object.defineProperty, rt = Object.getOwnPropertyDescriptor, it = Object.getOwnPropertyNames, at = Object.getPrototypeOf, ot = Object.prototype.hasOwnProperty, st = (e, t) => () => (t || (e((t = { exports: {} }).exports, t, t.exports), e = null), t.exports), ct = (e, t, n, r) => {
-	if (t && typeof t == "object" || typeof t == "function") for (var i = it(t), a = 0, o = i.length, s; a < o; a++) s = i[a], !ot.call(e, s) && s !== n && nt(e, s, {
+//#region node_modules/.pnpm/@dialecte+core@0.17.1/node_modules/@dialecte/core/dist/rolldown-runtime-CYdcPHCu.js
+var rt = Object.create, it = Object.defineProperty, at = Object.getOwnPropertyDescriptor, ot = Object.getOwnPropertyNames, st = Object.getPrototypeOf, ct = Object.prototype.hasOwnProperty, lt = (e, t) => () => (t || (e((t = { exports: {} }).exports, t, t.exports), e = null), t.exports), ut = (e, t, n, r) => {
+	if (t && typeof t == "object" || typeof t == "function") for (var i = ot(t), a = 0, o = i.length, s; a < o; a++) s = i[a], !ct.call(e, s) && s !== n && it(e, s, {
 		get: ((e) => t[e]).bind(null, s),
-		enumerable: !(r = rt(t, s)) || r.enumerable
+		enumerable: !(r = at(t, s)) || r.enumerable
 	});
 	return e;
-}, lt = (e, t, n) => (n = e == null ? {} : tt(at(e)), ct(t || !e || !e.__esModule || !ot.call(e, "default") ? nt(n, "default", {
+}, z = (e, t, n) => (n = e == null ? {} : rt(st(e)), ut(t || !e || !e.__esModule || !ct.call(e, "default") ? it(n, "default", {
 	value: e,
 	enumerable: !0
-}) : n, e)), ut = Symbol.for("@dialecte/core/storage-kinds/v15");
-function z(e) {
-	let { project: t, type: n } = e, r = globalThis[ut]?.get(n);
-	return r || p("PROJECT_STORAGE_NOT_REGISTERED", {
+}) : n, e)), dt = Symbol.for("@dialecte/core/storage-kinds/v18");
+function ft(e) {
+	let { project: t, type: n } = e, r = globalThis[dt]?.get(n);
+	return r || l("PROJECT_STORAGE_NOT_REGISTERED", {
 		detail: `Project "${t}" asks for storage of type "${n}", but no kind is registered for it in this realm: import the entry that registers it once in the app's entry (a test runner's setup file for a test on it). Imported already? Then a copy of @dialecte/core of another storage version registered it (a package bringing its own core): align the core versions`,
 		meta: {
 			project: t,
@@ -590,8 +590,8 @@ function z(e) {
 		}
 	}), r;
 }
-function B() {}
-function dt() {
+function pt() {}
+function mt() {
 	let e = 0, t = [];
 	return {
 		get count() {
@@ -613,13 +613,13 @@ function dt() {
 		}
 	};
 }
-function ft() {
+function ht() {
 	let e = /* @__PURE__ */ new Map();
 	return {
 		markClosing: function({ name: t, until: n }) {
 			let r = e.get(t) ?? /* @__PURE__ */ new Set();
 			e.set(t, r);
-			let i = n.then(pt, pt);
+			let i = n.then(gt, gt);
 			r.add(i), i.then(function() {
 				r.delete(i), r.size === 0 && e.get(t) === r && e.delete(t);
 			});
@@ -629,8 +629,8 @@ function ft() {
 		}
 	};
 }
-function pt() {}
-function mt() {
+function gt() {}
+function _t() {
 	let e = /* @__PURE__ */ new Map();
 	return {
 		markOpen: function({ name: t, connection: n }) {
@@ -648,29 +648,29 @@ function mt() {
 	};
 }
 //#endregion
-//#region node_modules/.pnpm/@dialecte+core@0.14.0/node_modules/@dialecte/core/dist/project-key-WGrHzudb.js
-var ht = {
+//#region node_modules/.pnpm/@dialecte+core@0.17.1/node_modules/@dialecte/core/dist/project-key-BflyhjYX.js
+var vt = {
 	bigint: "a BigInt",
 	function: "a function",
 	symbol: "a symbol"
-}, gt = "not well-formed UTF-16 (a lone surrogate)", _t = `text that is ${gt}`, vt = `a key that is ${gt}`;
-function yt(e) {
+}, yt = "not well-formed UTF-16 (a lone surrogate)", bt = `text that is ${yt}`, B = `a key that is ${yt}`;
+function xt(e) {
 	let { documentId: t } = e;
-	p("STORE_DUPLICATE_ID", {
+	l("STORE_DUPLICATE_ID", {
 		detail: `Document "${t}" is already registered`,
 		meta: { documentId: t }
 	});
 }
-function V(e) {
+function St(e) {
 	let { path: t, reason: n } = e;
-	p("DOCUMENT_PATH_INVALID", {
+	l("DOCUMENT_PATH_INVALID", {
 		detail: `The document path ${JSON.stringify(t)} is refused: ${n}`,
 		meta: { path: t }
 	});
 }
-function bt(e) {
+function Ct(e) {
 	let { documentId: t, path: n, takenBy: r } = e;
-	p("DOCUMENT_PATH_TAKEN", {
+	l("DOCUMENT_PATH_TAKEN", {
 		detail: `Document "${t}" cannot take the path "${n}": document "${r}" holds that place`,
 		meta: {
 			documentId: t,
@@ -679,16 +679,16 @@ function bt(e) {
 		}
 	});
 }
-function xt(e) {
+function V(e) {
 	let { documentId: t, what: n } = e;
-	p("DOCUMENT_NOT_REGISTERED", {
+	l("DOCUMENT_NOT_REGISTERED", {
 		detail: `Cannot write ${n} to document "${t}": it is not registered`,
 		meta: { documentId: t }
 	});
 }
-function St(e) {
+function wt(e) {
 	let { documentId: t, recordId: n } = e;
-	p("STORE_RECORD_NOT_FOUND", {
+	l("STORE_RECORD_NOT_FOUND", {
 		detail: `Record "${n}" is not in document "${t}": nothing to update`,
 		meta: {
 			documentId: t,
@@ -696,23 +696,23 @@ function St(e) {
 		}
 	});
 }
-function Ct(e) {
+function Tt(e) {
 	let { documentId: t, held: n, repeated: r, cause: i } = e;
-	p("STORE_DUPLICATE_ID", {
-		detail: `Document "${t}" refuses ids to create - ${[n.length > 0 ? `already holds: ${wt(n).join(", ")}` : void 0, r.length > 0 ? `given twice: ${wt(r).join(", ")}` : void 0].filter((e) => e !== void 0).join("; ")}`,
+	l("STORE_DUPLICATE_ID", {
+		detail: `Document "${t}" refuses ids to create - ${[n.length > 0 ? `already holds: ${Et(n).join(", ")}` : void 0, r.length > 0 ? `given twice: ${Et(r).join(", ")}` : void 0].filter((e) => e !== void 0).join("; ")}`,
 		meta: {
 			documentId: t,
-			recordIds: wt([...n, ...r])
+			recordIds: Et([...n, ...r])
 		},
 		cause: i
 	});
 }
-function wt(e) {
+function Et(e) {
 	return [...new Set(e)];
 }
-function Tt(e) {
+function H(e) {
 	let { storeName: t, connections: n } = e;
-	p("PROJECT_OPEN_ELSEWHERE", {
+	l("PROJECT_OPEN_ELSEWHERE", {
 		detail: `Project "${t}" cannot be destroyed while another connection has it open: close that one first`,
 		meta: {
 			project: t,
@@ -720,16 +720,16 @@ function Tt(e) {
 		}
 	});
 }
-function Et(e) {
+function Dt(e) {
 	let { storeName: t } = e;
-	p("STORE_CLOSED", {
+	l("STORE_CLOSED", {
 		detail: `Store "${t}" is closed: open it again before using it`,
 		meta: { storeName: t }
 	});
 }
-function H(e) {
-	jt({ walk: function() {
-		Mt({
+function Ot(e) {
+	Mt({ walk: function() {
+		Nt({
 			value: e.value,
 			field: "",
 			inArray: !1,
@@ -737,44 +737,44 @@ function H(e) {
 		});
 	} });
 }
-var Dt = crypto.randomUUID.bind(crypto);
-function Ot() {
-	return Dt();
-}
-function kt(e) {
-	let { field: t, value: n } = e;
-	n ?? p("STORE_VALUE_NOT_JSON", { detail: `The ${t} is missing` }), typeof n != "string" && p("STORE_VALUE_NOT_JSON", { detail: `The ${t} is not text` }), H({ value: { [t]: n } });
-}
-function At(e) {
-	return jt({ walk: function() {
-		return Nt({
-			value: e.value,
-			field: "",
-			inArray: !1,
-			ancestors: []
-		});
-	} });
+var kt = crypto.randomUUID.bind(crypto);
+function At() {
+	return kt();
 }
 function jt(e) {
+	let { field: t, value: n } = e;
+	n ?? l("STORE_VALUE_NOT_JSON", { detail: `The ${t} is missing` }), typeof n != "string" && l("STORE_VALUE_NOT_JSON", { detail: `The ${t} is not text` }), Ot({ value: { [t]: n } });
+}
+function U(e) {
+	return Mt({ walk: function() {
+		return Pt({
+			value: e.value,
+			field: "",
+			inArray: !1,
+			ancestors: []
+		});
+	} });
+}
+function Mt(e) {
 	try {
 		return e.walk();
 	} catch (e) {
 		let t = e instanceof Error ? e : void 0;
-		p("STORE_VALUE_NOT_JSON", {
+		l("STORE_VALUE_NOT_JSON", {
 			detail: t?.message ?? String(e),
 			cause: t
 		});
 	}
 }
-function Mt(e) {
-	let t = Lt(e);
+function Nt(e) {
+	let t = Rt(e);
 	if (t === "leaf") return;
 	let { ancestors: n } = e;
 	if (n.push(e.value), t === "array") {
 		let t = e.value, { length: r } = t;
 		for (let e = 0; e < r; e++) {
 			let r = t[e];
-			U({ value: r }) || Mt({
+			Lt({ value: r }) || Nt({
 				value: r,
 				field: e,
 				inArray: !0,
@@ -784,12 +784,12 @@ function Mt(e) {
 	} else {
 		let t = e.value;
 		for (let r of Object.keys(t)) {
-			r.isWellFormed() || W({
+			r.isWellFormed() || Vt({
 				step: e,
-				kind: vt
+				kind: B
 			});
 			let i = t[r];
-			U({ value: i }) || Mt({
+			Lt({ value: i }) || Nt({
 				value: i,
 				field: r,
 				inArray: !1,
@@ -799,19 +799,19 @@ function Mt(e) {
 	}
 	n.pop();
 }
-function Nt(e) {
-	let t = Lt(e);
+function Pt(e) {
+	let t = Rt(e);
 	if (t === "leaf") return It({ value: e.value });
 	let { ancestors: n } = e;
 	n.push(e.value);
-	let r = t === "array" ? Pt(e) : Ft(e);
+	let r = t === "array" ? Ft(e) : W(e);
 	return n.pop(), r;
 }
-function Pt(e) {
+function Ft(e) {
 	let { ancestors: t } = e, n = e.value, r = [], { length: i } = n;
 	for (let e = 0; e < i; e++) {
 		let i = n[e];
-		r.push(U({ value: i }) ? It({ value: i }) : Nt({
+		r.push(Lt({ value: i }) ? It({ value: i }) : Pt({
 			value: i,
 			field: e,
 			inArray: !0,
@@ -820,14 +820,14 @@ function Pt(e) {
 	}
 	return r;
 }
-function Ft(e) {
+function W(e) {
 	let { ancestors: t } = e, n = e.value, r = {};
 	for (let i of Object.keys(n)) {
-		i.isWellFormed() || W({
+		i.isWellFormed() || Vt({
 			step: e,
-			kind: vt
+			kind: B
 		});
-		let a = n[i], o = U({ value: a }) ? It({ value: a }) : Nt({
+		let a = n[i], o = Lt({ value: a }) ? It({ value: a }) : Pt({
 			value: a,
 			field: i,
 			inArray: !1,
@@ -845,7 +845,7 @@ function Ft(e) {
 function It(e) {
 	return e.value === 0 ? 0 : e.value;
 }
-function U(e) {
+function Lt(e) {
 	let { value: t } = e;
 	switch (typeof t) {
 		case "string": return t.isWellFormed();
@@ -855,151 +855,151 @@ function U(e) {
 		default: return !1;
 	}
 }
-function Lt(e) {
+function Rt(e) {
 	let { value: t } = e, n = typeof t;
 	switch (n) {
-		case "string": return t.isWellFormed() ? "leaf" : W({
+		case "string": return t.isWellFormed() ? "leaf" : Vt({
 			step: e,
-			kind: _t
+			kind: bt
 		});
 		case "boolean": return "leaf";
-		case "number": return Number.isFinite(t) ? "leaf" : W({
+		case "number": return Number.isFinite(t) ? "leaf" : Vt({
 			step: e,
 			kind: String(t)
 		});
-		case "undefined": return t === void 0 ? e.inArray ? W({
+		case "undefined": return t === void 0 ? e.inArray ? Vt({
 			step: e,
 			kind: "undefined in an array"
-		}) : "leaf" : Rt({
+		}) : "leaf" : zt({
 			step: e,
 			held: t
 		});
-		case "object": return t === null ? "leaf" : Rt({
+		case "object": return t === null ? "leaf" : zt({
 			step: e,
 			held: t
 		});
-		default: return W({
+		default: return Vt({
 			step: e,
-			kind: ht[n]
+			kind: vt[n]
 		});
 	}
 }
-function Rt(e) {
+function zt(e) {
 	let { step: t, held: n } = e, r = Array.isArray(n), i = Object.getPrototypeOf(n);
-	return zt({
+	return Bt({
 		prototype: i,
 		name: r ? "Array" : "Object"
-	}) || W({
+	}) || Vt({
 		step: t,
 		kind: `an instance of ${n.constructor?.name || "a class"}`
-	}), i === null && JSON.isRawJSON?.(n) && W({
+	}), i === null && JSON.isRawJSON?.(n) && Vt({
 		step: t,
 		kind: "a raw JSON value"
-	}), typeof n.toJSON == "function" && W({
+	}), typeof n.toJSON == "function" && Vt({
 		step: t,
 		kind: "a value with toJSON"
-	}), t.ancestors.includes(n) && W({
+	}), t.ancestors.includes(n) && Vt({
 		step: t,
 		kind: "a cycle"
-	}), t.ancestors.length >= 512 && W({
+	}), t.ancestors.length >= 512 && Vt({
 		step: t,
 		kind: "a value nested more than 512 levels deep"
 	}), r ? "array" : "object";
 }
-function zt(e) {
+function Bt(e) {
 	let { prototype: t, name: n } = e;
 	if (t === (n === "Array" ? Array.prototype : Object.prototype)) return !0;
 	if (t === null) return n === "Object";
 	let r = Object.getOwnPropertyDescriptor(t, "constructor")?.value;
 	return typeof r == "function" && r.name === n;
 }
-function W(e) {
+function Vt(e) {
 	let t = String(e.step.field);
 	throw TypeError(`${e.kind} is not a JSON value${t ? ` (field "${t}")` : ""}`);
 }
-var Bt = /* @__PURE__ */ new WeakSet();
-function Vt(e) {
+var Ht = /* @__PURE__ */ new WeakSet();
+function Ut(e) {
 	let { listener: t, value: n, of: r, call: i } = e;
 	if (t) try {
 		let e = t(n);
-		Wt(e) && Promise.resolve(e).catch(function(e) {
-			Ut({
+		Gt(e) && Promise.resolve(e).catch(function(e) {
+			G({
 				call: i,
 				of: r,
 				thrown: e
 			});
 		});
 	} catch (e) {
-		Ut({
+		G({
 			call: i,
 			of: r,
 			thrown: e
 		});
 	}
 }
-function Ht(e) {
+function Wt(e) {
 	return `the changes of project "${e.name}"`;
 }
-function Ut(e) {
+function G(e) {
 	let { call: t } = e;
 	if (t !== void 0) {
-		if (Bt.has(t)) return;
-		Bt.add(t);
+		if (Ht.has(t)) return;
+		Ht.add(t);
 	}
 	console.error(`[dialecte] a listener of ${e.of} threw; what told it goes on:`, e.thrown);
 }
-function Wt(e) {
+function Gt(e) {
 	return typeof e == "object" && !!e && typeof e.then == "function";
 }
-var G = {
+var Kt = {
 	importProgress: "an import's progress",
 	importedFile: "an imported file's entry",
 	exportProgress: "an export's progress",
 	commitProgress: "a commit's progress",
 	callProgress: "a call's progress",
 	engineChanges: "a project engine's changes"
-}, Gt = [
+}, qt = [
 	"",
 	".",
 	".."
-], K = "_documents", q = "_changeLog", J = "_meta", Kt = "xel_";
-function qt(e) {
-	return `${Kt}${e}`;
-}
-var Y = "_blobs", Jt = "blob_";
+], K = "_documents", q = "_changeLog", J = "_meta", Jt = "xel_";
 function Yt(e) {
 	return `${Jt}${e}`;
 }
-var Xt = {
+var Y = "_blobs", Xt = "blob_";
+function Zt(e) {
+	return `${Xt}${e}`;
+}
+var Qt = {
 	primaryKey: "id",
 	indexes: ["name", "configKey"],
 	compoundIndexes: [],
 	arrayIndexes: []
-}, Zt = {
+}, $t = {
 	primaryKey: "id",
 	autoIncrement: !0,
 	indexes: ["documentId"],
 	compoundIndexes: [["documentId", "sequenceNumber"]],
 	arrayIndexes: []
-}, Qt = {
+}, en = {
 	primaryKey: "key",
 	indexes: [],
 	compoundIndexes: [],
 	arrayIndexes: []
-}, $t = {
+}, tn = {
 	primaryKey: "id",
 	indexes: ["documentId"],
 	compoundIndexes: [],
 	arrayIndexes: []
-}, en = {
+}, nn = {
 	primaryKey: "id",
 	indexes: [],
 	compoundIndexes: [],
 	arrayIndexes: []
 };
-function tn(e) {
+function rn(e) {
 	let { project: t, dialecteId: n } = e;
-	(Gt.includes(t) || n !== void 0 && Gt.includes(n)) && p("PROJECT_NAME_INVALID", {
+	(qt.includes(t) || n !== void 0 && qt.includes(n)) && l("PROJECT_NAME_INVALID", {
 		detail: `A project cannot be named ${JSON.stringify(t)}${n === void 0 ? "" : ` in dialecte ${JSON.stringify(n)}`}: neither its name nor its dialecte's id may be empty, \`.\` or \`..\``,
 		meta: {
 			project: t,
@@ -1007,7 +1007,7 @@ function tn(e) {
 		}
 	});
 }
-var nn = Object.freeze({
+var an = Object.freeze({
 	start() {},
 	stop() {},
 	count() {},
@@ -1030,18 +1030,18 @@ var nn = Object.freeze({
 		};
 	},
 	merge() {}
-}), rn = "dialecte::";
-function an({ enabled: e, timeline: t = !0 }) {
-	if (!e) return nn;
+}), on = "dialecte::";
+function sn({ enabled: e, timeline: t = !0 }) {
+	if (!e) return an;
 	let n = /* @__PURE__ */ new Map(), r = /* @__PURE__ */ new Map(), i = /* @__PURE__ */ new Map(), a = [], o = 0;
 	function s(e) {
-		t ? performance.measure(rn + e.name, {
+		t ? performance.measure(on + e.name, {
 			start: e.startTime,
 			duration: e.duration
 		}) : a.push(e);
 	}
 	function c() {
-		return t ? performance.getEntriesByType("measure").filter((e) => e.name.startsWith(rn)).map((e) => ({
+		return t ? performance.getEntriesByType("measure").filter((e) => e.name.startsWith(on)).map((e) => ({
 			name: e.name.slice(10),
 			startTime: e.startTime,
 			duration: e.duration
@@ -1056,14 +1056,14 @@ function an({ enabled: e, timeline: t = !0 }) {
 	}
 	let u = {
 		start(e) {
-			let r = rn + e, i = `${r}:${++o}`;
+			let r = on + e, i = `${r}:${++o}`;
 			t && performance.mark(i), (n.get(r) ?? n.set(r, []).get(r)).push({
 				mark: i,
 				startTime: performance.now()
 			});
 		},
 		stop(e) {
-			let r = rn + e, i = n.get(r)?.pop();
+			let r = on + e, i = n.get(r)?.pop();
 			i && (t ? (performance.measure(r, i.mark), performance.clearMarks(i.mark)) : a.push({
 				name: e,
 				startTime: i.startTime,
@@ -1071,11 +1071,11 @@ function an({ enabled: e, timeline: t = !0 }) {
 			}));
 		},
 		count(e) {
-			let t = rn + e;
+			let t = on + e;
 			r.set(t, (r.get(t) ?? 0) + 1);
 		},
 		time(e, t) {
-			let n = rn + e, r = performance.now();
+			let n = on + e, r = performance.now();
 			try {
 				return t();
 			} finally {
@@ -1083,7 +1083,7 @@ function an({ enabled: e, timeline: t = !0 }) {
 			}
 		},
 		profile(e, t) {
-			return typeof console.profile == "function" ? (console.profile(rn + e), Promise.resolve(t()).finally(() => console.profileEnd(rn + e))) : t();
+			return typeof console.profile == "function" ? (console.profile(on + e), Promise.resolve(t()).finally(() => console.profileEnd(on + e))) : t();
 		},
 		report() {
 			let e = {};
@@ -1118,7 +1118,7 @@ function an({ enabled: e, timeline: t = !0 }) {
 				duration: r.duration
 			});
 			for (let [n, i] of Object.entries(e.totals)) {
-				let e = `${rn}${t}::${n}`;
+				let e = `${on}${t}::${n}`;
 				i.calls > 0 && l(e, i.calls, i.totalMs), i.count !== void 0 && r.set(e, (r.get(e) ?? 0) + i.count);
 			}
 		}
@@ -1144,9 +1144,9 @@ function an({ enabled: e, timeline: t = !0 }) {
 	}
 	return u;
 }
-function on(e) {
+function cn(e) {
 	let { configs: t, defaultConfigKey: n, configKey: r = n } = e, i = t[r];
-	return g(i, {
+	return m(i, {
 		key: "UNKNOWN_CONFIG_KEY",
 		detail: `Unknown configKey: "${r}". Available: ${Object.keys(t).join(", ")}`
 	}), {
@@ -1154,7 +1154,7 @@ function on(e) {
 		config: i
 	};
 }
-function sn() {
+function ln() {
 	return new Promise(function(e) {
 		let t = new MessageChannel();
 		t.port1.onmessage = function() {
@@ -1162,16 +1162,16 @@ function sn() {
 		}, t.port2.postMessage(null);
 	});
 }
-function cn(e) {
+function un(e) {
 	let { record: t, config: n } = e;
 	return t.tagName === n.rootElementName && t.parent === null;
 }
-var ln = {
-	namespaceURI: M,
+var dn = {
+	namespaceURI: ie,
 	prefix: null,
 	localName: "xmlns",
 	value: ""
-}, un = "<?xml version=\"1.0\" encoding=\"UTF-8\"?>", dn = "    ", fn = /[&<>"\t\n\r]/, pn = /[&<>"\t\n\r]/g, mn = /[&<>]/, hn = /[&<>]/g, gn = /[&<>\r]/, _n = /[&<>\r]/g, vn = {
+}, fn = "<?xml version=\"1.0\" encoding=\"UTF-8\"?>", pn = "    ", mn = /[&<>"\t\n\r]/, hn = /[&<>"\t\n\r]/g, gn = /[&<>]/, _n = /[&<>]/g, vn = /[&<>\r]/, yn = /[&<>\r]/g, bn = {
 	"&": "&amp;",
 	"<": "&lt;",
 	">": "&gt;",
@@ -1179,11 +1179,11 @@ var ln = {
 	"	": "&#9;",
 	"\n": "&#10;",
 	"\r": "&#13;"
-}, yn = {
+}, xn = {
 	bindings: /* @__PURE__ */ new Map(),
 	parent: void 0
-}, bn = /* @__PURE__ */ new Set();
-function xn(e) {
+}, Sn = /* @__PURE__ */ new Set();
+function Cn(e) {
 	let { namespaceURI: t, qualifiedName: n, parent: r } = e;
 	if (t === null) return {
 		namespaceURI: t,
@@ -1192,7 +1192,7 @@ function xn(e) {
 		attributes: [],
 		parent: r
 	};
-	let { prefix: i, localName: a } = Fn(n);
+	let { prefix: i, localName: a } = Ln(n);
 	return {
 		namespaceURI: t,
 		prefix: i,
@@ -1201,8 +1201,8 @@ function xn(e) {
 		parent: r
 	};
 }
-function Sn(e) {
-	let { element: t, qualifiedName: n, value: r } = e, i = t.attributes.find((e) => In(e) === n);
+function wn(e) {
+	let { element: t, qualifiedName: n, value: r } = e, i = t.attributes.find((e) => Rn(e) === n);
 	i ? i.value = r : t.attributes.push({
 		namespaceURI: null,
 		prefix: null,
@@ -1210,8 +1210,8 @@ function Sn(e) {
 		value: r
 	});
 }
-function Cn(e) {
-	let { element: t, namespaceURI: n, qualifiedName: r, value: i } = e, { prefix: a, localName: o } = Fn(r), s = Ln({
+function X(e) {
+	let { element: t, namespaceURI: n, qualifiedName: r, value: i } = e, { prefix: a, localName: o } = Ln(r), s = zn({
 		element: t,
 		namespaceURI: n,
 		localName: o
@@ -1223,21 +1223,21 @@ function Cn(e) {
 		value: i
 	});
 }
-function wn(e) {
-	let { element: t, qualifiedName: n } = e;
-	return t.attributes.some((e) => In(e) === n);
-}
-function X(e) {
-	return Ln(e)?.value ?? null;
-}
 function Tn(e) {
-	return Ln(e) !== void 0;
+	let { element: t, qualifiedName: n } = e;
+	return t.attributes.some((e) => Rn(e) === n);
 }
 function En(e) {
+	return zn(e)?.value ?? null;
+}
+function Dn(e) {
+	return zn(e) !== void 0;
+}
+function On(e) {
 	let { prefix: t } = e;
 	for (let n = e.element; n; n = n.parent) {
 		if (n.namespaceURI !== null && n.prefix === t) return n.namespaceURI;
-		let e = n.attributes.find((e) => Rn({
+		let e = n.attributes.find((e) => Bn({
 			attribute: e,
 			prefix: t
 		}));
@@ -1245,39 +1245,39 @@ function En(e) {
 	}
 	return null;
 }
-function Dn(e) {
+function kn(e) {
 	let { element: t, prefixes: n } = e, r, i = e.scope, a;
 	for (let e of t.attributes) {
-		let t = zn(e);
-		t !== void 0 && Vn({
+		let t = Vn(e);
+		t !== void 0 && Un({
 			parent: i,
 			own: a,
 			prefix: t
 		}) !== e.value && (a ??= /* @__PURE__ */ new Map(), a.set(t, e.value));
 	}
-	let o = `<${In(t)}`, s = t.prefix ?? "", c = t.namespaceURI ?? "", l = Vn({
+	let o = `<${Rn(t)}`, s = t.prefix ?? "", c = t.namespaceURI ?? "", l = Un({
 		parent: i,
 		own: a,
 		prefix: ""
 	});
-	(t.namespaceURI !== null || l) && (Vn({
+	(t.namespaceURI !== null || l) && (Un({
 		parent: i,
 		own: a,
 		prefix: s
-	}) ?? "") !== c && (o += s ? ` xmlns:${s}="${jn(c)}"` : ` xmlns="${jn(c)}"`, a ??= /* @__PURE__ */ new Map(), a.set(s, c));
+	}) ?? "") !== c && (o += s ? ` xmlns:${s}="${Nn(c)}"` : ` xmlns="${Nn(c)}"`, a ??= /* @__PURE__ */ new Map(), a.set(s, c));
 	for (let e of t.attributes) {
 		let { namespaceURI: t } = e;
 		if (t === null || t === "http://www.w3.org/2000/xmlns/" || t === "http://www.w3.org/XML/1998/namespace" || e.prefix === null) {
-			o += ` ${In(e)}="${jn(e.value)}"`;
+			o += ` ${Rn(e)}="${Nn(e.value)}"`;
 			continue;
 		}
-		let { prefix: s, declare: c } = On({
+		let { prefix: s, declare: c } = An({
 			attribute: e,
 			parent: i,
 			own: a,
 			prefixes: n
 		});
-		c && (o += ` xmlns:${s}="${jn(t)}"`, a ??= /* @__PURE__ */ new Map(), a.set(s, t), r ??= /* @__PURE__ */ new Set(), r.add(s)), o += ` ${s}:${e.localName}="${jn(e.value)}"`;
+		c && (o += ` xmlns:${s}="${Nn(t)}"`, a ??= /* @__PURE__ */ new Map(), a.set(s, t), r ??= /* @__PURE__ */ new Set(), r.add(s)), o += ` ${s}:${e.localName}="${Nn(e.value)}"`;
 	}
 	return {
 		text: o,
@@ -1285,11 +1285,11 @@ function Dn(e) {
 			bindings: a,
 			parent: i
 		} : i,
-		generated: r ?? bn
+		generated: r ?? Sn
 	};
 }
-function On(e) {
-	let { attribute: t, parent: n, own: r, prefixes: i } = e, a = t.namespaceURI, o = t.prefix, s = Vn({
+function An(e) {
+	let { attribute: t, parent: n, own: r, prefixes: i } = e, a = t.namespaceURI, o = t.prefix, s = Un({
 		parent: n,
 		own: r,
 		prefix: o
@@ -1298,7 +1298,7 @@ function On(e) {
 		prefix: o,
 		declare: !1
 	};
-	let c = kn({
+	let c = jn({
 		parent: n,
 		own: r,
 		namespaceURI: a
@@ -1313,7 +1313,7 @@ function On(e) {
 	};
 	for (;;) {
 		let e = `ns${i.next}`;
-		if (i.next++, Vn({
+		if (i.next++, Un({
 			parent: n,
 			own: r,
 			prefix: e
@@ -1323,30 +1323,30 @@ function On(e) {
 		};
 	}
 }
-function kn(e) {
-	let { parent: t, own: n, namespaceURI: r } = e, i = /* @__PURE__ */ new Set(), a = [n, ...An(t)];
+function jn(e) {
+	let { parent: t, own: n, namespaceURI: r } = e, i = /* @__PURE__ */ new Set(), a = [n, ...Mn(t)];
 	for (let e of a) if (e) {
 		for (let [t, n] of [...e].reverse()) if (!i.has(t) && (i.add(t), t && n === r)) return t;
 	}
 }
-function An(e) {
+function Mn(e) {
 	let t = [];
 	for (let n = e; n; n = n.parent) t.push(n.bindings);
 	return t;
 }
-function jn(e) {
-	return fn.test(e) ? e.replace(pn, Pn) : e;
-}
-function Mn(e) {
-	return gn.test(e) ? e.replace(_n, Pn) : e;
-}
 function Nn(e) {
-	return mn.test(e) ? e.replace(hn, Pn) : e;
+	return mn.test(e) ? e.replace(hn, In) : e;
 }
 function Pn(e) {
-	return vn[e];
+	return vn.test(e) ? e.replace(yn, In) : e;
 }
 function Fn(e) {
+	return gn.test(e) ? e.replace(_n, In) : e;
+}
+function In(e) {
+	return bn[e];
+}
+function Ln(e) {
 	let t = e.indexOf(":");
 	return t === -1 ? {
 		prefix: null,
@@ -1356,36 +1356,36 @@ function Fn(e) {
 		localName: e.slice(t + 1)
 	};
 }
-function In(e) {
+function Rn(e) {
 	return e.prefix ? `${e.prefix}:${e.localName}` : e.localName;
 }
-function Ln(e) {
+function zn(e) {
 	let { element: t, namespaceURI: n, localName: r } = e;
 	return t.attributes.find((e) => e.namespaceURI === n && e.localName === r);
 }
-function Rn(e) {
+function Bn(e) {
 	let { attribute: t, prefix: n } = e;
 	return t.namespaceURI === "http://www.w3.org/2000/xmlns/" ? n === null ? t.prefix === null && t.localName === "xmlns" : t.prefix === "xmlns" && t.localName === n : !1;
 }
-function zn(e) {
+function Vn(e) {
 	if (e.namespaceURI === "http://www.w3.org/2000/xmlns/") return e.prefix === "xmlns" ? e.localName : "";
 	if (e.namespaceURI === null && e.localName === "xmlns") return "";
 }
-function Bn(e) {
+function Hn(e) {
 	let { prefix: t } = e;
 	for (let n = e.scope; n; n = n.parent) {
 		let e = n.bindings.get(t);
 		if (e !== void 0) return e;
 	}
 }
-function Vn(e) {
+function Un(e) {
 	let { parent: t, own: n, prefix: r } = e;
-	return n?.get(r) ?? Bn({
+	return n?.get(r) ?? Hn({
 		scope: t,
 		prefix: r
 	});
 }
-function Hn(e) {
+function Wn(e) {
 	let { config: t, rootUri: n } = e, r = Object.values(t.namespaces).map((e) => e.prefix).filter((e) => e !== ""), i = !r.includes("xs"), a = /* @__PURE__ */ new Set([
 		...r,
 		A.prefix,
@@ -1402,7 +1402,7 @@ function Hn(e) {
 		alias: void 0
 	};
 }
-function Un(e) {
+function Gn(e) {
 	let { table: t, config: n, uri: r, storedPrefix: i } = e, a = t.prefixByUri.get(r);
 	if (a !== void 0) return {
 		table: t,
@@ -1416,7 +1416,7 @@ function Un(e) {
 		table: t,
 		prefix: "xml"
 	};
-	let { prefix: o, nextGenerated: s } = qn({
+	let { prefix: o, nextGenerated: s } = Yn({
 		table: t,
 		config: n,
 		uri: r,
@@ -1432,19 +1432,19 @@ function Un(e) {
 		prefix: o
 	};
 }
-function Wn(e) {
+function Kn(e) {
 	let { table: t, config: n, storedPrefix: r } = e;
 	if (t.alias !== void 0) return {
 		table: t,
 		prefix: t.alias
 	};
-	let { prefix: i, nextGenerated: a } = r && Xn({
+	let { prefix: i, nextGenerated: a } = r && Qn({
 		table: t,
 		prefix: r
 	}) ? {
 		prefix: r,
 		nextGenerated: t.nextGenerated
-	} : Yn({ table: t }), o = new Map(t.bindings).set(i, n.namespaces.default.uri);
+	} : Zn({ table: t }), o = new Map(t.bindings).set(i, n.namespaces.default.uri);
 	return {
 		table: {
 			...t,
@@ -1455,12 +1455,12 @@ function Wn(e) {
 		prefix: i
 	};
 }
-function Gn(e) {
+function qn(e) {
 	let { table: t, config: n } = e, { prefixByUri: r } = t, i = t.bindings.get(""), a = [];
-	i && a.push(Zn({
+	i && a.push($n({
 		uri: i,
 		prefix: ""
-	})), t.alias !== void 0 && a.push(Zn({
+	})), t.alias !== void 0 && a.push($n({
 		uri: n.namespaces.default.uri,
 		prefix: t.alias
 	}));
@@ -1468,21 +1468,21 @@ function Gn(e) {
 	r.has(A.uri) && o.push(A.uri);
 	let s = /* @__PURE__ */ new Set();
 	for (let e of Object.values(n.namespaces)) s.add(e.uri), e.uri !== n.namespaces.default.uri && e.uri !== A.uri && r.has(e.uri) && !o.includes(e.uri) && o.push(e.uri);
-	let c = [...r.keys()].filter((e) => e !== i && e !== A.uri && !s.has(e)).sort(Qn);
-	for (let e of [...o, ...c]) a.push(Zn({
+	let c = [...r.keys()].filter((e) => e !== i && e !== A.uri && !s.has(e)).sort(er);
+	for (let e of [...o, ...c]) a.push($n({
 		uri: e,
 		prefix: r.get(e) ?? ""
 	}));
 	return a;
 }
-function Kn(e) {
+function Jn(e) {
 	let { table: t, config: n, documentRoot: r, element: i } = e;
 	if (!r || t.prefixByUri.size === 0) return [];
 	let a = {
 		...i,
 		attributes: [...i.attributes]
 	};
-	for (let [e, i] of t.prefixByUri) $n({
+	for (let [e, i] of t.prefixByUri) tr({
 		config: n,
 		element: a,
 		namespace: {
@@ -1493,7 +1493,7 @@ function Kn(e) {
 	});
 	return a.attributes.slice(i.attributes.length);
 }
-function qn(e) {
+function Yn(e) {
 	let { table: t, config: n, uri: r, storedPrefix: i } = e, a = t.nextGenerated;
 	if (r === n.namespaces.default.uri) return {
 		prefix: "",
@@ -1510,32 +1510,32 @@ function qn(e) {
 		prefix: "xs",
 		nextGenerated: a
 	} : i ? {
-		prefix: Jn({
+		prefix: Xn({
 			table: t,
 			storedPrefix: i
 		}),
 		nextGenerated: a
-	} : Yn({ table: t });
+	} : Zn({ table: t });
 }
-function Jn(e) {
+function Xn(e) {
 	let { table: t, storedPrefix: n } = e;
-	if (Xn({
+	if (Qn({
 		table: t,
 		prefix: n
 	})) return n;
 	for (let e = 2;; e++) {
 		let r = `${n}${e}`;
-		if (Xn({
+		if (Qn({
 			table: t,
 			prefix: r
 		})) return r;
 	}
 }
-function Yn(e) {
+function Zn(e) {
 	let { table: t } = e;
 	for (let e = t.nextGenerated;; e++) {
 		let n = `ns${e}`;
-		if (Xn({
+		if (Qn({
 			table: t,
 			prefix: n
 		})) return {
@@ -1544,130 +1544,130 @@ function Yn(e) {
 		};
 	}
 }
-function Xn(e) {
+function Qn(e) {
 	let { table: t, prefix: n } = e;
 	return !t.reserved.has(n) && !t.bindings.has(n);
 }
-function Zn(e) {
+function $n(e) {
 	let { uri: t, prefix: n } = e;
 	return n ? {
-		namespaceURI: M,
+		namespaceURI: ie,
 		prefix: "xmlns",
 		localName: n,
 		value: t
 	} : {
-		namespaceURI: M,
+		namespaceURI: ie,
 		prefix: null,
 		localName: "xmlns",
 		value: t
 	};
 }
-function Qn(e, t) {
+function er(e, t) {
 	return e === t ? 0 : e < t ? -1 : 1;
 }
-function $n(e) {
-	let { config: t, element: r, namespace: i, rootRecord: a } = e, o = O({
+function tr(e) {
+	let { config: t, element: n, namespace: r, rootRecord: i } = e, a = D({
 		dialecteConfig: t,
-		record: a
-	})?.attributes.details ?? {}, s = i.uri === t.namespaces.default.uri;
-	for (let [e, c] of Object.entries(o)) {
-		let o = ge({
+		record: i
+	})?.attributes.details ?? {}, o = r.uri === t.namespaces.default.uri;
+	for (let [e, s] of Object.entries(a)) {
+		let a = d({
 			dialecteConfig: t,
-			record: a,
+			record: i,
 			attributeName: e,
 			defaults: "required"
 		});
-		if (o === void 0 || !(s ? !c.namespace : c.namespace?.prefix === i.prefix && c.namespace?.uri === i.uri)) continue;
-		let l = n(e);
-		(c.namespace ? Tn({
-			element: r,
-			namespaceURI: c.namespace.uri,
-			localName: l
+		if (a === void 0 || !(o ? !s.namespace : s.namespace?.prefix === r.prefix && s.namespace?.uri === r.uri)) continue;
+		let c = y(e);
+		(s.namespace ? Dn({
+			element: n,
+			namespaceURI: s.namespace.uri,
+			localName: c
+		}) : Tn({
+			element: n,
+			qualifiedName: c
+		})) || (s.namespace ? X({
+			element: n,
+			namespaceURI: s.namespace.uri,
+			qualifiedName: `${s.namespace.prefix}:${c}`,
+			value: a
 		}) : wn({
-			element: r,
-			qualifiedName: l
-		})) || (c.namespace ? Cn({
-			element: r,
-			namespaceURI: c.namespace.uri,
-			qualifiedName: `${c.namespace.prefix}:${l}`,
-			value: o
-		}) : Sn({
-			element: r,
-			qualifiedName: l,
-			value: o
+			element: n,
+			qualifiedName: c,
+			value: a
 		}));
 	}
 }
-function er(t) {
-	let { settings: n, table: r, record: i, parent: a } = t, { config: o, declareNamespaces: s, withDatabaseIds: c } = n, l = s && e({
-		dialecteConfig: o,
-		tagName: i.tagName
-	}), u = s && a !== void 0, d = u || l ? Te({
-		dialecteConfig: o,
-		record: i
-	}) : void 0, f = tr({
-		settings: n,
-		table: r,
-		record: i,
-		parent: a,
-		holdsNoNamespaceName: s && ur({
-			config: o,
-			record: i,
-			definition: d
+function nr(e) {
+	let { settings: t, table: n, record: r, parent: i } = e, { config: a, declareNamespaces: o, withDatabaseIds: s } = t, c = o && p({
+		dialecteConfig: a,
+		tagName: r.tagName
+	}), l = o && i !== void 0, u = l || c ? Ee({
+		dialecteConfig: a,
+		record: r
+	}) : void 0, d = rr({
+		settings: t,
+		table: n,
+		record: r,
+		parent: i,
+		holdsNoNamespaceName: o && fr({
+			config: a,
+			record: r,
+			definition: u
 		})
-	}), { element: p } = f, m = rr({
-		settings: n,
-		table: f.table,
-		element: p,
-		attributes: i.attributes
-	}), h = i.value;
-	if (d !== void 0 && l) {
-		let e = or({
-			settings: n,
+	}), { element: f } = d, m = ar({
+		settings: t,
+		table: d.table,
+		element: f,
+		attributes: r.attributes
+	}), h = r.value;
+	if (u !== void 0 && c) {
+		let e = cr({
+			settings: t,
 			table: m,
-			element: p,
-			record: i,
-			definition: d
+			element: f,
+			record: r,
+			definition: u
 		});
 		m = e.table, h = e.text;
 	}
-	return d !== void 0 && u && (m = ar({
-		settings: n,
+	return u !== void 0 && l && (m = or({
+		settings: t,
 		table: m,
-		element: p,
-		record: i,
-		definition: d
-	})), c && Sn({
-		element: p,
+		element: f,
+		record: r,
+		definition: u
+	})), s && wn({
+		element: f,
 		qualifiedName: "_temp-idb-id",
-		value: i.id
-	}), s && (m = Z({
-		settings: n,
+		value: r.id
+	}), o && (m = sr({
+		settings: t,
 		table: m,
-		element: p
+		element: f
 	})), {
-		element: p,
+		element: f,
 		table: m,
 		text: h
 	};
 }
-function tr(e) {
+function rr(e) {
 	let { settings: t, table: n, record: r, parent: i, holdsNoNamespaceName: a } = e, { namespace: o, tagName: s } = r;
 	if (!t.declareNamespaces) return {
-		element: xn({
+		element: Cn({
 			namespaceURI: null,
 			qualifiedName: o.uri !== t.config.namespaces.default.uri && o.prefix ? `${o.prefix}:${s}` : s,
 			parent: i
 		}),
 		table: n
 	};
-	let c = Un({
+	let c = Gn({
 		table: n,
 		config: t.config,
 		uri: o.uri,
 		storedPrefix: o.prefix
 	});
-	if (a) return nr({
+	if (a) return ir({
 		settings: t,
 		registration: c,
 		record: r,
@@ -1675,7 +1675,7 @@ function tr(e) {
 	});
 	let { prefix: l } = c;
 	return {
-		element: xn({
+		element: Cn({
 			namespaceURI: o.uri,
 			qualifiedName: l ? `${l}:${s}` : s,
 			parent: i
@@ -1683,15 +1683,15 @@ function tr(e) {
 		table: c.table
 	};
 }
-function nr(e) {
-	let { settings: t, registration: n, record: r, parent: i } = e, { namespace: a, tagName: o } = r, s = !n.prefix && a.uri !== "", c = i && En({
+function ir(e) {
+	let { settings: t, registration: n, record: r, parent: i } = e, { namespace: a, tagName: o } = r, s = !n.prefix && a.uri !== "", c = i && On({
 		element: i,
 		prefix: null
-	}), l = s ? Wn({
+	}), l = s ? Kn({
 		table: n.table,
 		config: t.config,
 		storedPrefix: void 0
-	}) : n, u = xn({
+	}) : n, u = Cn({
 		namespaceURI: a.uri,
 		qualifiedName: l.prefix ? `${l.prefix}:${o}` : o,
 		parent: i
@@ -1699,105 +1699,105 @@ function nr(e) {
 	return {
 		element: c && a.uri !== "" ? {
 			...u,
-			attributes: [{ ...ln }]
+			attributes: [{ ...dn }]
 		} : u,
 		table: l.table
 	};
 }
-function rr(e) {
-	let { settings: t, element: r, attributes: i } = e, { table: a } = e;
-	for (let e of i) {
-		if (pr(e)) continue;
-		let i = String(e.value);
-		if (!fr(e) || !e.namespace.prefix) {
-			Sn({
-				element: r,
+function ar(e) {
+	let { settings: t, element: n, attributes: r } = e, { table: i } = e;
+	for (let e of r) {
+		if (hr(e)) continue;
+		let r = String(e.value);
+		if (!mr(e) || !e.namespace.prefix) {
+			wn({
+				element: n,
 				qualifiedName: e.name,
-				value: i
+				value: r
 			});
 			continue;
 		}
-		let o = n(e.name);
-		t.declareNamespaces ? a = ir({
+		let a = y(e.name);
+		t.declareNamespaces ? i = Z({
 			settings: t,
-			table: a,
-			element: r,
+			table: i,
+			element: n,
 			namespace: e.namespace,
-			localName: o,
-			value: i
-		}) : Sn({
-			element: r,
-			qualifiedName: `${e.namespace.prefix}:${o}`,
-			value: i
+			localName: a,
+			value: r
+		}) : wn({
+			element: n,
+			qualifiedName: `${e.namespace.prefix}:${a}`,
+			value: r
 		});
 	}
-	return a;
+	return i;
 }
-function ir(e) {
+function Z(e) {
 	let { settings: t, table: n, element: r, namespace: i, localName: a, value: o } = e;
-	if (i.uri === "") return Sn({
+	if (i.uri === "") return wn({
 		element: r,
 		qualifiedName: a,
 		value: o
 	}), n;
-	let { config: s } = t, c = Un({
+	let { config: s } = t, c = Gn({
 		table: n,
 		config: s,
 		uri: i.uri,
 		storedPrefix: i.prefix
-	}), l = c.prefix ? c : Wn({
+	}), l = c.prefix ? c : Kn({
 		table: c.table,
 		config: s,
 		storedPrefix: i.prefix
 	});
-	return Cn({
+	return X({
 		element: r,
 		namespaceURI: i.uri,
 		qualifiedName: `${l.prefix}:${a}`,
 		value: o
 	}), l.table;
 }
-function ar(e) {
-	let { settings: t, element: r, record: i, definition: a } = e, { config: o } = t, { table: s } = e;
-	for (let [e, c] of Object.entries(a.attributes.details)) {
-		let a = ge({
-			dialecteConfig: o,
-			record: i,
+function or(e) {
+	let { settings: t, element: n, record: r, definition: i } = e, { config: a } = t, { table: o } = e;
+	for (let [e, s] of Object.entries(i.attributes.details)) {
+		let i = d({
+			dialecteConfig: a,
+			record: r,
 			attributeName: e,
 			defaults: "required"
 		});
-		if (a === void 0) continue;
-		let l = n(e);
-		(c.namespace ? Tn({
-			element: r,
-			namespaceURI: c.namespace.uri,
-			localName: l
-		}) : wn({
-			element: r,
-			qualifiedName: l
-		})) || (c.namespace && c.namespace.prefix ? s = ir({
+		if (i === void 0) continue;
+		let c = y(e);
+		(s.namespace ? Dn({
+			element: n,
+			namespaceURI: s.namespace.uri,
+			localName: c
+		}) : Tn({
+			element: n,
+			qualifiedName: c
+		})) || (s.namespace && s.namespace.prefix ? o = Z({
 			settings: t,
-			table: s,
-			element: r,
-			namespace: c.namespace,
-			localName: l,
-			value: a
-		}) : Sn({
-			element: r,
-			qualifiedName: l,
-			value: a
+			table: o,
+			element: n,
+			namespace: s.namespace,
+			localName: c,
+			value: i
+		}) : wn({
+			element: n,
+			qualifiedName: c,
+			value: i
 		}));
 	}
-	return s;
+	return o;
 }
-function Z(e) {
-	let { settings: t, table: n, element: r } = e, { config: i } = t, a = X({
+function sr(e) {
+	let { settings: t, table: n, element: r } = e, { config: i } = t, a = En({
 		element: r,
 		namespaceURI: A.uri,
 		localName: "type"
 	});
 	if (a === null) return n;
-	let o = cr({
+	let o = ur({
 		settings: t,
 		table: n,
 		element: r,
@@ -1805,67 +1805,67 @@ function Z(e) {
 		notation: !1
 	});
 	if (o === void 0) return n;
-	let s = Un({
+	let s = Gn({
 		table: o.table,
 		config: i,
 		uri: A.uri,
 		storedPrefix: A.prefix
 	});
-	return Cn({
+	return X({
 		element: r,
 		namespaceURI: A.uri,
 		qualifiedName: `${s.prefix}:type`,
 		value: o.value
 	}), s.table;
 }
-function or(e) {
-	let { settings: t, element: r, record: i, definition: a } = e, { table: s } = e;
-	for (let e of i.attributes) {
-		let i = Ee({
-			definition: a,
+function cr(e) {
+	let { settings: t, element: n, record: r, definition: i } = e, { table: a } = e;
+	for (let e of r.attributes) {
+		let r = De({
+			definition: i,
 			attribute: e
 		});
-		if (i === void 0 || !o(i)) continue;
-		let c = sr({
+		if (r === void 0 || !v(r)) continue;
+		let o = lr({
 			settings: t,
-			table: s,
-			element: r,
-			type: i,
+			table: a,
+			element: n,
+			type: r,
 			value: String(e.value)
 		});
-		s = c.table, fr(e) && e.namespace.prefix ? Cn({
-			element: r,
+		a = o.table, mr(e) && e.namespace.prefix ? X({
+			element: n,
 			namespaceURI: e.namespace.uri,
-			qualifiedName: n(e.name),
-			value: c.value
-		}) : Sn({
-			element: r,
+			qualifiedName: y(e.name),
+			value: o.value
+		}) : wn({
+			element: n,
 			qualifiedName: e.name,
-			value: c.value
+			value: o.value
 		});
 	}
-	let c = a.textContent?.type;
-	if (c === void 0 || !o(c) || i.value === "") return {
-		table: s,
-		text: i.value
+	let o = i.textContent?.type;
+	if (o === void 0 || !v(o) || r.value === "") return {
+		table: a,
+		text: r.value
 	};
-	let l = sr({
+	let s = lr({
 		settings: t,
-		table: s,
-		element: r,
-		type: c,
-		value: i.value
+		table: a,
+		element: n,
+		type: o,
+		value: r.value
 	});
 	return {
-		table: l.table,
-		text: l.value
+		table: s.table,
+		text: s.value
 	};
 }
-function sr(e) {
+function lr(e) {
 	let { settings: t, element: n, value: r } = e, { table: i } = e, a = E({
 		type: e.type,
 		value: r,
-		namespaceOf: k({ dialecteConfig: t.config })
+		namespaceOf: T({ dialecteConfig: t.config })
 	});
 	if (a === void 0) return {
 		table: i,
@@ -1873,7 +1873,7 @@ function sr(e) {
 	};
 	if ("builtin" in a) {
 		let e = a.builtin === "NOTATION";
-		return cr({
+		return ur({
 			settings: t,
 			table: i,
 			element: n,
@@ -1885,8 +1885,8 @@ function sr(e) {
 		};
 	}
 	let o = [];
-	for (let e of _(r)) {
-		let r = sr({
+	for (let e of b(r)) {
+		let r = lr({
 			settings: t,
 			table: i,
 			element: n,
@@ -1900,101 +1900,101 @@ function sr(e) {
 		value: o.join(" ")
 	};
 }
-function cr(e) {
-	let { settings: t, table: n, element: r, value: i, notation: a } = e, o = S({
-		value: i,
-		namespaceOf: k({ dialecteConfig: t.config })
+function ur(t) {
+	let { settings: n, table: r, element: i, value: a, notation: o } = t, s = e({
+		value: a,
+		namespaceOf: T({ dialecteConfig: n.config })
 	});
-	if (o === void 0) return;
-	if (o.namespace === "") return En({
-		element: r,
+	if (s === void 0) return;
+	if (s.namespace === "") return On({
+		element: i,
 		prefix: null
 	}) ? void 0 : {
-		table: n,
-		value: o.local
+		table: r,
+		value: s.local
 	};
-	let s = dr({
-		settings: t,
-		table: n,
-		element: r,
-		uri: o.namespace
-	}), c = a && s.prefix === "" && o.namespace !== "" ? Wn({
-		table: s.table,
-		config: t.config,
-		storedPrefix: void 0
-	}) : s;
-	return {
+	let c = pr({
+		settings: n,
+		table: r,
+		element: i,
+		uri: s.namespace
+	}), l = o && c.prefix === "" && s.namespace !== "" ? Kn({
 		table: c.table,
-		value: c.prefix ? `${c.prefix}:${o.local}` : o.local
+		config: n.config,
+		storedPrefix: void 0
+	}) : c;
+	return {
+		table: l.table,
+		value: l.prefix ? `${l.prefix}:${s.local}` : s.local
 	};
 }
-function lr(t) {
-	let { settings: n, record: r } = t, { config: i, declareNamespaces: a } = n;
-	return a ? r.namespace.uri === i.namespaces.default.uri ? ur({
-		config: i,
-		record: r,
-		definition: e({
-			dialecteConfig: i,
-			tagName: r.tagName
-		}) ? Te({
-			dialecteConfig: i,
-			record: r
+function dr(e) {
+	let { settings: t, record: n } = e, { config: r, declareNamespaces: i } = t;
+	return i ? n.namespace.uri === r.namespaces.default.uri ? fr({
+		config: r,
+		record: n,
+		definition: p({
+			dialecteConfig: r,
+			tagName: n.tagName
+		}) ? Ee({
+			dialecteConfig: r,
+			record: n
 		}) : void 0
-	}) ? "" : r.namespace.uri : "" : r.namespace.uri;
+	}) ? "" : n.namespace.uri : "" : n.namespace.uri;
 }
-function ur(e) {
+function fr(e) {
 	let { record: t, definition: n, config: r } = e;
 	function i(e, t) {
 		return e === void 0 ? !1 : E({
 			type: e,
 			value: t,
-			namespaceOf: k({ dialecteConfig: r })
+			namespaceOf: T({ dialecteConfig: r })
 		}) !== void 0;
 	}
-	for (let e of t.attributes) if (typeof e.value == "string" && mr(e.value) && (ie(e) || i(n && Ee({
+	for (let e of t.attributes) if (typeof e.value == "string" && gr(e.value) && (ae(e) || i(n && De({
 		definition: n,
 		attribute: e
 	}), e.value))) return !0;
-	return mr(t.value) && i(n?.textContent?.type, t.value);
+	return gr(t.value) && i(n?.textContent?.type, t.value);
 }
-function dr(e) {
-	let { settings: t, table: n, element: r, uri: i } = e, { config: a } = t, o = Un({
+function pr(e) {
+	let { settings: t, table: n, element: r, uri: i } = e, { config: a } = t, o = Gn({
 		table: n,
 		config: a,
 		uri: i,
 		storedPrefix: void 0
 	});
-	return o.prefix !== "" || i === "" || En({
+	return o.prefix !== "" || i === "" || On({
 		element: r,
 		prefix: null
-	}) === i ? o : Wn({
+	}) === i ? o : Kn({
 		table: o.table,
 		config: a,
 		storedPrefix: void 0
 	});
 }
-function fr(e) {
+function mr(e) {
 	return !!e.namespace;
 }
-function pr(e) {
+function hr(e) {
 	return e.name === "xmlns" || e.name.startsWith("xmlns:") ? !0 : e.namespace?.prefix === "xmlns";
 }
-function mr(e) {
-	return _(e).some((e) => e.startsWith("{}"));
+function gr(e) {
+	return b(e).some((e) => e.startsWith("{}"));
 }
-function hr(e) {
-	let t = c.exec(e.text);
+function _r(e) {
+	let t = f.exec(e.text);
 	if (t) return `U+${t[0].charCodeAt(0).toString(16).toUpperCase().padStart(4, "0")}`;
 }
-function gr(e) {
-	let { record: t, withId: n = !1 } = e, r = _r({ record: t }) ?? vr({
+function vr(e) {
+	let { record: t, withId: n = !1 } = e, r = yr({ record: t }) ?? br({
 		record: t,
 		withId: n
 	});
 	if (!r) return;
 	let { character: i, attribute: a, part: o } = r;
-	p("XML_CHARACTER_NOT_ALLOWED", {
-		detail: `${yr({
+	l("XML_CHARACTER_NOT_ALLOWED", {
+		detail: `${xr({
 			place: r,
 			element: t.tagName ? `<${t.tagName}> '${t.id}'` : `the record '${t.id}'`
 		})} holds ${i}, a character XML does not allow.`,
@@ -2011,23 +2011,23 @@ function gr(e) {
 		}
 	});
 }
-function _r(e) {
-	let { record: t } = e, n = t.value === void 0 ? void 0 : br({
+function yr(e) {
+	let { record: t } = e, n = t.value === void 0 ? void 0 : Sr({
 		text: t.value,
 		part: "value"
 	});
 	if (n) return n;
-	let r = t.namespace && br({
+	let r = t.namespace && Sr({
 		text: t.namespace.uri,
 		part: "namespace"
 	});
 	if (r) return r;
 	for (let e of t.attributes ?? []) {
-		let t = br({
+		let t = Sr({
 			text: e.value,
 			part: "value",
 			attribute: e.name
-		}) ?? (e.namespace && br({
+		}) ?? (e.namespace && Sr({
 			text: e.namespace.uri,
 			part: "namespace",
 			attribute: e.name
@@ -2035,69 +2035,69 @@ function _r(e) {
 		if (t) return t;
 	}
 }
-function vr(e) {
-	let { record: t, withId: n } = e, r = t.tagName === void 0 ? void 0 : br({
+function br(e) {
+	let { record: t, withId: n } = e, r = t.tagName === void 0 ? void 0 : Sr({
 		text: t.tagName,
 		part: "name"
 	});
 	if (r) return r;
-	let i = t.namespace && br({
+	let i = t.namespace && Sr({
 		text: t.namespace.prefix,
 		part: "prefix"
 	});
 	if (i) return i;
 	for (let e of t.attributes ?? []) {
-		let t = e.namespace && br({
+		let t = e.namespace && Sr({
 			text: e.namespace.prefix,
 			part: "prefix",
 			attribute: e.name
-		}) || br({
+		}) || Sr({
 			text: e.name,
 			part: "name",
 			attribute: e.name
 		});
 		if (t) return t;
 	}
-	return n ? br({
+	return n ? Sr({
 		text: t.id,
 		part: "id"
 	}) : void 0;
 }
-function yr(e) {
+function xr(e) {
 	let { place: t, element: n } = e, { part: r, attribute: i } = t;
 	return i ? r === "value" ? `The attribute ${i} of ${n}` : r === "name" ? `The name of the attribute ${i} of ${n}` : `The ${r === "prefix" ? "namespace prefix" : "namespace URI"} of the attribute ${i} of ${n}` : r === "name" ? `The tag name of ${n}` : r === "prefix" ? `The namespace prefix of ${n}` : r === "namespace" ? `The namespace URI of ${n}` : r === "id" ? `The id of ${n}` : `The value of ${n}`;
 }
-function br(e) {
-	let { text: t, part: n, attribute: r } = e, i = hr({ text: t });
+function Sr(e) {
+	let { text: t, part: n, attribute: r } = e, i = _r({ text: t });
 	if (i) return {
 		character: i,
 		part: n,
 		...r !== void 0 && { attribute: r }
 	};
 }
-function xr(e) {
+function Cr(e) {
 	let { config: t, documentRoot: n, declareNamespaces: r = !0, withDatabaseIds: i = !1 } = e, a = e.indent ?? !0, o = e.includeXmlDeclaration ?? !0, s = {
 		config: t,
 		declareNamespaces: r,
 		withDatabaseIds: i
 	}, c = [], l = [], u, d, f = {
 		get bindings() {
-			return u ? u.bindings : yn.bindings;
+			return u ? u.bindings : xn.bindings;
 		},
 		parent: void 0
 	}, p = { next: 1 }, m = [];
 	function h(e) {
-		return m[e] ??= "\r\n" + dn.repeat(e), m[e];
+		return m[e] ??= "\r\n" + pn.repeat(e), m[e];
 	}
 	function g(e) {
-		let { record: t } = e, n = c.at(-1), r = Sr({
+		let { record: t } = e, n = c.at(-1), r = wr({
 			settings: s,
 			table: u,
 			record: t,
 			parent: n
 		});
 		u = r.table;
-		let { opened: i, startTag: o, text: m } = Cr({
+		let { opened: i, startTag: o, text: m } = Tr({
 			element: r.element,
 			record: t,
 			value: r.text,
@@ -2106,7 +2106,7 @@ function xr(e) {
 			prefixes: p,
 			indent: a
 		});
-		o === void 0 ? d = i : (a && !i.insideInline && l.push(h(i.level)), l.push(o, i.empty ? "/>" : ">")), c.push(i), m && (a && !i.inline && l.push(h(i.level + 1)), l.push(Tr({
+		o === void 0 ? d = i : (a && !i.insideInline && l.push(h(i.level)), l.push(o, i.empty ? "/>" : ">")), c.push(i), m && (a && !i.inline && l.push(h(i.level + 1)), l.push(Dr({
 			text: m,
 			indent: a
 		})));
@@ -2119,7 +2119,7 @@ function xr(e) {
 		return l.splice(0).join("");
 	}
 	function y() {
-		return !d || !u ? "" : Er({
+		return !d || !u ? "" : Or({
 			root: d,
 			table: u,
 			settings: s,
@@ -2135,16 +2135,16 @@ function xr(e) {
 		head: y
 	};
 }
-function Sr(e) {
+function wr(e) {
 	let { settings: t, record: n, parent: r } = e;
-	return gr({
+	return vr({
 		record: n,
 		withId: t.withDatabaseIds
-	}), er({
+	}), nr({
 		settings: t,
-		table: r && e.table ? e.table : Hn({
+		table: r && e.table ? e.table : Wn({
 			config: t.config,
-			rootUri: lr({
+			rootUri: dr({
 				settings: t,
 				record: n
 			})
@@ -2153,14 +2153,14 @@ function Sr(e) {
 		parent: r?.element
 	});
 }
-function Cr(e) {
-	let { element: t, record: n, value: r, parent: i, rootScope: a, prefixes: o, indent: s } = e, c = r ? d({ text: r }) : "", l = i ? Dn({
+function Tr(e) {
+	let { element: t, record: n, value: r, parent: i, rootScope: a, prefixes: o, indent: s } = e, c = r ? h({ text: r }) : "", l = i ? kn({
 		element: t,
 		scope: i.scope,
 		prefixes: o
 	}) : void 0;
 	return {
-		opened: wr({
+		opened: Er({
 			element: t,
 			parent: i,
 			scope: l ? l.scope : a,
@@ -2172,15 +2172,15 @@ function Cr(e) {
 		text: c
 	};
 }
-function wr(e) {
+function Er(e) {
 	let { element: t, parent: n, scope: r, text: i, hasChildren: a, indent: o } = e, s = n ? n.inline || n.insideInline : !1;
 	return {
 		element: t,
-		qualifiedName: In(t),
+		qualifiedName: Rn(t),
 		level: n ? n.level + 1 : 0,
 		scope: r,
 		empty: !i && !a,
-		inline: !o || s || Dr({
+		inline: !o || s || kr({
 			element: t,
 			text: i,
 			hasChildren: a
@@ -2188,20 +2188,20 @@ function wr(e) {
 		insideInline: s
 	};
 }
-function Tr(e) {
+function Dr(e) {
 	let { text: t, indent: n } = e;
-	return n ? kr(Nn(t)) : Mn(t);
+	return n ? jr(Fn(t)) : Pn(t);
 }
-function Er(e) {
-	let { root: t, table: n, settings: r, documentRoot: i, indent: a, includeXmlDeclaration: o } = e, { config: s } = r, { element: c } = t, l = r.declareNamespaces ? Gn({
+function Or(e) {
+	let { root: t, table: n, settings: r, documentRoot: i, indent: a, includeXmlDeclaration: o } = e, { config: s } = r, { element: c } = t, l = r.declareNamespaces ? qn({
 		table: n,
 		config: s
-	}) : [], u = Kn({
+	}) : [], u = Jn({
 		table: n,
 		config: s,
 		documentRoot: i,
 		element: c
-	}), { text: d } = Dn({
+	}), { text: d } = kn({
 		element: {
 			...c,
 			attributes: [
@@ -2210,49 +2210,49 @@ function Er(e) {
 				...u
 			]
 		},
-		scope: yn,
+		scope: xn,
 		prefixes: { next: 1 }
 	});
-	return (o ? un + (a ? "\r\n" : "") : "") + d + (t.empty ? "/>" : ">");
-}
-function Dr(e) {
-	let { element: t, text: n, hasChildren: r } = e;
-	return Or(t) ? !0 : n ? !r || !n.includes("\n") : !1;
-}
-function Or(e) {
-	return e.attributes.some((e) => e.value === "preserve" && (e.namespaceURI === "http://www.w3.org/XML/1998/namespace" && e.localName === "space" || e.namespaceURI === null && e.localName === "xml:space"));
+	return (o ? fn + (a ? "\r\n" : "") : "") + d + (t.empty ? "/>" : ">");
 }
 function kr(e) {
+	let { element: t, text: n, hasChildren: r } = e;
+	return Ar(t) ? !0 : n ? !r || !n.includes("\n") : !1;
+}
+function Ar(e) {
+	return e.attributes.some((e) => e.value === "preserve" && (e.namespaceURI === "http://www.w3.org/XML/1998/namespace" && e.localName === "space" || e.namespaceURI === null && e.localName === "xml:space"));
+}
+function jr(e) {
 	return e.includes("\n") ? e.replace(/\r\n/g, "\n").replace(/\n/g, "\r\n") : e;
 }
-async function Ar(e, t = {}) {
-	let { source: n, runtime: r, documentId: i } = e, a = an({
+async function Mr(e, t = {}) {
+	let { source: n, runtime: r, documentId: i } = e, a = sn({
 		enabled: r.perf ?? !1,
 		timeline: !1
 	});
-	Vr({
+	Ur({
 		signal: t.signal,
 		documentId: i
 	});
-	let o = await Mr({
+	let o = await Pr({
 		source: n,
 		documentId: i
-	}), { config: s } = on({
+	}), { config: s } = cn({
 		configs: r.configs,
 		defaultConfigKey: r.defaultConfigKey,
 		configKey: o.configKey
-	}), c = jr({ options: e.options });
+	}), c = Nr({ options: e.options });
 	a.start("export");
-	let l;
+	let u;
 	try {
-		let n = await Nr({
+		let n = await Fr({
 			...e,
 			config: s,
 			control: t,
 			perf: a,
 			batchSize: c
 		});
-		l = n.status === "moved" ? await Nr({
+		u = n.status === "moved" ? await Fr({
 			...e,
 			config: s,
 			control: t,
@@ -2262,68 +2262,68 @@ async function Ar(e, t = {}) {
 	} finally {
 		a.stop("export");
 	}
-	return l.status === "moved" && p("EXPORT_CONFLICT", {
+	return u.status === "moved" && l("EXPORT_CONFLICT", {
 		detail: `Document "${o.name}" changed twice while it was exported: export it again`,
 		meta: { documentId: i }
 	}), {
-		file: l.file,
+		file: u.file,
 		filename: `${o.name}${o.extension}`,
 		...r.perf && { perf: a.snapshot() }
 	};
 }
-function jr(e) {
+function Nr(e) {
 	let t = e.options?.batchSize ?? 2e3;
-	return (!Number.isInteger(t) || t < 1) && p("ASSERTION_FAILED", { detail: `An export batch size is a whole number from 1, not ${t}` }), t;
+	return (!Number.isInteger(t) || t < 1) && l("ASSERTION_FAILED", { detail: `An export batch size is a whole number from 1, not ${t}` }), t;
 }
-async function Mr(e) {
+async function Pr(e) {
 	let { source: t, documentId: n } = e, r = await t.getDocument(n);
-	return r && r.status === "ready" || Br({ documentId: n }), r;
+	return r && r.status === "ready" || Hr({ documentId: n }), r;
 }
-async function Nr(e) {
+async function Fr(e) {
 	let { source: t, documentId: n, options: r, config: i, control: a, perf: o, batchSize: s } = e, c = await t.getExportVersion({ documentId: n });
-	c === void 0 && Br({ documentId: n });
-	let l = await t.count(n), u = await Fr({
+	c === void 0 && Hr({ documentId: n });
+	let u = await t.count(n), d = await Lr({
 		source: t,
 		documentId: n,
 		config: i
 	});
-	if (!u) {
-		if (await Rr({
+	if (!d) {
+		if (await Br({
 			source: t,
 			documentId: n,
 			version: c
 		})) return { status: "moved" };
-		p("EXPORT_ROOT_NOT_FOUND", { detail: `No ${i.rootElementName} root element found in document "${n}"` });
+		l("EXPORT_ROOT_NOT_FOUND", { detail: `No ${i.rootElementName} root element found in document "${n}"` });
 	}
-	let d = {
+	let f = {
 		source: t,
 		documentId: n,
 		version: c,
-		totalRecords: l,
+		totalRecords: u,
 		control: a,
 		perf: o,
-		writer: xr({
+		writer: Cr({
 			config: i,
-			documentRoot: u,
+			documentRoot: d,
 			indent: r?.indent,
 			withDatabaseIds: r?.withDatabaseIds
 		}),
 		parts: [],
 		recordsWritten: 0
-	}, f = [Pr({
-		pass: d,
-		record: u,
+	}, p = [Ir({
+		pass: f,
+		record: d,
 		config: i
 	})];
-	if (d.recordsWritten % s === 0 && await Ir(d)) return { status: "moved" };
-	for (; f.length > 0;) {
-		let e = f.at(-1);
+	if (f.recordsWritten % s === 0 && await Rr(f)) return { status: "moved" };
+	for (; p.length > 0;) {
+		let e = p.at(-1);
 		if (e.next >= e.childRefs.length) {
-			o.time("export::write", () => d.writer.closeElement()), f.pop();
+			o.time("export::write", () => f.writer.closeElement()), p.pop();
 			continue;
 		}
 		if (e.next >= e.chunkStart + e.chunk.length) {
-			let r = e.childRefs.slice(e.next, e.next + s).map(zr);
+			let r = e.childRefs.slice(e.next, e.next + s).map(Vr);
 			o.start("export::read");
 			try {
 				e.chunk = await t.getMany(r, n);
@@ -2334,8 +2334,8 @@ async function Nr(e) {
 		}
 		let r = e.childRefs[e.next], a = e.chunk[e.next - e.chunkStart];
 		if (e.next++, !a) {
-			if (await Rr(d)) return { status: "moved" };
-			p("EXPORT_ORPHAN_CHILD_REF", {
+			if (await Br(f)) return { status: "moved" };
+			l("EXPORT_ORPHAN_CHILD_REF", {
 				detail: `Parent '${e.record.tagName}' references non-existent child '${r.tagName}' (id: ${r.id})`,
 				ref: {
 					tagName: e.record.tagName,
@@ -2343,28 +2343,28 @@ async function Nr(e) {
 				}
 			});
 		}
-		if (f.push(Pr({
-			pass: d,
+		if (p.push(Ir({
+			pass: f,
 			record: a,
 			config: i
-		})), d.recordsWritten % s === 0 && await Ir(d)) return { status: "moved" };
+		})), f.recordsWritten % s === 0 && await Rr(f)) return { status: "moved" };
 	}
-	if (Lr(d), d.recordsWritten % s !== 0 && await Ir(d)) return { status: "moved" };
+	if (zr(f), f.recordsWritten % s !== 0 && await Rr(f)) return { status: "moved" };
 	o.start("export::assemble");
 	try {
 		return {
 			status: "written",
-			file: new Blob([d.writer.head(), ...d.parts], { type: "application/xml" })
+			file: new Blob([f.writer.head(), ...f.parts], { type: "application/xml" })
 		};
 	} finally {
 		o.stop("export::assemble");
 	}
 }
-function Pr(e) {
+function Ir(e) {
 	let { pass: t, record: n, config: r } = e;
 	return t.perf.time("export::write", () => t.writer.openElement({ record: n })), t.recordsWritten++, {
 		record: n,
-		childRefs: ue({
+		childRefs: g({
 			parentTagName: n.tagName,
 			children: n.children,
 			childrenConfig: r.children,
@@ -2375,69 +2375,69 @@ function Pr(e) {
 		chunkStart: 0
 	};
 }
-async function Fr(e) {
+async function Lr(e) {
 	let { source: t, documentId: n, config: r } = e;
-	return (await t.getByTagNameInDocument(r.rootElementName, n)).find((e) => cn({
+	return (await t.getByTagNameInDocument(r.rootElementName, n)).find((e) => un({
 		record: e,
 		config: r
 	}));
 }
-async function Ir(e) {
+async function Rr(e) {
 	let { control: t, documentId: n, recordsWritten: r, totalRecords: i } = e;
-	return Lr(e), Vt({
+	return zr(e), Ut({
 		listener: t.onProgress,
 		value: {
 			recordsWritten: r,
 			totalRecords: i
 		},
-		of: G.exportProgress,
+		of: Kt.exportProgress,
 		call: t
-	}), Vr({
+	}), Ur({
 		signal: t.signal,
 		documentId: n
-	}), await sn(), Rr(e);
+	}), await ln(), Br(e);
 }
-function Lr(e) {
+function zr(e) {
 	let t = e.writer.take();
 	t && e.parts.push(new Blob([t]));
 }
-async function Rr(e) {
+async function Br(e) {
 	let { source: t, documentId: n, version: r } = e, i = await t.getExportVersion({ documentId: n });
-	return i === void 0 && Br({ documentId: n }), i !== r;
+	return i === void 0 && Hr({ documentId: n }), i !== r;
 }
-function zr(e) {
+function Vr(e) {
 	return e.id;
 }
-function Br(e) {
+function Hr(e) {
 	let { documentId: t } = e;
-	p("DOCUMENT_NOT_REGISTERED", {
+	l("DOCUMENT_NOT_REGISTERED", {
 		detail: `Document "${t}" is not registered, or not ready, in this store`,
 		meta: { documentId: t }
 	});
 }
-function Vr(e) {
+function Ur(e) {
 	let { signal: t, documentId: n } = e;
-	t?.aborted && p("EXPORT_ABORTED", {
+	t?.aborted && l("EXPORT_ABORTED", {
 		detail: `The export of document "${n}" was aborted`,
 		meta: { documentId: n }
 	});
 }
-function Hr(e) {
+function Wr(e) {
 	let { dialecteId: t, project: n } = e;
 	return `${encodeURIComponent(t)}/${encodeURIComponent(n)}`;
 }
 //#endregion
-//#region node_modules/.pnpm/@dialecte+core@0.14.0/node_modules/@dialecte/core/dist/same-json-value-Co-vqEAg.js
-var Ur = [
+//#region node_modules/.pnpm/@dialecte+core@0.17.1/node_modules/@dialecte/core/dist/same-json-value-ClG6jvCA.js
+var Gr = [
 	"get",
 	"getMany",
 	"getByTagNameInDocument",
 	"getByAttributes",
 	"getByDocumentId"
 ];
-async function Wr(e) {
+async function Kr(e) {
 	let { reads: t, read: n, versionOf: r } = e;
-	g(Ur.includes(n.member), {
+	m(Gr.includes(n.member), {
 		detail: `"${n.member}" is not a read a version is answered with`,
 		meta: { member: n.member }
 	});
@@ -2447,57 +2447,57 @@ async function Wr(e) {
 		version: a
 	};
 }
-var Gr = 1e3, Kr = "start";
-function qr(e) {
+var qr = 1e3, Jr = "start";
+function Yr(e) {
 	let { documents: t, writeId: n, isRunning: r } = e, i = t.find((e) => e.writeId === n);
 	return i ? i.status === "importing" ? r?.({ writeId: n }) === !1 ? "not-applied" : "running" : "applied" : "not-applied";
 }
-function Jr(e) {
-	let { documents: t, writeId: n, committed: r, isRunning: i } = e, a = qr({
+function Xr(e) {
+	let { documents: t, writeId: n, committed: r, isRunning: i } = e, a = Yr({
 		documents: t,
 		writeId: n,
 		isRunning: i
 	});
 	return a === "not-applied" ? r ? "applied" : "not-applied" : a;
 }
-var Yr = 1e4;
-function Xr(e) {
+var Zr = 1e4;
+function Qr(e) {
 	let { creates: t, updates: n, deletes: r } = e;
 	return t.length + n.length + r.length > 5e3 ? { unknown: !0 } : {
-		created: t.map(Qr),
-		updated: n.map(Qr),
-		deleted: r.map(Zr)
+		created: t.map(ei),
+		updated: n.map(ei),
+		deleted: r.map($r)
 	};
 }
-function Zr(e) {
+function $r(e) {
 	return {
 		id: e.id,
 		tagName: e.tagName,
 		parentId: e.parentId
 	};
 }
-function Qr(e) {
+function ei(e) {
 	return {
 		id: e.id,
 		tagName: e.tagName,
 		parentId: e.parent?.id ?? null
 	};
 }
-function $r(e) {
+function ti(e) {
 	let { images: t, direction: n } = e, { creates: r, befores: i, afters: a, deletes: o } = t;
-	return Xr(n === "forward" ? {
+	return Qr(n === "forward" ? {
 		creates: r,
 		updates: a,
-		deletes: o.map(Qr)
+		deletes: o.map(ei)
 	} : {
 		creates: o,
 		updates: i,
-		deletes: r.map(Qr)
+		deletes: r.map(ei)
 	});
 }
-function ei(e) {
+function ni(e) {
 	let { operations: t, direction: n } = e;
-	return $r({
+	return ti({
 		images: {
 			creates: t.creates,
 			befores: t.updates.map((e) => e.before),
@@ -2507,14 +2507,14 @@ function ei(e) {
 		direction: n
 	});
 }
-var ti = 1024, ni = /[\p{Cc}\p{Cf}\p{Zl}\p{Zp}]/u, ri = [
+var ri = 1024, ii = /[\p{Cc}\p{Cf}\p{Zl}\p{Zp}]/u, ai = [
 	"name",
 	"path",
 	"metadata"
-], ii = ".xml";
-function ai(e) {
-	let { path: t } = e, n = pi({ path: t });
-	n !== void 0 && V({
+], oi = ".xml";
+function si(e) {
+	let { path: t } = e, n = hi({ path: t });
+	n !== void 0 && St({
 		path: t,
 		reason: n
 	});
@@ -2524,16 +2524,16 @@ function ai(e) {
 		fileName: r.pop()
 	};
 }
-function oi(e) {
+function ci(e) {
 	let { extensions: t } = e;
-	return t.includes(".xml") ? t : [...t, ii];
+	return t.includes(".xml") ? t : [...t, oi];
 }
-function si(e) {
-	let { path: t, extensions: n } = e, { fileName: r } = ai({ path: t }), i = r.lastIndexOf(".");
-	return (i < 1 || i === r.length - 1) && V({
+function li(e) {
+	let { path: t, extensions: n } = e, { fileName: r } = si({ path: t }), i = r.lastIndexOf(".");
+	return (i < 1 || i === r.length - 1) && St({
 		path: t,
 		reason: "its file name has no extension after a name"
-	}), n && !n.some((e) => r.toLowerCase().endsWith(e)) && V({
+	}), n && !n.some((e) => r.toLowerCase().endsWith(e)) && St({
 		path: t,
 		reason: `its extension is not one the document's config reads (${n.join(", ")})`
 	}), {
@@ -2541,77 +2541,77 @@ function si(e) {
 		extension: r.slice(i)
 	};
 }
-function ci(e) {
+function ui(e) {
 	let { name: t, extension: n, path: r } = e.document;
 	if (r === void 0) return;
-	let { fileName: i } = ai({ path: r });
-	(typeof t != "string" || typeof n != "string") && V({
+	let { fileName: i } = si({ path: r });
+	(typeof t != "string" || typeof n != "string") && St({
 		path: r,
 		reason: "a path names a file of a name and an extension that are strings"
-	}), (t === "" || i !== `${t}${n}`) && V({
+	}), (t === "" || i !== `${t}${n}`) && St({
 		path: r,
 		reason: `it does not end with the document's file name ${JSON.stringify(`${t}${n}`)}`
 	});
 }
-function li(e) {
-	let { document: t } = e, n = Object.fromEntries(ri.filter((t) => e.updates[t] !== void 0).map((t) => [t, e.updates[t]])), r = {
+function di(e) {
+	let { document: t } = e, n = Object.fromEntries(ai.filter((t) => e.updates[t] !== void 0).map((t) => [t, e.updates[t]])), r = {
 		...t,
 		...n
 	};
 	if (n.path !== void 0) {
-		let { fileName: e } = ai({ path: n.path }), { extension: i } = t;
-		e.endsWith(i) && e.length !== i.length || V({
+		let { fileName: e } = si({ path: n.path }), { extension: i } = t;
+		e.endsWith(i) && e.length !== i.length || St({
 			path: n.path,
 			reason: `it does not end with the document's extension ${JSON.stringify(i)}`
 		}), r.name = n.name ?? e.slice(0, e.length - i.length);
 	} else if (n.name !== void 0 && t.path !== void 0) {
-		let { folders: e } = ai({ path: t.path });
+		let { folders: e } = si({ path: t.path });
 		r.path = [...e, `${n.name}${t.extension}`].join("/");
 	}
-	return (n.path !== void 0 || n.name !== void 0) && ci({ document: r }), r;
+	return (n.path !== void 0 || n.name !== void 0) && ui({ document: r }), r;
 }
-function ui(e) {
+function fi(e) {
 	let { document: t, documents: n } = e;
-	ci({ document: t });
+	ui({ document: t });
 	let { id: r, path: i } = t;
 	if (i === void 0) return;
-	let a = di({
+	let a = pi({
 		path: i,
 		documents: n,
 		documentId: r
 	});
-	a !== void 0 && bt({
+	a !== void 0 && Ct({
 		documentId: r,
 		path: i,
 		takenBy: a
 	});
 }
-function di(e) {
+function pi(e) {
 	let { path: t, documents: n, documentId: r } = e;
-	return n.find((e) => e.id !== r && e.path !== void 0 && fi({
+	return n.find((e) => e.id !== r && e.path !== void 0 && mi({
 		path: t,
 		other: e.path
 	}))?.id;
 }
-function fi(e) {
+function mi(e) {
 	let { path: t, other: n } = e;
 	return t === n || t.startsWith(`${n}/`) || n.startsWith(`${t}/`);
 }
-function pi(e) {
+function hi(e) {
 	let { path: t } = e;
 	if (typeof t != "string") return "it is not a string";
 	if (t.includes("\\")) return "it holds a backslash, a folder separator on Windows";
-	if (ni.test(t)) return "it holds an invisible format, separator or control character (Unicode Cc, Cf, Zl or Zp)";
-	if (!t.isWellFormed()) return `it is ${gt}`;
+	if (ii.test(t)) return "it holds an invisible format, separator or control character (Unicode Cc, Cf, Zl or Zp)";
+	if (!t.isWellFormed()) return `it is ${yt}`;
 	if (t.normalize("NFC") !== t) return "it is not in Unicode NFC";
 	let n = t.split("/");
 	if (n.some((e) => e === "")) return "it holds an empty folder or file name";
 	if (n.some((e) => e === "." || e === "..")) return "it holds a folder or file name \".\" or \"..\"";
 	let r = new TextEncoder();
 	if (n.some((e) => r.encode(e).length > 255)) return "it holds a folder or file name of more than 255 bytes (UTF-8)";
-	if (r.encode(t).length > 1024) return `it is more than ${ti} bytes long (UTF-8)`;
+	if (r.encode(t).length > 1024) return `it is more than ${ri} bytes long (UTF-8)`;
 }
-function mi(e) {
+function gi(e) {
 	let { record: t } = e, { id: n, tagName: r, namespace: i, attributes: a, value: o, parent: s, children: c } = t;
 	return {
 		id: n,
@@ -2629,23 +2629,23 @@ function mi(e) {
 		children: c
 	};
 }
-function hi(e) {
-	return At({ value: e.records }).map((e) => mi({ record: e }));
+function _i(e) {
+	return U({ value: e.records }).map((e) => gi({ record: e }));
 }
-function gi(e) {
+function vi(e) {
 	let { record: t, patch: n } = e, { recordId: r, attributes: i, children: a, removeAttributes: o, ...s } = n, c = { ...t };
 	for (let [e, t] of Object.entries(s)) t !== void 0 && Object.assign(c, { [e]: t });
-	return i && (c.attributes = _i({
+	return i && (c.attributes = yi({
 		held: t.attributes,
 		given: i,
 		key: "name"
-	})), o?.length && (c.attributes = c.attributes.filter((e) => !o.includes(e.name))), a && (c.children = _i({
+	})), o?.length && (c.attributes = c.attributes.filter((e) => !o.includes(e.name))), a && (c.children = yi({
 		held: t.children,
 		given: a,
 		key: "id"
-	})), mi({ record: c });
+	})), gi({ record: c });
 }
-function _i(e) {
+function yi(e) {
 	let { held: t, given: n, key: r } = e, i = [...t];
 	for (let e of n) {
 		let t = i.findIndex((t) => t[r] === e[r]);
@@ -2653,27 +2653,27 @@ function _i(e) {
 	}
 	return i;
 }
-function vi(e) {
+function bi(e) {
 	let { onProgress: t, parts: n } = e, r = n.reduce((e, t) => e + t, 0), i = 0, a = {};
-	for (let e of n) i += e, Vt({
+	for (let e of n) i += e, Ut({
 		listener: function(e) {
 			return t?.(e, r);
 		},
 		value: i,
-		of: G.commitProgress,
+		of: Kt.commitProgress,
 		call: a
 	});
 }
-function yi(e) {
-	let { totalBytes: t, listener: n, perf: r = nn, intervalMs: i = 50, now: a = () => performance.now(), schedule: o = bi } = e, s = {}, c = 0, l, u = -Infinity, d, f, p, m = !1, h;
+function xi(e) {
+	let { totalBytes: t, listener: n, perf: r = an, intervalMs: i = 50, now: a = () => performance.now(), schedule: o = Si } = e, s = {}, c = 0, l, u = -Infinity, d, f, p, m = !1, h;
 	function g(e) {
-		d = void 0, h?.(), h = void 0, l && Ti({
+		d = void 0, h?.(), h = void 0, l && Di({
 			left: l,
 			right: e
-		}) || (l = e, u = a(), Vt({
+		}) || (l = e, u = a(), Ut({
 			listener: n,
 			value: e,
-			of: G.importProgress,
+			of: Kt.importProgress,
 			call: s
 		}));
 	}
@@ -2687,17 +2687,17 @@ function yi(e) {
 		tell: function(e) {
 			if (m) return;
 			e.phase === "storing" && (c = e.bytesRead);
-			let n = xi({
+			let n = Ci({
 				report: e,
 				bytesRead: c,
 				totalBytes: t
 			});
 			n.phase !== "indexing" && _(n);
-			let r = !l || !Si({
+			let r = !l || !wi({
 				left: l,
 				right: n
 			});
-			if (r && d && g(d), r || !Ci(n) || wi(n)) {
+			if (r && d && g(d), r || !Ti(n) || Ei(n)) {
 				g(n);
 				return;
 			}
@@ -2714,13 +2714,13 @@ function yi(e) {
 		}
 	};
 }
-function bi(e) {
+function Si(e) {
 	let t = setTimeout(e.work, e.afterMs);
 	return t.unref?.(), function() {
 		clearTimeout(t);
 	};
 }
-function xi(e) {
+function Ci(e) {
 	let { report: t, bytesRead: n, totalBytes: r } = e;
 	return {
 		...t,
@@ -2728,34 +2728,34 @@ function xi(e) {
 		totalBytes: r
 	};
 }
-function Si(e) {
+function wi(e) {
 	let { left: t, right: n } = e;
 	return t.phase === n.phase ? t.phase === "processing" && n.phase === "processing" ? t.step === n.step : t.phase === "indexing" && n.phase === "indexing" ? t.index === n.index : !0 : !1;
 }
-function Ci(e) {
+function Ti(e) {
 	return "done" in e && e.done !== void 0;
 }
-function wi(e) {
+function Ei(e) {
 	return "done" in e && "total" in e && e.done === e.total;
 }
-function Ti(e) {
+function Di(e) {
 	let { left: t, right: n } = e, r = Object.entries(t);
 	return r.length === Object.keys(n).length && r.every(([e, t]) => n[e] === t);
 }
-function Ei(e) {
+function Oi(e) {
 	let { ops: t, control: n } = e, r = (t.creates?.length ?? 0) + (t.updates?.length ?? 0) + (t.deletes?.length ?? 0);
 	n?.onProgress?.({
 		done: r,
 		total: r
 	});
 }
-async function Di(e) {
+async function ki(e) {
 	let { file: t } = e, n = await t.text(), r = new DOMParser().parseFromString(n, "application/xml"), i = r.getElementsByTagName("parsererror")[0];
-	return i && p("PARSE_ERROR", { detail: i.textContent?.trim() || "The file is not well-formed XML" }), r;
+	return i && l("PARSE_ERROR", { detail: i.textContent?.trim() || "The file is not well-formed XML" }), r;
 }
-var Oi = /* @__PURE__ */ st(((e, t) => {
+var Ai = /* @__PURE__ */ lt(((e, t) => {
 	t.exports = {};
-})), ki = /* @__PURE__ */ lt((/* @__PURE__ */ st(((e, t, n) => {
+})), ji = /* @__PURE__ */ z((/* @__PURE__ */ lt(((e, t, n) => {
 	(function(e) {
 		e.parser = function(e, t) {
 			return new n(e, t);
@@ -2812,15 +2812,15 @@ var Oi = /* @__PURE__ */ st(((e, t) => {
 				var s = n[t[a]].length;
 				if (s > r) switch (t[a]) {
 					case "textNode":
-						E(n);
+						D(n);
 						break;
 					case "cdata":
-						T(n, "oncdata", n.cdata), n.cdata = "";
+						E(n, "oncdata", n.cdata), n.cdata = "";
 						break;
 					case "script":
-						T(n, "onscript", n.script), n.script = "";
+						E(n, "onscript", n.script), n.script = "";
 						break;
-					default: D(n, "Max buffer length exceeded: " + t[a]);
+					default: O(n, "Max buffer length exceeded: " + t[a]);
 				}
 				i = Math.max(i, s);
 			}
@@ -2830,13 +2830,13 @@ var Oi = /* @__PURE__ */ st(((e, t) => {
 			for (var n = 0, r = t.length; n < r; n++) e[t[n]] = "";
 		}
 		function a(e) {
-			E(e), e.cdata !== "" && (T(e, "oncdata", e.cdata), e.cdata = ""), e.script !== "" && (T(e, "onscript", e.script), e.script = "");
+			D(e), e.cdata !== "" && (E(e, "oncdata", e.cdata), e.cdata = ""), e.script !== "" && (E(e, "onscript", e.script), e.script = "");
 		}
 		n.prototype = {
 			end: function() {
-				ce(this);
+				se(this);
 			},
-			write: me,
+			write: pe,
 			resume: function() {
 				return this.error = null, this;
 			},
@@ -2849,7 +2849,7 @@ var Oi = /* @__PURE__ */ st(((e, t) => {
 		};
 		var o;
 		try {
-			o = Oi().Stream;
+			o = Ai().Stream;
 		} catch {
 			o = function() {};
 		}
@@ -2929,14 +2929,14 @@ var Oi = /* @__PURE__ */ st(((e, t) => {
 		function x(e) {
 			return e === "\"" || e === "'";
 		}
-		function ee(e) {
+		function S(e) {
 			return e === ">" || b(e);
 		}
-		function S(e, t) {
+		function C(e, t) {
 			return e.test(t);
 		}
-		function C(e, t) {
-			return !S(e, t);
+		function ee(e, t) {
+			return !C(e, t);
 		}
 		var w = 0;
 		for (var te in e.STATE = {
@@ -3244,126 +3244,126 @@ var Oi = /* @__PURE__ */ st(((e, t) => {
 		function ne(e, t, n) {
 			e[t] && e[t](n);
 		}
-		function re(e) {
+		function T(e) {
 			var t = e && e.match(/(?:^|\s)encoding\s*=\s*(['"])([^'"]+)\1/i);
 			return t ? t[2] : null;
 		}
-		function ie(e) {
+		function re(e) {
 			return e ? e.toLowerCase().replace(/[^a-z0-9]/g, "") : null;
 		}
-		function ae(e, t) {
-			let n = ie(e), r = ie(t);
+		function ie(e, t) {
+			let n = re(e), r = re(t);
 			return !n || !r ? !0 : r === "utf16" ? n === "utf16le" || n === "utf16be" : n === r;
 		}
-		function oe(e, t) {
+		function ae(e, t) {
 			if (e.strict && e.encoding && t && t.name === "xml") {
-				var n = re(t.body);
-				n && !ae(e.encoding, n) && O(e, "XML declaration encoding " + n + " does not match detected stream encoding " + e.encoding.toUpperCase());
+				var n = T(t.body);
+				n && !ie(e.encoding, n) && k(e, "XML declaration encoding " + n + " does not match detected stream encoding " + e.encoding.toUpperCase());
 			}
 		}
-		function T(e, t, n) {
-			e.textNode && E(e), ne(e, t, n);
+		function E(e, t, n) {
+			e.textNode && D(e), ne(e, t, n);
 		}
-		function E(e) {
-			e.textNode = se(e.opt, e.textNode), e.textNode && ne(e, "ontext", e.textNode), e.textNode = "";
+		function D(e) {
+			e.textNode = oe(e.opt, e.textNode), e.textNode && ne(e, "ontext", e.textNode), e.textNode = "";
 		}
-		function se(e, t) {
+		function oe(e, t) {
 			return e.trim && (t = t.trim()), e.normalize && (t = t.replace(/\s+/g, " ")), t;
 		}
-		function D(e, t) {
-			return E(e), e.trackPosition && (t += "\nLine: " + e.line + "\nColumn: " + e.column + "\nChar: " + e.c), t = Error(t), e.error = t, ne(e, "onerror", t), e;
+		function O(e, t) {
+			return D(e), e.trackPosition && (t += "\nLine: " + e.line + "\nColumn: " + e.column + "\nChar: " + e.c), t = Error(t), e.error = t, ne(e, "onerror", t), e;
+		}
+		function se(e) {
+			return e.sawRoot && !e.closedRoot && k(e, "Unclosed root tag"), e.state !== w.BEGIN && e.state !== w.BEGIN_WHITESPACE && e.state !== w.TEXT && O(e, "Unexpected end"), D(e), e.c = "", e.closed = !0, ne(e, "onend"), n.call(e, e.strict, e.opt), e;
+		}
+		function k(e, t) {
+			if (typeof e != "object" || !(e instanceof n)) throw Error("bad call to strictFail");
+			e.strict && O(e, t);
 		}
 		function ce(e) {
-			return e.sawRoot && !e.closedRoot && O(e, "Unclosed root tag"), e.state !== w.BEGIN && e.state !== w.BEGIN_WHITESPACE && e.state !== w.TEXT && D(e, "Unexpected end"), E(e), e.c = "", e.closed = !0, ne(e, "onend"), n.call(e, e.strict, e.opt), e;
-		}
-		function O(e, t) {
-			if (typeof e != "object" || !(e instanceof n)) throw Error("bad call to strictFail");
-			e.strict && D(e, t);
-		}
-		function le(e) {
 			e.strict || (e.tagName = e.tagName[e.looseCase]());
 			var t = e.tags[e.tags.length - 1] || e, n = e.tag = {
 				name: e.tagName,
 				attributes: {}
 			};
-			e.opt.xmlns && (n.ns = t.ns), e.attribList.length = 0, T(e, "onopentagstart", n);
+			e.opt.xmlns && (n.ns = t.ns), e.attribList.length = 0, E(e, "onopentagstart", n);
 		}
-		function ue(e, t) {
+		function le(e, t) {
 			var n = e.indexOf(":") < 0 ? ["", e] : e.split(":"), r = n[0], i = n[1];
 			return t && e === "xmlns" && (r = "xmlns", i = ""), {
 				prefix: r,
 				local: i
 			};
 		}
-		function de(e) {
+		function ue(e) {
 			if (e.strict || (e.attribName = e.attribName[e.looseCase]()), e.attribList.indexOf(e.attribName) !== -1 || e.tag.attributes.hasOwnProperty(e.attribName)) e.attribName = e.attribValue = "";
 			else {
 				if (e.opt.xmlns) {
-					var t = ue(e.attribName, !0), n = t.prefix, r = t.local;
-					if (n === "xmlns") if (r === "xml" && e.attribValue !== p) O(e, "xml: prefix must be bound to " + p + "\nActual: " + e.attribValue);
-					else if (r === "xmlns" && e.attribValue !== m) O(e, "xmlns: prefix must be bound to " + m + "\nActual: " + e.attribValue);
+					var t = le(e.attribName, !0), n = t.prefix, r = t.local;
+					if (n === "xmlns") if (r === "xml" && e.attribValue !== p) k(e, "xml: prefix must be bound to " + p + "\nActual: " + e.attribValue);
+					else if (r === "xmlns" && e.attribValue !== m) k(e, "xmlns: prefix must be bound to " + m + "\nActual: " + e.attribValue);
 					else {
 						var i = e.tag, a = e.tags[e.tags.length - 1] || e;
 						i.ns === a.ns && (i.ns = Object.create(a.ns)), i.ns[r] = e.attribValue;
 					}
 					e.attribList.push([e.attribName, e.attribValue]);
-				} else e.tag.attributes[e.attribName] = e.attribValue, T(e, "onattribute", {
+				} else e.tag.attributes[e.attribName] = e.attribValue, E(e, "onattribute", {
 					name: e.attribName,
 					value: e.attribValue
 				});
 				e.attribName = e.attribValue = "";
 			}
 		}
-		function fe(e, t) {
+		function de(e, t) {
 			if (e.opt.xmlns) {
-				var n = e.tag, r = ue(e.tagName);
-				n.prefix = r.prefix, n.local = r.local, n.uri = n.ns[r.prefix] || "", n.prefix && !n.uri && (O(e, "Unbound namespace prefix: " + JSON.stringify(e.tagName)), n.uri = r.prefix);
+				var n = e.tag, r = le(e.tagName);
+				n.prefix = r.prefix, n.local = r.local, n.uri = n.ns[r.prefix] || "", n.prefix && !n.uri && (k(e, "Unbound namespace prefix: " + JSON.stringify(e.tagName)), n.uri = r.prefix);
 				var i = e.tags[e.tags.length - 1] || e;
 				n.ns && i.ns !== n.ns && Object.keys(n.ns).forEach(function(t) {
-					T(e, "onopennamespace", {
+					E(e, "onopennamespace", {
 						prefix: t,
 						uri: n.ns[t]
 					});
 				});
 				for (var a = 0, o = e.attribList.length; a < o; a++) {
-					var s = e.attribList[a], c = s[0], l = s[1], u = ue(c, !0), d = u.prefix, f = u.local, p = d === "" ? "" : n.ns[d] || "", m = {
+					var s = e.attribList[a], c = s[0], l = s[1], u = le(c, !0), d = u.prefix, f = u.local, p = d === "" ? "" : n.ns[d] || "", m = {
 						name: c,
 						value: l,
 						prefix: d,
 						local: f,
 						uri: p
 					};
-					d && d !== "xmlns" && !p && (O(e, "Unbound namespace prefix: " + JSON.stringify(d)), m.uri = d), e.tag.attributes[c] = m, T(e, "onattribute", m);
+					d && d !== "xmlns" && !p && (k(e, "Unbound namespace prefix: " + JSON.stringify(d)), m.uri = d), e.tag.attributes[c] = m, E(e, "onattribute", m);
 				}
 				e.attribList.length = 0;
 			}
-			e.tag.isSelfClosing = !!t, e.sawRoot = !0, e.tags.push(e.tag), T(e, "onopentag", e.tag), t || (e.state = !e.noscript && e.tagName.toLowerCase() === "script" ? w.SCRIPT : w.TEXT, e.tag = null, e.tagName = ""), e.attribName = e.attribValue = "", e.attribList.length = 0;
+			e.tag.isSelfClosing = !!t, e.sawRoot = !0, e.tags.push(e.tag), E(e, "onopentag", e.tag), t || (e.state = !e.noscript && e.tagName.toLowerCase() === "script" ? w.SCRIPT : w.TEXT, e.tag = null, e.tagName = ""), e.attribName = e.attribValue = "", e.attribList.length = 0;
 		}
-		function k(e) {
-			if (!e.tagName) O(e, "Weird empty close tag."), e.textNode += "</>", e.state = w.TEXT;
+		function A(e) {
+			if (!e.tagName) k(e, "Weird empty close tag."), e.textNode += "</>", e.state = w.TEXT;
 			else {
 				if (e.script) {
 					if (e.tagName !== "script") {
 						e.script += "</" + e.tagName + ">", e.tagName = "", e.state = w.SCRIPT;
 						return;
 					}
-					T(e, "onscript", e.script), e.script = "";
+					E(e, "onscript", e.script), e.script = "";
 				}
 				var t = e.tags.length, n = e.tagName;
 				e.strict || (n = n[e.looseCase]());
-				for (var r = n; t-- && e.tags[t].name !== r;) O(e, "Unexpected close tag");
-				if (t < 0) O(e, "Unmatched closing tag: " + e.tagName), e.textNode += "</" + e.tagName + ">", e.state = w.TEXT;
+				for (var r = n; t-- && e.tags[t].name !== r;) k(e, "Unexpected close tag");
+				if (t < 0) k(e, "Unmatched closing tag: " + e.tagName), e.textNode += "</" + e.tagName + ">", e.state = w.TEXT;
 				else {
 					e.tagName = n;
 					for (var i = e.tags.length; i-- > t;) {
 						var a = e.tag = e.tags.pop();
-						e.tagName = e.tag.name, T(e, "onclosetag", e.tagName);
+						e.tagName = e.tag.name, E(e, "onclosetag", e.tagName);
 						var o = {};
 						for (var s in a.ns) o[s] = a.ns[s];
 						var c = e.tags[e.tags.length - 1] || e;
 						e.opt.xmlns && a.ns !== c.ns && Object.keys(a.ns).forEach(function(t) {
 							var n = a.ns[t];
-							T(e, "onclosenamespace", {
+							E(e, "onclosenamespace", {
 								prefix: t,
 								uri: n
 							});
@@ -3373,37 +3373,37 @@ var Oi = /* @__PURE__ */ st(((e, t) => {
 				}
 			}
 		}
-		function pe(e) {
+		function fe(e) {
 			var t = e.entity, n = t.toLowerCase(), r, i = "";
-			return e.ENTITIES[t] ? e.ENTITIES[t] : e.ENTITIES[n] ? e.ENTITIES[n] : (t = n, t.charAt(0) === "#" && (t.charAt(1) === "x" ? (t = t.slice(2), r = parseInt(t, 16), i = r.toString(16)) : (t = t.slice(1), r = parseInt(t, 10), i = r.toString(10))), t = t.replace(/^0+/, ""), isNaN(r) || i.toLowerCase() !== t || r < 0 || r > 1114111 ? (O(e, "Invalid character entity"), "&" + e.entity + ";") : String.fromCodePoint(r));
-		}
-		function A(e, t) {
-			t === "<" ? (e.state = w.OPEN_WAKA, e.startTagPosition = e.position) : b(t) || (O(e, "Non-whitespace before first tag."), e.textNode = t, e.state = w.TEXT);
+			return e.ENTITIES[t] ? e.ENTITIES[t] : e.ENTITIES[n] ? e.ENTITIES[n] : (t = n, t.charAt(0) === "#" && (t.charAt(1) === "x" ? (t = t.slice(2), r = parseInt(t, 16), i = r.toString(16)) : (t = t.slice(1), r = parseInt(t, 10), i = r.toString(10))), t = t.replace(/^0+/, ""), isNaN(r) || i.toLowerCase() !== t || r < 0 || r > 1114111 ? (k(e, "Invalid character entity"), "&" + e.entity + ";") : String.fromCodePoint(r));
 		}
 		function j(e, t) {
+			t === "<" ? (e.state = w.OPEN_WAKA, e.startTagPosition = e.position) : b(t) || (k(e, "Non-whitespace before first tag."), e.textNode = t, e.state = w.TEXT);
+		}
+		function M(e, t) {
 			var n = "";
 			return t < e.length && (n = e.charAt(t)), n;
 		}
-		function me(t) {
+		function pe(t) {
 			var n = this;
 			if (this.error) throw this.error;
-			if (n.closed) return D(n, "Cannot write after close. Assign an onready handler.");
-			if (t === null) return ce(n);
+			if (n.closed) return O(n, "Cannot write after close. Assign an onready handler.");
+			if (t === null) return se(n);
 			typeof t == "object" && (t = t.toString());
-			for (var i = 0, a = ""; a = j(t, i++), n.c = a, a;) switch (n.trackPosition && (n.position++, a === "\n" ? (n.line++, n.column = 0) : n.column++), n.state) {
+			for (var i = 0, a = ""; a = M(t, i++), n.c = a, a;) switch (n.trackPosition && (n.position++, a === "\n" ? (n.line++, n.column = 0) : n.column++), n.state) {
 				case w.BEGIN:
 					if (n.state = w.BEGIN_WHITESPACE, a === "﻿") continue;
-					A(n, a);
+					j(n, a);
 					continue;
 				case w.BEGIN_WHITESPACE:
-					A(n, a);
+					j(n, a);
 					continue;
 				case w.TEXT:
 					if (n.sawRoot && !n.closedRoot) {
-						for (var o = i - 1; a && a !== "<" && a !== "&";) a = j(t, i++), a && n.trackPosition && (n.position++, a === "\n" ? (n.line++, n.column = 0) : n.column++);
+						for (var o = i - 1; a && a !== "<" && a !== "&";) a = M(t, i++), a && n.trackPosition && (n.position++, a === "\n" ? (n.line++, n.column = 0) : n.column++);
 						n.textNode += t.substring(o, i - 1);
 					}
-					a === "<" && !(n.sawRoot && n.closedRoot && !n.strict) ? (n.state = w.OPEN_WAKA, n.startTagPosition = n.position) : (b(a) || n.sawRoot && !n.closedRoot || O(n, "Text data outside of root node."), a === "&" ? n.state = w.TEXT_ENTITY : n.textNode += a);
+					a === "<" && !(n.sawRoot && n.closedRoot && !n.strict) ? (n.state = w.OPEN_WAKA, n.startTagPosition = n.position) : (b(a) || n.sawRoot && !n.closedRoot || k(n, "Text data outside of root node."), a === "&" ? n.state = w.TEXT_ENTITY : n.textNode += a);
 					continue;
 				case w.SCRIPT:
 					a === "<" ? n.state = w.SCRIPT_ENDING : n.script += a;
@@ -3413,11 +3413,11 @@ var Oi = /* @__PURE__ */ st(((e, t) => {
 					continue;
 				case w.OPEN_WAKA:
 					if (a === "!") n.state = w.SGML_DECL, n.sgmlDecl = "";
-					else if (!b(a)) if (S(g, a)) n.state = w.OPEN_TAG, n.tagName = a;
+					else if (!b(a)) if (C(g, a)) n.state = w.OPEN_TAG, n.tagName = a;
 					else if (a === "/") n.state = w.CLOSE_TAG, n.tagName = "";
 					else if (a === "?") n.state = w.PROC_INST, n.procInstName = n.procInstBody = "";
 					else {
-						if (O(n, "Unencoded <"), n.startTagPosition + 1 < n.position) {
+						if (k(n, "Unencoded <"), n.startTagPosition + 1 < n.position) {
 							var s = n.position - n.startTagPosition;
 							a = Array(s).join(" ") + a;
 						}
@@ -3429,13 +3429,13 @@ var Oi = /* @__PURE__ */ st(((e, t) => {
 						n.state = w.COMMENT, n.comment = "", n.sgmlDecl = "";
 						continue;
 					}
-					n.doctype && n.doctype !== !0 && n.sgmlDecl ? (n.state = w.DOCTYPE_DTD, n.doctype += "<!" + n.sgmlDecl + a, n.sgmlDecl = "") : (n.sgmlDecl + a).toUpperCase() === d ? (T(n, "onopencdata"), n.state = w.CDATA, n.sgmlDecl = "", n.cdata = "") : (n.sgmlDecl + a).toUpperCase() === f ? (n.state = w.DOCTYPE, (n.doctype || n.sawRoot) && O(n, "Inappropriately located doctype declaration"), n.doctype = "", n.sgmlDecl = "") : a === ">" ? (T(n, "onsgmldeclaration", n.sgmlDecl), n.sgmlDecl = "", n.state = w.TEXT) : (x(a) && (n.state = w.SGML_DECL_QUOTED), n.sgmlDecl += a);
+					n.doctype && n.doctype !== !0 && n.sgmlDecl ? (n.state = w.DOCTYPE_DTD, n.doctype += "<!" + n.sgmlDecl + a, n.sgmlDecl = "") : (n.sgmlDecl + a).toUpperCase() === d ? (E(n, "onopencdata"), n.state = w.CDATA, n.sgmlDecl = "", n.cdata = "") : (n.sgmlDecl + a).toUpperCase() === f ? (n.state = w.DOCTYPE, (n.doctype || n.sawRoot) && k(n, "Inappropriately located doctype declaration"), n.doctype = "", n.sgmlDecl = "") : a === ">" ? (E(n, "onsgmldeclaration", n.sgmlDecl), n.sgmlDecl = "", n.state = w.TEXT) : (x(a) && (n.state = w.SGML_DECL_QUOTED), n.sgmlDecl += a);
 					continue;
 				case w.SGML_DECL_QUOTED:
 					a === n.q && (n.state = w.SGML_DECL, n.q = ""), n.sgmlDecl += a;
 					continue;
 				case w.DOCTYPE:
-					a === ">" ? (n.state = w.TEXT, T(n, "ondoctype", n.doctype), n.doctype = !0) : (n.doctype += a, a === "[" ? n.state = w.DOCTYPE_DTD : x(a) && (n.state = w.DOCTYPE_QUOTED, n.q = a));
+					a === ">" ? (n.state = w.TEXT, E(n, "ondoctype", n.doctype), n.doctype = !0) : (n.doctype += a, a === "[" ? n.state = w.DOCTYPE_DTD : x(a) && (n.state = w.DOCTYPE_QUOTED, n.q = a));
 					continue;
 				case w.DOCTYPE_QUOTED:
 					n.doctype += a, a === n.q && (n.q = "", n.state = w.DOCTYPE);
@@ -3450,20 +3450,20 @@ var Oi = /* @__PURE__ */ st(((e, t) => {
 					a === "-" ? n.state = w.COMMENT_ENDING : n.comment += a;
 					continue;
 				case w.COMMENT_ENDING:
-					a === "-" ? (n.state = w.COMMENT_ENDED, n.comment = se(n.opt, n.comment), n.comment && T(n, "oncomment", n.comment), n.comment = "") : (n.comment += "-" + a, n.state = w.COMMENT);
+					a === "-" ? (n.state = w.COMMENT_ENDED, n.comment = oe(n.opt, n.comment), n.comment && E(n, "oncomment", n.comment), n.comment = "") : (n.comment += "-" + a, n.state = w.COMMENT);
 					continue;
 				case w.COMMENT_ENDED:
-					a === ">" ? n.state = n.doctype && n.doctype !== !0 ? w.DOCTYPE_DTD : w.TEXT : (O(n, "Malformed comment"), n.comment += "--" + a, n.state = w.COMMENT);
+					a === ">" ? n.state = n.doctype && n.doctype !== !0 ? w.DOCTYPE_DTD : w.TEXT : (k(n, "Malformed comment"), n.comment += "--" + a, n.state = w.COMMENT);
 					continue;
 				case w.CDATA:
-					for (var o = i - 1; a && a !== "]";) a = j(t, i++), a && n.trackPosition && (n.position++, a === "\n" ? (n.line++, n.column = 0) : n.column++);
+					for (var o = i - 1; a && a !== "]";) a = M(t, i++), a && n.trackPosition && (n.position++, a === "\n" ? (n.line++, n.column = 0) : n.column++);
 					n.cdata += t.substring(o, i - 1), a === "]" && (n.state = w.CDATA_ENDING);
 					continue;
 				case w.CDATA_ENDING:
 					a === "]" ? n.state = w.CDATA_ENDING_2 : (n.cdata += "]" + a, n.state = w.CDATA);
 					continue;
 				case w.CDATA_ENDING_2:
-					a === ">" ? (n.cdata && T(n, "oncdata", n.cdata), T(n, "onclosecdata"), n.cdata = "", n.state = w.TEXT) : a === "]" ? n.cdata += "]" : (n.cdata += "]]" + a, n.state = w.CDATA);
+					a === ">" ? (n.cdata && E(n, "oncdata", n.cdata), E(n, "onclosecdata"), n.cdata = "", n.state = w.TEXT) : a === "]" ? n.cdata += "]" : (n.cdata += "]]" + a, n.state = w.CDATA);
 					continue;
 				case w.PROC_INST:
 					a === "?" ? n.state = w.PROC_INST_ENDING : b(a) ? n.state = w.PROC_INST_BODY : n.procInstName += a;
@@ -3478,61 +3478,61 @@ var Oi = /* @__PURE__ */ st(((e, t) => {
 							name: n.procInstName,
 							body: n.procInstBody
 						};
-						oe(n, e), T(n, "onprocessinginstruction", e), n.procInstName = n.procInstBody = "", n.state = w.TEXT;
+						ae(n, e), E(n, "onprocessinginstruction", e), n.procInstName = n.procInstBody = "", n.state = w.TEXT;
 					} else n.procInstBody += "?" + a, n.state = w.PROC_INST_BODY;
 					continue;
 				case w.OPEN_TAG:
-					S(_, a) ? n.tagName += a : (le(n), a === ">" ? fe(n) : a === "/" ? n.state = w.OPEN_TAG_SLASH : (b(a) || O(n, "Invalid character in tag name"), n.state = w.ATTRIB));
+					C(_, a) ? n.tagName += a : (ce(n), a === ">" ? de(n) : a === "/" ? n.state = w.OPEN_TAG_SLASH : (b(a) || k(n, "Invalid character in tag name"), n.state = w.ATTRIB));
 					continue;
 				case w.OPEN_TAG_SLASH:
-					a === ">" ? (fe(n, !0), k(n)) : (O(n, "Forward-slash in opening tag not followed by >"), n.state = w.ATTRIB);
+					a === ">" ? (de(n, !0), A(n)) : (k(n, "Forward-slash in opening tag not followed by >"), n.state = w.ATTRIB);
 					continue;
 				case w.ATTRIB:
 					if (b(a)) continue;
-					a === ">" ? fe(n) : a === "/" ? n.state = w.OPEN_TAG_SLASH : S(g, a) ? (n.attribName = a, n.attribValue = "", n.state = w.ATTRIB_NAME) : O(n, "Invalid attribute name");
+					a === ">" ? de(n) : a === "/" ? n.state = w.OPEN_TAG_SLASH : C(g, a) ? (n.attribName = a, n.attribValue = "", n.state = w.ATTRIB_NAME) : k(n, "Invalid attribute name");
 					continue;
 				case w.ATTRIB_NAME:
-					a === "=" ? n.state = w.ATTRIB_VALUE : a === ">" ? (O(n, "Attribute without value"), n.attribValue = n.attribName, de(n), fe(n)) : b(a) ? n.state = w.ATTRIB_NAME_SAW_WHITE : S(_, a) ? n.attribName += a : O(n, "Invalid attribute name");
+					a === "=" ? n.state = w.ATTRIB_VALUE : a === ">" ? (k(n, "Attribute without value"), n.attribValue = n.attribName, ue(n), de(n)) : b(a) ? n.state = w.ATTRIB_NAME_SAW_WHITE : C(_, a) ? n.attribName += a : k(n, "Invalid attribute name");
 					continue;
 				case w.ATTRIB_NAME_SAW_WHITE:
 					if (a === "=") n.state = w.ATTRIB_VALUE;
 					else if (b(a)) continue;
-					else O(n, "Attribute without value"), n.tag.attributes[n.attribName] = "", n.attribValue = "", T(n, "onattribute", {
+					else k(n, "Attribute without value"), n.tag.attributes[n.attribName] = "", n.attribValue = "", E(n, "onattribute", {
 						name: n.attribName,
 						value: ""
-					}), n.attribName = "", a === ">" ? fe(n) : S(g, a) ? (n.attribName = a, n.state = w.ATTRIB_NAME) : (O(n, "Invalid attribute name"), n.state = w.ATTRIB);
+					}), n.attribName = "", a === ">" ? de(n) : C(g, a) ? (n.attribName = a, n.state = w.ATTRIB_NAME) : (k(n, "Invalid attribute name"), n.state = w.ATTRIB);
 					continue;
 				case w.ATTRIB_VALUE:
 					if (b(a)) continue;
-					x(a) ? (n.q = a, n.state = w.ATTRIB_VALUE_QUOTED) : (n.opt.unquotedAttributeValues || D(n, "Unquoted attribute value"), n.state = w.ATTRIB_VALUE_UNQUOTED, n.attribValue = a);
+					x(a) ? (n.q = a, n.state = w.ATTRIB_VALUE_QUOTED) : (n.opt.unquotedAttributeValues || O(n, "Unquoted attribute value"), n.state = w.ATTRIB_VALUE_UNQUOTED, n.attribValue = a);
 					continue;
 				case w.ATTRIB_VALUE_QUOTED:
 					if (a !== n.q) {
 						a === "&" ? n.state = w.ATTRIB_VALUE_ENTITY_Q : n.attribValue += a;
 						continue;
 					}
-					de(n), n.q = "", n.state = w.ATTRIB_VALUE_CLOSED;
+					ue(n), n.q = "", n.state = w.ATTRIB_VALUE_CLOSED;
 					continue;
 				case w.ATTRIB_VALUE_CLOSED:
-					b(a) ? n.state = w.ATTRIB : a === ">" ? fe(n) : a === "/" ? n.state = w.OPEN_TAG_SLASH : S(g, a) ? (O(n, "No whitespace between attributes"), n.attribName = a, n.attribValue = "", n.state = w.ATTRIB_NAME) : O(n, "Invalid attribute name");
+					b(a) ? n.state = w.ATTRIB : a === ">" ? de(n) : a === "/" ? n.state = w.OPEN_TAG_SLASH : C(g, a) ? (k(n, "No whitespace between attributes"), n.attribName = a, n.attribValue = "", n.state = w.ATTRIB_NAME) : k(n, "Invalid attribute name");
 					continue;
 				case w.ATTRIB_VALUE_UNQUOTED:
-					if (!ee(a)) {
+					if (!S(a)) {
 						a === "&" ? n.state = w.ATTRIB_VALUE_ENTITY_U : n.attribValue += a;
 						continue;
 					}
-					de(n), a === ">" ? fe(n) : n.state = w.ATTRIB;
+					ue(n), a === ">" ? de(n) : n.state = w.ATTRIB;
 					continue;
 				case w.CLOSE_TAG:
-					if (n.tagName) a === ">" ? k(n) : S(_, a) ? n.tagName += a : n.script ? (n.script += "</" + n.tagName + a, n.tagName = "", n.state = w.SCRIPT) : (b(a) || O(n, "Invalid tagname in closing tag"), n.state = w.CLOSE_TAG_SAW_WHITE);
+					if (n.tagName) a === ">" ? A(n) : C(_, a) ? n.tagName += a : n.script ? (n.script += "</" + n.tagName + a, n.tagName = "", n.state = w.SCRIPT) : (b(a) || k(n, "Invalid tagname in closing tag"), n.state = w.CLOSE_TAG_SAW_WHITE);
 					else {
 						if (b(a)) continue;
-						C(g, a) ? n.script ? (n.script += "</" + a, n.state = w.SCRIPT) : O(n, "Invalid tagname in closing tag.") : n.tagName = a;
+						ee(g, a) ? n.script ? (n.script += "</" + a, n.state = w.SCRIPT) : k(n, "Invalid tagname in closing tag.") : n.tagName = a;
 					}
 					continue;
 				case w.CLOSE_TAG_SAW_WHITE:
 					if (b(a)) continue;
-					a === ">" ? k(n) : O(n, "Invalid characters in closing tag");
+					a === ">" ? A(n) : k(n, "Invalid characters in closing tag");
 					continue;
 				case w.TEXT_ENTITY:
 				case w.ATTRIB_VALUE_ENTITY_Q:
@@ -3548,9 +3548,9 @@ var Oi = /* @__PURE__ */ st(((e, t) => {
 						case w.ATTRIB_VALUE_ENTITY_U: c = w.ATTRIB_VALUE_UNQUOTED, l = "attribValue";
 					}
 					if (a === ";") {
-						var u = pe(n);
-						n.opt.unparsedEntities && !Object.values(e.XML_ENTITIES).includes(u) ? ((n.entityCount += 1) > n.opt.maxEntityCount && D(n, "Parsed entity count exceeds max entity count"), (n.entityDepth += 1) > n.opt.maxEntityDepth && D(n, "Parsed entity depth exceeds max entity depth"), n.entity = "", n.state = c, n.write(u), --n.entityDepth) : (n[l] += u, n.entity = "", n.state = c);
-					} else S(n.entity.length ? y : v, a) ? n.entity += a : (O(n, "Invalid character in entity name"), n[l] += "&" + n.entity + a, n.entity = "", n.state = c);
+						var u = fe(n);
+						n.opt.unparsedEntities && !Object.values(e.XML_ENTITIES).includes(u) ? ((n.entityCount += 1) > n.opt.maxEntityCount && O(n, "Parsed entity count exceeds max entity count"), (n.entityDepth += 1) > n.opt.maxEntityDepth && O(n, "Parsed entity depth exceeds max entity depth"), n.entity = "", n.state = c, n.write(u), --n.entityDepth) : (n[l] += u, n.entity = "", n.state = c);
+					} else C(n.entity.length ? y : v, a) ? n.entity += a : (k(n, "Invalid character in entity name"), n[l] += "&" + n.entity + a, n.entity = "", n.state = c);
 					continue;
 				default: throw Error(n, "Unknown state: " + n.state);
 			}
@@ -3576,23 +3576,23 @@ var Oi = /* @__PURE__ */ st(((e, t) => {
 			}) : String.fromCodePoint = n;
 		})();
 	})(e === void 0 ? n.sax = {} : e);
-})))(), 1), Ai = {
+})))(), 1), Mi = {
 	lowercase: !1,
 	trim: !1,
 	normalize: !1,
 	position: !1,
 	xmlns: !0
 };
-function ji() {
+function Ni() {
 	let e = /* @__PURE__ */ new Map();
 	function t(t) {
-		e = Mi({
+		e = Pi({
 			pending: e,
 			...t
 		});
 	}
 	function n(t) {
-		let n = Ni({
+		let n = Fi({
 			pending: e,
 			batch: t.batch
 		});
@@ -3603,11 +3603,11 @@ function ji() {
 		resolve: n
 	};
 }
-function Mi(e) {
+function Pi(e) {
 	let { pending: t, parentId: n, child: r } = e;
 	return new Map(t).set(n, [...t.get(n) ?? [], r]);
 }
-function Ni(e) {
+function Fi(e) {
 	let { pending: t, batch: n } = e;
 	if (t.size === 0) return {
 		pending: t,
@@ -3623,32 +3623,32 @@ function Ni(e) {
 		batch: n
 	};
 }
-function Pi(e) {
-	let { dialecteConfig: t, useCustomRecordsIds: n, hooks: r, importSession: i, perf: a = nn } = e, o = ji(), s = {
+function Ii(e) {
+	let { dialecteConfig: t, useCustomRecordsIds: n, hooks: r, importSession: i, perf: a = an } = e, o = Ni(), s = {
 		defaultNamespace: null,
 		stack: [],
 		recordsBatch: [],
 		sawRoot: !1
-	}, c = [], l = ki.parser(!0, Ai), u = i?.recordTagNames && new Set(i.recordTagNames);
+	}, c = [], l = ji.parser(!0, Mi), u = i?.recordTagNames && new Set(i.recordTagNames);
 	l.onopentag = (e) => {
-		c.push(Fi({
+		c.push(Li({
 			node: e,
 			state: s,
 			dialecteConfig: t,
 			useCustomRecordsIds: n
 		}));
 	}, l.ontext = (e) => {
-		Ii({
+		Ri({
 			text: e,
 			state: s
 		});
 	}, l.oncdata = (e) => {
-		Li({
+		zi({
 			text: e,
 			state: s
 		});
 	}, l.onclosetag = () => {
-		Bi({
+		Hi({
 			state: s,
 			namespaceOf: c.pop(),
 			hooks: r,
@@ -3658,7 +3658,7 @@ function Pi(e) {
 			dialecteConfig: t,
 			perf: a
 		});
-	}, l.onerror = Vi;
+	}, l.onerror = Ui;
 	function d() {
 		let e = s.recordsBatch;
 		return s.recordsBatch = [], o.resolve({ batch: e });
@@ -3672,82 +3672,82 @@ function Pi(e) {
 		getSize: f
 	};
 }
-function Fi(e) {
-	let { node: n, state: r, dialecteConfig: i, useCustomRecordsIds: a } = e, o = Hi(n);
-	r.stack.length === 0 && (r.sawRoot && p("PARSE_ERROR", {
-		detail: `XML parsing error: a second root element <${n.name}> after the root was closed`,
+function Li(e) {
+	let { node: t, state: n, dialecteConfig: r, useCustomRecordsIds: i } = e, a = Wi(t);
+	n.stack.length === 0 && (n.sawRoot && l("PARSE_ERROR", {
+		detail: `XML parsing error: a second root element <${t.name}> after the root was closed`,
 		meta: {
 			reason: "second-root",
-			tagName: n.name
+			tagName: t.name
 		}
-	}), r.sawRoot = !0), r.defaultNamespace ||= Ui({
-		element: n,
-		defaultNamespace: i.namespaces.default,
-		rootElementName: i.rootElementName
+	}), n.sawRoot = !0), n.defaultNamespace ||= Gi({
+		element: t,
+		defaultNamespace: r.namespaces.default,
+		rootElementName: r.rootElementName
 	});
-	let s = r.defaultNamespace, c = Wi({
-		element: n,
-		defaultNamespace: s
-	}), l = Yi({
-		attributes: n.attributes,
-		useCustomRecordsIds: a,
-		tagName: o
-	}), u = Xi({
-		attributes: n.attributes,
-		useCustomRecordsIds: a
+	let o = n.defaultNamespace, s = Ki({
+		element: t,
+		defaultNamespace: o
+	}), c = Zi({
+		attributes: t.attributes,
+		useCustomRecordsIds: i,
+		tagName: a
+	}), u = Qi({
+		attributes: t.attributes,
+		useCustomRecordsIds: i
 	});
-	Ki({
-		attributes: n.attributes,
-		tagName: o
+	Ji({
+		attributes: t.attributes,
+		tagName: a
 	});
 	function d(e) {
-		return qi({
-			node: n,
+		return Yi({
+			node: t,
 			prefix: e,
-			documentDefault: s
+			documentDefault: o
 		});
 	}
 	let f = {
-		id: l,
-		tagName: o,
-		namespace: c,
-		attributes: t({
-			dialecteConfig: i,
-			attributes: Gi(u),
+		id: c,
+		tagName: a,
+		namespace: s,
+		attributes: _({
+			dialecteConfig: r,
+			attributes: qi(u),
 			namespaceOf: d
 		}),
 		value: "",
-		parent: Ji(r.stack),
+		parent: Xi(n.stack),
 		children: []
 	};
-	return r.stack.push(f), d;
+	return n.stack.push(f), d;
 }
-function Ii(e) {
-	let { state: t } = e;
-	Li({
-		text: v({ text: e.text }),
-		state: t
+function Ri(e) {
+	let { state: n } = e;
+	zi({
+		text: t({ text: e.text }),
+		state: n
 	});
 }
-function Li(e) {
+function zi(e) {
 	let { text: t, state: n } = e;
 	t && n.stack.length > 0 && (n.stack[n.stack.length - 1].value += t);
 }
-function Ri(e) {
-	let { record: t } = e, n = _r({ record: t });
+function Bi(e) {
+	let { record: t } = e, n = yr({ record: t });
 	if (!n) return;
-	let r = yr({
+	let r = xr({
 		place: n,
 		element: `<${t.tagName}>`
 	});
-	zi({
+	Vi({
 		character: n.character,
 		where: r
 	});
 }
-function zi(e) {
+function Vi(e) {
 	let { character: t, where: n } = e;
-	p("PARSE_ERROR", {
+	l("PARSE_ERROR", {
 		detail: `XML parsing error: ${n} holds ${t}, a character XML does not allow (as written or as a character reference)`,
 		meta: {
 			reason: "not-xml-character",
@@ -3755,10 +3755,10 @@ function zi(e) {
 		}
 	});
 }
-function Bi(e) {
-	let { state: t, namespaceOf: n, hooks: r, importSession: i, sessionTags: a, pendingChildren: o, dialecteConfig: s, perf: c = nn } = e, l = t.stack.pop();
+function Hi(e) {
+	let { state: t, namespaceOf: n, hooks: r, importSession: i, sessionTags: a, pendingChildren: o, dialecteConfig: s, perf: c = an } = e, l = t.stack.pop();
 	if (!l) return;
-	let u = c.time("import::standardize", () => Ve({
+	let u = c.time("import::standardize", () => Ue({
 		dialecteConfig: s,
 		hooks: r,
 		namespaceOf: n,
@@ -3767,7 +3767,7 @@ function Bi(e) {
 	d && (!a || a.has(u.tagName)) && c.time("import::hooks.record", () => d({
 		record: u,
 		ancestry: t.stack
-	})), Ri({ record: u });
+	})), Bi({ record: u });
 	let f = t.stack[t.stack.length - 1];
 	f ? f.children.push({
 		id: u.id,
@@ -3780,8 +3780,8 @@ function Bi(e) {
 		}
 	}), t.recordsBatch.push(u);
 }
-function Vi(e) {
-	p("PARSE_ERROR", {
+function Ui(e) {
+	l("PARSE_ERROR", {
 		detail: `XML parsing error: ${e.message}`,
 		meta: {
 			reason: "malformed-xml",
@@ -3789,17 +3789,17 @@ function Vi(e) {
 		}
 	});
 }
-function Hi(e) {
+function Wi(e) {
 	return e.local;
 }
-function Ui(e) {
+function Gi(e) {
 	let { element: t, defaultNamespace: n, rootElementName: r } = e;
-	return g(t.name === r, { detail: `Expected root element <${r}>, got <${t.name}>` }), t.attributes?.xmlns?.value ? {
+	return m(t.name === r, { detail: `Expected root element <${r}>, got <${t.name}>` }), t.attributes?.xmlns?.value ? {
 		prefix: "",
 		uri: t.attributes.xmlns.value
 	} : n;
 }
-function Wi(e) {
+function Ki(e) {
 	let { element: t, defaultNamespace: n } = e;
 	if (t.prefix) return {
 		prefix: t.prefix,
@@ -3811,7 +3811,7 @@ function Wi(e) {
 		uri: r
 	};
 }
-function Gi(e) {
+function qi(e) {
 	return e.filter((e) => e.prefix !== "xmlns").map((e) => {
 		let t = e.prefix && e.uri ? {
 			prefix: e.prefix,
@@ -3824,22 +3824,22 @@ function Gi(e) {
 		};
 	});
 }
-function Ki(e) {
+function Ji(e) {
 	let { attributes: t, tagName: n } = e;
 	for (let e of Object.values(t)) {
 		if (e.prefix !== "xmlns") continue;
-		let t = hr({ text: e.value });
-		t && zi({
+		let t = _r({ text: e.value });
+		t && Vi({
 			character: t,
 			where: `The attribute ${e.name} of <${n}>`
 		});
 	}
 }
-function qi(e) {
+function Yi(e) {
 	let { node: t, prefix: n, documentDefault: r } = e, i = t.ns[n];
 	return i !== void 0 || n !== "" ? i : r.uri;
 }
-function Ji(e) {
+function Xi(e) {
 	if (e.length === 0) return null;
 	let t = e[e.length - 1];
 	return t ? {
@@ -3847,27 +3847,27 @@ function Ji(e) {
 		tagName: t.tagName
 	} : null;
 }
-function Yi(e) {
-	let { attributes: t, useCustomRecordsIds: n, tagName: r } = e, i = t[f];
+function Zi(e) {
+	let { attributes: t, useCustomRecordsIds: n, tagName: r } = e, i = t[pe];
 	if (!n || !i || !i.value) return crypto.randomUUID();
-	let a = hr({ text: i.value });
-	return a && zi({
+	let a = _r({ text: i.value });
+	return a && Vi({
 		character: a,
-		where: `The attribute ${f} of <${r}>`
+		where: `The attribute ${pe} of <${r}>`
 	}), i.value;
 }
-function Xi(e) {
+function Qi(e) {
 	let { attributes: t, useCustomRecordsIds: n } = e;
-	return n ? Object.values(t).filter((e) => e.name !== f) : Object.values(t);
+	return n ? Object.values(t).filter((e) => e.name !== pe) : Object.values(t);
 }
-async function Zi(e, t = {}) {
-	let { file: n, perf: r = nn } = e, i = e.reporter ? void 0 : yi({
+async function $i(e, t = {}) {
+	let { file: n, perf: r = an } = e, i = e.reporter ? void 0 : xi({
 		totalBytes: n.size,
 		listener: t.onProgress,
 		perf: r
 	}), a = e.reporter ?? i;
 	try {
-		return await Qi({
+		return await ea({
 			...e,
 			reporter: a
 		}, t);
@@ -3875,9 +3875,9 @@ async function Zi(e, t = {}) {
 		i?.close();
 	}
 }
-async function Qi(e, t) {
-	let { documentId: n, configKey: r, store: i, config: a, useCustomRecordsIds: o = !1, chunkOptions: s, hooks: c, perf: l = nn, reporter: u } = e, { file: d } = e;
-	if (g(oi({ extensions: a.io.supportedFileExtensions }).some((e) => d.name.toLowerCase().endsWith(e)), {
+async function ea(e, t) {
+	let { documentId: n, configKey: r, store: i, config: a, useCustomRecordsIds: o = !1, chunkOptions: s, hooks: c, perf: l = an, reporter: u } = e, { file: d } = e;
+	if (m(ci({ extensions: a.io.supportedFileExtensions }).some((e) => d.name.toLowerCase().endsWith(e)), {
 		key: "ASSERTION_FAILED",
 		detail: `Unsupported file type: ${d.name}`
 	}), d.size === 0) return {
@@ -3890,27 +3890,27 @@ async function Qi(e, t) {
 		let e = f(await d.text());
 		d = new File([e], d.name, { type: d.type });
 	}
-	let p = s?.chunkSize ?? 32768, m = s?.batchSize ?? 2e3, h = c?.createImportSession?.({
+	let p = s?.chunkSize ?? 32768, h = s?.batchSize ?? 2e3, g = c?.createImportSession?.({
 		documentId: n,
 		configKey: r
-	}), _ = Pi({
+	}), _ = Ii({
 		dialecteConfig: a,
 		useCustomRecordsIds: o,
 		hooks: c,
-		importSession: h,
+		importSession: g,
 		perf: l
-	}), v = await $i({
+	}), v = await ta({
 		file: d,
 		sax: _,
 		store: i,
 		documentId: n,
 		chunkSize: p,
-		batchSize: m,
+		batchSize: h,
 		perf: l,
 		control: t,
 		reporter: u
-	}), { recordDelta: y, diagnostics: b } = await ea({
-		importSession: h,
+	}), { recordDelta: y, diagnostics: b } = await na({
+		importSession: g,
 		store: i,
 		documentId: n,
 		file: d,
@@ -3924,7 +3924,7 @@ async function Qi(e, t) {
 		diagnostics: b
 	};
 }
-async function $i(e) {
+async function ta(e) {
 	let { file: t, sax: n, store: r, documentId: i, chunkSize: a, batchSize: o, perf: s, control: c, reporter: l } = e, u = {
 		sax: n,
 		store: r,
@@ -3937,10 +3937,10 @@ async function $i(e) {
 	for (; !g;) {
 		let e = await p.read();
 		if (g = e.done, e.value) {
-			let t = h.length === 0 ? e.value : sa(h, e.value), r = 0;
+			let t = h.length === 0 ? e.value : la(h, e.value), r = 0;
 			for (; r + a <= t.length;) {
 				let e = s.time("import::decode", () => m.decode(t.subarray(r, r + a), { stream: !0 }));
-				r += a, f += a, s.time("import::parse", () => n.parser.write(e)), d += await ca({
+				r += a, f += a, s.time("import::parse", () => n.parser.write(e)), d += await ua({
 					...u,
 					threshold: o,
 					bytesRead: f
@@ -3953,7 +3953,7 @@ async function $i(e) {
 				let e = s.time("import::decode", () => m.decode(h));
 				f += h.length, s.time("import::parse", () => n.parser.write(e));
 			}
-			s.time("import::parse", () => n.parser.close()), d += await ca({
+			s.time("import::parse", () => n.parser.close()), d += await ua({
 				...u,
 				threshold: 0,
 				bytesRead: f
@@ -3962,29 +3962,29 @@ async function $i(e) {
 	}
 	return d;
 }
-async function ea(e) {
+async function na(e) {
 	let { importSession: t, store: n, documentId: r, file: i, perf: a, reporter: o } = e, s = e.signal ?? new AbortController().signal;
-	if (oa({
+	if (ca({
 		signal: s,
 		file: i
 	}), o.tell({
 		phase: "processing",
-		step: Kr
+		step: Jr
 	}), !t?.afterImport) return {
 		recordDelta: 0,
 		diagnostics: []
 	};
-	let { creates: c, updates: l, deletes: u, diagnostics: d = [] } = await ta({
+	let { creates: c, updates: l, deletes: u, diagnostics: d = [] } = await ra({
 		afterImport: t.afterImport,
 		file: i,
 		perf: a,
 		signal: s,
 		reporter: o
 	});
-	oa({
+	ca({
 		signal: s,
 		file: i
-	}), ra({
+	}), aa({
 		diagnostics: d,
 		creates: c,
 		updates: l,
@@ -3992,7 +3992,7 @@ async function ea(e) {
 	});
 	let f = (c?.length ?? 0) + (l?.length ?? 0) + (u?.length ?? 0);
 	if (f > 0) {
-		oa({
+		ca({
 			signal: s,
 			file: i
 		}), o.tell({
@@ -4025,12 +4025,12 @@ async function ea(e) {
 		diagnostics: d
 	};
 }
-async function ta(e) {
+async function ra(e) {
 	let { afterImport: t, file: n, perf: r, signal: i, reporter: a } = e, o = {
 		report: function(e) {
 			i.aborted || a.tell({
 				phase: "processing",
-				...na({ step: e })
+				...ia({ step: e })
 			});
 		},
 		signal: i
@@ -4039,7 +4039,7 @@ async function ta(e) {
 	try {
 		return await t(o);
 	} catch (e) {
-		throw oa({
+		throw ca({
 			signal: i,
 			file: n
 		}), e;
@@ -4047,7 +4047,7 @@ async function ta(e) {
 		r.stop("import::hooks.after");
 	}
 }
-function na(e) {
+function ia(e) {
 	let { step: t, done: n, total: r } = e.step;
 	return {
 		step: String(t),
@@ -4055,16 +4055,16 @@ function na(e) {
 		...typeof r == "number" && { total: r }
 	};
 }
-function ra(e) {
+function aa(e) {
 	let { diagnostics: t, creates: n = [], updates: r = [], reporter: i } = e, a = t.length + n.length + r.length, o = 0;
 	i.tell({
 		phase: "checking",
 		done: o,
 		total: a
 	});
-	for (let e = 0; e < t.length; e += Gr) {
-		let n = t.slice(e, e + Gr);
-		ia({
+	for (let e = 0; e < t.length; e += qr) {
+		let n = t.slice(e, e + qr);
+		oa({
 			diagnostics: n,
 			offset: e
 		}), o += n.length, i.tell({
@@ -4073,58 +4073,58 @@ function ra(e) {
 			total: a
 		});
 	}
-	for (let e = 0; e < n.length; e += Gr) {
-		let t = n.slice(e, e + Gr);
-		aa({ creates: t }), o += t.length, i.tell({
+	for (let e = 0; e < n.length; e += qr) {
+		let t = n.slice(e, e + qr);
+		sa({ creates: t }), o += t.length, i.tell({
 			phase: "checking",
 			done: o,
 			total: a
 		});
 	}
-	for (let e = 0; e < r.length; e += Gr) {
-		let t = r.slice(e, e + Gr);
-		aa({ updates: t }), o += t.length, i.tell({
+	for (let e = 0; e < r.length; e += qr) {
+		let t = r.slice(e, e + qr);
+		sa({ updates: t }), o += t.length, i.tell({
 			phase: "checking",
 			done: o,
 			total: a
 		});
 	}
 }
-function ia(e) {
+function oa(e) {
 	let { diagnostics: t, offset: n } = e;
 	try {
-		H({ value: t });
+		Ot({ value: t });
 	} catch (e) {
 		let r = `among the diagnostics ${n}-${n + t.length - 1}`;
-		p("STORE_VALUE_NOT_JSON", {
-			detail: `A diagnostic of the import session: ${l(e)?.detail ?? String(e)} (${r})`,
+		l("STORE_VALUE_NOT_JSON", {
+			detail: `A diagnostic of the import session: ${j(e)?.detail ?? String(e)} (${r})`,
 			cause: e instanceof Error ? e : void 0
 		});
 	}
 }
-function aa(e) {
+function sa(e) {
 	let { creates: t = [], updates: n = [] } = e;
-	for (let e of t) gr({ record: e });
-	for (let e of n) gr({ record: {
+	for (let e of t) vr({ record: e });
+	for (let e of n) vr({ record: {
 		...e,
 		id: e.recordId
 	} });
 }
-function oa(e) {
+function ca(e) {
 	let { signal: t, file: n } = e;
-	t?.aborted && p("IMPORT_ABORTED", {
+	t?.aborted && l("IMPORT_ABORTED", {
 		detail: `The import of "${n.name}" was aborted`,
 		meta: { fileName: n.name }
 	});
 }
-function sa(e, t) {
+function la(e, t) {
 	let n = new Uint8Array(e.length + t.length);
 	return n.set(e), n.set(t, e.length), n;
 }
-async function ca(e) {
+async function ua(e) {
 	let { sax: t, store: n, documentId: r, file: i, threshold: a, perf: o, control: s, reporter: c, bytesRead: l } = e;
 	if (t.getSize() < a) return 0;
-	oa({
+	ca({
 		signal: s.signal,
 		file: i
 	}), o.start("import::insert");
@@ -4140,73 +4140,73 @@ async function ca(e) {
 		bytesRead: l
 	}), u;
 }
-async function la(e, t = {}) {
-	let { runtime: n, file: r, options: a, writeId: o } = e, s = e.perf ?? an({
+async function da(e, t = {}) {
+	let { runtime: n, file: r, options: i, writeId: a } = e, o = e.perf ?? sn({
 		enabled: n.perf ?? !1,
 		timeline: !1
 	});
-	oa({
+	ca({
 		signal: t.signal,
 		file: r
 	});
-	let { configKey: c, config: u } = on({
+	let { configKey: s, config: c } = cn({
 		configs: n.configs,
 		defaultConfigKey: n.defaultConfigKey,
-		configKey: a?.configKey
-	}), d = {
+		configKey: i?.configKey
+	}), l = {
 		id: crypto.randomUUID(),
-		...ua({
+		...fa({
 			file: r,
-			path: a?.path,
-			config: u
+			path: i?.path,
+			config: c
 		}),
-		configKey: c,
+		configKey: s,
 		createdAt: Date.now(),
-		metadata: a?.metadata,
+		metadata: i?.metadata,
 		status: "importing",
-		writeId: o,
-		...a?.path !== void 0 && { path: a.path }
-	}, f = yi({
+		writeId: a,
+		...i?.path !== void 0 && { path: i.path }
+	}, u = xi({
 		totalBytes: r.size,
 		listener: t.onProgress,
-		perf: s
+		perf: o
 	});
-	s.start("import");
-	let p;
+	o.start("import");
+	let d;
 	try {
-		p = await da({
+		d = await pa({
 			...e,
 			control: t,
-			registered: d,
-			config: u,
-			perf: s,
-			reporter: f
+			registered: l,
+			config: c,
+			perf: o,
+			reporter: u
 		});
 	} catch (e) {
-		throw l(e) ? e : i("IMPORT_FAILED", {
+		throw j(e) ? e : se("IMPORT_FAILED", {
 			detail: e instanceof Error ? e.message : String(e),
 			cause: e instanceof Error ? e : void 0
 		});
 	} finally {
-		f.close(), s.stop("import");
+		u.close(), o.stop("import");
 	}
 	return {
-		...p,
-		...n.perf && { perf: s.snapshot() }
+		...d,
+		...n.perf && { perf: o.snapshot() }
 	};
 }
-function ua(e) {
-	let { file: t, path: n, config: r } = e, i = oi({ extensions: r.io.supportedFileExtensions });
+function fa(e) {
+	let { file: t, path: n, config: r } = e, i = ci({ extensions: r.io.supportedFileExtensions });
 	return n === void 0 ? {
 		name: t.name.replace(/\.[^.]+$/, "") || "untitled",
 		extension: t.name.includes(".") ? `.${t.name.split(".").pop()}` : i[0]
-	} : si({
+	} : li({
 		path: n,
 		extensions: i
 	});
 }
-async function da(e) {
-	let { store: t, runtime: n, file: r, options: i, control: a, registered: o, config: s, perf: c, reporter: l } = e;
+async function pa(e) {
+	let { store: t, runtime: n, file: r, options: i, control: a, registered: o, config: s, perf: c, reporter: u } = e;
 	c.start("import::register");
 	try {
 		await t.registerDocument(o);
@@ -4214,7 +4214,7 @@ async function da(e) {
 		c.stop("import::register");
 	}
 	try {
-		let e = await Zi({
+		let e = await $i({
 			file: r,
 			documentId: o.id,
 			configKey: o.configKey,
@@ -4224,14 +4224,14 @@ async function da(e) {
 			chunkOptions: i?.chunkOptions,
 			hooks: n.hooks,
 			perf: c,
-			reporter: l
+			reporter: u
 		}, a);
-		oa({
+		ca({
 			signal: a.signal,
 			file: r
-		}), l.tell({ phase: "finishing" }), c.start("import::finalize");
+		}), u.tell({ phase: "finishing" }), c.start("import::finalize");
 		try {
-			await t.getDocument(o.id) || p("DOCUMENT_NOT_REGISTERED", {
+			await t.getDocument(o.id) || l("DOCUMENT_NOT_REGISTERED", {
 				detail: `Document "${o.id}" of "${r.name}" was removed while it imported`,
 				meta: { documentId: o.id }
 			}), await t.markReady(o.id);
@@ -4247,33 +4247,33 @@ async function da(e) {
 			diagnostics: e.diagnostics
 		};
 	} catch (e) {
-		throw await fa({
+		throw await ma({
 			store: t,
 			documentId: o.id
 		}), e;
 	}
 }
-async function fa(e) {
+async function ma(e) {
 	let { store: t, documentId: n } = e;
 	try {
 		await t.removeDocument(n);
 	} catch {}
 }
-var pa = {
+var ha = {
 	import: "IMPORT_FAILED",
 	export: "ASSERTION_FAILED"
 };
-function ma(e) {
+function ga(e) {
 	let { runtime: t, storeName: n, operation: r } = e;
-	return t || p(pa[r], { detail: `Store "${n}" has no dialecte to ${r} with: build it with a runtime` }), t;
+	return t || l(ha[r], { detail: `Store "${n}" has no dialecte to ${r} with: build it with a runtime` }), t;
 }
-function ha(e, t) {
+function _a(e, t) {
 	return e.id < t.id ? -1 : +(e.id > t.id);
 }
-function ga(e) {
-	return _a({ value: e.first }) === _a({ value: e.second });
+function va(e) {
+	return ya({ value: e.first }) === ya({ value: e.second });
 }
-function _a(e) {
+function ya(e) {
 	return JSON.stringify(e.value, function(e, t) {
 		return typeof t != "object" || !t || Array.isArray(t) ? t : Object.fromEntries(Object.entries(t).sort(function([e], [t]) {
 			return e < t ? -1 : +(e > t);
@@ -4281,18 +4281,18 @@ function _a(e) {
 	});
 }
 //#endregion
-//#region node_modules/.pnpm/@dialecte+core@0.14.0/node_modules/@dialecte/core/dist/dialecte-BEbOM6IE.js
-var va = {};
-function ya() {
+//#region node_modules/.pnpm/@dialecte+core@0.17.1/node_modules/@dialecte/core/dist/dialecte-3Ijltz61.js
+var ba = {};
+function xa() {
 	return {};
 }
-function ba(e) {
-	let { id: t, version: n, configs: r, defaultConfigKey: a, extensions: o, createHooks: s } = e;
-	if (!Object.hasOwn(r, a)) throw i("UNKNOWN_CONFIG_KEY", {
-		detail: `Dialecte "${t}" names "${a}" as its default config, which is none of its configs: ${Object.keys(r).join(", ") || "(none)"}.`,
+function Sa(e) {
+	let { id: t, version: n, configs: r, defaultConfigKey: i, extensions: a, createHooks: o } = e;
+	if (!Object.hasOwn(r, i)) throw se("UNKNOWN_CONFIG_KEY", {
+		detail: `Dialecte "${t}" names "${i}" as its default config, which is none of its configs: ${Object.keys(r).join(", ") || "(none)"}.`,
 		meta: {
 			id: t,
-			defaultConfigKey: a,
+			defaultConfigKey: i,
 			configKeys: Object.keys(r)
 		}
 	});
@@ -4300,25 +4300,25 @@ function ba(e) {
 		id: t,
 		version: n,
 		configs: r,
-		defaultConfigKey: a,
-		extensions: o ?? va,
-		createHooks: s ?? ya
+		defaultConfigKey: i,
+		extensions: a ?? ba,
+		createHooks: o ?? xa
 	});
 }
-async function xa(e) {
+async function Ca(e) {
 	let { store: t, isRunning: n } = e, r = await t.getDocuments();
 	for (let e of r) e.status === "importing" && (await n?.(e) || (await t.getDocument(e.id))?.status === "importing" && await t.removeDocument(e.id));
 }
-function Sa(e) {
+function wa(e) {
 	let { held: t, registered: n } = e;
 	return !t || !n || t.status !== "importing" ? !1 : t.id === n.id && t.writeId === n.writeId && t.createdAt === n.createdAt;
 }
-var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", Ea = mt(), Da = ft(), Oa = /* @__PURE__ */ new Map(), ka = {
+var Ta = "dialecte:local-open:", Ea = "dialecte:local-import:", Da = "writes:", Oa = "engine", ka = _t(), Aa = ht(), ja = /* @__PURE__ */ new Map(), Ma = {
 	primaryKey: "id",
 	indexes: ["tagName"],
 	compoundIndexes: [],
 	arrayIndexes: []
-}, Aa = /* @__PURE__ */ lt((/* @__PURE__ */ st(((e, t, n) => {
+}, Na = /* @__PURE__ */ z((/* @__PURE__ */ lt(((e, t, n) => {
 	((n, r) => {
 		typeof e == "object" && t !== void 0 ? t.exports = r() : typeof define == "function" && define.amd ? define(r) : (n = typeof globalThis < "u" ? globalThis : n || self).Dexie = r();
 	})(n, function() {
@@ -4417,16 +4417,16 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 				} else n === void 0 ? a(e) && !isNaN(parseInt(t)) ? e.splice(t, 1) : delete e[t] : e[t] = n;
 			}
 		}
-		function ee(e) {
+		function S(e) {
 			var t, n = {};
 			for (t in e) l(e, t) && (n[t] = e[t]);
 			return n;
 		}
-		var S = [].concat;
-		function C(e) {
-			return S.apply([], e);
+		var C = [].concat;
+		function ee(e) {
+			return C.apply([], e);
 		}
-		var w = "BigUint64Array,BigInt64Array,Array,Boolean,String,Date,RegExp,Blob,File,FileList,FileSystemFileHandle,FileSystemDirectoryHandle,ArrayBuffer,DataView,Uint8ClampedArray,ImageBitmap,ImageData,Map,Set,CryptoKey".split(",").concat(C([
+		var w = "BigUint64Array,BigInt64Array,Array,Boolean,String,Date,RegExp,Blob,File,FileList,FileSystemFileHandle,FileSystemDirectoryHandle,ArrayBuffer,DataView,Uint8ClampedArray,ImageBitmap,ImageData,Map,Set,CryptoKey".split(",").concat(ee([
 			8,
 			16,
 			32,
@@ -4444,7 +4444,7 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 		}), te = new Set(w.map(function(e) {
 			return r[e];
 		})), ne = null;
-		function re(e) {
+		function T(e) {
 			return ne = /* @__PURE__ */ new WeakMap(), e = function e(t) {
 				if (!t || typeof t != "object") return t;
 				var n = ne.get(t);
@@ -4460,26 +4460,26 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 				return n;
 			}(e), ne = null, e;
 		}
-		var ie = {}.toString;
-		function ae(e) {
-			return ie.call(e).slice(8, -1);
+		var re = {}.toString;
+		function ie(e) {
+			return re.call(e).slice(8, -1);
 		}
-		var oe = typeof Symbol < "u" ? Symbol.iterator : "@@iterator", T = typeof oe == "symbol" ? function(e) {
+		var ae = typeof Symbol < "u" ? Symbol.iterator : "@@iterator", E = typeof ae == "symbol" ? function(e) {
 			var t;
-			return e != null && (t = e[oe]) && t.apply(e);
+			return e != null && (t = e[ae]) && t.apply(e);
 		} : function() {
 			return null;
 		};
-		function E(e, t) {
+		function D(e, t) {
 			t = e.indexOf(t), 0 <= t && e.splice(t, 1);
 		}
-		var se = {};
-		function D(e) {
+		var oe = {};
+		function O(e) {
 			var t, n, r, i;
 			if (arguments.length === 1) {
 				if (a(e)) return e.slice();
-				if (this === se && typeof e == "string") return [e];
-				if (i = T(e)) for (n = []; !(r = i.next()).done;) n.push(r.value);
+				if (this === oe && typeof e == "string") return [e];
+				if (i = E(e)) for (n = []; !(r = i.next()).done;) n.push(r.value);
 				else {
 					if (e == null || typeof (t = e.length) != "number") return [e];
 					for (n = Array(t); t--;) n[t] = e[t];
@@ -4487,7 +4487,7 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 			} else for (t = arguments.length, n = Array(t); t--;) n[t] = arguments[t];
 			return n;
 		}
-		var ce = typeof Symbol < "u" ? function(e) {
+		var se = typeof Symbol < "u" ? function(e) {
 			return e[Symbol.toStringTag] === "AsyncFunction";
 		} : function() {
 			return !1;
@@ -4506,7 +4506,7 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 			"QuotaExceeded",
 			"Syntax",
 			"DataClone"
-		], O = [
+		], k = [
 			"Modify",
 			"Bulk",
 			"OpenFailed",
@@ -4523,92 +4523,92 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 			"DatabaseClosed",
 			"PrematureCommit",
 			"ForeignAwait"
-		].concat(w), le = {
+		].concat(w), ce = {
 			VersionChanged: "Database version changed by other database connection",
 			DatabaseClosed: "Database has been closed",
 			Abort: "Transaction aborted",
 			TransactionInactive: "Transaction has already completed or failed",
 			MissingAPI: "IndexedDB API missing. Please visit https://tinyurl.com/y2uuvskb"
 		};
-		function ue(e, t) {
+		function le(e, t) {
 			this.name = e, this.message = t;
 		}
-		function de(e, t) {
+		function ue(e, t) {
 			return e + ". Errors: " + Object.keys(t).map(function(e) {
 				return t[e].toString();
 			}).filter(function(e, t, n) {
 				return n.indexOf(e) === t;
 			}).join("\n");
 		}
-		function fe(e, t, n, r) {
-			this.failures = t, this.failedKeys = r, this.successCount = n, this.message = de(e, t);
+		function de(e, t, n, r) {
+			this.failures = t, this.failedKeys = r, this.successCount = n, this.message = ue(e, t);
 		}
-		function k(e, t) {
+		function A(e, t) {
 			this.name = "BulkError", this.failures = Object.keys(t).map(function(e) {
 				return t[e];
-			}), this.failuresByPos = t, this.message = de(e, this.failures);
+			}), this.failuresByPos = t, this.message = ue(e, this.failures);
 		}
-		p(ue).from(Error).extend({ toString: function() {
+		p(le).from(Error).extend({ toString: function() {
 			return this.name + ": " + this.message;
-		} }), p(fe).from(ue), p(k).from(ue);
-		var pe = O.reduce(function(e, t) {
+		} }), p(de).from(le), p(A).from(le);
+		var fe = k.reduce(function(e, t) {
 			return e[t] = t + "Error", e;
-		}, {}), A = ue, j = O.reduce(function(e, t) {
+		}, {}), j = le, M = k.reduce(function(e, t) {
 			var n = t + "Error";
 			function r(e, r) {
-				this.name = n, e ? typeof e == "string" ? (this.message = `${e}${r ? "\n " + r : ""}`, this.inner = r || null) : typeof e == "object" && (this.message = `${e.name} ${e.message}`, this.inner = e) : (this.message = le[t] || n, this.inner = null);
+				this.name = n, e ? typeof e == "string" ? (this.message = `${e}${r ? "\n " + r : ""}`, this.inner = r || null) : typeof e == "object" && (this.message = `${e.name} ${e.message}`, this.inner = e) : (this.message = ce[t] || n, this.inner = null);
 			}
-			return p(r).from(A), e[t] = r, e;
-		}, {}), me = (j.Syntax = SyntaxError, j.Type = TypeError, j.Range = RangeError, w.reduce(function(e, t) {
-			return e[t + "Error"] = j[t], e;
+			return p(r).from(j), e[t] = r, e;
+		}, {}), pe = (M.Syntax = SyntaxError, M.Type = TypeError, M.Range = RangeError, w.reduce(function(e, t) {
+			return e[t + "Error"] = M[t], e;
 		}, {}));
-		w = O.reduce(function(e, t) {
+		w = k.reduce(function(e, t) {
 			return [
 				"Syntax",
 				"Type",
 				"Range"
-			].indexOf(t) === -1 && (e[t + "Error"] = j[t]), e;
+			].indexOf(t) === -1 && (e[t + "Error"] = M[t]), e;
 		}, {});
-		function M() {}
-		function he(e) {
+		function N() {}
+		function me(e) {
 			return e;
 		}
-		function ge(e, t) {
-			return e == null || e === he ? t : function(n) {
+		function he(e, t) {
+			return e == null || e === me ? t : function(n) {
 				return t(e(n));
 			};
 		}
-		function _e(e, t) {
+		function ge(e, t) {
 			return function() {
 				e.apply(this, arguments), t.apply(this, arguments);
 			};
 		}
-		function ve(e, t) {
-			return e === M ? t : function() {
+		function _e(e, t) {
+			return e === N ? t : function() {
 				var n = e.apply(this, arguments), r = (n !== void 0 && (arguments[0] = n), this.onsuccess), i = this.onerror, a = (this.onsuccess = null, this.onerror = null, t.apply(this, arguments));
-				return r && (this.onsuccess = this.onsuccess ? _e(r, this.onsuccess) : r), i && (this.onerror = this.onerror ? _e(i, this.onerror) : i), a === void 0 ? n : a;
+				return r && (this.onsuccess = this.onsuccess ? ge(r, this.onsuccess) : r), i && (this.onerror = this.onerror ? ge(i, this.onerror) : i), a === void 0 ? n : a;
+			};
+		}
+		function ve(e, t) {
+			return e === N ? t : function() {
+				e.apply(this, arguments);
+				var n = this.onsuccess, r = this.onerror;
+				this.onsuccess = this.onerror = null, t.apply(this, arguments), n && (this.onsuccess = this.onsuccess ? ge(n, this.onsuccess) : n), r && (this.onerror = this.onerror ? ge(r, this.onerror) : r);
 			};
 		}
 		function ye(e, t) {
-			return e === M ? t : function() {
-				e.apply(this, arguments);
-				var n = this.onsuccess, r = this.onerror;
-				this.onsuccess = this.onerror = null, t.apply(this, arguments), n && (this.onsuccess = this.onsuccess ? _e(n, this.onsuccess) : n), r && (this.onerror = this.onerror ? _e(r, this.onerror) : r);
+			return e === N ? t : function() {
+				var n = e.apply(this, arguments), r = (o(arguments[0], n), this.onsuccess), i = this.onerror, a = (this.onsuccess = null, this.onerror = null, t.apply(this, arguments));
+				return r && (this.onsuccess = this.onsuccess ? ge(r, this.onsuccess) : r), i && (this.onerror = this.onerror ? ge(i, this.onerror) : i), n === void 0 ? a === void 0 ? void 0 : a : o(n, a);
 			};
 		}
 		function be(e, t) {
-			return e === M ? t : function() {
-				var n = e.apply(this, arguments), r = (o(arguments[0], n), this.onsuccess), i = this.onerror, a = (this.onsuccess = null, this.onerror = null, t.apply(this, arguments));
-				return r && (this.onsuccess = this.onsuccess ? _e(r, this.onsuccess) : r), i && (this.onerror = this.onerror ? _e(i, this.onerror) : i), n === void 0 ? a === void 0 ? void 0 : a : o(n, a);
-			};
-		}
-		function xe(e, t) {
-			return e === M ? t : function() {
+			return e === N ? t : function() {
 				return !1 !== t.apply(this, arguments) && e.apply(this, arguments);
 			};
 		}
-		function Se(e, t) {
-			return e === M ? t : function() {
+		function xe(e, t) {
+			return e === N ? t : function() {
 				var n = e.apply(this, arguments);
 				if (n && typeof n.then == "function") {
 					for (var r = this, i = arguments.length, a = Array(i); i--;) a[i] = arguments[i];
@@ -4619,38 +4619,38 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 				return t.apply(this, arguments);
 			};
 		}
-		w.ModifyError = fe, w.DexieError = ue, w.BulkError = k;
-		var Ce = typeof location < "u" && /^(http|https):\/\/(localhost|127\.0\.0\.1)/.test(location.href);
-		function we(e) {
-			Ce = e;
+		w.ModifyError = de, w.DexieError = le, w.BulkError = A;
+		var Se = typeof location < "u" && /^(http|https):\/\/(localhost|127\.0\.0\.1)/.test(location.href);
+		function Ce(e) {
+			Se = e;
 		}
-		var Te = {}, Ee = 100, De = typeof Promise > "u" ? [] : (O = Promise.resolve(), typeof crypto < "u" && crypto.subtle ? [
-			De = crypto.subtle.digest("SHA-512", new Uint8Array([0])),
-			s(De),
-			O
+		var we = {}, Te = 100, Ee = typeof Promise > "u" ? [] : (k = Promise.resolve(), typeof crypto < "u" && crypto.subtle ? [
+			Ee = crypto.subtle.digest("SHA-512", new Uint8Array([0])),
+			s(Ee),
+			k
 		] : [
-			O,
-			s(O),
-			O
-		]), O = De[0], Oe = De[1], Oe = Oe && Oe.then, ke = O && O.constructor, Ae = !!De[2], je = function(e, t) {
-			Le.push([e, t]), Ne &&= (queueMicrotask(Ge), !1);
-		}, Me = !0, Ne = !0, Pe = [], Fe = [], Ie = he, N = {
+			k,
+			s(k),
+			k
+		]), k = Ee[0], De = Ee[1], De = De && De.then, Oe = k && k.constructor, ke = !!Ee[2], Ae = function(e, t) {
+			Le.push([e, t]), Me &&= (queueMicrotask(Ge), !1);
+		}, je = !0, Me = !0, Ne = [], Pe = [], Fe = me, Ie = {
 			id: "global",
 			global: !0,
 			ref: 0,
 			unhandleds: [],
-			onunhandled: M,
+			onunhandled: N,
 			pgp: !1,
 			env: {},
-			finalize: M
-		}, P = N, Le = [], Re = 0, ze = [];
+			finalize: N
+		}, P = Ie, Le = [], Re = 0, ze = [];
 		function F(e) {
 			if (typeof this != "object") throw TypeError("Promises must be constructed via new");
 			this._listeners = [], this._lib = !1;
 			var t = this._PSD = P;
 			if (typeof e != "function") {
-				if (e !== Te) throw TypeError("Not a function");
-				this._state = arguments[1], this._value = arguments[2], !1 === this._state && Ve(this, this._value);
+				if (e !== we) throw TypeError("Not a function");
+				this._state = arguments[1], this._value = arguments[2], !1 === this._state && He(this, this._value);
 			} else this._state = null, this._value = null, ++t.ref, function e(t, n) {
 				try {
 					n(function(n) {
@@ -4659,11 +4659,11 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 							var r = t._lib && Ke();
 							n && typeof n.then == "function" ? e(t, function(e, t) {
 								n instanceof F ? n._then(e, t) : n.then(e, t);
-							}) : (t._state = !0, t._value = n, He(t)), r && qe();
+							}) : (t._state = !0, t._value = n, I(t)), r && qe();
 						}
-					}, Ve.bind(null, t));
+					}, He.bind(null, t));
 				} catch (e) {
-					Ve(t, e);
+					He(t, e);
 				}
 			}(this, e);
 		}
@@ -4672,14 +4672,14 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 				var e = P, t = $e;
 				function n(n, r) {
 					var i = this, a = !e.global && (e !== P || t !== $e), o = a && !rt(), s = new F(function(t, s) {
-						Ue(i, new I(lt(n, e, a, o), lt(r, e, a, o), t, s, e));
+						Ue(i, new Ve(lt(n, e, a, o), lt(r, e, a, o), t, s, e));
 					});
 					return this._consoleTask && (s._consoleTask = this._consoleTask), s;
 				}
-				return n.prototype = Te, n;
+				return n.prototype = we, n;
 			},
 			set: function(e) {
-				f(this, "then", e && e.prototype === Te ? Be : {
+				f(this, "then", e && e.prototype === we ? Be : {
 					get: function() {
 						return e;
 					},
@@ -4687,21 +4687,21 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 				});
 			}
 		};
-		function I(e, t, n, r, i) {
+		function Ve(e, t, n, r, i) {
 			this.onFulfilled = typeof e == "function" ? e : null, this.onRejected = typeof t == "function" ? t : null, this.resolve = n, this.reject = r, this.psd = i;
 		}
-		function Ve(e, t) {
+		function He(e, t) {
 			var n, r;
-			Fe.push(t), e._state === null && (n = e._lib && Ke(), t = Ie(t), e._state = !1, e._value = t, r = e, Pe.some(function(e) {
+			Pe.push(t), e._state === null && (n = e._lib && Ke(), t = Fe(t), e._state = !1, e._value = t, r = e, Ne.some(function(e) {
 				return e._value === r._value;
-			}) || Pe.push(r), He(e), n) && qe();
+			}) || Ne.push(r), I(e), n) && qe();
 		}
-		function He(e) {
+		function I(e) {
 			var t = e._listeners;
 			e._listeners = [];
 			for (var n = 0, r = t.length; n < r; ++n) Ue(e, t[n]);
 			var i = e._PSD;
-			--i.ref || i.finalize(), Re === 0 && (++Re, je(function() {
+			--i.ref || i.finalize(), Re === 0 && (++Re, Ae(function() {
 				--Re == 0 && Je();
 			}, []));
 		}
@@ -4710,7 +4710,7 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 			else {
 				var n = e._state ? t.onFulfilled : t.onRejected;
 				if (n === null) return (e._state ? t.resolve : t.reject)(e._value);
-				++t.psd.ref, ++Re, je(We, [
+				++t.psd.ref, ++Re, Ae(We, [
 					n,
 					e,
 					t
@@ -4720,10 +4720,10 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 		function We(e, t, n) {
 			try {
 				var r, i = t._value;
-				!t._state && Fe.length && (Fe = []), r = Ce && t._consoleTask ? t._consoleTask.run(function() {
+				!t._state && Pe.length && (Pe = []), r = Se && t._consoleTask ? t._consoleTask.run(function() {
 					return e(i);
-				}) : e(i), t._state || Fe.indexOf(i) !== -1 || ((e) => {
-					for (var t = Pe.length; t;) if (Pe[--t]._value === e._value) return Pe.splice(t, 1);
+				}) : e(i), t._state || Pe.indexOf(i) !== -1 || ((e) => {
+					for (var t = Ne.length; t;) if (Ne[--t]._value === e._value) return Ne.splice(t, 1);
 				})(t), n.resolve(r);
 			} catch (e) {
 				n.reject(e);
@@ -4732,13 +4732,13 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 			}
 		}
 		function Ge() {
-			ct(N, function() {
+			ct(Ie, function() {
 				Ke() && qe();
 			});
 		}
 		function Ke() {
-			var e = Me;
-			return Ne = Me = !1, e;
+			var e = je;
+			return Me = je = !1, e;
 		}
 		function qe() {
 			var e, t, n;
@@ -4748,15 +4748,15 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 					r[0].apply(null, r[1]);
 				}
 			while (0 < Le.length);
-			Ne = Me = !0;
+			Me = je = !0;
 		}
 		function Je() {
-			for (var e = Pe, t = (Pe = [], e.forEach(function(e) {
+			for (var e = Ne, t = (Ne = [], e.forEach(function(e) {
 				e._PSD.onunhandled.call(null, e._value, e);
 			}), ze.slice(0)), n = t.length; n;) t[--n]();
 		}
 		function Ye(e) {
-			return new F(Te, !1, e);
+			return new F(we, !1, e);
 		}
 		function L(e, t) {
 			var n = P;
@@ -4774,7 +4774,7 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 		u(F.prototype, {
 			then: Be,
 			_then: function(e, t) {
-				Ue(this, new I(null, null, e, t, P));
+				Ue(this, new Ve(null, null, e, t, P));
 			},
 			catch: function(e) {
 				var t, n;
@@ -4799,14 +4799,14 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 				var n = this;
 				return e < Infinity ? new F(function(r, i) {
 					var a = setTimeout(function() {
-						return i(new j.Timeout(t));
+						return i(new M.Timeout(t));
 					}, e);
 					n.then(r, i).finally(clearTimeout.bind(null, a));
 				}) : this;
 			}
-		}), typeof Symbol < "u" && Symbol.toStringTag && f(F.prototype, Symbol.toStringTag, "Dexie.Promise"), N.env = st(), u(F, {
+		}), typeof Symbol < "u" && Symbol.toStringTag && f(F.prototype, Symbol.toStringTag, "Dexie.Promise"), Ie.env = st(), u(F, {
 			all: function() {
-				var e = D.apply(null, arguments).map(it);
+				var e = O.apply(null, arguments).map(it);
 				return new F(function(t, n) {
 					e.length === 0 && t([]);
 					var r = e.length;
@@ -4820,11 +4820,11 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 			resolve: function(e) {
 				return e instanceof F ? e : e && typeof e.then == "function" ? new F(function(t, n) {
 					e.then(t, n);
-				}) : new F(Te, !0, e);
+				}) : new F(we, !0, e);
 			},
 			reject: Ye,
 			race: function() {
-				var e = D.apply(null, arguments).map(it);
+				var e = O.apply(null, arguments).map(it);
 				return new F(function(t, n) {
 					e.map(function(e) {
 						return F.resolve(e).then(t, n);
@@ -4846,39 +4846,39 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 			usePSD: ct,
 			scheduler: {
 				get: function() {
-					return je;
+					return Ae;
 				},
 				set: function(e) {
-					je = e;
+					Ae = e;
 				}
 			},
 			rejectionMapper: {
 				get: function() {
-					return Ie;
+					return Fe;
 				},
 				set: function(e) {
-					Ie = e;
+					Fe = e;
 				}
 			},
 			follow: function(e, t) {
 				return new F(function(n, r) {
 					return tt(function(t, n) {
 						var r = P;
-						r.unhandleds = [], r.onunhandled = n, r.finalize = _e(function() {
+						r.unhandleds = [], r.onunhandled = n, r.finalize = ge(function() {
 							var e, r = this;
 							e = function() {
 								r.unhandleds.length === 0 ? t() : n(r.unhandleds[0]);
 							}, ze.push(function t() {
 								e(), ze.splice(ze.indexOf(t), 1);
-							}), ++Re, je(function() {
+							}), ++Re, Ae(function() {
 								--Re == 0 && Je();
 							}, []);
 						}, r.finalize), e();
 					}, t, n, r);
 				});
 			}
-		}), ke && (ke.allSettled && f(F, "allSettled", function() {
-			var e = D.apply(null, arguments).map(it);
+		}), Oe && (Oe.allSettled && f(F, "allSettled", function() {
+			var e = O.apply(null, arguments).map(it);
 			return new F(function(t) {
 				e.length === 0 && t([]);
 				var n = e.length, r = Array(n);
@@ -4898,8 +4898,8 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 					});
 				});
 			});
-		}), ke.any && typeof AggregateError < "u" && f(F, "any", function() {
-			var e = D.apply(null, arguments).map(it);
+		}), Oe.any && typeof AggregateError < "u" && f(F, "any", function() {
+			var e = O.apply(null, arguments).map(it);
 			return new F(function(t, n) {
 				e.length === 0 && n(/* @__PURE__ */ AggregateError([]));
 				var r = e.length, i = Array(r);
@@ -4911,14 +4911,14 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 					});
 				});
 			});
-		}), ke.withResolvers) && (F.withResolvers = ke.withResolvers);
+		}), Oe.withResolvers) && (F.withResolvers = Oe.withResolvers);
 		var R = {
 			awaits: 0,
 			echoes: 0,
 			id: 0
 		}, Xe = 0, Ze = [], Qe = 0, $e = 0, et = 0;
 		function tt(e, t, n, r) {
-			var i = P, a = Object.create(i), t = (a.parent = i, a.ref = 0, a.global = !1, a.id = ++et, N.env, a.env = Ae ? {
+			var i = P, a = Object.create(i), t = (a.parent = i, a.ref = 0, a.global = !1, a.id = ++et, Ie.env, a.env = ke ? {
 				Promise: F,
 				PromiseProp: {
 					value: F,
@@ -4937,13 +4937,13 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 			return a.ref === 0 && a.finalize(), t;
 		}
 		function nt() {
-			return R.id ||= ++Xe, ++R.awaits, R.echoes += Ee, R.id;
+			return R.id ||= ++Xe, ++R.awaits, R.echoes += Te, R.id;
 		}
 		function rt() {
-			return !!R.awaits && (--R.awaits == 0 && (R.id = 0), R.echoes = R.awaits * Ee, !0);
+			return !!R.awaits && (--R.awaits == 0 && (R.id = 0), R.echoes = R.awaits * Te, !0);
 		}
 		function it(e) {
-			return R.echoes && e && e.constructor === ke ? (nt(), e.then(function(e) {
+			return R.echoes && e && e.constructor === Oe ? (nt(), e.then(function(e) {
 				return rt(), e;
 			}, function(e) {
 				return rt(), z(e);
@@ -4957,11 +4957,11 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 			var n, i, a = P;
 			(t ? !R.echoes || Qe++ && e === P : !Qe || --Qe && e === P) || queueMicrotask(t ? function(e) {
 				++$e, R.echoes && --R.echoes != 0 || (R.echoes = R.awaits = R.id = 0), Ze.push(P), ot(e, !0);
-			}.bind(null, e) : at), e !== P && (P = e, a === N && (N.env = st()), Ae) && (n = N.env.Promise, i = e.env, a.global || e.global) && (Object.defineProperty(r, "Promise", i.PromiseProp), n.all = i.all, n.race = i.race, n.resolve = i.resolve, n.reject = i.reject, i.allSettled && (n.allSettled = i.allSettled), i.any) && (n.any = i.any);
+			}.bind(null, e) : at), e !== P && (P = e, a === Ie && (Ie.env = st()), ke) && (n = Ie.env.Promise, i = e.env, a.global || e.global) && (Object.defineProperty(r, "Promise", i.PromiseProp), n.all = i.all, n.race = i.race, n.resolve = i.resolve, n.reject = i.reject, i.allSettled && (n.allSettled = i.allSettled), i.any) && (n.any = i.any);
 		}
 		function st() {
 			var e = r.Promise;
-			return Ae ? {
+			return ke ? {
 				Promise: e,
 				PromiseProp: Object.getOwnPropertyDescriptor(r, "Promise"),
 				all: e.all,
@@ -4992,46 +4992,46 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 			} : e;
 		}
 		function ut(e) {
-			Promise === ke && R.echoes === 0 ? Qe === 0 ? e() : enqueueNativeMicroTask(e) : setTimeout(e, 0);
+			Promise === Oe && R.echoes === 0 ? Qe === 0 ? e() : enqueueNativeMicroTask(e) : setTimeout(e, 0);
 		}
-		("" + Oe).indexOf("[native code]") === -1 && (nt = rt = M);
-		var z = F.reject, B = "￿", dt = "Invalid key provided. Keys must be of type string, number, Date or Array<string | number | Date>.", ft = "String expected.", pt = "__dbnames", mt = "readonly", ht = "readwrite";
-		function gt(e, t) {
+		("" + De).indexOf("[native code]") === -1 && (nt = rt = N);
+		var z = F.reject, dt = "￿", ft = "Invalid key provided. Keys must be of type string, number, Date or Array<string | number | Date>.", pt = "String expected.", mt = "__dbnames", ht = "readonly", gt = "readwrite";
+		function _t(e, t) {
 			return e ? t ? function() {
 				return e.apply(this, arguments) && t.apply(this, arguments);
 			} : e : t;
 		}
-		var _t = {
+		var vt = {
 			type: 3,
 			lower: -Infinity,
 			lowerOpen: !1,
 			upper: [[]],
 			upperOpen: !1
 		};
-		function vt(e) {
+		function yt(e) {
 			return typeof e != "string" || /\./.test(e) ? function(e) {
 				return e;
 			} : function(t) {
-				return t[e] === void 0 && e in t && delete (t = re(t))[e], t;
+				return t[e] === void 0 && e in t && delete (t = T(t))[e], t;
 			};
 		}
-		function yt() {
-			throw j.Type("Entity instances must never be new:ed. Instances are generated by the framework bypassing the constructor.");
+		function bt() {
+			throw M.Type("Entity instances must never be new:ed. Instances are generated by the framework bypassing the constructor.");
 		}
-		function V(e, t) {
+		function B(e, t) {
 			try {
-				var n = bt(e), r = bt(t);
+				var n = xt(e), r = xt(t);
 				if (n !== r) return n === "Array" ? 1 : r === "Array" ? -1 : n === "binary" ? 1 : r === "binary" ? -1 : n === "string" ? 1 : r === "string" ? -1 : n === "Date" ? 1 : r === "Date" ? -1 : NaN;
 				switch (n) {
 					case "number":
 					case "Date":
 					case "string": return t < e ? 1 : e < t ? -1 : 0;
 					case "binary":
-						for (var i = xt(e), a = xt(t), o = i.length, s = a.length, c = o < s ? o : s, l = 0; l < c; ++l) if (i[l] !== a[l]) return i[l] < a[l] ? -1 : 1;
+						for (var i = St(e), a = St(t), o = i.length, s = a.length, c = o < s ? o : s, l = 0; l < c; ++l) if (i[l] !== a[l]) return i[l] < a[l] ? -1 : 1;
 						return o === s ? 0 : o < s ? -1 : 1;
 					case "Array":
 						for (var u = e, d = t, f = u.length, p = d.length, m = f < p ? f : p, h = 0; h < m; ++h) {
-							var g = V(u[h], d[h]);
+							var g = B(u[h], d[h]);
 							if (g !== 0) return g;
 						}
 						return f === p ? 0 : f < p ? -1 : 1;
@@ -5039,14 +5039,14 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 			} catch {}
 			return NaN;
 		}
-		function bt(e) {
-			var t = typeof e;
-			return t == "object" && (ArrayBuffer.isView(e) || (t = ae(e)) === "ArrayBuffer") ? "binary" : t;
-		}
 		function xt(e) {
+			var t = typeof e;
+			return t == "object" && (ArrayBuffer.isView(e) || (t = ie(e)) === "ArrayBuffer") ? "binary" : t;
+		}
+		function St(e) {
 			return e instanceof Uint8Array ? e : ArrayBuffer.isView(e) ? new Uint8Array(e.buffer, e.byteOffset, e.byteLength) : new Uint8Array(e);
 		}
-		function St(e, t, n) {
+		function Ct(e, t, n) {
 			var r = e.schema.yProps;
 			return r ? (t && 0 < n.numFailures && (t = t.filter(function(e, t) {
 				return !n.failures[t];
@@ -5084,22 +5084,22 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 			}
 			return r = (r = t.replacePrefix)?.[0], r && typeof e == "string" && e.startsWith(r) ? t.replacePrefix[1] + e.substring(r.length) : e;
 		};
-		var Ct = wt;
+		var V = wt;
 		function wt(e) {
 			this["@@propmod"] = e;
 		}
 		function Tt(e, t) {
 			for (var n = i(t), r = n.length, a = !1, o = 0; o < r; ++o) {
 				var s = n[o], c = t[s], l = b(e, s);
-				c instanceof Ct ? (x(e, s, c.execute(l)), a = !0) : l !== c && (x(e, s, c), a = !0);
+				c instanceof V ? (x(e, s, c.execute(l)), a = !0) : l !== c && (x(e, s, c), a = !0);
 			}
 			return a;
 		}
 		H.prototype._trans = function(e, t, n) {
-			var r = this._tx || P.trans, i = this.name, a = Ce && typeof console < "u" && console.createTask && console.createTask(`Dexie: ${e === "readonly" ? "read" : "write"} ${this.name}`);
+			var r = this._tx || P.trans, i = this.name, a = Se && typeof console < "u" && console.createTask && console.createTask(`Dexie: ${e === "readonly" ? "read" : "write"} ${this.name}`);
 			function o(e, n, r) {
 				if (r.schema[i]) return t(r.idbtrans, r);
-				throw new j.NotFound("Table " + i + " not part of transaction");
+				throw new M.NotFound("Table " + i + " not part of transaction");
 			}
 			var s = Ke();
 			try {
@@ -5114,7 +5114,7 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 						try {
 							a.create(), t._state.PR1398_maxLoop = 3;
 						} catch (a) {
-							return a.name === pe.InvalidState && t.isOpen() && 0 < --t._state.PR1398_maxLoop ? (console.warn("Dexie: Need to reopen db"), t.close({ disableAutoOpen: !1 }), t.open().then(function() {
+							return a.name === fe.InvalidState && t.isOpen() && 0 < --t._state.PR1398_maxLoop ? (console.warn("Dexie: Need to reopen db"), t.close({ disableAutoOpen: !1 }), t.open().then(function() {
 								return e(t, n, r, i);
 							})) : z(a);
 						}
@@ -5131,10 +5131,10 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 							});
 						});
 					}
-					if (t._state.openComplete) return z(new j.DatabaseClosed(t._state.dbOpenError));
+					if (t._state.openComplete) return z(new M.DatabaseClosed(t._state.dbOpenError));
 					if (!t._state.isBeingOpened) {
-						if (!t._state.autoOpen) return z(new j.DatabaseClosed());
-						t.open().catch(M);
+						if (!t._state.autoOpen) return z(new M.DatabaseClosed());
+						t.open().catch(N);
 					}
 					return t._state.dbReadyPromise.then(function() {
 						return e(t, n, r, i);
@@ -5148,7 +5148,7 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 			}
 		}, H.prototype.get = function(e, t) {
 			var n = this;
-			return e && e.constructor === Object ? this.where(e).first(t) : e == null ? z(new j.Type("Invalid argument to Table.get()")) : this._trans("readonly", function(t) {
+			return e && e.constructor === Object ? this.where(e).first(t) : e == null ? z(new M.Type("Invalid argument to Table.get()")) : this._trans("readonly", function(t) {
 				return n.core.get({
 					trans: t,
 					key: e
@@ -5172,17 +5172,17 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 			}).sort(function(e, t) {
 				return e.keyPath.length - t.keyPath.length;
 			})[0];
-			if (n && this.db._maxKey !== B) return s = n.keyPath.slice(0, t.length), this.where(s).equals(s.map(function(t) {
+			if (n && this.db._maxKey !== dt) return s = n.keyPath.slice(0, t.length), this.where(s).equals(s.map(function(t) {
 				return e[t];
 			}));
-			!n && Ce && console.warn(`The query ${JSON.stringify(e)} on ${this.name} would benefit from a compound index [${t.join("+")}]`);
+			!n && Se && console.warn(`The query ${JSON.stringify(e)} on ${this.name} would benefit from a compound index [${t.join("+")}]`);
 			var r = this.schema.idxByName;
 			function o(e, t) {
-				return V(e, t) === 0;
+				return B(e, t) === 0;
 			}
 			var s = t.reduce(function(t, n) {
 				var i = t[0], t = t[1], s = r[n], c = e[n];
-				return [i || s, i || !s ? gt(t, s && s.multi ? function(e) {
+				return [i || s, i || !s ? _t(t, s && s.multi ? function(e) {
 					return e = b(e, n), a(e) && e.some(function(e) {
 						return o(c, e);
 					});
@@ -5210,7 +5210,7 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 		}, H.prototype.reverse = function() {
 			return this.toCollection().reverse();
 		}, H.prototype.mapToClass = function(t) {
-			for (var n = this.db, r = this.name, i = ((this.schema.mappedClass = t).prototype instanceof yt && (t = ((t) => {
+			for (var n = this.db, r = this.name, i = ((this.schema.mappedClass = t).prototype instanceof bt && (t = ((t) => {
 				var i = s, a = t;
 				if (typeof a != "function" && a !== null) throw TypeError("Class extends value " + String(a) + " is not a constructor or null");
 				function o() {
@@ -5246,7 +5246,7 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 			});
 		}, H.prototype.add = function(e, t) {
 			var n = this, r = this.schema.primKey, i = r.auto, a = r.keyPath, o = e;
-			return a && i && (o = vt(a)(e)), this._trans("readwrite", function(e) {
+			return a && i && (o = yt(a)(e)), this._trans("readwrite", function(e) {
 				return n.core.mutate({
 					trans: e,
 					type: "add",
@@ -5285,10 +5285,10 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 				});
 			});
 		}, H.prototype.update = function(e, t) {
-			return typeof e != "object" || a(e) ? this.where(":id").equals(e).modify(t) : (e = b(e, this.schema.primKey.keyPath)) === void 0 ? z(new j.InvalidArgument("Given object does not contain its primary key")) : this.where(":id").equals(e).modify(t);
+			return typeof e != "object" || a(e) ? this.where(":id").equals(e).modify(t) : (e = b(e, this.schema.primKey.keyPath)) === void 0 ? z(new M.InvalidArgument("Given object does not contain its primary key")) : this.where(":id").equals(e).modify(t);
 		}, H.prototype.put = function(e, t) {
 			var n = this, r = this.schema.primKey, i = r.auto, a = r.keyPath, o = e;
-			return a && i && (o = vt(a)(e)), this._trans("readwrite", function(e) {
+			return a && i && (o = yt(a)(e)), this._trans("readwrite", function(e) {
 				return n.core.mutate({
 					trans: e,
 					type: "put",
@@ -5311,7 +5311,7 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 					type: "delete",
 					keys: [e]
 				}).then(function(n) {
-					return St(t, [e], n);
+					return Ct(t, [e], n);
 				}).then(function(e) {
 					return e.numFailures ? F.reject(e.failures[0]) : void 0;
 				});
@@ -5322,9 +5322,9 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 				return e.core.mutate({
 					trans: t,
 					type: "deleteRange",
-					range: _t
+					range: vt
 				}).then(function(t) {
-					return St(e, null, t);
+					return Ct(e, null, t);
 				});
 			}).then(function(e) {
 				return e.numFailures ? F.reject(e.failures[0]) : void 0;
@@ -5345,9 +5345,9 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 			var r = this, i = Array.isArray(t) ? t : void 0, a = (n ||= i ? void 0 : t) ? n.allKeys : void 0;
 			return this._trans("readwrite", function(t) {
 				var n = r.schema.primKey, o = n.auto, n = n.keyPath;
-				if (n && i) throw new j.InvalidArgument("bulkAdd(): keys argument invalid on tables with inbound keys");
-				if (i && i.length !== e.length) throw new j.InvalidArgument("Arguments objects and keys must have the same length");
-				var s = e.length, o = n && o ? e.map(vt(n)) : e;
+				if (n && i) throw new M.InvalidArgument("bulkAdd(): keys argument invalid on tables with inbound keys");
+				if (i && i.length !== e.length) throw new M.InvalidArgument("Arguments objects and keys must have the same length");
+				var s = e.length, o = n && o ? e.map(yt(n)) : e;
 				return r.core.mutate({
 					trans: t,
 					type: "add",
@@ -5357,16 +5357,16 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 				}).then(function(e) {
 					var t = e.numFailures, n = e.failures;
 					if (t === 0) return a ? e.results : e.lastResult;
-					throw new k(`${r.name}.bulkAdd(): ${t} of ${s} operations failed`, n);
+					throw new A(`${r.name}.bulkAdd(): ${t} of ${s} operations failed`, n);
 				});
 			});
 		}, H.prototype.bulkPut = function(e, t, n) {
 			var r = this, i = Array.isArray(t) ? t : void 0, a = (n ||= i ? void 0 : t) ? n.allKeys : void 0;
 			return this._trans("readwrite", function(t) {
 				var n = r.schema.primKey, o = n.auto, n = n.keyPath;
-				if (n && i) throw new j.InvalidArgument("bulkPut(): keys argument invalid on tables with inbound keys");
-				if (i && i.length !== e.length) throw new j.InvalidArgument("Arguments objects and keys must have the same length");
-				var s = e.length, o = n && o ? e.map(vt(n)) : e;
+				if (n && i) throw new M.InvalidArgument("bulkPut(): keys argument invalid on tables with inbound keys");
+				if (i && i.length !== e.length) throw new M.InvalidArgument("Arguments objects and keys must have the same length");
+				var s = e.length, o = n && o ? e.map(yt(n)) : e;
 				return r.core.mutate({
 					trans: t,
 					type: "put",
@@ -5376,7 +5376,7 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 				}).then(function(e) {
 					var t = e.numFailures, n = e.failures;
 					if (t === 0) return a ? e.results : e.lastResult;
-					throw new k(`${r.name}.bulkPut(): ${t} of ${s} operations failed`, n);
+					throw new A(`${r.name}.bulkPut(): ${t} of ${s} operations failed`, n);
 				});
 			});
 		}, H.prototype.bulkUpdate = function(e) {
@@ -5397,7 +5397,7 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 							for (var u = 0, d = Object.keys(i); u < d.length; u++) {
 								var f = d[u], p = i[f];
 								if (f === t.schema.primKey.keyPath) {
-									if (V(p, r) !== 0) throw new j.Constraint("Cannot update primary key in bulkUpdate()");
+									if (B(p, r) !== 0) throw new M.Constraint("Cannot update primary key in bulkUpdate()");
 								} else x(o, f, p);
 							}
 							a.push(n), c.push(r), l.push(o);
@@ -5419,7 +5419,7 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 							var s, c = o[i], l = a[Number(c)];
 							l != null && (s = r[c], delete r[c], r[l] = s);
 						}
-						throw new k(`${t.name}.bulkUpdate(): ${n} of ${u} operations failed`, r);
+						throw new A(`${t.name}.bulkUpdate(): ${n} of ${u} operations failed`, r);
 					});
 				});
 			});
@@ -5431,12 +5431,12 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 					type: "delete",
 					keys: e
 				}).then(function(n) {
-					return St(t, e, n);
+					return Ct(t, e, n);
 				});
 			}).then(function(e) {
 				var r = e.numFailures, i = e.failures;
 				if (r === 0) return e.lastResult;
-				throw new k(`${t.name}.bulkDelete(): ${r} of ${n} operations failed`, i);
+				throw new A(`${t.name}.bulkDelete(): ${r} of ${n} operations failed`, i);
 			});
 		};
 		var Et = H;
@@ -5455,9 +5455,9 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 			return t;
 			function s(e, r, o) {
 				var c, l;
-				if (typeof e != "object") return r ||= xe, l = {
+				if (typeof e != "object") return r ||= be, l = {
 					subscribers: [],
-					fire: o ||= M,
+					fire: o ||= N,
 					subscribe: function(e) {
 						l.subscribers.indexOf(e) === -1 && (l.subscribers.push(e), l.fire = r(l.fire, e));
 					},
@@ -5471,8 +5471,8 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 					var t = c[e];
 					if (a(t)) s(e, c[e][0], c[e][1]);
 					else {
-						if (t !== "asap") throw new j.InvalidArgument("Invalid event config");
-						var n = s(e, he, function() {
+						if (t !== "asap") throw new M.InvalidArgument("Invalid event config");
+						var n = s(e, me, function() {
 							for (var e = arguments.length, t = Array(e); e--;) t[e] = arguments[e];
 							n.subscribers.forEach(function(e) {
 								y(function() {
@@ -5491,22 +5491,22 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 			return !(e.filter || e.algorithm || e.or) && (t ? e.justLimit : !e.replayFilter);
 		}
 		function At(e, t) {
-			e.filter = gt(e.filter, t);
+			e.filter = _t(e.filter, t);
 		}
 		function jt(e, t, n) {
 			var r = e.replayFilter;
 			e.replayFilter = r ? function() {
-				return gt(r(), t());
+				return _t(r(), t());
 			} : t, e.justLimit = n && !r;
 		}
-		function Mt(e, t) {
+		function U(e, t) {
 			if (e.isPrimKey) return t.primaryKey;
 			var n = t.getIndexByKeyPath(e.index);
 			if (n) return n;
-			throw new j.Schema("KeyPath " + e.index + " on object store " + t.name + " is not indexed");
+			throw new M.Schema("KeyPath " + e.index + " on object store " + t.name + " is not indexed");
 		}
-		function Nt(e, t, n) {
-			var r = Mt(e, t.schema);
+		function Mt(e, t, n) {
+			var r = U(e, t.schema);
 			return t.openCursor({
 				trans: n,
 				values: !e.keysOnly,
@@ -5518,8 +5518,8 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 				}
 			});
 		}
-		function Pt(e, t, n, r) {
-			var i, a, o = e.replayFilter ? gt(e.filter, e.replayFilter()) : e.filter;
+		function Nt(e, t, n, r) {
+			var i, a, o = e.replayFilter ? _t(e.filter, e.replayFilter()) : e.filter;
 			return e.or ? (i = {}, a = function(e, n, r) {
 				var a, s;
 				o && !o(n, r, function(e) {
@@ -5527,9 +5527,9 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 				}, function(e) {
 					return n.fail(e);
 				}) || ((s = "" + (a = n.primaryKey)) == "[object ArrayBuffer]" && (s = "" + new Uint8Array(a)), l(i, s)) || (i[s] = !0, t(e, n, r));
-			}, Promise.all([e.or._iterate(a, n), Ft(Nt(e, r, n), e.algorithm, a, !e.keysOnly && e.valueMapper)])) : Ft(Nt(e, r, n), gt(e.algorithm, o), t, !e.keysOnly && e.valueMapper);
+			}, Promise.all([e.or._iterate(a, n), Pt(Mt(e, r, n), e.algorithm, a, !e.keysOnly && e.valueMapper)])) : Pt(Mt(e, r, n), _t(e.algorithm, o), t, !e.keysOnly && e.valueMapper);
 		}
-		function Ft(e, t, n, r) {
+		function Pt(e, t, n, r) {
 			var i = L(r ? function(e, t, i) {
 				return n(r(e), t, i);
 			} : n);
@@ -5541,71 +5541,71 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 					t && !t(e, function(e) {
 						return n = e;
 					}, function(t) {
-						e.stop(t), n = M;
+						e.stop(t), n = N;
 					}, function(t) {
-						e.fail(t), n = M;
+						e.fail(t), n = N;
 					}) || i(e.value, e, function(e) {
 						return n = e;
 					}), n();
 				});
 			});
 		}
-		U.prototype._read = function(e, t) {
+		W.prototype._read = function(e, t) {
 			var n = this._ctx;
 			return n.error ? n.table._trans(null, z.bind(null, n.error)) : n.table._trans("readonly", e).then(t);
-		}, U.prototype._write = function(e) {
+		}, W.prototype._write = function(e) {
 			var t = this._ctx;
 			return t.error ? t.table._trans(null, z.bind(null, t.error)) : t.table._trans("readwrite", e, "locked");
-		}, U.prototype._addAlgorithm = function(e) {
+		}, W.prototype._addAlgorithm = function(e) {
 			var t = this._ctx;
-			t.algorithm = gt(t.algorithm, e);
-		}, U.prototype._iterate = function(e, t) {
-			return Pt(this._ctx, e, t, this._ctx.table.core);
-		}, U.prototype.clone = function(e) {
+			t.algorithm = _t(t.algorithm, e);
+		}, W.prototype._iterate = function(e, t) {
+			return Nt(this._ctx, e, t, this._ctx.table.core);
+		}, W.prototype.clone = function(e) {
 			var t = Object.create(this.constructor.prototype), n = Object.create(this._ctx);
 			return e && o(n, e), t._ctx = n, t;
-		}, U.prototype.raw = function() {
+		}, W.prototype.raw = function() {
 			return this._ctx.valueMapper = null, this;
-		}, U.prototype.each = function(e) {
+		}, W.prototype.each = function(e) {
 			var t = this._ctx;
 			return this._read(function(n) {
-				return Pt(t, e, n, t.table.core);
+				return Nt(t, e, n, t.table.core);
 			});
-		}, U.prototype.count = function(e) {
+		}, W.prototype.count = function(e) {
 			var t = this;
 			return this._read(function(e) {
 				var n, r = t._ctx, i = r.table.core;
 				return kt(r, !0) ? i.count({
 					trans: e,
 					query: {
-						index: Mt(r, i.schema),
+						index: U(r, i.schema),
 						range: r.range
 					}
 				}).then(function(e) {
 					return Math.min(e, r.limit);
-				}) : (n = 0, Pt(r, function() {
+				}) : (n = 0, Nt(r, function() {
 					return ++n, !1;
 				}, e, i).then(function() {
 					return n;
 				}));
 			}).then(e);
-		}, U.prototype.sortBy = function(e, t) {
+		}, W.prototype.sortBy = function(e, t) {
 			var n = e.split(".").reverse(), r = n[0], i = n.length - 1;
 			function a(e, t) {
 				return t ? a(e[n[t]], t - 1) : e[r];
 			}
 			var o = this._ctx.dir === "next" ? 1 : -1;
 			function s(e, t) {
-				return V(a(e, i), a(t, i)) * o;
+				return B(a(e, i), a(t, i)) * o;
 			}
 			return this.toArray(function(e) {
 				return e.slice().sort(s);
 			}).then(t);
-		}, U.prototype.toArray = function(e) {
+		}, W.prototype.toArray = function(e) {
 			var t = this;
 			return this._read(function(e) {
 				var n, r, i, a = t._ctx;
-				return kt(a, !0) && 0 < a.limit ? (n = a.valueMapper, r = Mt(a, a.table.core.schema), a.table.core.query({
+				return kt(a, !0) && 0 < a.limit ? (n = a.valueMapper, r = U(a, a.table.core.schema), a.table.core.query({
 					trans: e,
 					limit: a.limit,
 					values: !0,
@@ -5616,13 +5616,13 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 					}
 				}).then(function(e) {
 					return e = e.result, n ? e.map(n) : e;
-				})) : (i = [], Pt(a, function(e) {
+				})) : (i = [], Nt(a, function(e) {
 					return i.push(e);
 				}, e, a.table.core).then(function() {
 					return i;
 				}));
 			}, e);
-		}, U.prototype.offset = function(e) {
+		}, W.prototype.offset = function(e) {
 			var t = this._ctx;
 			return e <= 0 || (t.offset += e, kt(t) ? jt(t, function() {
 				var t = e;
@@ -5637,59 +5637,59 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 					return --t < 0;
 				};
 			})), this;
-		}, U.prototype.limit = function(e) {
+		}, W.prototype.limit = function(e) {
 			return this._ctx.limit = Math.min(this._ctx.limit, e), jt(this._ctx, function() {
 				var t = e;
 				return function(e, n, r) {
 					return --t <= 0 && n(r), 0 <= t;
 				};
 			}, !0), this;
-		}, U.prototype.until = function(e, t) {
+		}, W.prototype.until = function(e, t) {
 			return At(this._ctx, function(n, r, i) {
 				return !e(n.value) || (r(i), t);
 			}), this;
-		}, U.prototype.first = function(e) {
+		}, W.prototype.first = function(e) {
 			return this.limit(1).toArray(function(e) {
 				return e[0];
 			}).then(e);
-		}, U.prototype.last = function(e) {
+		}, W.prototype.last = function(e) {
 			return this.reverse().first(e);
-		}, U.prototype.filter = function(e) {
+		}, W.prototype.filter = function(e) {
 			var t;
 			return At(this._ctx, function(t) {
 				return e(t.value);
-			}), (t = this._ctx).isMatch = gt(t.isMatch, e), this;
-		}, U.prototype.and = function(e) {
+			}), (t = this._ctx).isMatch = _t(t.isMatch, e), this;
+		}, W.prototype.and = function(e) {
 			return this.filter(e);
-		}, U.prototype.or = function(e) {
+		}, W.prototype.or = function(e) {
 			return new this.db.WhereClause(this._ctx.table, e, this);
-		}, U.prototype.reverse = function() {
+		}, W.prototype.reverse = function() {
 			return this._ctx.dir = this._ctx.dir === "prev" ? "next" : "prev", this._ondirectionchange && this._ondirectionchange(this._ctx.dir), this;
-		}, U.prototype.desc = function() {
+		}, W.prototype.desc = function() {
 			return this.reverse();
-		}, U.prototype.eachKey = function(e) {
+		}, W.prototype.eachKey = function(e) {
 			var t = this._ctx;
 			return t.keysOnly = !t.isMatch, this.each(function(t, n) {
 				e(n.key, n);
 			});
-		}, U.prototype.eachUniqueKey = function(e) {
+		}, W.prototype.eachUniqueKey = function(e) {
 			return this._ctx.unique = "unique", this.eachKey(e);
-		}, U.prototype.eachPrimaryKey = function(e) {
+		}, W.prototype.eachPrimaryKey = function(e) {
 			var t = this._ctx;
 			return t.keysOnly = !t.isMatch, this.each(function(t, n) {
 				e(n.primaryKey, n);
 			});
-		}, U.prototype.keys = function(e) {
+		}, W.prototype.keys = function(e) {
 			var t = this._ctx, n = (t.keysOnly = !t.isMatch, []);
 			return this.each(function(e, t) {
 				n.push(t.key);
 			}).then(function() {
 				return n;
 			}).then(e);
-		}, U.prototype.primaryKeys = function(e) {
+		}, W.prototype.primaryKeys = function(e) {
 			var t = this._ctx;
 			if (kt(t, !0) && 0 < t.limit) return this._read(function(e) {
-				var n = Mt(t, t.table.core.schema);
+				var n = U(t, t.table.core.schema);
 				return t.table.core.query({
 					trans: e,
 					values: !1,
@@ -5710,21 +5710,21 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 			}).then(function() {
 				return n;
 			}).then(e);
-		}, U.prototype.uniqueKeys = function(e) {
+		}, W.prototype.uniqueKeys = function(e) {
 			return this._ctx.unique = "unique", this.keys(e);
-		}, U.prototype.firstKey = function(e) {
+		}, W.prototype.firstKey = function(e) {
 			return this.limit(1).keys(function(e) {
 				return e[0];
 			}).then(e);
-		}, U.prototype.lastKey = function(e) {
+		}, W.prototype.lastKey = function(e) {
 			return this.reverse().firstKey(e);
-		}, U.prototype.distinct = function() {
+		}, W.prototype.distinct = function() {
 			var e, t = this._ctx, t = t.index && t.table.schema.idxByName[t.index];
 			return t && t.multi && (e = {}, At(this._ctx, function(t) {
 				var t = t.primaryKey.toString(), n = l(e, t);
 				return e[t] = !0, !n;
 			})), this;
-		}, U.prototype.modify = function(e) {
+		}, W.prototype.modify = function(e) {
 			var t = this, n = this._ctx;
 			return this._write(function(r) {
 				function a(e, t) {
@@ -5737,7 +5737,7 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 				}
 				var o = typeof e == "function" ? e : function(t) {
 					return Tt(t, e);
-				}, s = n.table.core, c = s.schema.primaryKey, l = c.outbound, u = c.extractKey, d = 200, c = t.db._options.modifyChunkSize, f = (c && (d = typeof c == "object" ? c[s.name] || c["*"] || 200 : c), []), p = 0, m = [], h = e === Lt;
+				}, s = n.table.core, c = s.schema.primaryKey, l = c.outbound, u = c.extractKey, d = 200, c = t.db._options.modifyChunkSize, f = (c && (d = typeof c == "object" ? c[s.name] || c["*"] || 200 : c), []), p = 0, m = [], h = e === It;
 				return t.clone().primaryKeys().then(function(t) {
 					function i(f) {
 						var p = Math.min(d, t.length - f), m = t.slice(f, f + p);
@@ -5748,11 +5748,11 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 						})).then(function(g) {
 							var _ = [], v = [], y = l ? [] : null, b = h ? m : [];
 							if (!h) for (var x = 0; x < p; ++x) {
-								var ee = g[x], S = {
-									value: re(ee),
+								var S = g[x], C = {
+									value: T(S),
 									primKey: t[f + x]
 								};
-								!1 !== o.call(S, S.value, S) && (S.value == null ? b.push(t[f + x]) : l || V(u(ee), u(S.value)) === 0 ? (v.push(S.value), l && y.push(t[f + x])) : (b.push(t[f + x]), _.push(S.value)));
+								!1 !== o.call(C, C.value, C) && (C.value == null ? b.push(t[f + x]) : l || B(u(S), u(C.value)) === 0 ? (v.push(C.value), l && y.push(t[f + x])) : (b.push(t[f + x]), _.push(C.value)));
 							}
 							return Promise.resolve(0 < _.length && s.mutate({
 								trans: r,
@@ -5781,7 +5781,7 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 									criteria: c,
 									isAdditionalChunk: 0 < f
 								}).then(function(e) {
-									return St(n.table, b, e);
+									return Ct(n.table, b, e);
 								}).then(function(e) {
 									return a(b.length, e);
 								});
@@ -5795,14 +5795,14 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 						range: n.range
 					};
 					return i(0).then(function() {
-						if (0 < f.length) throw new fe("Error modifying one or more objects", f, p, m);
+						if (0 < f.length) throw new de("Error modifying one or more objects", f, p, m);
 						return t.length;
 					});
 				});
 			});
-		}, U.prototype.delete = function() {
+		}, W.prototype.delete = function() {
 			var e = this._ctx, t = e.range;
-			return !kt(e) || e.table.schema.yProps || !e.isPrimKey && t.type !== 3 ? this.modify(Lt) : this._write(function(n) {
+			return !kt(e) || e.table.schema.yProps || !e.isPrimKey && t.type !== 3 ? this.modify(It) : this._write(function(n) {
 				var r = e.table.core.schema.primaryKey, i = t;
 				return e.table.core.count({
 					trans: n,
@@ -5817,7 +5817,7 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 						range: i
 					}).then(function(e) {
 						var n = e.failures, e = e.numFailures;
-						if (e) throw new fe("Could not delete some values", Object.keys(n).map(function(e) {
+						if (e) throw new de("Could not delete some values", Object.keys(n).map(function(e) {
 							return n[e];
 						}), t - e);
 						return t - e;
@@ -5825,18 +5825,18 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 				});
 			});
 		};
-		var It = U;
-		function U() {}
-		var Lt = function(e, t) {
+		var Ft = W;
+		function W() {}
+		var It = function(e, t) {
 			return t.value = null;
 		};
-		function Rt(e, t) {
+		function Lt(e, t) {
 			return e < t ? -1 : e === t ? 0 : 1;
 		}
-		function zt(e, t) {
+		function Rt(e, t) {
 			return t < e ? -1 : e === t ? 0 : 1;
 		}
-		function W(e, t, n) {
+		function zt(e, t, n) {
 			return e = e instanceof Wt ? new e.Collection(e) : e, e._ctx.error = new (n || TypeError)(t), e;
 		}
 		function Bt(e) {
@@ -5848,7 +5848,7 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 			var i, a, o, s, c, l, u, d = n.length;
 			if (!n.every(function(e) {
 				return typeof e == "string";
-			})) return W(e, ft);
+			})) return zt(e, pt);
 			function f(e) {
 				i = e === "next" ? function(e) {
 					return e.toUpperCase();
@@ -5858,7 +5858,7 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 					return e.toLowerCase();
 				} : function(e) {
 					return e.toUpperCase();
-				}, o = e === "next" ? Rt : zt;
+				}, o = e === "next" ? Lt : Rt;
 				var t = n.map(function(e) {
 					return {
 						lower: a(e),
@@ -5931,56 +5931,56 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 					return Ht(e, t, !n, !r);
 				});
 			} catch {
-				return W(this, dt);
+				return zt(this, ft);
 			}
 		}, G.prototype.equals = function(e) {
-			return e == null ? W(this, dt) : new this.Collection(this, function() {
+			return e == null ? zt(this, ft) : new this.Collection(this, function() {
 				return Ut(e);
 			});
 		}, G.prototype.above = function(e) {
-			return e == null ? W(this, dt) : new this.Collection(this, function() {
+			return e == null ? zt(this, ft) : new this.Collection(this, function() {
 				return Ht(e, void 0, !0);
 			});
 		}, G.prototype.aboveOrEqual = function(e) {
-			return e == null ? W(this, dt) : new this.Collection(this, function() {
+			return e == null ? zt(this, ft) : new this.Collection(this, function() {
 				return Ht(e, void 0, !1);
 			});
 		}, G.prototype.below = function(e) {
-			return e == null ? W(this, dt) : new this.Collection(this, function() {
+			return e == null ? zt(this, ft) : new this.Collection(this, function() {
 				return Ht(void 0, e, !1, !0);
 			});
 		}, G.prototype.belowOrEqual = function(e) {
-			return e == null ? W(this, dt) : new this.Collection(this, function() {
+			return e == null ? zt(this, ft) : new this.Collection(this, function() {
 				return Ht(void 0, e);
 			});
 		}, G.prototype.startsWith = function(e) {
-			return typeof e == "string" ? this.between(e, e + B, !0, !0) : W(this, ft);
+			return typeof e == "string" ? this.between(e, e + dt, !0, !0) : zt(this, pt);
 		}, G.prototype.startsWithIgnoreCase = function(e) {
 			return e === "" ? this.startsWith(e) : Vt(this, function(e, t) {
 				return e.indexOf(t[0]) === 0;
-			}, [e], B);
+			}, [e], dt);
 		}, G.prototype.equalsIgnoreCase = function(e) {
 			return Vt(this, function(e, t) {
 				return e === t[0];
 			}, [e], "");
 		}, G.prototype.anyOfIgnoreCase = function() {
-			var e = D.apply(se, arguments);
+			var e = O.apply(oe, arguments);
 			return e.length === 0 ? Bt(this) : Vt(this, function(e, t) {
 				return t.indexOf(e) !== -1;
 			}, e, "");
 		}, G.prototype.startsWithAnyOfIgnoreCase = function() {
-			var e = D.apply(se, arguments);
+			var e = O.apply(oe, arguments);
 			return e.length === 0 ? Bt(this) : Vt(this, function(e, t) {
 				return t.some(function(t) {
 					return e.indexOf(t) === 0;
 				});
-			}, e, B);
+			}, e, dt);
 		}, G.prototype.anyOf = function() {
-			var e, t, n = this, r = D.apply(se, arguments), i = this._cmp;
+			var e, t, n = this, r = O.apply(oe, arguments), i = this._cmp;
 			try {
 				r.sort(i);
 			} catch {
-				return W(this, dt);
+				return zt(this, ft);
 			}
 			return r.length === 0 ? Bt(this) : ((e = new this.Collection(this, function() {
 				return Ht(r[0], r[r.length - 1]);
@@ -5998,12 +5998,12 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 				includeUppers: !1
 			});
 		}, G.prototype.noneOf = function() {
-			var e = D.apply(se, arguments);
+			var e = O.apply(oe, arguments);
 			if (e.length === 0) return new this.Collection(this);
 			try {
 				e.sort(this._ascending);
 			} catch {
-				return W(this, dt);
+				return zt(this, ft);
 			}
 			var t = e.reduce(function(e, t) {
 				return e ? e.concat([[e[e.length - 1][1], t]]) : [[-Infinity, t]];
@@ -6017,7 +6017,7 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 			if (e.length === 0) return Bt(this);
 			if (!e.every(function(e) {
 				return e[0] !== void 0 && e[1] !== void 0 && i(e[0], e[1]) <= 0;
-			})) return W(this, "First argument to inAnyRange() must be an Array of two-value Arrays [lower,upper] where upper must not be lower than lower", j.InvalidArgument);
+			})) return zt(this, "First argument to inAnyRange() must be an Array of two-value Arrays [lower,upper] where upper must not be lower than lower", M.InvalidArgument);
 			var c = !t || !1 !== t.includeLowers, l = t && !0 === t.includeUppers, u, d = i;
 			function f(e, t) {
 				return d(e[0], t[0]);
@@ -6034,7 +6034,7 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 					return n === i && e.push(t), e;
 				}, [])).sort(f);
 			} catch {
-				return W(this, dt);
+				return zt(this, ft);
 			}
 			var p = 0, m = l ? function(e) {
 				return 0 < i(e, u[p][1]);
@@ -6056,26 +6056,26 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 				}), !1);
 			}), t;
 		}, G.prototype.startsWithAnyOf = function() {
-			var e = D.apply(se, arguments);
+			var e = O.apply(oe, arguments);
 			return e.every(function(e) {
 				return typeof e == "string";
 			}) ? e.length === 0 ? Bt(this) : this.inAnyRange(e.map(function(e) {
-				return [e, e + B];
-			})) : W(this, "startsWithAnyOf() only works with strings");
+				return [e, e + dt];
+			})) : zt(this, "startsWithAnyOf() only works with strings");
 		};
 		var Wt = G;
 		function G() {}
 		function Gt(e) {
 			return L(function(t) {
-				return K(t), e(t.target.error), !1;
+				return Kt(t), e(t.target.error), !1;
 			});
 		}
-		function K(e) {
+		function Kt(e) {
 			e.stopPropagation && e.stopPropagation(), e.preventDefault && e.preventDefault();
 		}
-		var q = "storagemutated", J = "x-storagemutated-1", Kt = Dt(null, q), qt = (Y.prototype._lock = function() {
+		var qt = "storagemutated", K = "x-storagemutated-1", q = Dt(null, qt), J = (Jt.prototype._lock = function() {
 			return v(!P.global), ++this._reculock, this._reculock !== 1 || P.global || (P.lockOwnerFor = this), this;
-		}, Y.prototype._unlock = function() {
+		}, Jt.prototype._unlock = function() {
 			if (v(!P.global), --this._reculock == 0) for (P.global || (P.lockOwnerFor = null); 0 < this._blockedFuncs.length && !this._locked();) {
 				var e = this._blockedFuncs.shift();
 				try {
@@ -6083,30 +6083,30 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 				} catch {}
 			}
 			return this;
-		}, Y.prototype._locked = function() {
+		}, Jt.prototype._locked = function() {
 			return this._reculock && P.lockOwnerFor !== this;
-		}, Y.prototype.create = function(e) {
+		}, Jt.prototype.create = function(e) {
 			var t = this;
 			if (this.mode) {
 				var n = this.db.idbdb, r = this.db._state.dbOpenError;
 				if (v(!this.idbtrans), !e && !n) switch (r && r.name) {
-					case "DatabaseClosedError": throw new j.DatabaseClosed(r);
-					case "MissingAPIError": throw new j.MissingAPI(r.message, r);
-					default: throw new j.OpenFailed(r);
+					case "DatabaseClosedError": throw new M.DatabaseClosed(r);
+					case "MissingAPIError": throw new M.MissingAPI(r.message, r);
+					default: throw new M.OpenFailed(r);
 				}
-				if (!this.active) throw new j.TransactionInactive();
+				if (!this.active) throw new M.TransactionInactive();
 				v(this._completion._state === null), (e = this.idbtrans = e || (this.db.core || n).transaction(this.storeNames, this.mode, { durability: this.chromeTransactionDurability })).onerror = L(function(n) {
-					K(n), t._reject(e.error);
+					Kt(n), t._reject(e.error);
 				}), e.onabort = L(function(n) {
-					K(n), t.active && t._reject(new j.Abort(e.error)), t.active = !1, t.on("abort").fire(n);
+					Kt(n), t.active && t._reject(new M.Abort(e.error)), t.active = !1, t.on("abort").fire(n);
 				}), e.oncomplete = L(function() {
-					t.active = !1, t._resolve(), "mutatedParts" in e && Kt.storagemutated.fire(e.mutatedParts);
+					t.active = !1, t._resolve(), "mutatedParts" in e && q.storagemutated.fire(e.mutatedParts);
 				});
 			}
 			return this;
-		}, Y.prototype._promise = function(e, t, n) {
+		}, Jt.prototype._promise = function(e, t, n) {
 			var r, i = this;
-			return e === "readwrite" && this.mode !== "readwrite" ? z(new j.ReadOnly("Transaction is readonly")) : this.active ? this._locked() ? new F(function(r, a) {
+			return e === "readwrite" && this.mode !== "readwrite" ? z(new M.ReadOnly("Transaction is readonly")) : this.active ? this._locked() ? new F(function(r, a) {
 				i._blockedFuncs.push([function() {
 					i._promise(e, t, n).then(r, a);
 				}, P]);
@@ -6122,10 +6122,10 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 			}) : ((r = new F(function(e, n) {
 				var r = t(e, n, i);
 				r && r.then && r.then(e, n);
-			}))._lib = !0, r) : z(new j.TransactionInactive());
-		}, Y.prototype._root = function() {
+			}))._lib = !0, r) : z(new M.TransactionInactive());
+		}, Jt.prototype._root = function() {
 			return this.parent ? this.parent._root() : this;
-		}, Y.prototype.waitFor = function(e) {
+		}, Jt.prototype.waitFor = function(e) {
 			var t, n = this._root(), r = F.resolve(e), i = (n._waitingFor ? n._waitingFor = n._waitingFor.then(function() {
 				return r;
 			}) : (n._waitingFor = r, n._waitingQueue = [], t = n.idbtrans.objectStore(n.storeNames[0]), function e() {
@@ -6141,17 +6141,17 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 					n._waitingFor === i && (n._waitingFor = null);
 				});
 			});
-		}, Y.prototype.abort = function() {
-			this.active && (this.active = !1, this.idbtrans && this.idbtrans.abort(), this._reject(new j.Abort()));
-		}, Y.prototype.table = function(e) {
+		}, Jt.prototype.abort = function() {
+			this.active && (this.active = !1, this.idbtrans && this.idbtrans.abort(), this._reject(new M.Abort()));
+		}, Jt.prototype.table = function(e) {
 			var t = this._memoizedTables ||= {};
 			if (l(t, e)) return t[e];
 			var n = this.schema[e];
 			if (n) return (n = new this.db.Table(e, n, this)).core = this.db.core.table(e), t[e] = n;
-			throw new j.NotFound("Table " + e + " not part of transaction");
-		}, Y);
-		function Y() {}
-		function Jt(e, t, n, r, i, a, o, s) {
+			throw new M.NotFound("Table " + e + " not part of transaction");
+		}, Jt);
+		function Jt() {}
+		function Yt(e, t, n, r, i, a, o, s) {
 			return {
 				name: e,
 				keyPath: t,
@@ -6159,11 +6159,11 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 				multi: r,
 				auto: i,
 				compound: a,
-				src: (n && !o ? "&" : "") + (r ? "*" : "") + (i ? "++" : "") + Yt(t),
+				src: (n && !o ? "&" : "") + (r ? "*" : "") + (i ? "++" : "") + Y(t),
 				type: s
 			};
 		}
-		function Yt(e) {
+		function Y(e) {
 			return typeof e == "string" ? e : e ? "[" + [].join.call(e, "+") + "]" : "";
 		}
 		function Xt(e, t, n) {
@@ -6187,8 +6187,8 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 				}, [[]];
 			} catch {
 				return Zt = function() {
-					return B;
-				}, B;
+					return dt;
+				}, dt;
 			}
 		};
 		function Qt(e) {
@@ -6235,7 +6235,7 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 								lastResult: void 0
 							});
 							function m(e) {
-								++_, K(e);
+								++_, Kt(e);
 							}
 							var h = [], g = [], _ = 0;
 							if (n === "deleteRange") {
@@ -6474,7 +6474,7 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 							var t, n, o, l = u, d = e._cfg.dbschema, f = (gn(r, l, c), gn(r, d, c), u = r._dbSchema = d, dn(l, d)), p = (f.add.forEach(function(e) {
 								fn(c, e[0], e[1].primKey, e[1].indexes);
 							}), f.change.forEach(function(e) {
-								if (e.recreate) throw new j.Upgrade("Not yet support for changing primary key");
+								if (e.recreate) throw new M.Upgrade("Not yet support for changing primary key");
 								var t = c.objectStore(e.name);
 								e.add.forEach(function(e) {
 									return mn(t, e);
@@ -6484,9 +6484,9 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 									return t.deleteIndex(e);
 								});
 							}), e._cfg.contentUpgrade);
-							if (p && e._cfg.version > a) return an(r, c), s._memoizedTables = {}, t = ee(d), f.del.forEach(function(e) {
+							if (p && e._cfg.version > a) return an(r, c), s._memoizedTables = {}, t = S(d), f.del.forEach(function(e) {
 								t[e] = l[e];
-							}), sn(r, [r.Transaction.prototype]), on(r, [r.Transaction.prototype], i(t), t), s.schema = t, (n = ce(p)) && nt(), d = F.follow(function() {
+							}), sn(r, [r.Transaction.prototype]), on(r, [r.Transaction.prototype], i(t), t), s.schema = t, (n = se(p)) && nt(), d = F.follow(function() {
 								var e;
 								(o = p(s)) && n && (e = rt.bind(null, null), o.then(e, e));
 							}), o && typeof o.then == "function" ? F.resolve(o) : d.then(function() {
@@ -6525,7 +6525,7 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 					if (e.change.length || e.recreate) return console.warn(`Unable to patch indexes of table ${e.name} because it has changes on the type of index or primary key.`), { value: void 0 };
 					var n = t.objectStore(e.name);
 					e.add.forEach(function(t) {
-						Ce && console.debug(`Dexie upgrade patch: Creating missing index ${e.name}.${t.src}`), mn(n, t);
+						Se && console.debug(`Dexie upgrade patch: Creating missing index ${e.name}.${t.src}`), mn(n, t);
 					});
 				})(i[r]);
 				if (typeof a == "object") return a.value;
@@ -6574,7 +6574,7 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 		}
 		function pn(e, t) {
 			i(e).forEach(function(n) {
-				t.db.objectStoreNames.contains(n) || (Ce && console.debug("Dexie: Creating missing table", n), fn(t, n, e[n].primKey, e[n].indexes));
+				t.db.objectStoreNames.contains(n) || (Se && console.debug("Dexie: Creating missing table", n), fn(t, n, e[n].primKey, e[n].indexes));
 			});
 		}
 		function mn(e, t) {
@@ -6586,8 +6586,8 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 		function hn(e, t, n) {
 			var r = {};
 			return g(t.objectStoreNames, 0).forEach(function(e) {
-				for (var t = n.objectStore(e), i = Jt(Yt(c = t.keyPath), c || "", !0, !1, !!t.autoIncrement, c && typeof c != "string", !0), a = [], o = 0; o < t.indexNames.length; ++o) {
-					var s = t.index(t.indexNames[o]), c = s.keyPath, s = Jt(s.name, c, !!s.unique, !!s.multiEntry, !1, c && typeof c != "string", !1);
+				for (var t = n.objectStore(e), i = Yt(Y(c = t.keyPath), c || "", !0, !1, !!t.autoIncrement, c && typeof c != "string", !0), a = [], o = 0; o < t.indexNames.length; ++o) {
+					var s = t.index(t.indexNames[o]), c = s.keyPath, s = Yt(s.name, c, !!s.unique, !!s.multiEntry, !1, c && typeof c != "string", !1);
 					a.push(s);
 				}
 				r[e] = Xt(e, i, a);
@@ -6607,7 +6607,7 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 		function _n(e) {
 			return e.split(",").map(function(e, t) {
 				var n = e.split(":"), r = (r = n[1])?.trim(), n = (e = n[0].trim()).replace(/([&*]|\+\+)/g, ""), i = /^\[/.test(n) ? n.match(/^\[(.*)\]$/)[1].split("+") : n;
-				return Jt(n, i || null, /\&/.test(e), /\*/.test(e), /\+\+/.test(e), a(i), t === 0, r);
+				return Yt(n, i || null, /\&/.test(e), /\*/.test(e), /\+\+/.test(e), a(i), t === 0, r);
 			});
 		}
 		yn.prototype._createTableSchema = Xt, yn.prototype._parseIndexSyntax = _n, yn.prototype._parseStoresSpec = function(e, t) {
@@ -6615,11 +6615,11 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 			i(e).forEach(function(r) {
 				if (e[r] !== null) {
 					var i = n._parseIndexSyntax(e[r]), a = i.shift();
-					if (!a) throw new j.Schema("Invalid schema for table " + r + ": " + e[r]);
-					if (a.unique = !0, a.multi) throw new j.Schema("Primary key cannot be multiEntry*");
+					if (!a) throw new M.Schema("Invalid schema for table " + r + ": " + e[r]);
+					if (a.unique = !0, a.multi) throw new M.Schema("Primary key cannot be multiEntry*");
 					i.forEach(function(e) {
-						if (e.auto) throw new j.Schema("Only primary key can be marked as autoIncrement (++)");
-						if (!e.keyPath) throw new j.Schema("Index must have a name and cannot be an empty string");
+						if (e.auto) throw new M.Schema("Only primary key can be marked as autoIncrement (++)");
+						if (!e.keyPath) throw new M.Schema("Index must have a name and cannot be an empty string");
 					}), a = n._createTableSchema(r, a, i), t[r] = a;
 				}
 			});
@@ -6638,7 +6638,7 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 				this._cfg.tables
 			], i(r), r), t._storeNames = i(r), this;
 		}, yn.prototype.upgrade = function(e) {
-			return this._cfg.contentUpgrade = Se(this._cfg.contentUpgrade || M, e), this;
+			return this._cfg.contentUpgrade = xe(this._cfg.contentUpgrade || N, e), this;
 		};
 		var vn = yn;
 		function yn() {}
@@ -6679,7 +6679,7 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 		})();
 		function xn(e, t) {
 			var n = e._dbNamesDB;
-			return n || (n = e._dbNamesDB = new ar(pt, {
+			return n || (n = e._dbNamesDB = new ar(mt, {
 				addons: [],
 				indexedDB: e,
 				IDBKeyRange: t
@@ -6706,7 +6706,7 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 			} : { d: 0 });
 		};
 		function Tn(e, t, n) {
-			var r = V(t, n);
+			var r = B(t, n);
 			if (!isNaN(r)) {
 				if (0 < r) throw RangeError();
 				if (wn(e)) return o(e, {
@@ -6715,21 +6715,21 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 					d: 1
 				});
 				var r = e.l, i = e.r;
-				if (V(n, e.from) < 0) return r ? Tn(r, t, n) : e.l = {
+				if (B(n, e.from) < 0) return r ? Tn(r, t, n) : e.l = {
 					from: t,
 					to: n,
 					d: 1,
 					l: null,
 					r: null
 				}, kn(e);
-				if (0 < V(t, e.to)) return i ? Tn(i, t, n) : e.r = {
+				if (0 < B(t, e.to)) return i ? Tn(i, t, n) : e.r = {
 					from: t,
 					to: n,
 					d: 1,
 					l: null,
 					r: null
 				}, kn(e);
-				V(t, e.from) < 0 && (e.from = t, e.l = null, e.d = i ? i.d + 1 : 1), 0 < V(n, e.to) && (e.to = n, e.r = null, e.d = e.l ? e.l.d + 1 : 1), t = !e.r, r && !e.l && En(e, r), i && t && En(e, i);
+				B(t, e.from) < 0 && (e.from = t, e.l = null, e.d = i ? i.d + 1 : 1), 0 < B(n, e.to) && (e.to = n, e.r = null, e.d = e.l ? e.l.d + 1 : 1), t = !e.r, r && !e.l && En(e, r), i && t && En(e, i);
 			}
 		}
 		function En(e, t) {
@@ -6741,8 +6741,8 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 		function Dn(e, t) {
 			var n = On(t), r = n.next();
 			if (!r.done) for (var i = r.value, a = On(e), o = a.next(i.from), s = o.value; !r.done && !o.done;) {
-				if (V(s.from, i.to) <= 0 && 0 <= V(s.to, i.from)) return !0;
-				V(i.from, s.from) < 0 ? i = (r = n.next(s.from)).value : s = (o = a.next(i.from)).value;
+				if (B(s.from, i.to) <= 0 && 0 <= B(s.to, i.from)) return !0;
+				B(i.from, s.from) < 0 ? i = (r = n.next(s.from)).value : s = (o = a.next(i.from)).value;
 			}
 			return !1;
 		}
@@ -6753,7 +6753,7 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 			};
 			return { next: function(e) {
 				for (var n = 0 < arguments.length; t;) switch (t.s) {
-					case 0: if (t.s = 1, n) for (; t.n.l && V(e, t.n.from) < 0;) t = {
+					case 0: if (t.s = 1, n) for (; t.n.l && B(e, t.n.from) < 0;) t = {
 						up: t,
 						n: t.n.l,
 						s: 1
@@ -6763,7 +6763,7 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 						n: t.n.l,
 						s: 1
 					};
-					case 1: if (t.s = 2, !n || V(e, t.n.to) <= 0) return {
+					case 1: if (t.s = 2, !n || B(e, t.n.to) <= 0) return {
 						value: t.n,
 						done: !1
 					};
@@ -6802,7 +6802,7 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 				return t[n] && Dn(t[n], e[n]);
 			});
 		}
-		u(X.prototype, ((O = {
+		u(X.prototype, ((k = {
 			add: function(e) {
 				return En(this, e), this;
 			},
@@ -6817,11 +6817,11 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 			},
 			hasKey: function(e) {
 				var t = On(this).next(e).value;
-				return t && V(t.from, e) <= 0 && 0 <= V(t.to, e);
+				return t && B(t.from, e) <= 0 && 0 <= B(t.to, e);
 			}
-		})[oe] = function() {
+		})[ae] = function() {
 			return On(this);
-		}, O));
+		}, k));
 		var Nn = {}, Pn = {}, Fn = !1;
 		function In(e) {
 			jn(Pn, e), Fn || (Fn = !0, setTimeout(function() {
@@ -6863,17 +6863,17 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 			t.isBeingOpened = !0, t.dbOpenError = null, t.openComplete = !1;
 			var r = t.openCanceller, a = Math.round(10 * e.verno), o = !1;
 			function s() {
-				if (t.openCanceller !== r) throw new j.DatabaseClosed("db.open() was cancelled");
+				if (t.openCanceller !== r) throw new M.DatabaseClosed("db.open() was cancelled");
 			}
 			function c() {
 				return new F(function(r, l) {
-					if (s(), !n) throw new j.MissingAPI();
+					if (s(), !n) throw new M.MissingAPI();
 					var u = e.name, p = t.autoSchema || !a ? n.open(u) : n.open(u, a);
-					if (!p) throw new j.MissingAPI();
+					if (!p) throw new M.MissingAPI();
 					p.onerror = Gt(l), p.onblocked = L(e._fireOnBlocked), p.onupgradeneeded = L(function(r) {
 						var i;
-						d = p.transaction, t.autoSchema && !e._options.allowEmptyDB ? (p.onerror = K, d.abort(), p.result.close(), (i = n.deleteDatabase(u)).onsuccess = i.onerror = L(function() {
-							l(new j.NoSuchDatabase(`Database ${u} doesnt exist`));
+						d = p.transaction, t.autoSchema && !e._options.allowEmptyDB ? (p.onerror = Kt, d.abort(), p.result.close(), (i = n.deleteDatabase(u)).onsuccess = i.onerror = L(function() {
+							l(new M.NoSuchDatabase(`Database ${u} doesnt exist`));
 						})) : (d.onerror = Gt(l), i = r.oldVersion > 2 ** 62 ? 0 : r.oldVersion, f = i < 1, e.idbdb = p.result, o && un(e, d), ln(e, i / 10, d, l));
 					}, l), p.onsuccess = L(function() {
 						d = null;
@@ -6890,7 +6890,7 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 							t.vcFired = !0, e.on("versionchange").fire(n);
 						}), v.onclose = L(function() {
 							e.close({ disableAutoOpen: !1 });
-						}), f && (y = e._deps, h = u, Sn(_ = y.indexedDB) || h === pt || xn(_, y.IDBKeyRange).put({ name: h }).catch(M)), r();
+						}), f && (y = e._deps, h = u, Sn(_ = y.indexedDB) || h === mt || xn(_, y.IDBKeyRange).put({ name: h }).catch(N)), r();
 					}, l);
 				}).catch(function(e) {
 					switch (e?.name) {
@@ -6915,7 +6915,7 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 					return e.on.ready.fire(e.vip);
 				})).then(function n() {
 					var r;
-					if (0 < t.onReadyBeingFired.length) return r = t.onReadyBeingFired.reduce(Se, M), t.onReadyBeingFired = [], F.resolve(Cn(function() {
+					if (0 < t.onReadyBeingFired.length) return r = t.onReadyBeingFired.reduce(xe, N), t.onReadyBeingFired = [], F.resolve(Cn(function() {
 						return r(e.vip);
 					})).then(n);
 				});
@@ -6935,7 +6935,7 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 					n.schema.indexes.forEach(function(r) {
 						r.name && (t[`idb://${e.name}/${n.name}/${r.name}`] = new X(-Infinity, [[[]]]));
 					}), t[`idb://${e.name}/${n.name}/`] = t[`idb://${e.name}/${n.name}/:dels`] = new X(-Infinity, [[[]]]);
-				}), Kt(q).fire(t), Ln(t, !0)), e;
+				}), q(qt).fire(t), Ln(t, !0)), e;
 			});
 		}
 		function Bn(e) {
@@ -7044,7 +7044,7 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 		function Un(e, t, n, r) {
 			return n ||= {}, r ||= "", i(e).forEach(function(i) {
 				var a, o, s;
-				l(t, i) ? (a = e[i], o = t[i], typeof a == "object" && typeof o == "object" && a && o ? (s = ae(a)) === ae(o) ? s === "Object" ? Un(a, o, n, r + i + ".") : a !== o && (n[r + i] = t[i]) : n[r + i] = t[i] : a !== o && (n[r + i] = t[i])) : n[r + i] = void 0;
+				l(t, i) ? (a = e[i], o = t[i], typeof a == "object" && typeof o == "object" && a && o ? (s = ie(a)) === ie(o) ? s === "Object" ? Un(a, o, n, r + i + ".") : a !== o && (n[r + i] = t[i]) : n[r + i] = t[i] : a !== o && (n[r + i] = t[i])) : n[r + i] = void 0;
 			}), i(t).forEach(function(i) {
 				l(e, i) || (n[r + i] = t[i]);
 			}), n;
@@ -7063,22 +7063,22 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 						var o = P.trans, s = o.table(r).hook, c = s.deleting, u = s.creating, d = s.updating;
 						switch (e.type) {
 							case "add":
-								if (u.fire === M) break;
+								if (u.fire === N) break;
 								return o._promise("readwrite", function() {
 									return f(e);
 								}, !0);
 							case "put":
-								if (u.fire === M && d.fire === M) break;
+								if (u.fire === N && d.fire === N) break;
 								return o._promise("readwrite", function() {
 									return f(e);
 								}, !0);
 							case "delete":
-								if (c.fire === M) break;
+								if (c.fire === N) break;
 								return o._promise("readwrite", function() {
 									return f(e);
 								}, !0);
 							case "deleteRange":
-								if (c.fire === M) break;
+								if (c.fire === N) break;
 								return o._promise("readwrite", function() {
 									return function e(n, r, o) {
 										return i.query({
@@ -7152,7 +7152,7 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 		function Kn(e, t, n) {
 			try {
 				if (!t || t.keys.length < e.length) return null;
-				for (var r = [], i = 0, a = 0; i < t.keys.length && a < e.length; ++i) V(t.keys[i], e[a]) === 0 && (r.push(n ? re(t.values[i]) : t.values[i]), ++a);
+				for (var r = [], i = 0, a = 0; i < t.keys.length && a < e.length; ++i) B(t.keys[i], e[a]) === 0 && (r.push(n ? T(t.values[i]) : t.values[i]), ++a);
 				return r.length === e.length ? r : null;
 			} catch {
 				return null;
@@ -7170,7 +7170,7 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 							return e.cache ? (t = Kn(e.keys, e.trans._cache, e.cache === "clone")) ? F.resolve(t) : r.getMany(e).then(function(t) {
 								return e.trans._cache = {
 									keys: e.keys,
-									values: e.cache === "clone" ? re(t) : t
+									values: e.cache === "clone" ? T(t) : t
 								}, t;
 							}) : r.getMany(e);
 						},
@@ -7201,7 +7201,7 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 				var n = e.schema.name, r = new X(e.MIN_KEY, e.MAX_KEY);
 				return t(t({}, e), {
 					transaction: function(t, n, r) {
-						if (P.subscr && n !== "readonly") throw new j.ReadOnly(`Readwrite transaction in liveQuery context. Querier source: ${P.querier}`);
+						if (P.subscr && n !== "readonly") throw new M.ReadOnly(`Readwrite transaction in liveQuery context. Querier source: ${P.querier}`);
 						return e.transaction(t, n, r);
 					},
 					table: function(o) {
@@ -7230,7 +7230,7 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 								}
 								(d || f).forEach(function(e, t) {
 									var i = d && n(d[t]), t = f && n(f[t]);
-									V(i, t) !== 0 && (i != null && r(i), t != null) && r(t);
+									B(i, t) !== 0 && (i != null && r(i), t != null) && r(t);
 								});
 							}))) : b ? (y = {
 								from: (x = b.lower) ?? e.MIN_KEY,
@@ -7309,7 +7309,7 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 			})), i);
 		}
 		function Qn(e, t) {
-			return n = e, ((r = t).lower === void 0 || (r.lowerOpen ? 0 < V(n, r.lower) : 0 <= V(n, r.lower))) && (n = e, (r = t).upper === void 0 || (r.upperOpen ? V(n, r.upper) < 0 : V(n, r.upper) <= 0));
+			return n = e, ((r = t).lower === void 0 || (r.lowerOpen ? 0 < B(n, r.lower) : 0 <= B(n, r.lower))) && (n = e, (r = t).upper === void 0 || (r.upperOpen ? B(n, r.upper) < 0 : B(n, r.upper) <= 0));
 			var n, r;
 		}
 		function $n(e, t, n, r, i, o) {
@@ -7358,19 +7358,19 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 				}
 				return r;
 			}, e)) === e) ? e : (p = function(e, t) {
-				return V(f(e), f(t)) || V(u(e), u(t));
+				return B(f(e), f(t)) || B(u(e), u(t));
 			}, r.sort(t.direction === "prev" || t.direction === "prevunique" ? function(e, t) {
 				return p(t, e);
 			} : p), t.limit && t.limit < Infinity && (r.length > t.limit ? r.length = t.limit : e.length === t.limit && r.length < t.limit && (i.dirty = !0)), o ? Object.freeze(r) : r);
 		}
 		function er(e, t) {
-			return V(e.lower, t.lower) === 0 && V(e.upper, t.upper) === 0 && !!e.lowerOpen == !!t.lowerOpen && !!e.upperOpen == !!t.upperOpen;
+			return B(e.lower, t.lower) === 0 && B(e.upper, t.upper) === 0 && !!e.lowerOpen == !!t.lowerOpen && !!e.upperOpen == !!t.upperOpen;
 		}
 		function tr(e, t) {
 			return ((e, t, n, r) => {
 				if (e === void 0) return t === void 0 ? 0 : -1;
 				if (t === void 0) return 1;
-				if ((e = V(e, t)) === 0) {
+				if ((e = B(e, t)) === 0) {
 					if (n && r) return 0;
 					if (n) return 1;
 					if (r) return -1;
@@ -7379,7 +7379,7 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 			})(e.lower, t.lower, e.lowerOpen, t.lowerOpen) <= 0 && 0 <= ((e, t, n, r) => {
 				if (e === void 0) return t === void 0 ? 0 : 1;
 				if (t === void 0) return -1;
-				if ((e = V(e, t)) === 0) {
+				if ((e = B(e, t)) === 0) {
 					if (n && r) return 0;
 					if (n) return -1;
 					if (r) return 1;
@@ -7391,7 +7391,7 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 			e.subscribers.add(n), r.addEventListener("abort", function() {
 				var r, i;
 				e.subscribers.delete(n), e.subscribers.size === 0 && (r = e, i = t, setTimeout(function() {
-					r.subscribers.size === 0 && E(i, r);
+					r.subscribers.size === 0 && D(i, r);
 				}, 3e3));
 			});
 		}
@@ -7413,16 +7413,16 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 											var f = e.table(u), p = d.optimisticOps.filter(function(e) {
 												return e.trans === s;
 											});
-											if (s._explicit && i && s.mutatedParts) for (var m = 0, h = Object.values(d.queries.query); m < h.length; m++) for (var g = 0, _ = (b = h[m]).slice(); g < _.length; g++) Mn((x = _[g]).obsSet, s.mutatedParts) && (E(b, x), x.subscribers.forEach(function(e) {
+											if (s._explicit && i && s.mutatedParts) for (var m = 0, h = Object.values(d.queries.query); m < h.length; m++) for (var g = 0, _ = (b = h[m]).slice(); g < _.length; g++) Mn((x = _[g]).obsSet, s.mutatedParts) && (D(b, x), x.subscribers.forEach(function(e) {
 												return o.add(e);
 											}));
 											else if (0 < p.length) {
 												d.optimisticOps = d.optimisticOps.filter(function(e) {
 													return e.trans !== s;
 												});
-												for (var v = 0, y = Object.values(d.queries.query); v < y.length; v++) for (var b, x, ee, S = 0, C = (b = y[v]).slice(); S < C.length; S++) (x = C[S]).res != null && s.mutatedParts && (i && !x.dirty ? (ee = Object.isFrozen(x.res), ee = $n(x.res, x.req, p, f, x, ee), x.dirty ? (E(b, x), x.subscribers.forEach(function(e) {
+												for (var v = 0, y = Object.values(d.queries.query); v < y.length; v++) for (var b, x, S, C = 0, ee = (b = y[v]).slice(); C < ee.length; C++) (x = ee[C]).res != null && s.mutatedParts && (i && !x.dirty ? (S = Object.isFrozen(x.res), S = $n(x.res, x.req, p, f, x, S), x.dirty ? (D(b, x), x.subscribers.forEach(function(e) {
 													return o.add(e);
-												})) : ee !== x.res && (x.res = ee, x.promise = F.resolve({ result: ee }))) : (x.dirty && E(b, x), x.subscribers.forEach(function(e) {
+												})) : S !== x.res && (x.res = S, x.promise = F.resolve({ result: S }))) : (x.dirty && D(b, x), x.subscribers.forEach(function(e) {
 													return o.add(e);
 												})));
 											}
@@ -7443,13 +7443,13 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 								return !a.outbound && s.db._options.cache !== "disabled" && !s.explicit && s.idbtrans.mode === "readwrite" && (o = Nn[`idb://${n}/${r}`]) ? (s = i.mutate(e), e.type !== "add" && e.type !== "put" || !(50 <= e.values.length || Wn(a, e).some(function(e) {
 									return e == null;
 								})) ? (o.optimisticOps.push(e), e.mutatedParts && In(e.mutatedParts), s.then(function(t) {
-									0 < t.numFailures && (E(o.optimisticOps, e), (t = Zn(0, e, t)) && o.optimisticOps.push(t), e.mutatedParts) && In(e.mutatedParts);
+									0 < t.numFailures && (D(o.optimisticOps, e), (t = Zn(0, e, t)) && o.optimisticOps.push(t), e.mutatedParts) && In(e.mutatedParts);
 								}), s.catch(function() {
-									E(o.optimisticOps, e), e.mutatedParts && In(e.mutatedParts);
+									D(o.optimisticOps, e), e.mutatedParts && In(e.mutatedParts);
 								})) : s.then(function(n) {
 									var r = Zn(0, t(t({}, e), { values: e.values.map(function(e, r) {
 										var i;
-										return n.failures[r] ? e : (x(i = (i = a.keyPath) != null && i.includes(".") ? re(e) : t({}, e), a.keyPath, n.results[r]), i);
+										return n.failures[r] ? e : (x(i = (i = a.keyPath) != null && i.includes(".") ? T(e) : t({}, e), a.keyPath, n.results[r]), i);
 									}) }), n);
 									o.optimisticOps.push(r), queueMicrotask(function() {
 										return e.mutatedParts && In(e.mutatedParts);
@@ -7498,7 +7498,7 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 									}
 									return e;
 								}).catch(function(e) {
-									return c && u && E(c, u), Promise.reject(e);
+									return c && u && D(c, u), Promise.reject(e);
 								}), u = {
 									obsSet: e.obsSet,
 									promise: l,
@@ -7515,7 +7515,7 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 									optimisticOps: [],
 									unsignaledParts: {}
 								}).queries.query[e.query.index.name || ""] = c)), nr(u, c, a, o), u.promise.then(function(n) {
-									return n = $n(n.result, e, s?.optimisticOps, i, u, t), { result: t ? n : re(n) };
+									return n = $n(n.result, e, s?.optimisticOps, i, u, t), { result: t ? n : T(n) };
 								})) : i.query(e);
 							}
 						});
@@ -7529,8 +7529,8 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 			} });
 		}
 		Z.prototype.version = function(e) {
-			if (isNaN(e) || e < .1) throw new j.Type("Given version is not a positive number");
-			if (e = Math.round(10 * e) / 10, this.idbdb || this._state.isBeingOpened) throw new j.Schema("Cannot add version when database is open");
+			if (isNaN(e) || e < .1) throw new M.Type("Given version is not a positive number");
+			if (e = Math.round(10 * e) / 10, this.idbdb || this._state.isBeingOpened) throw new M.Schema("Cannot add version when database is open");
 			this.verno = Math.max(this.verno, e);
 			var t = this._versions, n = t.filter(function(t) {
 				return t._cfg.version === e;
@@ -7539,10 +7539,10 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 		}, Z.prototype._whenReady = function(e) {
 			var t = this;
 			return this.idbdb && (this._state.openComplete || P.letThrough || this._vip) ? e() : new F(function(e, n) {
-				if (t._state.openComplete) return n(new j.DatabaseClosed(t._state.dbOpenError));
+				if (t._state.openComplete) return n(new M.DatabaseClosed(t._state.dbOpenError));
 				if (!t._state.isBeingOpened) {
-					if (!t._state.autoOpen) return void n(new j.DatabaseClosed());
-					t.open().catch(M);
+					if (!t._state.autoOpen) return void n(new M.DatabaseClosed());
+					t.open().catch(N);
 				}
 				t._state.dbReadyPromise.then(e, n);
 			}).then(e);
@@ -7566,7 +7566,7 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 			})), this;
 		}, Z.prototype.open = function() {
 			var e = this;
-			return ct(N, function() {
+			return ct(Ie, function() {
 				return zn(e);
 			});
 		}, Z.prototype._close = function() {
@@ -7585,7 +7585,7 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 			}));
 		}, Z.prototype.close = function(e) {
 			var e = (e === void 0 ? { disableAutoOpen: !0 } : e).disableAutoOpen, t = this._state;
-			e ? (t.isBeingOpened && t.cancelOpen(new j.DatabaseClosed()), this._close(), t.autoOpen = !1, t.dbOpenError = new j.DatabaseClosed()) : (this._close(), t.autoOpen = this._options.autoOpen || t.isBeingOpened, t.openComplete = !1, t.dbOpenError = null);
+			e ? (t.isBeingOpened && t.cancelOpen(new M.DatabaseClosed()), this._close(), t.autoOpen = !1, t.dbOpenError = new M.DatabaseClosed()) : (this._close(), t.autoOpen = this._options.autoOpen || t.isBeingOpened, t.openComplete = !1, t.dbOpenError = null);
 		}, Z.prototype.delete = function(e) {
 			var t = this, n = (e === void 0 && (e = { disableAutoOpen: !0 }), 0 < arguments.length && typeof arguments[0] != "object"), r = this._state;
 			return new F(function(i, a) {
@@ -7594,10 +7594,10 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 					var n = t._deps.indexedDB.deleteDatabase(t.name);
 					n.onsuccess = L(function() {
 						var e = t._deps, n = t.name, r;
-						Sn(r = e.indexedDB) || n === pt || xn(r, e.IDBKeyRange).delete(n).catch(M), i();
+						Sn(r = e.indexedDB) || n === mt || xn(r, e.IDBKeyRange).delete(n).catch(N), i();
 					}), n.onerror = Gt(a), n.onblocked = t._fireOnBlocked;
 				}
-				if (n) throw new j.InvalidArgument("Invalid closeOptions argument to db.delete()");
+				if (n) throw new M.InvalidArgument("Invalid closeOptions argument to db.delete()");
 				r.isBeingOpened ? r.dbReadyPromise.then(o) : o();
 			});
 		}, Z.prototype.backendDB = function() {
@@ -7623,11 +7623,11 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 		}), Z.prototype.transaction = function() {
 			var e = function(e, t, n) {
 				var r = arguments.length;
-				if (r < 2) throw new j.InvalidArgument("Too few arguments");
+				if (r < 2) throw new M.InvalidArgument("Too few arguments");
 				for (var i = Array(r - 1); --r;) i[r - 1] = arguments[r];
 				return n = i.pop(), [
 					e,
-					C(i),
+					ee(i),
 					n
 				];
 			}.apply(this, arguments);
@@ -7639,19 +7639,19 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 				if (i = t.map(function(e) {
 					if (e = e instanceof a.Table ? e.name : e, typeof e != "string") throw TypeError("Invalid table argument to Dexie.transaction(). Only Table or String are allowed");
 					return e;
-				}), e == "r" || e === mt) r = mt;
+				}), e == "r" || e === ht) r = ht;
 				else {
-					if (e != "rw" && e != ht) throw new j.InvalidArgument("Invalid transaction mode: " + e);
-					r = ht;
+					if (e != "rw" && e != gt) throw new M.InvalidArgument("Invalid transaction mode: " + e);
+					r = gt;
 				}
 				if (o) {
-					if (o.mode === mt && r === ht) {
-						if (!s) throw new j.SubTransaction("Cannot enter a sub-transaction with READWRITE mode when parent transaction is READONLY");
+					if (o.mode === ht && r === gt) {
+						if (!s) throw new M.SubTransaction("Cannot enter a sub-transaction with READWRITE mode when parent transaction is READONLY");
 						o = null;
 					}
 					o && i.forEach(function(e) {
 						if (o && o.storeNames.indexOf(e) === -1) {
-							if (!s) throw new j.SubTransaction("Table " + e + " not included in parent transaction.");
+							if (!s) throw new M.SubTransaction("Table " + e + " not included in parent transaction.");
 							o = null;
 						}
 					}), s && o && !o.active && (o = null);
@@ -7671,16 +7671,16 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 					else try {
 						s.create(), s.idbtrans._explicit = !0, t._state.PR1398_maxLoop = 3;
 					} catch (i) {
-						return i.name === pe.InvalidState && t.isOpen() && 0 < --t._state.PR1398_maxLoop ? (console.warn("Dexie: Need to reopen db"), t.close({ disableAutoOpen: !1 }), t.open().then(function() {
+						return i.name === fe.InvalidState && t.isOpen() && 0 < --t._state.PR1398_maxLoop ? (console.warn("Dexie: Need to reopen db"), t.close({ disableAutoOpen: !1 }), t.open().then(function() {
 							return e(t, n, r, null, a);
 						})) : z(i);
 					}
-					var c, l = ce(a), o = (l && nt(), F.follow(function() {
+					var c, l = se(a), o = (l && nt(), F.follow(function() {
 						var e;
 						(c = a.call(s, s)) && (l ? (e = rt.bind(null, null), c.then(e, e)) : typeof c.next == "function" && typeof c.throw == "function" && (c = Bn(c)));
 					}, o));
 					return (c && typeof c.then == "function" ? F.resolve(c).then(function(e) {
-						return s.active ? e : z(new j.PrematureCommit("Transaction committed too early. See http://bit.ly/2kdckMn"));
+						return s.active ? e : z(new M.PrematureCommit("Transaction committed too early. See http://bit.ly/2kdckMn"));
 					}) : o.then(function() {
 						return c;
 					})).then(function(e) {
@@ -7697,7 +7697,7 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 			}) : this._whenReady(c);
 		}, Z.prototype.table = function(e) {
 			if (l(this._allTables, e)) return this._allTables[e];
-			throw new j.InvalidTable(`Table ${e} does not exist`);
+			throw new M.InvalidTable(`Table ${e} does not exist`);
 		};
 		var ar = Z;
 		function Z(e, n) {
@@ -7716,9 +7716,9 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 				isBeingOpened: !1,
 				onReadyBeingFired: null,
 				openComplete: !1,
-				dbReadyResolve: M,
+				dbReadyResolve: N,
 				dbReadyPromise: null,
-				cancelOpen: M,
+				cancelOpen: N,
 				openCanceller: null,
 				autoSchema: !0,
 				PR1398_maxLoop: 3,
@@ -7727,7 +7727,7 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 				u.dbReadyResolve = e;
 			}), u.openCanceller = new F(function(e, t) {
 				u.cancelOpen = t;
-			}), this._state = u, this.name = e, this.on = Dt(this, "populate", "blocked", "versionchange", "close", { ready: [Se, M] }), this.once = function(e, t) {
+			}), this._state = u, this.name = e, this.on = Dt(this, "populate", "blocked", "versionchange", "close", { ready: [xe, N] }), this.once = function(e, t) {
 				var n = function() {
 					var r = [...arguments];
 					c.on(e).unsubscribe(n), t.apply(c, r);
@@ -7742,9 +7742,9 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 						}));
 					});
 				};
-			}), this.Collection = (r = this, Ot(It.prototype, function(e, t) {
+			}), this.Collection = (r = this, Ot(Ft.prototype, function(e, t) {
 				this.db = r;
-				var n = _t, i = null;
+				var n = vt, i = null;
 				if (t) try {
 					n = t();
 				} catch (e) {
@@ -7768,16 +7768,16 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 					limit: Infinity,
 					error: i,
 					or: t.or,
-					valueMapper: a === he ? null : a
+					valueMapper: a === me ? null : a
 				};
 			})), this.Table = (i = this, Ot(Et.prototype, function(e, t, n) {
 				this.db = i, this._tx = n, this.name = e, this.schema = t, this.hook = i._allTables[e] ? i._allTables[e].hook : Dt(null, {
-					creating: [ve, M],
-					reading: [ge, he],
-					updating: [be, M],
-					deleting: [ye, M]
+					creating: [_e, N],
+					reading: [he, me],
+					updating: [ye, N],
+					deleting: [ve, N]
 				});
-			})), this.Transaction = (a = this, Ot(qt.prototype, function(e, t, n, r, i) {
+			})), this.Transaction = (a = this, Ot(J.prototype, function(e, t, n, r, i) {
 				var o = this;
 				e !== "readonly" && t.forEach(function(e) {
 					e = (e = n[e])?.yProps, e && (t = t.concat(e.map(function(e) {
@@ -7804,13 +7804,13 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 					table: e,
 					index: t === ":id" ? null : t,
 					or: n
-				}, this._cmp = this._ascending = V, this._descending = function(e, t) {
-					return V(t, e);
+				}, this._cmp = this._ascending = B, this._descending = function(e, t) {
+					return B(t, e);
 				}, this._max = function(e, t) {
-					return 0 < V(e, t) ? e : t;
+					return 0 < B(e, t) ? e : t;
 				}, this._min = function(e, t) {
-					return V(e, t) < 0 ? e : t;
-				}, this._IDBKeyRange = s._deps.IDBKeyRange, !this._IDBKeyRange) throw new j.MissingAPI();
+					return B(e, t) < 0 ? e : t;
+				}, this._IDBKeyRange = s._deps.IDBKeyRange, !this._IDBKeyRange) throw new M.MissingAPI();
 			})), this.on("versionchange", function(e) {
 				0 < e.newVersion ? console.warn(`Another connection wants to upgrade database '${c.name}'. Closing db now to resume the upgrade.`) : console.warn(`Another connection wants to delete database '${c.name}'. Closing db now to resume the delete request.`), c.close({ disableAutoOpen: !1 });
 			}), this.on("blocked", function(e) {
@@ -7837,13 +7837,13 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 				return e(c);
 			});
 		}
-		var or, Oe = typeof Symbol < "u" && "observable" in Symbol ? Symbol.observable : "@@observable", sr = (cr.prototype.subscribe = function(e, t, n) {
+		var or, De = typeof Symbol < "u" && "observable" in Symbol ? Symbol.observable : "@@observable", sr = (cr.prototype.subscribe = function(e, t, n) {
 			return this._subscribe(e && typeof e != "function" ? e : {
 				next: e,
 				error: t,
 				complete: n
 			});
-		}, cr.prototype[Oe] = function() {
+		}, cr.prototype[De] = function() {
 			return this;
 		}, cr);
 		function cr(e) {
@@ -7862,12 +7862,12 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 		}
 		function lr(e) {
 			var t, n = !1, r = new sr(function(r) {
-				var i = ce(e), a, o = !1, s = {}, c = {}, l = {
+				var i = se(e), a, o = !1, s = {}, c = {}, l = {
 					get closed() {
 						return o;
 					},
 					unsubscribe: function() {
-						o || (o = !0, a && a.abort(), u && Kt.storagemutated.unsubscribe(p));
+						o || (o = !0, a && a.abort(), u && q.storagemutated.unsubscribe(p));
 					}
 				}, u = (r.start && r.start(l), !1), d = function() {
 					return ut(m);
@@ -7894,7 +7894,7 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 						requery: d,
 						querier: e,
 						trans: null
-					}), u ||= (Kt.storagemutated.subscribe(p), !0), Promise.resolve(h).then(function(e) {
+					}), u ||= (q.storagemutated.subscribe(p), !0), Promise.resolve(h).then(function(e) {
 						n = !0, t = e, o || m.signal.aborted || (f() || (c = l, f()) ? d() : (s = {}, ut(function() {
 							return !o && r.next && r.next(e);
 						})));
@@ -7916,7 +7916,7 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 		function dr(e) {
 			var t = pr;
 			try {
-				pr = !0, Kt.storagemutated.fire(e), Ln(e, !0);
+				pr = !0, q.storagemutated.fire(e), Ln(e, !0);
 			} finally {
 				pr = t;
 			}
@@ -7938,11 +7938,11 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 						return e.map(function(e) {
 							return e.name;
 						}).filter(function(e) {
-							return e !== pt;
+							return e !== mt;
 						});
 					}) : xn(n, t).toCollection().primaryKeys()).then(e);
 				} catch {
-					return z(new j.MissingAPI());
+					return z(new M.MissingAPI());
 				}
 				var t, n;
 			},
@@ -7952,7 +7952,7 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 				};
 			},
 			ignoreTransaction: function(e) {
-				return P.trans ? ct(P.transless || N, e) : e();
+				return P.trans ? ct(P.transless || Ie, e) : e();
 			},
 			vip: Cn,
 			async: function(e) {
@@ -7982,10 +7982,10 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 			Promise: F,
 			debug: {
 				get: function() {
-					return Ce;
+					return Se;
 				},
 				set: function(e) {
-					we(e);
+					Ce(e);
 				}
 			},
 			derive: p,
@@ -7993,7 +7993,7 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 			props: u,
 			override: _,
 			Events: Dt,
-			on: Kt,
+			on: q,
 			liveQuery: lr,
 			extendObservabilitySet: jn,
 			getByKeyPath: b,
@@ -8003,15 +8003,15 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 					x(e, t, void 0);
 				});
 			},
-			shallowClone: ee,
-			deepClone: re,
+			shallowClone: S,
+			deepClone: T,
 			getObjectDiff: Un,
-			cmp: V,
+			cmp: B,
 			asap: y,
 			minKey: -Infinity,
 			addons: [],
 			connections: { get: bn.toArray },
-			errnames: pe,
+			errnames: fe,
 			dependencies: or,
 			cache: Nn,
 			semVer: "4.4.6",
@@ -8020,97 +8020,108 @@ var Ca = "dialecte:local-open:", wa = "dialecte:local-import:", Ta = "writes:", 
 			}).reduce(function(e, t, n) {
 				return e + t / 10 ** (2 * n);
 			})
-		})), ur.maxKey = Zt(ur.dependencies.IDBKeyRange), typeof dispatchEvent < "u" && typeof addEventListener < "u" && (Kt(q, function(e) {
-			pr ||= (e = new CustomEvent(J, { detail: e }), pr = !0, dispatchEvent(e), !1);
-		}), addEventListener(J, function(e) {
+		})), ur.maxKey = Zt(ur.dependencies.IDBKeyRange), typeof dispatchEvent < "u" && typeof addEventListener < "u" && (q(qt, function(e) {
+			pr ||= (e = new CustomEvent(K, { detail: e }), pr = !0, dispatchEvent(e), !1);
+		}), addEventListener(K, function(e) {
 			e = e.detail, pr || dr(e);
 		}));
 		var fr, pr = !1, mr = function() {};
 		return typeof BroadcastChannel < "u" && ((mr = function() {
-			(fr = new BroadcastChannel(J)).onmessage = function(e) {
+			(fr = new BroadcastChannel(K)).onmessage = function(e) {
 				return e.data && dr(e.data);
 			};
-		})(), typeof fr.unref == "function" && fr.unref(), Kt(q, function(e) {
+		})(), typeof fr.unref == "function" && fr.unref(), q(qt, function(e) {
 			pr || fr.postMessage(e);
 		})), typeof addEventListener < "u" && (addEventListener("pagehide", function(e) {
 			if (!ar.disableBfCache && e.persisted) {
-				Ce && console.debug("Dexie: handling persisted pagehide"), fr?.close();
+				Se && console.debug("Dexie: handling persisted pagehide"), fr?.close();
 				for (var t = 0, n = bn.toArray(); t < n.length; t++) n[t].close({ disableAutoOpen: !1 });
 			}
 		}), addEventListener("pageshow", function(e) {
-			!ar.disableBfCache && e.persisted && (Ce && console.debug("Dexie: handling persisted pageshow"), mr(), dr({ all: new X(-Infinity, [[]]) }));
+			!ar.disableBfCache && e.persisted && (Se && console.debug("Dexie: handling persisted pageshow"), mr(), dr({ all: new X(-Infinity, [[]]) }));
 		})), F.rejectionMapper = function(e, t) {
-			return !e || e instanceof ue || e instanceof TypeError || e instanceof SyntaxError || !e.name || !me[e.name] ? e : (t = new me[e.name](t || e.message, e), "stack" in e && f(t, "stack", { get: function() {
+			return !e || e instanceof le || e instanceof TypeError || e instanceof SyntaxError || !e.name || !pe[e.name] ? e : (t = new pe[e.name](t || e.message, e), "stack" in e && f(t, "stack", { get: function() {
 				return this.inner.stack;
 			} }), t);
-		}, we(Ce), t(ar, Object.freeze({
+		}, Ce(Se), t(ar, Object.freeze({
 			__proto__: null,
 			DEFAULT_MAX_CONNECTIONS: 1e3,
 			Dexie: ar,
-			Entity: yt,
-			PropModification: Ct,
+			Entity: bt,
+			PropModification: V,
 			RangeSet: X,
 			add: function(e) {
-				return new Ct({ add: e });
+				return new V({ add: e });
 			},
-			cmp: V,
+			cmp: B,
 			default: ar,
 			liveQuery: lr,
 			mergeRanges: En,
 			rangesOverlap: Dn,
 			remove: function(e) {
-				return new Ct({ remove: e });
+				return new V({ remove: e });
 			},
 			replacePrefix: function(e, t) {
-				return new Ct({ replacePrefix: [e, t] });
+				return new V({ replacePrefix: [e, t] });
 			}
 		}), { default: ar }), ar;
 	});
-})))(), 1), ja = Symbol.for("Dexie"), Ma = globalThis[ja] || (globalThis[ja] = Aa.default);
-if (Aa.default.semVer !== Ma.semVer) throw Error(`Two different versions of Dexie loaded in the same app: ${Aa.default.semVer} and ${Ma.semVer}`);
-var { liveQuery: Na, mergeRanges: Pa, rangesOverlap: Fa, RangeSet: Ia, cmp: La, Entity: Ra, PropModification: za, replacePrefix: Ba, add: Va, remove: Ha, DexieYProvider: Ua } = Ma;
-function Wa(e) {
-	return `${Ta}${e}`;
-}
-function Ga(e) {
-	return `${wa}${e.storeName}:${e.writeId}`;
-}
-function Ka(e) {
-	let { name: t, run: n } = e, r = (Oa.get(t) ?? Promise.resolve()).then(n), i = r.catch(B);
-	return Oa.set(t, i), i.then(function() {
-		Oa.get(t) === i && Oa.delete(t);
-	}), r;
-}
+})))(), 1), Pa = Symbol.for("Dexie"), Fa = globalThis[Pa] || (globalThis[Pa] = Na.default);
+if (Na.default.semVer !== Fa.semVer) throw Error(`Two different versions of Dexie loaded in the same app: ${Na.default.semVer} and ${Fa.semVer}`);
+var { liveQuery: Ia, mergeRanges: La, rangesOverlap: Ra, RangeSet: za, cmp: Ba, Entity: Va, PropModification: Ha, replacePrefix: Ua, add: Wa, remove: Ga, DexieYProvider: Ka } = Fa;
 function qa(e) {
-	e();
+	return `${Da}${e}`;
 }
 async function Ja(e) {
+	let { meta: t } = e, n = await t.get(Oa);
+	if (n) return n.engineId;
+	let r = crypto.getRandomValues(/* @__PURE__ */ new Uint8Array(16)), i = Array.from(r, (e) => e.toString(16).padStart(2, "0")).join("");
+	return await t.add({
+		key: Oa,
+		engineId: i
+	}), i;
+}
+function Ya(e) {
+	return `${Ea}${e.storeName}:${e.writeId}`;
+}
+function Xa(e) {
+	let { name: t, run: n } = e, r = (ja.get(t) ?? Promise.resolve()).then(n), i = r.catch(pt);
+	return ja.set(t, i), i.then(function() {
+		ja.get(t) === i && ja.delete(t);
+	}), r;
+}
+function Za(e) {
+	e();
+}
+async function Qa(e) {
 	let { storeName: t, document: n } = e;
 	if (!navigator.locks || n.writeId === void 0) return !1;
-	let r = Ga({
+	let r = Ya({
 		storeName: t,
 		writeId: n.writeId
 	});
 	return navigator.locks.request(r, { ifAvailable: !0 }, (e) => e === null);
 }
-function Ya(e) {
+function $a(e) {
 	let t = [e.autoIncrement ? `++${e.primaryKey}` : e.primaryKey];
 	for (let n of e.indexes) t.push(n);
 	for (let n of e.compoundIndexes) t.push(`[${n.join("+")}]`);
 	for (let n of e.arrayIndexes) t.push(`*${n}`);
 	return t.join(", ");
 }
-var Xa = class {
+var eo = class {
 	constructor(e, t) {
-		this.schemaVersion = 1, this.knownDocuments = /* @__PURE__ */ new Map(), this.schemaLock = Promise.resolve(), this.stale = !1, this.recordCounts = /* @__PURE__ */ new Map(), this.closed = !1, this.closings = 0, this.operations = dt(), this.openHoldEnded = Promise.resolve(), tn({ project: e }), this.name = e, this.dexieRecordSchema = Ya(t?.recordSchema ?? ka), this.perf = t?.perf ?? nn, this.runtime = t?.runtime, this.db = new Ma(e);
+		this.schemaVersion = 1, this.knownDocuments = /* @__PURE__ */ new Map(), this.schemaLock = Promise.resolve(), this.stale = !0, this.recordCounts = /* @__PURE__ */ new Map(), this.closed = !1, this.closings = 0, this.operations = mt(), this.openHoldEnded = Promise.resolve(), rn({ project: e }), this.name = e, this.dexieRecordSchema = $a(t?.recordSchema ?? Ma), this.perf = t?.perf ?? an, this.runtime = t?.runtime, this.db = new Fa(e);
 	}
 	async open() {
 		let e = this.closings;
-		for (await this.operations.whenIdle(); this.destroying;) await this.destroying.catch(B);
-		this.closings !== e && Et({ storeName: this.name }), this.closed = !1, await this.holdOpen(), await this.tracked(async () => {
-			await this.reloadFromPersisted(), await xa({
+		for (await this.operations.whenIdle(); this.destroying;) await this.destroying.catch(pt);
+		this.closings !== e && Dt({ storeName: this.name }), this.closed = !1, await this.holdOpen(), await this.tracked(async () => {
+			await this.withSchemaLock(async () => {
+				(!this.db.isOpen() || this.stale) && await this.reloadFromPersisted();
+			}), await Ca({
 				store: this.ownSweepTarget(),
-				isRunning: (e) => Ja({
+				isRunning: (e) => Qa({
 					storeName: this.name,
 					document: e
 				})
@@ -8120,22 +8131,22 @@ var Xa = class {
 	async close() {
 		if (this.closed = !0, this.closings += 1, this.operations.count === 0) {
 			let e = this.openHoldEnded;
-			this.letOpenHoldGo(), this.db.close(), await e;
+			this.letOpenHoldGo(), this.closeConnection(), await e;
 		} else await this.holdUntilIdle();
 	}
 	async holdUntilIdle() {
 		let e = this.openHold, t = this.openHoldEnded;
 		this.openHold = void 0;
 		let n = this.operations.whenIdle().then(function() {
-			return e?.then(qa), t;
+			return e?.then(Za), t;
 		});
-		Da.markClosing({
+		Aa.markClosing({
 			name: this.name,
 			until: n
 		}), await n;
 	}
 	async destroy() {
-		for (; this.destroying;) await this.destroying.catch(B);
+		for (; this.destroying;) await this.destroying.catch(pt);
 		let e = this.destroyOnceIdle();
 		this.destroying = e;
 		try {
@@ -8145,14 +8156,14 @@ var Xa = class {
 		}
 	}
 	async destroyOnceIdle() {
-		await this.operations.whenIdle(), await Ka({
+		await this.operations.whenIdle(), await Xa({
 			name: this.name,
 			run: this.destroyIfAlone.bind(this)
 		});
 	}
 	async destroyIfAlone() {
 		let e = this.closings, t = this.openHold !== void 0;
-		this.letOpenHoldGo(), await this.openHoldEnded, await Da.settled({ name: this.name }), (navigator.locks ? await this.deleteWhenAlone() : await this.deleteWhenAloneInRealm()) || (t && this.closings === e && await this.holdOpen(), Tt({ storeName: this.name }));
+		this.letOpenHoldGo(), await this.openHoldEnded, await Aa.settled({ name: this.name }), (navigator.locks ? await this.deleteWhenAlone() : await this.deleteWhenAloneInRealm()) || (t && this.closings === e && await this.holdOpen(), H({ storeName: this.name }));
 	}
 	async deleteWhenAlone() {
 		let e = performance.now() + 500;
@@ -8171,25 +8182,35 @@ var Xa = class {
 		return e !== null && this.deleteDatabase();
 	}
 	async deleteWhenAloneInRealm() {
-		return Ea.others({
+		return ka.others({
 			name: this.name,
 			connection: this
 		}) > 0 ? !1 : this.deleteDatabase();
 	}
 	async deleteDatabase() {
-		return this.db.isOpen() && (this.db.close(), await Za()), await Ma.delete(this.name), this.knownDocuments.clear(), this.recordCounts.clear(), this.stale = !0, !0;
+		return this.db.isOpen() && (this.db.close(), await mo()), await Fa.delete(this.name), this.knownDocuments.clear(), this.recordCounts.clear(), this.stale = !0, !0;
 	}
 	async holdOpen() {
-		this.openHold ??= this.askOpenHold(), await this.openHold;
+		if (this.openHold === void 0) {
+			let e = this.askOpenHold();
+			this.openHold = e, e.then(this.markGranted.bind(this, e));
+		}
+		await this.openHold;
+	}
+	markGranted(e) {
+		this.openHold === e && (this.grantedHold = e);
+	}
+	holdsOpen() {
+		return this.openHold !== void 0 && this.grantedHold === this.openHold;
 	}
 	askOpenHold() {
 		let e = this.name;
-		if (!navigator.locks) return Ea.markOpen({
+		if (!navigator.locks) return ka.markOpen({
 			name: e,
 			connection: this
 		}), Promise.resolve(this.countClosed.bind(this));
 		let t = Promise.resolve(), n = new Promise(function(n) {
-			t = navigator.locks.request(`${Ca}${e}`, { mode: "shared" }, function() {
+			t = navigator.locks.request(`${Ta}${e}`, { mode: "shared" }, function() {
 				return new Promise(function(e) {
 					n(e);
 				});
@@ -8198,23 +8219,21 @@ var Xa = class {
 		return this.openHoldEnded = t, n;
 	}
 	countClosed() {
-		Ea.markClosed({
+		ka.markClosed({
 			name: this.name,
 			connection: this
 		});
 	}
 	letOpenHoldGo() {
 		let e = this.openHold;
-		this.openHold = void 0, e?.then(qa);
+		this.openHold = void 0, e?.then(Za);
 	}
 	async reconcile() {
-		return this.operation(async () => {
-			await this.ensureCurrentSchema();
-		});
+		return this.operation(() => this.currentConnection());
 	}
 	async isDocumentReadable(e) {
 		return this.operation(async () => {
-			if (!this.knownDocuments.has(e)) return !1;
+			if (await this.schemaLock.catch(po), !this.knownDocuments.has(e)) return !1;
 			let t = this.resolveTableName(e);
 			return this.db.isOpen() && this.db.tables.some((e) => e.name === t);
 		});
@@ -8235,13 +8254,33 @@ var Xa = class {
 		return this.operation(() => this.removeDocumentUnguarded(e));
 	}
 	async get(e, t) {
-		return this.operation(async () => (await this.recordTable(t))?.get(e));
+		return this.operation(() => {
+			let n = this.resolveTableName(t);
+			return this.read({
+				documentId: t,
+				tables: [],
+				onUnregistered: io,
+				run: function(t) {
+					return t.table(n).get(e);
+				}
+			});
+		});
 	}
 	async getByDocumentId(e) {
-		return this.operation(async () => {
-			let t = await this.recordTable(e);
-			return t ? t.toArray() : [];
+		return this.operation(() => {
+			let t = this.resolveTableName(e);
+			return this.read({
+				documentId: e,
+				tables: [],
+				onUnregistered: ao,
+				run: function(e) {
+					return e.table(t).toArray();
+				}
+			});
 		});
+	}
+	async readVersion(e) {
+		return this.operation(() => this.readVersionUnguarded(e));
 	}
 	async count(e) {
 		return this.operation(() => this.countUnguarded(e));
@@ -8254,13 +8293,13 @@ var Xa = class {
 	}
 	async importFile(e) {
 		return this.operation(async () => {
-			let { file: t, options: n, writeId: r = crypto.randomUUID(), onProgress: i, signal: a } = e, o = ma({
+			let { file: t, options: n, writeId: r = crypto.randomUUID(), onProgress: i, signal: a } = e, o = ga({
 				runtime: this.runtime,
 				storeName: this.name,
 				operation: "import"
 			}), s = this.ownImportTarget();
 			function c() {
-				return la({
+				return da({
 					store: s,
 					runtime: o,
 					file: t,
@@ -8271,7 +8310,7 @@ var Xa = class {
 					signal: a
 				});
 			}
-			return navigator.locks ? navigator.locks.request(Ga({
+			return navigator.locks ? navigator.locks.request(Ya({
 				storeName: this.name,
 				writeId: r
 			}), c) : c();
@@ -8279,12 +8318,12 @@ var Xa = class {
 	}
 	async exportFile(e) {
 		return this.operation(async () => {
-			let { documentId: t, options: n, onProgress: r, signal: i } = e, a = ma({
+			let { documentId: t, options: n, onProgress: r, signal: i } = e, a = ga({
 				runtime: this.runtime,
 				storeName: this.name,
 				operation: "export"
 			});
-			return Ar({
+			return Mr({
 				source: this.ownExportSource(),
 				runtime: a,
 				documentId: t,
@@ -8297,11 +8336,18 @@ var Xa = class {
 	}
 	async getWriteOutcome(e) {
 		return this.operation(async () => {
-			let { writeId: t } = e, n = await this.getDocumentsUnguarded();
-			return await this.ensureCurrentSchema(), Jr({
-				documents: n,
+			let { writeId: t } = e;
+			return Xr({
+				documents: await this.getDocumentsUnguarded(),
 				writeId: t,
-				committed: await this.db.table(q).filter((e) => e.writeId === t).first() !== void 0
+				committed: await this.read({
+					tables: [q],
+					run: function(e) {
+						return e.table(q).filter(function(e) {
+							return e.writeId === t;
+						}).first();
+					}
+				}) !== void 0
 			});
 		});
 	}
@@ -8311,78 +8357,100 @@ var Xa = class {
 	async commit(e) {
 		return this.operation(async () => {
 			try {
-				let { documentId: t, writeId: n, creates: r, updates: i, deletes: a, onProgress: o } = e, s = a.map((e) => e.id), c = await this.writeTable(t), u = await this.db.table(K).get(t);
-				u && no(u).status === "importing" && xt({
-					documentId: t,
-					what: "a commit"
-				}), kt({
-					field: "writeId",
-					value: n
-				});
+				let { documentId: t, writeId: n, creates: r, updates: i, deletes: a, onProgress: o } = e, s = a.map((e) => e.id);
+				await this.writeTable(t);
+				let c = this.resolveTableName(t);
 				try {
-					await this.db.transaction("rw", c, this.db.table(q), this.db.table(J), async () => {
-						let e = await eo({
-							table: c,
-							updates: i,
-							documentId: t
-						}), a = hi({ records: r });
-						a.length > 0 && await Qa({
-							table: c,
-							creates: a,
-							documentId: t
-						});
-						let o = hi({ records: i });
-						if (o.length > 0) try {
-							await c.bulkPut(o);
-						} catch (e) {
-							p("STORE_BULK_UPDATE_FAILED", {
-								detail: e instanceof Error ? e.message : String(e),
-								cause: e instanceof Error ? e : void 0
+					let e = await this.inTransaction({
+						documentId: t,
+						tables: [
+							K,
+							q,
+							J
+						],
+						run: async function(e) {
+							let a = await e.table(K).get(t);
+							a && yo(a).status === "importing" && V({
+								documentId: t,
+								what: "a commit"
+							}), jt({
+								field: "writeId",
+								value: n
 							});
-						}
-						let l = s.length > 0 ? await c.bulkGet(s) : [];
-						if (s.length > 0) try {
-							await c.bulkDelete(s);
-						} catch (e) {
-							p("STORE_DELETE_FAILED", {
-								detail: e instanceof Error ? e.message : String(e),
-								cause: e instanceof Error ? e : void 0
+							let o = e.table(c), u = e.table(q), d = e.table(J), f = await _o({
+								table: o,
+								updates: i,
+								documentId: t
+							}), p = _i({ records: r });
+							p.length > 0 && await ho({
+								table: o,
+								creates: p,
+								documentId: t
 							});
-						}
-						let u = await this.getHead(t);
-						await this.db.table(q).where({ documentId: t }).filter((e) => e.sequenceNumber > u).modify(function(e) {
-							e.sequenceNumber = -1, e.operations = {
-								creates: [],
-								updates: [],
-								deletes: []
-							};
-						});
-						let d = u + 1, f = {
-							documentId: t,
-							sequenceNumber: d,
-							timestamp: Date.now(),
-							writeId: n,
-							operations: {
-								creates: a,
-								updates: o.map((t, n) => ({
-									before: e[n],
-									after: t
-								})),
-								deletes: l.filter(Boolean)
+							let m = _i({ records: i });
+							if (m.length > 0) try {
+								await o.bulkPut(m);
+							} catch (e) {
+								l("STORE_BULK_UPDATE_FAILED", {
+									detail: e instanceof Error ? e.message : String(e),
+									cause: e instanceof Error ? e : void 0
+								});
 							}
-						};
-						await this.db.table(q).add(f), await this.setHead(t, d), await this.bumpVersion(t);
-					}), vi({
+							let h = s.length > 0 ? await o.bulkGet(s) : [];
+							if (s.length > 0) try {
+								await o.bulkDelete(s);
+							} catch (e) {
+								l("STORE_DELETE_FAILED", {
+									detail: e instanceof Error ? e.message : String(e),
+									cause: e instanceof Error ? e : void 0
+								});
+							}
+							let g = await to({
+								meta: d,
+								documentId: t
+							});
+							await u.where({ documentId: t }).filter((e) => e.sequenceNumber > g).modify(function(e) {
+								e.sequenceNumber = -1, e.operations = {
+									creates: [],
+									updates: [],
+									deletes: []
+								};
+							});
+							let _ = g + 1, v = {
+								documentId: t,
+								sequenceNumber: _,
+								timestamp: Date.now(),
+								writeId: n,
+								operations: {
+									creates: p,
+									updates: m.map((e, t) => ({
+										before: f[t],
+										after: e
+									})),
+									deletes: h.filter(Boolean)
+								}
+							};
+							return await u.add(v), await no({
+								meta: d,
+								documentId: t,
+								value: _
+							}), ro({
+								meta: d,
+								documentId: t
+							});
+						}
+					});
+					return bi({
 						onProgress: o,
 						parts: [
 							r.length,
 							i.length,
 							s.length
 						]
-					});
+					}), { version: e };
 				} catch (e) {
-					if (l(e)) throw e;
-					p("STORE_COMMIT_FAILED", {
+					if (j(e)) throw e;
+					l("STORE_COMMIT_FAILED", {
 						detail: e instanceof Error ? e.message : String(e),
 						cause: e instanceof Error ? e : void 0
 					});
@@ -8395,30 +8463,23 @@ var Xa = class {
 	async undo(e) {
 		let { documentId: t, changeId: n } = e;
 		return this.operation(async () => {
-			kt({
+			jt({
 				field: "changeId",
 				value: n
 			});
 			try {
-				await this.ensureCurrentSchema();
-				let e = await this.getHead(t);
-				if (e === 0) return !1;
-				let r = await this.db.table(q).where({
+				let e = await this.stepHistory({
 					documentId: t,
-					sequenceNumber: e
-				}).first();
-				if (!r) return !1;
-				let i = this.db.table(this.resolveTableName(t));
-				return await this.db.transaction("rw", i, this.db.table(J), async () => {
-					let { creates: n, updates: a, deletes: o } = r.operations;
-					o.length > 0 && await i.bulkPut(o), a.length > 0 && await i.bulkPut(a.map((e) => e.before)), n.length > 0 && await i.bulkDelete(n.map((e) => e.id)), await this.setHead(t, e - 1), await this.bumpVersion(t);
-				}), {
+					direction: "back"
+				});
+				return e ? {
 					changeId: n,
-					changes: ei({
-						operations: r.operations,
+					changes: ni({
+						operations: e.operations,
 						direction: "back"
-					})
-				};
+					}),
+					version: e.version
+				} : !1;
 			} finally {
 				this.recordCounts.delete(t);
 			}
@@ -8427,110 +8488,205 @@ var Xa = class {
 	async redo(e) {
 		let { documentId: t, changeId: n } = e;
 		return this.operation(async () => {
-			kt({
+			jt({
 				field: "changeId",
 				value: n
 			});
 			try {
-				await this.ensureCurrentSchema();
-				let e = await this.getHead(t) + 1, r = await this.db.table(q).where({
+				let e = await this.stepHistory({
 					documentId: t,
-					sequenceNumber: e
-				}).first();
-				if (!r) return !1;
-				let i = this.db.table(this.resolveTableName(t));
-				return await this.db.transaction("rw", i, this.db.table(J), async () => {
-					let { creates: n, updates: a, deletes: o } = r.operations;
-					n.length > 0 && await i.bulkPut(n), a.length > 0 && await i.bulkPut(a.map((e) => e.after)), o.length > 0 && await i.bulkDelete(o.map((e) => e.id)), await this.setHead(t, e), await this.bumpVersion(t);
-				}), {
+					direction: "forward"
+				});
+				return e ? {
 					changeId: n,
-					changes: ei({
-						operations: r.operations,
+					changes: ni({
+						operations: e.operations,
 						direction: "forward"
-					})
-				};
+					}),
+					version: e.version
+				} : !1;
 			} finally {
 				this.recordCounts.delete(t);
 			}
 		});
 	}
-	async getHistoryStatus(e) {
-		return this.operation(async () => {
-			await this.ensureCurrentSchema();
-			let t = await this.getHead(e), n = await this.db.table(q).where({
-				documentId: e,
-				sequenceNumber: t + 1
-			}).first();
-			return {
-				canUndo: t > 0,
-				canRedo: n !== void 0
-			};
+	async stepHistory(e) {
+		let { documentId: t, direction: n } = e, r = this.resolveTableName(t);
+		return this.inTransaction({
+			documentId: t,
+			tables: [q, J],
+			onUnregistered: function() {},
+			run: async function(e) {
+				let i = e.table(r), a = e.table(J), o = await to({
+					meta: a,
+					documentId: t
+				}), s = n === "back" ? o : o + 1;
+				if (s === 0) return;
+				let c = await e.table(q).where({
+					documentId: t,
+					sequenceNumber: s
+				}).first();
+				if (!c) return;
+				let { creates: l, updates: u, deletes: d } = c.operations;
+				n === "back" ? (d.length > 0 && await i.bulkPut(d), u.length > 0 && await i.bulkPut(u.map((e) => e.before)), l.length > 0 && await i.bulkDelete(l.map((e) => e.id))) : (l.length > 0 && await i.bulkPut(l), u.length > 0 && await i.bulkPut(u.map((e) => e.after)), d.length > 0 && await i.bulkDelete(d.map((e) => e.id))), await no({
+					meta: a,
+					documentId: t,
+					value: n === "back" ? o - 1 : o + 1
+				});
+				let f = await ro({
+					meta: a,
+					documentId: t
+				});
+				return {
+					operations: c.operations,
+					version: f
+				};
+			}
 		});
 	}
+	async getHistoryStatus(e) {
+		return this.operation(() => this.read({
+			tables: [J, q],
+			run: async function(t) {
+				let n = await to({
+					meta: t.table(J),
+					documentId: e
+				}), r = await t.table(q).where({
+					documentId: e,
+					sequenceNumber: n + 1
+				}).first();
+				return {
+					canUndo: n > 0,
+					canRedo: r !== void 0
+				};
+			}
+		}));
+	}
 	async getChangeLog(e) {
-		return this.operation(async () => (await this.ensureCurrentSchema(), (await this.db.table(q).where({ documentId: e }).sortBy("sequenceNumber")).filter((e) => e.sequenceNumber !== -1)));
+		return this.operation(async () => (await this.read({
+			tables: [q],
+			run: function(t) {
+				return t.table(q).where({ documentId: e }).sortBy("sequenceNumber");
+			}
+		})).filter(function(e) {
+			return e.sequenceNumber !== -1;
+		}));
 	}
 	async addBlob(e, t) {
 		return this.operation(async () => {
-			await this.ensureCurrentSchema(), to(this.knownDocuments, e.documentId);
-			let n = At({ value: e }), r = this.db.table(Yt(e.documentId));
-			await this.db.transaction("rw", this.db.table(Y), r, async () => {
-				await this.db.table(Y).put(n), await r.put({
-					id: e.id,
-					data: t
-				});
+			await this.currentConnection(), vo(this.knownDocuments, e.documentId);
+			let n = U({ value: e }), r = Zt(e.documentId);
+			await this.inTransaction({
+				documentId: e.documentId,
+				tables: [Y, r],
+				run: async function(i) {
+					await i.table(Y).put(n), await i.table(r).put({
+						id: e.id,
+						data: t
+					});
+				}
 			});
 		});
 	}
 	async getBlob(e) {
 		return this.operation(async () => {
-			await this.ensureCurrentSchema();
-			let t = await this.db.table(Y).get(e);
-			if (!t) return;
-			let n = await this.db.table(Yt(t.documentId)).get(e);
-			if (n) return {
-				entry: t,
-				data: n.data
-			};
+			let t = await this.read({
+				tables: [Y],
+				run: async function(t) {
+					return (await t.table(Y).get(e))?.documentId;
+				}
+			});
+			if (t === void 0) return;
+			let n = Zt(t);
+			return this.read({
+				requiredTable: n,
+				tables: [Y, n],
+				onUnregistered: so,
+				run: async function(t) {
+					let r = await t.table(Y).get(e), i = await t.table(n).get(e);
+					return r && i ? {
+						entry: r,
+						data: i.data
+					} : void 0;
+				}
+			});
 		});
 	}
 	async getBlobsByDocument(e) {
-		return this.operation(async () => (await this.ensureCurrentSchema(), (await this.db.table(Y).toArray()).filter((t) => t.attachedTo.some((t) => t.documentId === e))));
+		return this.operation(async () => (await this.read({
+			tables: [Y],
+			run: co
+		})).filter(function(t) {
+			return t.attachedTo.some(function(t) {
+				return t.documentId === e;
+			});
+		}));
 	}
 	async getBlobsByRecord(e, t) {
-		return this.operation(async () => (await this.ensureCurrentSchema(), (await this.db.table(Y).toArray()).filter((n) => n.attachedTo.some((n) => n.documentId === e && n.recordRef === t))));
+		return this.operation(async () => (await this.read({
+			tables: [Y],
+			run: co
+		})).filter(function(n) {
+			return n.attachedTo.some(function(n) {
+				return n.documentId === e && n.recordRef === t;
+			});
+		}));
 	}
 	async getStandaloneBlobs() {
-		return this.operation(async () => (await this.ensureCurrentSchema(), (await this.db.table(Y).toArray()).filter((e) => e.attachedTo.length === 0)));
+		return this.operation(async () => (await this.read({
+			tables: [Y],
+			run: co
+		})).filter(function(e) {
+			return e.attachedTo.length === 0;
+		}));
 	}
 	async attachBlob(e, t) {
 		return this.operation(async () => {
-			await this.ensureCurrentSchema();
-			let n = await this.db.table(Y).get(e);
-			n || p("STORE_BLOB_NOT_FOUND", { detail: `Blob "${e}" not found` });
-			let r = At({ value: t });
-			if (n.attachedTo.some((e) => e.documentId === t.documentId && e.recordRef === t.recordRef && e.attribute === t.attribute)) return;
-			let i = [...n.attachedTo, r];
-			await this.db.table(Y).update(e, { attachedTo: i });
+			await this.inTransaction({
+				tables: [Y],
+				run: async function(n) {
+					let r = n.table(Y), i = await r.get(e);
+					i || l("STORE_BLOB_NOT_FOUND", { detail: `Blob "${e}" not found` });
+					let a = U({ value: t });
+					i.attachedTo.some(function(e) {
+						return e.documentId === t.documentId && e.recordRef === t.recordRef && e.attribute === t.attribute;
+					}) || await r.update(e, { attachedTo: [...i.attachedTo, a] });
+				}
+			});
 		});
 	}
 	async detachBlob(e, t) {
 		return this.operation(async () => {
-			await this.ensureCurrentSchema();
-			let n = await this.db.table(Y).get(e);
-			n || p("STORE_BLOB_NOT_FOUND", { detail: `Blob "${e}" not found` });
-			let r = n.attachedTo.filter((e) => e.documentId !== t.documentId || e.recordRef !== t.recordRef);
-			await this.db.table(Y).update(e, { attachedTo: r });
+			await this.inTransaction({
+				tables: [Y],
+				run: async function(n) {
+					let r = n.table(Y), i = await r.get(e);
+					i || l("STORE_BLOB_NOT_FOUND", { detail: `Blob "${e}" not found` });
+					let a = i.attachedTo.filter(function(e) {
+						return e.documentId !== t.documentId || e.recordRef !== t.recordRef;
+					});
+					await r.update(e, { attachedTo: a });
+				}
+			});
 		});
 	}
 	async removeBlob(e) {
 		return this.operation(async () => {
-			await this.ensureCurrentSchema();
-			let t = await this.db.table(Y).get(e);
-			if (!t) return;
-			let n = this.db.table(Yt(t.documentId));
-			await this.db.transaction("rw", this.db.table(Y), n, async () => {
-				await n.delete(e), await this.db.table(Y).delete(e);
+			let t = await this.inTransaction({
+				mode: "r",
+				tables: [Y],
+				run: async function(t) {
+					return (await t.table(Y).get(e))?.documentId;
+				}
+			});
+			if (t === void 0) return;
+			let n = Zt(t);
+			await this.inTransaction({
+				tables: [Y, n],
+				run: async function(t) {
+					let r = t.table(Y);
+					await r.get(e) && (await t.table(n).delete(e), await r.delete(e));
+				}
 			});
 		});
 	}
@@ -8538,18 +8694,21 @@ var Xa = class {
 		return this.db;
 	}
 	async operation(e) {
-		if (this.closed && Et({ storeName: this.name }), this.destroying) {
-			for (; this.destroying;) await this.destroying.catch(B);
-			this.closed && Et({ storeName: this.name });
+		if (this.closed && Dt({ storeName: this.name }), this.destroying) {
+			for (; this.destroying;) await this.destroying.catch(pt);
+			this.closed && Dt({ storeName: this.name });
 		}
-		return this.openHold === void 0 && await this.holdOpen(), this.closed && Et({ storeName: this.name }), this.tracked(e);
+		return !this.holdsOpen() && (await this.holdOpen(), this.destroying || !this.holdsOpen()) ? this.operation(e) : (this.closed && Dt({ storeName: this.name }), this.tracked(e));
+	}
+	closeConnection() {
+		this.db.close(), this.stale = !0;
 	}
 	async tracked(e) {
 		this.operations.start();
 		try {
 			return await e();
 		} finally {
-			this.operations.count === 1 && this.closed && this.db.close(), this.operations.end();
+			this.operations.count === 1 && this.closed && this.closeConnection(), this.operations.end();
 		}
 	}
 	async writeOwnSession(e) {
@@ -8558,7 +8717,7 @@ var Xa = class {
 			documentId: t,
 			ops: n,
 			registered: i
-		}), Ei({
+		}), Oi({
 			ops: n,
 			control: r
 		});
@@ -8607,88 +8766,99 @@ var Xa = class {
 	}
 	async registerDocumentUnguarded(e) {
 		await this.withSchemaLock(async () => {
-			this.stale && await this.reloadFromPersisted(), this.knownDocuments.has(e.id) && yt({ documentId: e.id });
-			let t = At({ value: e });
+			this.stale && await this.reloadFromPersisted(), this.knownDocuments.has(e.id) && xt({ documentId: e.id });
+			let t = U({ value: e });
 			await this.assertPlaceFree({ document: t }), this.knownDocuments.set(t.id, t), await this.reopenWithNewSchema();
 			try {
-				await this.db.transaction("rw", K, async () => {
-					await this.db.table("_documents").get(t.id) && yt({ documentId: t.id }), await this.assertPlaceFree({ document: t }), await this.db.table(K).add(t);
+				await this.db.transaction("rw!", K, async (e) => {
+					let n = e.table(K);
+					await n.get(t.id) && xt({ documentId: t.id }), await this.assertPlaceFree({
+						document: t,
+						documents: n
+					}), await n.add(t);
 				});
 			} catch (e) {
-				throw l(e)?.key === "DOCUMENT_PATH_TAKEN" ? (this.knownDocuments.delete(t.id), await this.reopenWithNewSchema({ drop: t.id }).catch(() => void 0)) : this.stale = !0, e;
+				throw j(e)?.key === "DOCUMENT_PATH_TAKEN" ? (this.knownDocuments.delete(t.id), await this.reopenWithNewSchema({ drop: t.id }).catch(() => void 0)) : this.stale = !0, e;
 			}
 		});
 	}
 	async assertPlaceFree(e) {
-		let { document: t } = e;
-		ui({
+		let { document: t } = e, n = e.documents ?? this.db.table("_documents");
+		fi({
 			document: t,
-			documents: t.path === void 0 ? [] : await this.db.table(K).toArray()
+			documents: t.path === void 0 ? [] : await n.toArray()
 		});
 	}
 	async getDocumentsUnguarded() {
-		return await this.ensureCurrentSchema(), (await this.db.table(K).toArray()).map(no);
+		return (await this.read({
+			tables: [K],
+			run: function(e) {
+				return e.table(K).toArray();
+			}
+		})).map(yo);
 	}
 	async getDocumentUnguarded(e) {
-		await this.ensureCurrentSchema();
-		let t = await this.db.table(K).get(e);
-		return t && no(t);
+		let t = await this.read({
+			tables: [K],
+			run: function(t) {
+				return t.table(K).get(e);
+			}
+		});
+		return t && yo(t);
 	}
 	async updateDocumentUnguarded(e, t) {
-		let n = At({ value: t });
-		await this.ensureCurrentSchema();
-		let r = this.db.table(K), i = await this.db.transaction("rw", r, async () => {
-			let t = await r.get(e);
-			if (!t) return;
-			let i = li({
-				document: no(t),
-				updates: n
-			});
-			return i.path !== t.path && ui({
-				document: i,
-				documents: await r.toArray()
-			}), await r.put(i), i;
+		let n = U({ value: t }), r = await this.inTransaction({
+			tables: [K],
+			run: async function(t) {
+				let r = t.table(K), i = await r.get(e);
+				if (!i) return;
+				let a = di({
+					document: yo(i),
+					updates: n
+				});
+				return a.path !== i.path && fi({
+					document: a,
+					documents: await r.toArray()
+				}), await r.put(a), a;
+			}
 		});
-		i && this.knownDocuments.has(e) && this.knownDocuments.set(e, i);
+		r && this.knownDocuments.has(e) && this.knownDocuments.set(e, r);
 	}
 	async markReadyUnguarded(e) {
-		let { documentId: t, registered: n } = e;
-		await this.ensureCurrentSchema();
-		let r = this.db.table(K), i = await this.db.transaction("rw", r, async () => {
-			let e = await r.get(t);
-			if (!e || !Sa({
-				held: no(e),
-				registered: n
-			})) return;
-			let i = {
-				...no(e),
-				status: "ready"
-			};
-			return await r.put(i), i;
+		let { documentId: t, registered: n } = e, r = await this.inTransaction({
+			tables: [K],
+			run: async function(e) {
+				let r = e.table(K), i = await r.get(t);
+				if (!i || !wa({
+					held: yo(i),
+					registered: n
+				})) return;
+				let a = {
+					...yo(i),
+					status: "ready"
+				};
+				return await r.put(a), a;
+			}
 		});
-		i || xt({
+		r || V({
 			documentId: t,
 			what: "its ready state"
-		}), this.knownDocuments.has(t) && this.knownDocuments.set(t, i);
+		}), this.knownDocuments.has(t) && this.knownDocuments.set(t, r);
 	}
 	async bulkWriteOwnImport(e) {
 		let { documentId: t, ops: n, registered: r } = e;
-		await this.ensureCurrentSchema();
-		let i = await this.db.table(K).get(t);
-		i && Sa({
-			held: no(i),
-			registered: r
-		}) || xt({
-			documentId: t,
-			what: "records"
-		}), await this.bulkWriteUnguarded(t, n);
+		await this.bulkWriteUnguarded(t, n, { registered: r });
 	}
 	async removeOwnImport(e) {
-		let { documentId: t, registered: n } = e;
-		await this.ensureCurrentSchema();
-		let r = await this.db.table(K).get(t);
-		r && Sa({
-			held: no(r),
+		let { documentId: t, registered: n } = e, r = await this.inTransaction({
+			mode: "r",
+			tables: [K],
+			run: function(e) {
+				return e.table(K).get(t);
+			}
+		});
+		r && wa({
+			held: yo(r),
 			registered: n
 		}) && await this.removeDocumentUnguarded(t);
 	}
@@ -8696,118 +8866,189 @@ var Xa = class {
 		try {
 			await this.withSchemaLock(async () => {
 				this.stale && await this.reloadFromPersisted();
-				let t = [this.resolveTableName(e), Yt(e)].filter((e) => this.db.tables.some((t) => t.name === e));
-				await this.db.transaction("rw", [
-					...t,
+				let t = this.db, n = [this.resolveTableName(e), Zt(e)].filter((e) => t.tables.some((t) => t.name === e));
+				await t.transaction("rw!", [
+					...n,
 					Y,
 					q,
 					J,
 					K
-				], async () => {
-					for (let e of t) await this.db.table(e).clear();
-					await this.db.table(Y).where({ documentId: e }).delete(), await this.db.table(q).where({ documentId: e }).delete(), await this.db.table(J).delete(`head:${e}`), await this.db.table(K).delete(e);
+				], async function(t) {
+					let r = t.table(J);
+					for (let e of n) await t.table(e).clear();
+					await t.table(Y).where({ documentId: e }).delete(), await t.table(q).where({ documentId: e }).delete(), await ro({
+						meta: r,
+						documentId: e
+					}), await r.delete(`head:${e}`), await t.table(K).delete(e);
 				}), this.knownDocuments.delete(e), await this.reopenWithNewSchema({ drop: e });
 			});
 		} finally {
 			this.recordCounts.delete(e);
 		}
 	}
-	async bulkWriteUnguarded(e, t) {
+	async bulkWriteUnguarded(e, t, n) {
 		try {
-			let { updates: n, deletes: r } = t, i = await this.writeTable(e), a = hi({ records: t.creates ?? [] });
-			await this.db.transaction("rw", i, this.db.table(J), async () => {
-				if (a.length > 0 && (this.perf.start("core::store::bulkWrite::add"), await Qa({
-					table: i,
-					creates: a,
-					documentId: e
-				}), this.perf.stop("core::store::bulkWrite::add")), n?.length) {
-					this.perf.start("core::store::bulkWrite::update");
-					try {
-						let e = await i.bulkGet(n.map((e) => e.recordId)), t = At({ value: n.filter((t, n) => e[n] !== void 0) }), r = /* @__PURE__ */ new Map();
-						for (let t of e) t && r.set(t.id, t);
-						for (let e of t) {
-							let t = r.get(e.recordId);
-							t && r.set(e.recordId, gi({
-								record: t,
-								patch: e
-							}));
-						}
-						await i.bulkPut([...r.values()]);
-					} catch (e) {
-						if (l(e)) throw e;
-						p("STORE_BULK_UPDATE_FAILED", {
-							detail: e instanceof Error ? e.message : String(e),
-							cause: e instanceof Error ? e : void 0
+			let { updates: r, deletes: i } = t;
+			await this.writeTable(e);
+			let a = _i({ records: t.creates ?? [] }), o = this.resolveTableName(e), s = this.perf;
+			await this.inTransaction({
+				documentId: e,
+				tables: n ? [K, J] : [J],
+				run: async function(t) {
+					if (n) {
+						let r = await t.table(K).get(e);
+						r && wa({
+							held: yo(r),
+							registered: n.registered
+						}) || V({
+							documentId: e,
+							what: "records"
 						});
 					}
-					this.perf.stop("core::store::bulkWrite::update");
+					let c = t.table(o), l = t.table(J);
+					a.length > 0 && await lo({
+						perf: s,
+						name: "core::store::bulkWrite::add",
+						work: function() {
+							return ho({
+								table: c,
+								creates: a,
+								documentId: e
+							});
+						}
+					}), r?.length && await lo({
+						perf: s,
+						name: "core::store::bulkWrite::update",
+						work: function() {
+							return uo({
+								table: c,
+								updates: r
+							});
+						}
+					}), i?.length && await lo({
+						perf: s,
+						name: "core::store::bulkWrite::delete",
+						work: function() {
+							return c.bulkDelete(i);
+						}
+					}), await ro({
+						meta: l,
+						documentId: e
+					});
 				}
-				r?.length && (this.perf.start("core::store::bulkWrite::delete"), await i.bulkDelete(r), this.perf.stop("core::store::bulkWrite::delete")), await this.bumpVersion(e);
 			});
 		} finally {
 			this.recordCounts.delete(e);
 		}
 	}
-	async getHead(e) {
-		return (await this.db.table("_meta").get(`head:${e}`))?.value ?? 0;
-	}
-	async setHead(e, t) {
-		await this.db.table(J).put({
-			key: `head:${e}`,
-			value: t
+	async readVersionUnguarded(e) {
+		let { documentId: t } = e, n = await this.read({
+			tables: [J],
+			run: async function(e) {
+				let [n, r] = await e.table(J).bulkGet([Oa, qa(t)]);
+				return {
+					engineId: n?.engineId,
+					count: r?.value ?? 0
+				};
+			}
 		});
+		return n.engineId === void 0 ? {
+			engineId: await this.inTransaction({
+				tables: [J],
+				run: function(e) {
+					return Ja({ meta: e.table(J) });
+				}
+			}),
+			count: n.count
+		} : {
+			engineId: n.engineId,
+			count: n.count
+		};
 	}
-	async bumpVersion(e) {
-		let t = this.db.table(J), n = await t.get(Wa(e));
-		await t.put({
-			key: Wa(e),
-			value: (n?.value ?? 0) + 1
+	async ensureEngineRow() {
+		let e = await this.db.transaction("r!", J, function(e) {
+			return e.table(J).get(Oa);
+		});
+		return e ? e.engineId : this.db.transaction("rw!", J, function(e) {
+			return Ja({ meta: e.table(J) });
 		});
 	}
 	async getExportVersion(e) {
 		let { documentId: t } = e;
-		await this.ensureCurrentSchema();
-		let n = this.db.table(K), r = this.db.table(J);
-		return this.db.transaction("r", n, r, async () => {
-			let e = await n.get(t);
-			if (e && no(e).status === "ready") return (await r.get(Wa(t)))?.value ?? 0;
+		return this.read({
+			tables: [K, J],
+			run: async function(e) {
+				let n = await e.table(K).get(t);
+				if (n && yo(n).status === "ready") return (await e.table("_meta").get(qa(t)))?.value ?? 0;
+			}
 		});
 	}
-	async countUnguarded(e) {
-		await this.ensureCurrentSchema();
-		let t = this.recordCounts.get(e);
-		if (t !== void 0) return t;
-		let n = await this.recordTable(e);
-		if (!n) return 0;
-		let r = await n.count();
-		return this.recordCounts.set(e, r), r;
+	countUnguarded(e) {
+		let t = this.resolveTableName(e), n = this.recordCounts;
+		return this.read({
+			documentId: e,
+			tables: [J],
+			onUnregistered: oo,
+			run: async function(r) {
+				let i = (await r.table("_meta").get(qa(e)))?.value ?? 0, a = n.get(e);
+				if (a?.at === i) return a.count;
+				let o = await r.table(t).count();
+				return n.set(e, {
+					count: o,
+					at: i
+				}), o;
+			}
+		});
 	}
-	async countStored(e) {
-		let t = await this.recordTable(e);
-		return t ? t.count() : 0;
+	countStored(e) {
+		let t = this.resolveTableName(e);
+		return this.read({
+			documentId: e,
+			tables: [],
+			onUnregistered: oo,
+			run: function(e) {
+				return e.table(t).count();
+			}
+		});
 	}
-	async getByTagNameInDocumentUnguarded(e, t) {
-		let n = await this.recordTable(t);
-		return n ? n.where({ tagName: e }).toArray() : [];
+	getByTagNameInDocumentUnguarded(e, t) {
+		let n = this.resolveTableName(t);
+		return this.read({
+			documentId: t,
+			tables: [],
+			onUnregistered: ao,
+			run: function(t) {
+				return t.table(n).where({ tagName: e }).toArray();
+			}
+		});
 	}
-	async getManyUnguarded(e, t) {
-		let n = await this.recordTable(t);
-		return n ? n.bulkGet(e) : e.map(() => void 0);
+	getManyUnguarded(e, t) {
+		let n = this.resolveTableName(t);
+		return this.read({
+			documentId: t,
+			tables: [],
+			onUnregistered: function() {
+				return e.map(io);
+			},
+			run: function(t) {
+				return t.table(n).bulkGet(e);
+			}
+		});
 	}
 	buildStores(e) {
 		let t = {
-			[K]: Ya(Xt),
-			[q]: Ya(Zt),
-			[J]: Ya(Qt),
-			[Y]: Ya($t)
-		}, n = Ya(en);
-		for (let e of this.knownDocuments.keys()) t[this.resolveTableName(e)] = this.dexieRecordSchema, t[Yt(e)] = n;
-		return e?.drop && (t[this.resolveTableName(e.drop)] = null, t[Yt(e.drop)] = null), t;
+			[K]: $a(Qt),
+			[q]: $a($t),
+			[J]: $a(en),
+			[Y]: $a(tn)
+		}, n = $a(nn);
+		for (let e of this.knownDocuments.keys()) t[this.resolveTableName(e)] = this.dexieRecordSchema, t[Zt(e)] = n;
+		return e?.drop && (t[this.resolveTableName(e.drop)] = null, t[Zt(e.drop)] = null), t;
 	}
 	async reopenWithNewSchema(e) {
 		this.perf.start("core::store::reopenSchema");
 		try {
-			this.db.close(), await Za(), this.schemaVersion++, this.db = new Ma(this.name), this.db.version(this.schemaVersion).stores(this.buildStores(e)), this.attachVersionChangeHandler(), await this.db.open(), await this.db.table(J).put({
+			this.db.close(), await mo(), this.schemaVersion++, this.db = new Fa(this.name), this.db.version(this.schemaVersion).stores(this.buildStores(e)), this.attachVersionChangeHandler(), await this.db.open(), await this.db.table(J).put({
 				key: "schemaVersion",
 				value: this.schemaVersion
 			}), this.stale = !1;
@@ -8816,22 +9057,22 @@ var Xa = class {
 		}
 	}
 	async reloadFromPersisted() {
-		this.recordCounts.clear(), this.db.isOpen() && (this.db.close(), await Za());
-		let e = new Ma(this.name);
+		this.recordCounts.clear(), this.db.isOpen() && (this.db.close(), await mo());
+		let e = new Fa(this.name);
 		e.version(1).stores({
-			[K]: Ya(Xt),
-			[q]: Ya(Zt),
-			[J]: Ya(Qt),
-			[Y]: Ya($t)
+			[K]: $a(Qt),
+			[q]: $a($t),
+			[J]: $a(en),
+			[Y]: $a(tn)
 		});
 		try {
 			await e.open();
-			let t = (await e.table(K).toArray()).map(no), n = await e.table(J).get("schemaVersion");
+			let t = (await e.table(K).toArray()).map(yo), n = await e.table(J).get("schemaVersion");
 			e.close(), this.knownDocuments = new Map(t.map((e) => [e.id, e])), this.schemaVersion = n?.value ?? 1;
 		} catch {
 			e.close();
 		}
-		this.db = new Ma(this.name), this.db.version(this.schemaVersion).stores(this.buildStores()), this.attachVersionChangeHandler(), await this.db.open(), this.stale = !1;
+		this.db = new Fa(this.name), this.db.version(this.schemaVersion).stores(this.buildStores()), this.attachVersionChangeHandler(), await this.db.open(), await this.ensureEngineRow(), this.stale = !1;
 	}
 	attachVersionChangeHandler() {
 		this.db.on("versionchange", () => {
@@ -8847,30 +9088,141 @@ var Xa = class {
 		return this.schemaLock = this.schemaLock.then(e, e), this.schemaLock;
 	}
 	resolveTableName(e) {
-		return qt(e);
+		return Yt(e);
+	}
+	inTransaction(e) {
+		return this.runTransaction({
+			params: e,
+			retried: !1
+		});
+	}
+	read(e) {
+		return this.inTransaction({
+			...e,
+			mode: "r"
+		});
+	}
+	async runTransaction(e) {
+		let { params: t, retried: n } = e, { mode: r = "rw", documentId: i, tables: a, run: o, onUnregistered: s } = t;
+		await this.currentConnection();
+		let c = this.db, l = [...a];
+		if (i !== void 0) {
+			let e = this.resolveTableName(i);
+			if (!c.tables.some((t) => t.name === e)) {
+				if (s) return s();
+				V({
+					documentId: i,
+					what: "records"
+				});
+			}
+			l.unshift(e);
+		}
+		if (t.requiredTable !== void 0 && !c.tables.some((e) => e.name === t.requiredTable)) return t.onUnregistered();
+		try {
+			return await c.transaction(`${r}!`, l, async function(e) {
+				return o(e);
+			});
+		} catch (e) {
+			if (n || !fo({
+				thrown: e,
+				db: c
+			})) throw e;
+			return this.db === c && (this.stale = !0), this.runTransaction({
+				params: t,
+				retried: !0
+			});
+		}
+	}
+	async currentConnection() {
+		await this.ensureCurrentSchema(), await this.schemaLock.catch(po), this.stale && await this.currentConnection();
 	}
 	async writeTable(e) {
 		let t = await this.recordTable(e);
-		return t || xt({
+		return t || V({
 			documentId: e,
 			what: "records"
 		}), t;
 	}
 	async recordTable(e) {
-		await this.ensureCurrentSchema();
+		await this.currentConnection();
 		let t = this.resolveTableName(e);
 		if (this.db.tables.some((e) => e.name === t)) return this.db.table(t);
 	}
 };
-function Za() {
+async function to(e) {
+	return (await e.meta.get(`head:${e.documentId}`))?.value ?? 0;
+}
+async function no(e) {
+	await e.meta.put({
+		key: `head:${e.documentId}`,
+		value: e.value
+	});
+}
+async function ro(e) {
+	let { meta: t, documentId: n } = e, r = qa(n), i = ((await t.get(r))?.value ?? 0) + 1;
+	return await t.put({
+		key: r,
+		value: i
+	}), {
+		engineId: await Ja({ meta: t }),
+		count: i
+	};
+}
+function io() {}
+function ao() {
+	return [];
+}
+function oo() {
+	return 0;
+}
+function so() {}
+function co(e) {
+	return e.table(Y).toArray();
+}
+async function lo(e) {
+	let { perf: t, name: n, work: r } = e;
+	t.start(n);
+	try {
+		return await r();
+	} finally {
+		t.stop(n);
+	}
+}
+async function uo(e) {
+	let { table: t, updates: n } = e;
+	try {
+		let e = await t.bulkGet(n.map((e) => e.recordId)), r = U({ value: n.filter((t, n) => e[n] !== void 0) }), i = /* @__PURE__ */ new Map();
+		for (let t of e) t && i.set(t.id, t);
+		for (let e of r) {
+			let t = i.get(e.recordId);
+			t && i.set(e.recordId, vi({
+				record: t,
+				patch: e
+			}));
+		}
+		await t.bulkPut([...i.values()]);
+	} catch (e) {
+		if (j(e)) throw e;
+		l("STORE_BULK_UPDATE_FAILED", {
+			detail: e instanceof Error ? e.message : String(e),
+			cause: e instanceof Error ? e : void 0
+		});
+	}
+}
+function fo(e) {
+	let { thrown: t, db: n } = e;
+	return t instanceof Error && t.name === "DatabaseClosedError" && !n.isOpen();
+}
+function po() {}
+function mo() {
 	return new Promise((e) => setTimeout(e, 0));
 }
-async function Qa(e) {
+async function ho(e) {
 	let { table: t, creates: n, documentId: r } = e;
 	try {
 		await t.bulkAdd(n);
 	} catch (e) {
-		let t = e instanceof Error ? e : void 0, i = $a(e);
+		let t = e instanceof Error ? e : void 0, i = go(e);
 		if (i) {
 			let e = i.map((e) => ({
 				position: e,
@@ -8879,44 +9231,44 @@ async function Qa(e) {
 			function a(e) {
 				return n.findIndex((t) => t.id === e.id) < e.position;
 			}
-			Ct({
+			Tt({
 				documentId: r,
 				held: e.filter((e) => !a(e)).map((e) => e.id),
 				repeated: e.filter(a).map((e) => e.id),
 				cause: t
 			});
 		}
-		p("STORE_BULK_ADD_FAILED", {
+		l("STORE_BULK_ADD_FAILED", {
 			detail: e instanceof Error ? e.message : String(e),
 			cause: t
 		});
 	}
 }
-function $a(e) {
-	if (!(e instanceof Ma.BulkError)) return;
+function go(e) {
+	if (!(e instanceof Fa.BulkError)) return;
 	let t = Object.entries(e.failuresByPos).filter(([, e]) => e.name === "ConstraintError").map(([e]) => Number(e));
 	return t.length > 0 ? t : void 0;
 }
-async function eo(e) {
+async function _o(e) {
 	let { table: t, updates: n, documentId: r } = e;
-	return n.length === 0 ? [] : (await t.bulkGet(n.map((e) => e.id))).map((e, t) => (e || St({
+	return n.length === 0 ? [] : (await t.bulkGet(n.map((e) => e.id))).map((e, t) => (e || wt({
 		documentId: r,
 		recordId: n[t].id
 	}), e));
 }
-function to(e, t) {
-	e.has(t) || xt({
+function vo(e, t) {
+	e.has(t) || V({
 		documentId: t,
 		what: "a blob"
 	});
 }
-function no(e) {
+function yo(e) {
 	return e.status ? e : {
 		...e,
 		status: "ready"
 	};
 }
-function ro(e) {
+function bo(e) {
 	let { record: t } = e, { id: n, tagName: r, namespace: i, attributes: a, value: o, parent: s, children: c } = t;
 	return {
 		id: n,
@@ -8925,74 +9277,75 @@ function ro(e) {
 			prefix: i.prefix,
 			uri: i.uri
 		},
-		attributes: a.map((e) => io({ value: e })),
+		attributes: a.map((e) => xo({ value: e })),
 		value: o,
 		parent: s === null ? null : {
 			id: s.id,
 			tagName: s.tagName
 		},
-		children: c.map((e) => io({ value: e }))
+		children: c.map((e) => xo({ value: e }))
 	};
 }
-function io(e) {
-	return ao({ value: e.value });
+function xo(e) {
+	return So({ value: e.value });
 }
-function ao(e) {
+function So(e) {
 	let { value: t } = e;
 	if (typeof t != "object" || !t) return t;
-	if (Array.isArray(t)) return t.map((e) => ao({ value: e }));
+	if (Array.isArray(t)) return t.map((e) => So({ value: e }));
 	let n = {};
-	for (let e in t) n[e] = ao({ value: t[e] });
+	for (let e in t) n[e] = So({ value: t[e] });
 	return n;
 }
-var oo = /* @__PURE__ */ new Map(), so = mt(), co = ft(), lo = /* @__PURE__ */ new Map();
-function uo(e) {
-	let { key: t, connection: n, listener: r } = e, i = lo.get(t) ?? /* @__PURE__ */ new Set();
-	lo.set(t, i);
+var Co = /* @__PURE__ */ new Map(), wo = _t(), To = ht(), Eo = /* @__PURE__ */ new Map(), Do = { count: 0 }, Oo = "in-memory#";
+function ko(e) {
+	let { key: t, connection: n, listener: r } = e, i = Eo.get(t) ?? /* @__PURE__ */ new Set();
+	Eo.set(t, i);
 	let a = {
 		connection: n,
 		listener: r
 	};
 	return i.add(a), function() {
-		i.delete(a), i.size === 0 && lo.get(t) === i && lo.delete(t);
+		i.delete(a), i.size === 0 && Eo.get(t) === i && Eo.delete(t);
 	};
 }
-function fo(e) {
+function Ao(e) {
 	let { key: t, name: n, connection: r, change: i } = e, a = {
 		...i,
 		timestamp: Date.now()
 	};
-	for (let e of Array.from(lo.get(t) ?? [])) Vt({
+	for (let e of Array.from(Eo.get(t) ?? [])) Ut({
 		listener: e.listener,
 		value: {
 			type: "change",
 			message: a,
 			own: e.connection === r
 		},
-		of: Ht({ name: n })
+		of: Wt({ name: n })
 	});
 }
-function po(e) {
+function jo(e) {
 	let { project: t, dialecteId: n } = e;
-	return n === void 0 ? encodeURIComponent(t) : Hr({
+	return n === void 0 ? encodeURIComponent(t) : Wr({
 		dialecteId: n,
 		project: t
 	});
 }
-function mo(e) {
-	return oo.get(e.key);
+function Mo(e) {
+	return Co.get(e.key);
 }
-function ho(e) {
-	let { key: t } = e, n = oo.get(t);
+function No(e) {
+	let { key: t } = e, n = Co.get(t);
 	if (n) return n;
-	let r = _o();
-	return oo.set(t, r), r;
+	let r = Fo();
+	return Co.set(t, r), r;
 }
-function go(e) {
-	oo.delete(e.key);
+function Po(e) {
+	Co.delete(e.key);
 }
-function _o() {
-	return {
+function Fo() {
+	return Do.count += 1, {
+		engineId: `${Oo}${Do.count}`,
 		documents: /* @__PURE__ */ new Map(),
 		records: /* @__PURE__ */ new Map(),
 		changelog: /* @__PURE__ */ new Map(),
@@ -9004,15 +9357,25 @@ function _o() {
 		versions: /* @__PURE__ */ new Map()
 	};
 }
-function vo(e) {
-	let { state: t, documentId: n } = e;
-	t.versions.set(n, (t.versions.get(n) ?? 0) + 1);
+function Io(e) {
+	let { state: t, documentId: n } = e, r = (t.versions.get(n) ?? 0) + 1;
+	return t.versions.set(n, r), {
+		engineId: t.engineId,
+		count: r
+	};
 }
-function yo(e) {
+function Lo(e) {
+	let { state: t, documentId: n } = e;
+	return {
+		engineId: t.engineId,
+		count: t.versions.get(n) ?? 0
+	};
+}
+function Ro(e) {
 	let [t, ...n] = [...e].sort((e, t) => e.size - t.size);
 	return t ? [...t].filter((e) => n.every((t) => t.has(e))) : [];
 }
-function bo(e) {
+function zo(e) {
 	let { ids: t, byId: n, name: r } = e, i = /* @__PURE__ */ new Map();
 	for (let e of t) for (let t of n.get(e)?.attributes ?? []) {
 		if (t.name !== r) continue;
@@ -9021,14 +9384,14 @@ function bo(e) {
 	}
 	return i;
 }
-function xo(e) {
+function Bo(e) {
 	let { attributes: t, byValueOf: n } = e;
-	return t.length === 0 ? [] : yo(t.map(function({ name: e, values: t }) {
+	return t.length === 0 ? [] : Ro(t.map(function({ name: e, values: t }) {
 		let r = n(e);
 		return new Set(t.flatMap((e) => [...r.get(e) ?? []]));
 	})).sort();
 }
-function So() {
+function Vo() {
 	let e = /* @__PURE__ */ new Map(), t = /* @__PURE__ */ new Map(), n = /* @__PURE__ */ new Map();
 	function r(e) {
 		let { id: n, tagName: r } = e, i = t.get(r);
@@ -9062,10 +9425,10 @@ function So() {
 		let { tagName: i, attributes: a } = r, o = t.get(i);
 		if (!o || a.length === 0) return [];
 		let s = n.get(i) ?? /* @__PURE__ */ new Map();
-		return n.set(i, s), xo({
+		return n.set(i, s), Bo({
 			attributes: a,
 			byValueOf: function(t) {
-				let n = s.get(t) ?? bo({
+				let n = s.get(t) ?? zo({
 					ids: o.ids,
 					byId: e,
 					name: t
@@ -9085,54 +9448,54 @@ function So() {
 		drop: a
 	};
 }
-var Co = So(), wo = _o();
-function To(e) {
+var Ho = Vo(), Uo = Fo();
+function Wo(e) {
 	let { table: t, creates: n, documentId: r } = e, i = /* @__PURE__ */ new Set(), a = [], o = [];
 	for (let { id: e } of n) t.has(e) && a.push(e), i.has(e) && o.push(e), i.add(e);
-	(a.length > 0 || o.length > 0) && Ct({
+	(a.length > 0 || o.length > 0) && Tt({
 		documentId: r,
 		held: a,
 		repeated: o
 	});
 }
-var Eo = class e {
+var Go = class e {
 	static {
 		this.reconcileWarned = !1;
 	}
 	constructor(e, t) {
-		this.closed = !1, this.closings = 0, this.operations = dt(), this.versionEngines = 0, tn({
+		this.closed = !1, this.closings = 0, this.operations = mt(), rn({
 			project: e,
 			dialecteId: t?.dialecteId
-		}), this.name = e, this.writable = t?.writable ?? !0, this.runtime = t?.runtime, this.stateKey = po({
+		}), this.name = e, this.writable = t?.writable ?? !0, this.runtime = t?.runtime, this.stateKey = jo({
 			project: e,
 			dialecteId: t?.dialecteId
 		});
 	}
 	async open() {
 		let e = this.closings;
-		for (await this.operations.whenIdle(); this.destroying;) await this.destroying.catch(B);
-		this.closings !== e && Et({ storeName: this.name }), this.closed = !1, this.writable && so.markOpen({
+		for (await this.operations.whenIdle(); this.destroying;) await this.destroying.catch(pt);
+		this.closings !== e && Dt({ storeName: this.name }), this.closed = !1, this.writable && wo.markOpen({
 			name: this.stateKey,
 			connection: this
-		}), await xa({
+		}), await Ca({
 			store: this,
 			isRunning: (e) => e.writeId !== void 0 && this.readState().runningImports.has(e.writeId)
 		});
 	}
 	async close() {
-		if (this.closed = !0, this.closings += 1, so.markClosed({
+		if (this.closed = !0, this.closings += 1, wo.markClosed({
 			name: this.stateKey,
 			connection: this
 		}), this.operations.count === 0) return;
 		let e = this.operations.whenIdle();
-		co.markClosing({
+		To.markClosing({
 			name: this.stateKey,
 			until: e
 		}), await e;
 	}
 	async destroy() {
 		if (!this.writable) return;
-		for (; this.destroying;) await this.destroying.catch(B);
+		for (; this.destroying;) await this.destroying.catch(pt);
 		let e = this.destroyOnceIdle();
 		this.destroying = e;
 		try {
@@ -9142,15 +9505,15 @@ var Eo = class e {
 		}
 	}
 	async destroyOnceIdle() {
-		await this.operations.whenIdle(), await co.settled({ name: this.stateKey });
-		let e = so.others({
+		await this.operations.whenIdle(), await To.settled({ name: this.stateKey });
+		let e = wo.others({
 			name: this.stateKey,
 			connection: this
 		});
-		e > 0 && Tt({
+		e > 0 && H({
 			storeName: this.name,
 			connections: e
-		}), go({ key: this.stateKey }), so.markClosed({
+		}), Po({ key: this.stateKey }), wo.markClosed({
 			name: this.stateKey,
 			connection: this
 		});
@@ -9171,12 +9534,12 @@ var Eo = class e {
 		return await this.guardOpen(), this.getDocumentUnguarded(e);
 	}
 	async getDocuments() {
-		return await this.guardOpen(), structuredClone([...this.readState().documents.values()].sort(ha));
+		return await this.guardOpen(), structuredClone([...this.readState().documents.values()].sort(_a));
 	}
 	async updateDocument(e, t) {
 		await this.guardOpen();
 		let n = this.readState().documents.get(e);
-		await this.updateDocumentUnguarded(e, t), ga({
+		await this.updateDocumentUnguarded(e, t), va({
 			first: n,
 			second: this.readState().documents.get(e)
 		}) || this.announce({
@@ -9211,11 +9574,14 @@ var Eo = class e {
 		return await this.guardOpen(), this.getByAttributesUnguarded(e);
 	}
 	async readVersioned(e) {
-		return await this.guardOpen(), Wr({
+		return await this.guardOpen(), Kr({
 			reads: this.unguardedReads(),
 			read: e.read,
 			versionOf: () => this.versionOf(e.documentId)
 		});
+	}
+	async readVersion(e) {
+		return await this.guardOpen(), this.versionOf(e.documentId);
 	}
 	unguardedReads() {
 		return {
@@ -9227,40 +9593,36 @@ var Eo = class e {
 		};
 	}
 	versionOf(e) {
-		let t = this.readState();
-		return this.versionEngine?.state !== t && (this.versionEngines += 1, this.versionEngine = {
-			state: t,
-			engineId: `${this.name}#${this.versionEngines}`
-		}), {
-			engineId: this.versionEngine.engineId,
-			count: t.versions.get(e) ?? 0
-		};
+		return Lo({
+			state: this.readState(),
+			documentId: e
+		});
 	}
 	async getUnguarded(e, t) {
 		let n = this.readTable(t).get(e);
-		return n && ro({ record: n });
+		return n && bo({ record: n });
 	}
 	async getByDocumentIdUnguarded(e) {
-		return [...this.readTable(e).records()].sort(ha).map((e) => ro({ record: e }));
+		return [...this.readTable(e).records()].sort(_a).map((e) => bo({ record: e }));
 	}
 	async getByAttributesUnguarded(e) {
 		let { documentId: t, ...n } = e, r = this.readTable(t);
 		return r.idsOfAttributes(n).flatMap(function(e) {
 			let t = r.get(e);
-			return t ? [ro({ record: t })] : [];
+			return t ? [bo({ record: t })] : [];
 		});
 	}
 	async importFile(e) {
 		let t = this.guardOpen();
 		t && await t, this.guardWritable();
-		let { file: n, options: r, writeId: i = crypto.randomUUID(), onProgress: a, signal: o } = e, s = ma({
+		let { file: n, options: r, writeId: i = crypto.randomUUID(), onProgress: a, signal: o } = e, s = ga({
 			runtime: this.runtime,
 			storeName: this.name,
 			operation: "import"
-		}), { runningImports: c } = ho({ key: this.stateKey });
+		}), { runningImports: c } = No({ key: this.stateKey });
 		c.add(i), this.operations.start();
 		try {
-			let e = await la({
+			let e = await da({
 				store: this.ownImportTarget(),
 				runtime: s,
 				file: n,
@@ -9281,14 +9643,14 @@ var Eo = class e {
 	async exportFile(e) {
 		let t = this.guardOpen();
 		t && await t;
-		let { documentId: n, options: r, onProgress: i, signal: a } = e, o = ma({
+		let { documentId: n, options: r, onProgress: i, signal: a } = e, o = ga({
 			runtime: this.runtime,
 			storeName: this.name,
 			operation: "export"
 		});
 		this.operations.start();
 		try {
-			return await Ar({
+			return await Mr({
 				source: this.ownExportSource(),
 				runtime: o,
 				documentId: n,
@@ -9304,7 +9666,7 @@ var Eo = class e {
 	async getWriteOutcome(e) {
 		await this.guardOpen();
 		let { writeId: t } = e, { documents: n, changelog: r, discardedCommits: i, runningImports: a } = this.readState(), o = [...r.values()].some((e) => e.some((e) => e.writeId === t)) || [...i.values()].some((e) => e.has(t));
-		return Jr({
+		return Xr({
 			documents: [...n.values()],
 			writeId: t,
 			committed: o,
@@ -9319,52 +9681,46 @@ var Eo = class e {
 		await this.bulkWriteUnguarded(e, t), (t.creates?.length ?? 0) + (t.updates?.length ?? 0) + r.length > 0 && this.announce({
 			type: "commit",
 			documentId: e,
-			changeId: Ot(),
+			changeId: At(),
 			changes: { unknown: !0 }
 		});
 	}
 	async commit(e) {
 		await this.guardOpen(), this.guardWritable();
 		let { documentId: t, writeId: n, deletes: r, onProgress: i } = e, { state: a, table: o } = this.writeTarget(t);
-		a.documents.get(t)?.status === "importing" && xt({
+		a.documents.get(t)?.status === "importing" && V({
 			documentId: t,
 			what: "a commit"
-		}), kt({
+		}), jt({
 			field: "writeId",
 			value: n
 		});
 		let s = e.updates.map((e) => {
 			let n = o.get(e.id);
-			return n || St({
+			return n || wt({
 				documentId: t,
 				recordId: e.id
 			}), n;
-		}), c = hi({ records: e.creates });
-		To({
+		}), c = _i({ records: e.creates });
+		Wo({
 			table: o,
 			creates: c,
 			documentId: t
 		});
-		let l = hi({ records: e.updates });
-		vo({
+		let l = _i({ records: e.updates }), u = Io({
 			state: a,
 			documentId: t
 		});
 		for (let e of c) o.put(e);
 		for (let e of l) o.put(e);
-		let u = r.flatMap(({ id: e }) => {
+		let d = r.flatMap(({ id: e }) => {
 			let t = o.get(e);
 			return t ? [t] : [];
 		});
 		for (let { id: e } of r) o.drop(e);
-		let { heads: d, changelog: f, discardedCommits: p } = a, m = d.get(t) ?? 0, h = f.get(t) ?? [], g = h.filter((e) => e.sequenceNumber <= m), _ = p.get(t) ?? /* @__PURE__ */ new Set();
-		for (let e of h) e.sequenceNumber > m && _.add(e.writeId);
-		p.set(t, _);
-		let v = m + 1, y = {
-			id: g.length + 1,
+		return qo({
+			state: a,
 			documentId: t,
-			sequenceNumber: v,
-			timestamp: Date.now(),
 			writeId: n,
 			operations: {
 				creates: c,
@@ -9372,10 +9728,9 @@ var Eo = class e {
 					before: s[t],
 					after: e
 				})),
-				deletes: u
+				deletes: d
 			}
-		};
-		g.push(y), f.set(t, g), d.set(t, v), vi({
+		}), bi({
 			onProgress: i,
 			parts: [
 				c.length,
@@ -9386,17 +9741,18 @@ var Eo = class e {
 			type: "commit",
 			documentId: t,
 			changeId: n,
-			changes: Xr({
+			changes: Qr({
 				creates: e.creates,
 				updates: e.updates,
 				deletes: r
-			})
-		});
+			}),
+			version: u
+		}), { version: u };
 	}
 	async undo(e) {
 		await this.guardOpen(), this.guardWritable();
 		let { documentId: t, changeId: n } = e;
-		kt({
+		jt({
 			field: "changeId",
 			value: n
 		});
@@ -9408,11 +9764,11 @@ var Eo = class e {
 		for (let e of l) o.put(e);
 		for (let e of c) o.put(e.before);
 		for (let e of s) o.drop(e.id);
-		r.heads.set(t, i - 1), vo({
+		r.heads.set(t, i - 1);
+		let u = Io({
 			state: r,
 			documentId: t
-		});
-		let u = ei({
+		}), d = ni({
 			operations: a.operations,
 			direction: "back"
 		});
@@ -9420,16 +9776,18 @@ var Eo = class e {
 			type: "commit",
 			documentId: t,
 			changeId: n,
-			changes: u
+			changes: d,
+			version: u
 		}), {
 			changeId: n,
-			changes: u
+			changes: d,
+			version: u
 		};
 	}
 	async redo(e) {
 		await this.guardOpen(), this.guardWritable();
 		let { documentId: t, changeId: n } = e;
-		kt({
+		jt({
 			field: "changeId",
 			value: n
 		});
@@ -9441,11 +9799,11 @@ var Eo = class e {
 		for (let e of s) o.put(e);
 		for (let e of c) o.put(e.after);
 		for (let e of l) o.drop(e.id);
-		r.heads.set(t, i), vo({
+		r.heads.set(t, i);
+		let u = Io({
 			state: r,
 			documentId: t
-		});
-		let u = ei({
+		}), d = ni({
 			operations: a.operations,
 			direction: "forward"
 		});
@@ -9453,10 +9811,12 @@ var Eo = class e {
 			type: "commit",
 			documentId: t,
 			changeId: n,
-			changes: u
+			changes: d,
+			version: u
 		}), {
 			changeId: n,
-			changes: u
+			changes: d,
+			version: u
 		};
 	}
 	async getHistoryStatus(e) {
@@ -9476,10 +9836,10 @@ var Eo = class e {
 	async addBlob(e, t) {
 		await this.guardOpen(), this.guardWritable();
 		let n = this.writeState();
-		n?.documents.has(e.documentId) || xt({
+		n?.documents.has(e.documentId) || V({
 			documentId: e.documentId,
 			what: "a blob"
-		}), n.blobs.set(e.id, At({ value: e }));
+		}), n.blobs.set(e.id, U({ value: e }));
 		let r = n.blobData.get(e.documentId) ?? /* @__PURE__ */ new Map();
 		n.blobData.set(e.documentId, r.set(e.id, t)), this.announce({
 			type: "blob-added",
@@ -9498,19 +9858,19 @@ var Eo = class e {
 		};
 	}
 	async getBlobsByDocument(e) {
-		return await this.guardOpen(), structuredClone([...this.readState().blobs.values()].filter((t) => t.attachedTo.some((t) => t.documentId === e)).sort(ha));
+		return await this.guardOpen(), structuredClone([...this.readState().blobs.values()].filter((t) => t.attachedTo.some((t) => t.documentId === e)).sort(_a));
 	}
 	async getBlobsByRecord(e, t) {
-		return await this.guardOpen(), structuredClone([...this.readState().blobs.values()].filter((n) => n.attachedTo.some((n) => n.documentId === e && n.recordRef === t)).sort(ha));
+		return await this.guardOpen(), structuredClone([...this.readState().blobs.values()].filter((n) => n.attachedTo.some((n) => n.documentId === e && n.recordRef === t)).sort(_a));
 	}
 	async getStandaloneBlobs() {
-		return await this.guardOpen(), structuredClone([...this.readState().blobs.values()].filter((e) => e.attachedTo.length === 0).sort(ha));
+		return await this.guardOpen(), structuredClone([...this.readState().blobs.values()].filter((e) => e.attachedTo.length === 0).sort(_a));
 	}
 	async attachBlob(e, t) {
 		await this.guardOpen(), this.guardWritable();
 		let n = this.writeState(), r = n?.blobs.get(e);
-		n && r || p("STORE_BLOB_NOT_FOUND", { detail: `Blob "${e}" not found` });
-		let i = At({ value: t });
+		n && r || l("STORE_BLOB_NOT_FOUND", { detail: `Blob "${e}" not found` });
+		let i = U({ value: t });
 		r.attachedTo.some((e) => e.documentId === t.documentId && e.recordRef === t.recordRef && e.attribute === t.attribute) || (n.blobs.set(e, {
 			...r,
 			attachedTo: [...r.attachedTo, i]
@@ -9523,7 +9883,7 @@ var Eo = class e {
 	async detachBlob(e, t) {
 		await this.guardOpen(), this.guardWritable();
 		let n = this.writeState(), r = n?.blobs.get(e);
-		n && r || p("STORE_BLOB_NOT_FOUND", { detail: `Blob "${e}" not found` });
+		n && r || l("STORE_BLOB_NOT_FOUND", { detail: `Blob "${e}" not found` });
 		let i = r.attachedTo.filter((e) => e.documentId !== t.documentId || e.recordRef !== t.recordRef);
 		i.length !== r.attachedTo.length && (n.blobs.set(e, {
 			...r,
@@ -9546,16 +9906,16 @@ var Eo = class e {
 		}));
 	}
 	subscribe(e) {
-		return this.writable ? uo({
+		return this.writable ? ko({
 			key: this.stateKey,
 			connection: this,
 			listener: (t) => {
 				this.closed || e(t);
 			}
-		}) : Do;
+		}) : Ko;
 	}
 	announce(e) {
-		fo({
+		Ao({
 			key: this.stateKey,
 			name: this.name,
 			connection: this,
@@ -9564,26 +9924,26 @@ var Eo = class e {
 	}
 	async registerDocumentUnguarded(e) {
 		this.guardWritable();
-		let t = ho({ key: this.stateKey });
-		t.documents.has(e.id) && yt({ documentId: e.id });
-		let n = At({ value: e });
-		ui({
+		let t = No({ key: this.stateKey });
+		t.documents.has(e.id) && xt({ documentId: e.id });
+		let n = U({ value: e });
+		fi({
 			document: n,
 			documents: [...t.documents.values()]
-		}), t.documents.set(e.id, n), t.records.set(qt(e.id), So()), t.blobData.set(e.id, /* @__PURE__ */ new Map());
+		}), t.documents.set(e.id, n), t.records.set(Yt(e.id), Vo()), t.blobData.set(e.id, /* @__PURE__ */ new Map());
 	}
 	async getDocumentUnguarded(e) {
 		return structuredClone(this.readState().documents.get(e));
 	}
 	async updateDocumentUnguarded(e, t) {
 		this.guardWritable();
-		let n = At({ value: t }), r = this.writeState(), i = r?.documents.get(e);
+		let n = U({ value: t }), r = this.writeState(), i = r?.documents.get(e);
 		if (!r || !i) return;
-		let a = li({
+		let a = di({
 			document: i,
 			updates: n
 		});
-		a.path !== i.path && ui({
+		a.path !== i.path && fi({
 			document: a,
 			documents: [...r.documents.values()]
 		}), r.documents.set(e, a);
@@ -9592,10 +9952,10 @@ var Eo = class e {
 		let { documentId: t, registered: n } = e;
 		this.guardWritable();
 		let r = this.writeState(), i = r?.documents.get(t);
-		r && i && Sa({
+		r && i && wa({
 			held: i,
 			registered: n
-		}) || xt({
+		}) || V({
 			documentId: t,
 			what: "its ready state"
 		}), r.documents.set(t, {
@@ -9605,17 +9965,17 @@ var Eo = class e {
 	}
 	async bulkWriteOwnImport(e) {
 		let { documentId: t, ops: n, registered: r } = e, i = this.writeState()?.documents.get(t);
-		Sa({
+		wa({
 			held: i,
 			registered: r
-		}) || xt({
+		}) || V({
 			documentId: t,
 			what: "records"
 		}), await this.bulkWriteUnguarded(t, n);
 	}
 	async removeOwnImport(e) {
 		let { documentId: t, registered: n } = e, r = this.writeState()?.documents.get(t);
-		Sa({
+		wa({
 			held: r,
 			registered: n
 		}) && await this.removeDocumentUnguarded(t);
@@ -9624,7 +9984,7 @@ var Eo = class e {
 		this.guardWritable();
 		let t = this.writeState();
 		if (t) {
-			t.documents.delete(e), t.records.delete(qt(e)), t.changelog.delete(e), t.heads.delete(e), t.discardedCommits.delete(e), vo({
+			t.documents.delete(e), t.records.delete(Yt(e)), t.changelog.delete(e), t.heads.delete(e), t.discardedCommits.delete(e), Io({
 				state: t,
 				documentId: e
 			}), t.blobData.delete(e);
@@ -9633,39 +9993,39 @@ var Eo = class e {
 	}
 	async bulkWriteUnguarded(e, t) {
 		this.guardWritable();
-		let { state: n, table: r } = this.writeTarget(e), i = hi({ records: t.creates ?? [] });
-		To({
+		let { state: n, table: r } = this.writeTarget(e), i = _i({ records: t.creates ?? [] });
+		Wo({
 			table: r,
 			creates: i,
 			documentId: e
 		});
-		let a = new Set(i.map((e) => e.id)), o = At({ value: (t.updates ?? []).filter((e) => r.has(e.recordId) || a.has(e.recordId)) });
+		let a = new Set(i.map((e) => e.id)), o = U({ value: (t.updates ?? []).filter((e) => r.has(e.recordId) || a.has(e.recordId)) });
 		for (let e of i) r.put(e);
 		for (let e of o) {
 			let t = r.get(e.recordId);
-			t && r.put(gi({
+			t && r.put(vi({
 				record: t,
 				patch: e
 			}));
 		}
 		if (t.deletes) for (let e of t.deletes) r.drop(e);
-		vo({
+		Io({
 			state: n,
 			documentId: e
 		});
 	}
 	readState() {
-		return this.writable ? mo({ key: this.stateKey }) ?? wo : wo;
+		return this.writable ? Mo({ key: this.stateKey }) ?? Uo : Uo;
 	}
 	writeState() {
-		return mo({ key: this.stateKey });
+		return Mo({ key: this.stateKey });
 	}
 	readTable(e) {
-		return this.readState().records.get(qt(e)) ?? Co;
+		return this.readState().records.get(Yt(e)) ?? Ho;
 	}
 	writeTarget(e) {
-		let t = this.writeState(), n = t?.records.get(qt(e));
-		return t && n || xt({
+		let t = this.writeState(), n = t?.records.get(Yt(e));
+		return t && n || V({
 			documentId: e,
 			what: "records"
 		}), {
@@ -9674,14 +10034,14 @@ var Eo = class e {
 		};
 	}
 	guardOpen() {
-		if (this.closed && Et({ storeName: this.name }), this.destroying) return this.guardOpenAfterOwnDestroy({ destroying: this.destroying });
-		this.writable && so.markOpen({
+		if (this.closed && Dt({ storeName: this.name }), this.destroying) return this.guardOpenAfterOwnDestroy({ destroying: this.destroying });
+		this.writable && wo.markOpen({
 			name: this.stateKey,
 			connection: this
 		});
 	}
 	async guardOpenAfterOwnDestroy(e) {
-		await e.destroying.catch(B), await this.guardOpen();
+		await e.destroying.catch(pt), await this.guardOpen();
 	}
 	async writeOwnSession(e) {
 		let { documentId: t, ops: n, control: r, registered: i } = e;
@@ -9689,7 +10049,7 @@ var Eo = class e {
 			documentId: t,
 			ops: n,
 			registered: i
-		}), Ei({
+		}), Oi({
 			ops: n,
 			control: r
 		});
@@ -9740,36 +10100,50 @@ var Eo = class e {
 		let n = this.readTable(t);
 		return n.idsOfTag(e).flatMap(function(e) {
 			let t = n.get(e);
-			return t ? [ro({ record: t })] : [];
+			return t ? [bo({ record: t })] : [];
 		});
 	}
 	async getManyUnguarded(e, t) {
 		let n = this.readTable(t);
 		return e.map(function(e) {
 			let t = n.get(e);
-			return t && ro({ record: t });
+			return t && bo({ record: t });
 		});
 	}
 	guardWritable() {
-		this.writable || p("STORE_NOT_WRITABLE", { detail: "In-memory store is read-only. Hydrate with a real document before writing." });
+		this.writable || l("STORE_NOT_WRITABLE", { detail: "In-memory store is read-only. Hydrate with a real document before writing." });
 	}
 };
-function Do() {}
-function Oo(e) {
+function Ko() {}
+function qo(e) {
+	let { state: t, documentId: n, writeId: r, operations: i } = e, { heads: a, changelog: o, discardedCommits: s } = t, c = a.get(n) ?? 0, l = o.get(n) ?? [], u = l.filter((e) => e.sequenceNumber <= c), d = s.get(n) ?? /* @__PURE__ */ new Set();
+	for (let e of l) e.sequenceNumber > c && d.add(e.writeId);
+	s.set(n, d);
+	let f = c + 1;
+	u.push({
+		id: u.length + 1,
+		documentId: n,
+		sequenceNumber: f,
+		timestamp: Date.now(),
+		writeId: r,
+		operations: i
+	}), o.set(n, u), a.set(n, f);
+}
+function Jo(e) {
 	let { name: t, storage: n, runtime: r, perf: i, dialecteId: a } = e, { type: o } = n;
 	if (n.type === "local") {
 		let e = r.configs[r.defaultConfigKey];
-		return new Xa(t, {
+		return new eo(t, {
 			recordSchema: e.database.recordSchema,
 			perf: i,
 			runtime: r
 		});
 	}
-	return n.type === "inMemory" ? new Eo(t, {
+	return n.type === "inMemory" ? new Go(t, {
 		writable: n.writable ?? !0,
 		runtime: r,
 		dialecteId: a
-	}) : n.type === "custom" ? n.store : z({
+	}) : n.type === "custom" ? n.store : ft({
 		project: t,
 		type: o
 	}).storeOf({
@@ -9780,68 +10154,74 @@ function Oo(e) {
 		perf: i
 	});
 }
-async function ko(e) {
+async function Yo(e) {
 	let { store: t, state: n, projectName: r, perf: i, request: a } = e, { documentId: o, indent: s = !0, withDatabaseIds: c, xmlDocument: l, download: u } = a, d = n.documents.get(o);
-	g(d, {
+	m(d, {
 		key: "DOCUMENT_NOT_REGISTERED",
 		detail: `Document "${o}" not registered in project "${r}"`
 	});
-	let { record: f } = d, p = await Ao({
+	let { record: f } = d, p = await Xo({
 		download: u,
 		record: f
-	}), m = await Mo({
-		store: t,
-		documentId: o,
-		indent: s,
-		withDatabaseIds: c,
-		perf: i
-	}), h = p && await jo({
-		saveTarget: p,
-		exported: m,
-		store: t,
-		documentId: o,
-		indent: s,
-		withDatabaseIds: c,
-		perf: i
-	}), _ = h && { saved: h };
-	if (!l) return {
-		...m,
-		..._
-	};
-	let v = await Di({ file: s ? (await Mo({
-		store: t,
-		documentId: o,
-		indent: !1,
-		withDatabaseIds: c,
-		perf: i
-	})).file : m.file });
-	return {
-		...m,
-		..._,
-		xmlDocument: v
-	};
-}
-async function Ao(e) {
-	let { download: t, record: n } = e;
-	if (t) return typeof t == "object" && "target" in t ? t.target : a({
-		filename: t === !0 ? `${n.name}${n.extension}` : t.filename,
-		pickerType: No({ extension: n.extension })
+	});
+	return _e({
+		target: typeof u == "object" && "target" in u ? void 0 : p,
+		work: async () => {
+			let e = await Qo({
+				store: t,
+				documentId: o,
+				indent: s,
+				withDatabaseIds: c,
+				perf: i
+			}), n = p && await Zo({
+				saveTarget: p,
+				exported: e,
+				store: t,
+				documentId: o,
+				indent: s,
+				withDatabaseIds: c,
+				perf: i
+			}), r = n && { saved: n };
+			if (!l) return {
+				...e,
+				...r
+			};
+			let a = await ki({ file: s ? (await Qo({
+				store: t,
+				documentId: o,
+				indent: !1,
+				withDatabaseIds: c,
+				perf: i
+			})).file : e.file });
+			return {
+				...e,
+				...r,
+				xmlDocument: a
+			};
+		}
 	});
 }
-async function jo(e) {
+async function Xo(e) {
+	let { download: t, record: n } = e;
+	if (t) return typeof t == "object" && "target" in t ? t.target : ee({
+		filename: t === !0 ? `${n.name}${n.extension}` : t.filename,
+		pickerType: $o({ extension: n.extension })
+	});
+}
+async function Zo(e) {
 	let { saveTarget: t, exported: n, indent: r, ...i } = e;
-	return r || t.outcome === "cancelled" ? oe({
+	return r || t.outcome === "cancelled" ? me({
 		target: t,
 		data: n.file
-	}) : oe({
+	}) : me({
 		target: t,
-		data: (await Mo({
+		data: (await Qo({
 			...i,
 			indent: !0
 		})).file
 	});
 }
-async function Mo(e) {
+async function Qo(e) {
 	let { store: t, documentId: n, indent: r, withDatabaseIds: i, perf: a } = e, o = await t.exportFile({
 		documentId: n,
 		options: {
@@ -9857,33 +10237,42 @@ async function Mo(e) {
 		filename: o.filename
 	};
 }
-function No(e) {
+function $o(e) {
 	let { extension: t } = e;
 	return {
 		description: `${t.replace(/^\./, "").toUpperCase()} Files`,
 		accept: { "application/xml": [t] }
 	};
 }
-async function Po(e) {
-	let { store: t, request: n } = e, { blobId: r, download: i } = n, o = typeof i == "object" ? "target" in i ? i.target : await a({ filename: i.filename }) : void 0, s = await t.getBlob(r);
-	g(s, {
-		key: "BLOB_NOT_FOUND",
-		detail: `Blob "${r}" not found in store`
-	});
-	let c = s.entry.name, l = i === !0 ? await a({ filename: c }) : o, u = {
-		entry: s.entry,
-		data: s.data,
-		filename: c
-	};
-	return l ? {
-		...u,
-		saved: await oe({
-			target: l,
-			data: s.data
+async function es(e) {
+	let { store: t, request: n } = e, { blobId: r, download: i } = n, a = typeof i == "object" && !("target" in i) ? await ee({ filename: i.filename }) : void 0, o = await _e({
+		target: a,
+		work: async () => {
+			let e = await t.getBlob(r);
+			return m(e, {
+				key: "BLOB_NOT_FOUND",
+				detail: `Blob "${r}" not found in store`
+			}), e;
+		}
+	}), s = o.entry.name, c = {
+		entry: o.entry,
+		data: o.data,
+		filename: s
+	}, l = i === !0 ? await ee({ filename: s }) : void 0, u = l ?? a ?? (typeof i == "object" ? i.target : void 0);
+	if (!u) return c;
+	let d = await _e({
+		target: l ?? a,
+		work: () => me({
+			target: u,
+			data: o.data
 		})
-	} : u;
+	});
+	return {
+		...c,
+		saved: d
+	};
 }
-function Fo(e) {
+function ts(e) {
 	return {
 		record: e,
 		loading: !1,
@@ -9895,20 +10284,20 @@ function Fo(e) {
 		canRedo: !1
 	};
 }
-function Io(e, t) {
+function ns(e, t) {
 	let n = new Set(t.map((e) => e.id));
-	for (let n of t) e.has(n.id) || e.set(n.id, Fo(n));
+	for (let n of t) e.has(n.id) || e.set(n.id, ts(n));
 	for (let t of e.keys()) n.has(t) || e.delete(t);
 	return e;
 }
-async function Lo(e) {
-	let { store: t, configs: n, defaultConfigKey: r, options: i, hooks: a } = e, { configKey: o, config: s } = on({
+async function rs(e) {
+	let { store: t, configs: n, defaultConfigKey: r, options: i, hooks: a } = e, { configKey: o, config: s } = cn({
 		configs: n,
 		defaultConfigKey: r,
 		configKey: i?.configKey
 	}), c = crypto.randomUUID(), l = {
 		id: c,
-		...Ro({
+		...as({
 			options: i,
 			config: s
 		}),
@@ -9919,13 +10308,14 @@ async function Lo(e) {
 		...i?.path !== void 0 && { path: i.path }
 	};
 	await t.registerDocument(l);
-	let u = Ve({
+	let u = Ue({
 		dialecteConfig: s,
 		hooks: a,
 		record: {
 			id: crypto.randomUUID(),
 			tagName: s.rootElementName,
 			namespace: s.namespaces.default,
+			attributes: is({ config: s }),
 			parent: null,
 			children: []
 		}
@@ -9933,17 +10323,33 @@ async function Lo(e) {
 	return await t.bulkWrite(c, { creates: [u] }), {
 		documentId: c,
 		record: l,
-		documentState: Fo(l)
+		documentState: ts(l)
 	};
 }
-function Ro(e) {
-	let { options: t, config: n } = e, { path: r, name: i, extension: a } = t ?? {}, o = oi({ extensions: n.io.supportedFileExtensions });
+function is(e) {
+	let { config: t } = e, n = D({
+		dialecteConfig: t,
+		record: {
+			tagName: t.rootElementName,
+			parent: null,
+			attributes: [],
+			namespace: t.namespaces.default
+		}
+	})?.attributes.details ?? {};
+	return Object.entries(n).flatMap(([e, t]) => t.required && t.fixed !== void 0 ? [{
+		name: e,
+		value: t.fixed,
+		...t.namespace && { namespace: t.namespace }
+	}] : []);
+}
+function as(e) {
+	let { options: t, config: n } = e, { path: r, name: i, extension: a } = t ?? {}, o = ci({ extensions: n.io.supportedFileExtensions });
 	if (r === void 0) return {
 		name: i ?? "untitled",
 		extension: a ?? o[0]
 	};
 	if (a === void 0) {
-		let e = si({
+		let e = li({
 			path: r,
 			extensions: o
 		});
@@ -9952,29 +10358,29 @@ function Ro(e) {
 			extension: e.extension
 		};
 	}
-	let { fileName: s } = ai({ path: r }), c = s.endsWith(a) ? s.slice(0, s.length - a.length) : s;
+	let { fileName: s } = si({ path: r }), c = s.endsWith(a) ? s.slice(0, s.length - a.length) : s;
 	return {
 		name: i ?? c,
 		extension: a
 	};
 }
-function zo(e) {
+function os(e) {
 	let { name: t, instance: n } = e;
 	return n === void 0 ? `dialecte::project::${t}` : `dialecte::project::${t}::${n}`;
 }
-function Bo(e) {
+function ss(e) {
 	return e.status === "importing";
 }
-function Vo(e) {
-	return e.filter((e) => !Bo(e));
+function cs(e) {
+	return e.filter((e) => !ss(e));
 }
-var Ho = {
+var ls = {
 	get: "get",
 	getMany: "getMany",
 	getByTagNameInDocument: "getByTagName",
 	getByAttributes: "getByAttributes",
 	getByDocumentId: "getByDocumentId"
-}, Uo = [
+}, us = [
 	"getRoot",
 	"getRecord",
 	"getDefinition",
@@ -9992,30 +10398,30 @@ var Ho = {
 	"getAttribute",
 	"getAttributes",
 	"findByAttributes"
-], Wo = /* @__PURE__ */ new Set([
+], ds = /* @__PURE__ */ new Set([
 	"commit",
 	"init-empty-document",
 	"document-removed",
 	"document-imported"
-]), Go = Symbol("dialecte.readScopeWiring"), Ko = Symbol("dialecte.readScope");
-function qo(e) {
-	$o({
+]), fs = Symbol("dialecte.readScopeWiring"), ps = Symbol("dialecte.readScope");
+function ms(e) {
+	bs({
 		target: e.query,
-		key: Go,
+		key: fs,
 		value: e.wiring
 	});
 }
-function Jo(e) {
-	let t = Reflect.get(e, Ko);
+function hs(e) {
+	let t = Reflect.get(e, ps);
 	return t && !t.closed ? t : void 0;
 }
-function Yo(e) {
-	let { instance: t, call: n } = e, r = Reflect.get(t, Go);
-	if (!r || Jo(t)) return n(t);
-	let i = Object.create(t), a = Zo({ wiring: r });
-	$o({
+function gs(e) {
+	let { instance: t, call: n } = e, r = Reflect.get(t, fs);
+	if (!r || hs(t)) return n(t);
+	let i = Object.create(t), a = vs({ wiring: r });
+	bs({
 		target: i,
-		key: Ko,
+		key: ps,
 		value: a
 	}), Object.assign(i, r.bindQueryExtensions(i));
 	let o;
@@ -10024,25 +10430,25 @@ function Yo(e) {
 	} catch (e) {
 		throw a.closed = !0, e;
 	}
-	return Qo(o) ? o.then(function(e) {
+	return ys(o) ? o.then(function(e) {
 		return a.closed = !0, e;
 	}, function(e) {
 		throw a.closed = !0, e;
 	}) : (a.closed = !0, o);
 }
-function Xo(e) {
+function _s(e) {
 	let { prototype: t, names: n } = e;
 	for (let e of n) {
 		let n = Reflect.get(t, e);
 		Reflect.set(t, e, function(...e) {
-			return Yo({
+			return gs({
 				instance: this,
 				call: (t) => n.apply(t, e)
 			});
 		});
 	}
 }
-function Zo(e) {
+function vs(e) {
 	let { wiring: t } = e;
 	return {
 		documentId: t.documentId,
@@ -10056,10 +10462,10 @@ function Zo(e) {
 		epochOf: t.epochOf
 	};
 }
-function Qo(e) {
+function ys(e) {
 	return typeof e == "object" && !!e && typeof e.then == "function";
 }
-function $o(e) {
+function bs(e) {
 	Object.defineProperty(e.target, e.key, {
 		value: e.value,
 		enumerable: !1,
@@ -10067,39 +10473,29 @@ function $o(e) {
 		configurable: !0
 	});
 }
-function es(e, t) {
-	return e ? ts(e, t) : {};
+function xs(e, t) {
+	return e ? Ss(e, t) : {};
 }
-function ts(e, t) {
+function Ss(e, t) {
 	let n = {};
 	for (let r of Object.keys(e)) {
 		let i = e[r];
-		n[r] = typeof i == "function" ? (...e) => Yo({
+		n[r] = typeof i == "function" ? (...e) => gs({
 			instance: t,
 			call: (t) => i(t, ...e)
-		}) : ts(i, t);
+		}) : Ss(i, t);
 	}
 	return n;
 }
-function ns(e, t = () => {}) {
+function Cs(e, t = () => {}) {
 	let n = [];
 	function r() {
-		if (n.length === 0) {
-			e.progress = null;
-			return;
-		}
-		let t = n[0], r = n[n.length - 1];
-		e.progress = {
-			current: t.current,
-			total: t.total,
-			label: r.label || t.label,
-			step: n.length > 1 ? {
-				current: r.current,
-				total: r.total
-			} : null
-		};
+		e.progress = ws(n);
 	}
-	return {
+	function i(e) {
+		n.length <= e || (n.length = e, r(), t(e === 0));
+	}
+	let a = {
 		plan({ steps: e, label: i }) {
 			n.push({
 				current: 0,
@@ -10118,18 +10514,44 @@ function ns(e, t = () => {}) {
 			let e = n.length === 0;
 			r(), t(e);
 		},
+		async runInPlan(e) {
+			let { plan: t, run: r } = e, o = n.length;
+			a.plan(t);
+			try {
+				return await r();
+			} finally {
+				i(o);
+			}
+		},
 		forceClear() {
-			n = [], e.progress = null, t(!0);
+			n.length = 0, e.progress = null, t(!0);
 		}
 	};
+	return a;
 }
-var rs = Object.freeze({
+function ws(e) {
+	if (e.length === 0) return null;
+	let t = e[0], n = e[e.length - 1];
+	return {
+		current: t.current,
+		total: t.total,
+		label: n.label || t.label,
+		step: e.length > 1 ? {
+			current: n.current,
+			total: n.total
+		} : null
+	};
+}
+var Ts = Object.freeze({
 	plan() {},
 	nextStep() {},
 	endPlan() {},
+	async runInPlan(e) {
+		return await e.run();
+	},
 	forceClear() {}
 });
-function is() {
+function Es() {
 	return {
 		log: [],
 		byId: /* @__PURE__ */ new Map(),
@@ -10137,19 +10559,19 @@ function is() {
 		appended: /* @__PURE__ */ new Map()
 	};
 }
-function as(e) {
+function Ds(e) {
 	let { stagedOperations: t, operation: n } = e, { log: r, byId: i, byAttribute: a, appended: o } = t, s = n.status === "deleted" ? n.oldRecord.id : n.newRecord.id, c = i.get(s);
-	c && c.status !== "deleted" && os({
+	c && c.status !== "deleted" && Os({
 		record: c.newRecord,
 		index: a,
 		act: "remove"
-	}), n.status === "deleted" ? o.delete(s) : (os({
+	}), n.status === "deleted" ? o.delete(s) : (Os({
 		record: n.newRecord,
 		index: a,
 		act: "add"
 	}), (c === void 0 ? n.status === "created" : c.status === "deleted") && !o.has(s) && o.set(s, r.length)), r.push(n), i.set(s, n);
 }
-function os(e) {
+function Os(e) {
 	let { record: t, index: n, act: r } = e, i = n.get(t.tagName) ?? /* @__PURE__ */ new Map();
 	n.set(t.tagName, i);
 	for (let { name: e, value: n } of t.attributes) {
@@ -10160,24 +10582,24 @@ function os(e) {
 	}
 	i.size === 0 && n.delete(t.tagName);
 }
-function ss(e) {
+function ks(e) {
 	let { perf: t, member: n, records: r } = e;
-	if (t === nn) return;
+	if (t === an) return;
 	let i = `core::store::records.${n}`;
 	for (let e of r) e !== void 0 && t.count(i);
 }
-async function cs(e) {
+async function As(e) {
 	let { context: t, read: n } = e, r = t.kind === "query" ? t.readScope : void 0, i = t.store;
-	if (!r || r.closed || typeof i.readVersioned != "function") return ls({
+	if (!r || r.closed || typeof i.readVersioned != "function") return js({
 		context: t,
 		read: n
 	});
-	us({ scope: r });
-	let a = ds({
+	Ms({ scope: r });
+	let a = Ns({
 		scope: r,
 		read: n
 	});
-	return a.complete ? (t.perf.count("core::query::readScope.hit"), a.value) : ms({
+	return a.complete ? (t.perf.count("core::query::readScope.hit"), a.value) : Is({
 		context: t,
 		scope: r,
 		store: i,
@@ -10185,21 +10607,21 @@ async function cs(e) {
 		heldIds: a.heldIds
 	});
 }
-async function ls(e) {
+async function js(e) {
 	let { context: t, read: n } = e, r = t.store[n.member];
-	t.perf.count(`core::store::${Ho[n.member]}`);
+	t.perf.count(`core::store::${ls[n.member]}`);
 	let i = await r.apply(t.store, n.args);
-	return Ss({
+	return Ws({
 		context: t,
 		read: n,
 		value: i
 	}), i;
 }
-function us(e) {
+function Ms(e) {
 	let { scope: t } = e, n = t.epochOf();
-	n !== t.epoch && (vs({ scope: t }), t.epoch = n, t.version = void 0);
+	n !== t.epoch && (Bs({ scope: t }), t.epoch = n, t.version = void 0);
 }
-function ds(e) {
+function Ns(e) {
 	let { scope: t, read: n } = e, r = {
 		complete: !1,
 		heldIds: /* @__PURE__ */ new Set()
@@ -10209,7 +10631,7 @@ function ds(e) {
 			let [e] = n.args;
 			return t.records.has(e) ? {
 				complete: !0,
-				value: xs(t.records.get(e)),
+				value: Us(t.records.get(e)),
 				heldIds: r.heldIds
 			} : r;
 		}
@@ -10220,96 +10642,96 @@ function ds(e) {
 				heldIds: r
 			} : {
 				complete: !0,
-				value: e.map((e) => xs(t.records.get(e))),
+				value: e.map((e) => Us(t.records.get(e))),
 				heldIds: r
 			};
 		}
 		case "getByTagNameInDocument": {
-			let [e] = n.args, i = t.tagAnswers.get(e) ?? fs({
+			let [e] = n.args, i = t.tagAnswers.get(e) ?? Ps({
 				scope: t,
 				tagName: e
 			});
-			return i ? ps({
+			return i ? Fs({
 				scope: t,
 				ids: i
 			}) : r;
 		}
 		case "getByAttributes": {
-			let e = t.attributeAnswers.get(ys({ read: n }));
-			return e ? ps({
+			let e = t.attributeAnswers.get(Vs({ read: n }));
+			return e ? Fs({
 				scope: t,
 				ids: e
 			}) : r;
 		}
-		case "getByDocumentId": return t.documentAnswer ? ps({
+		case "getByDocumentId": return t.documentAnswer ? Fs({
 			scope: t,
 			ids: t.documentAnswer
 		}) : r;
 	}
 }
-function fs(e) {
+function Ps(e) {
 	let { scope: t, tagName: n } = e;
 	return t.documentAnswer?.filter((e) => t.records.get(e)?.tagName === n);
 }
-function ps(e) {
+function Fs(e) {
 	let { scope: t, ids: n } = e;
 	return {
 		complete: !0,
-		value: n.map((e) => xs(t.records.get(e))),
+		value: n.map((e) => Us(t.records.get(e))),
 		heldIds: /* @__PURE__ */ new Set()
 	};
 }
-async function ms(e) {
-	let { context: t, scope: n, store: r, read: i, heldIds: a } = e, o = n.epoch, s = n.version, c = gs({
+async function Is(e) {
+	let { context: t, scope: n, store: r, read: i, heldIds: a } = e, o = n.epoch, s = n.version, c = Rs({
 		read: i,
 		heldIds: a
-	}), l = c !== i, u = await hs({
+	}), l = c !== i, u = await Ls({
 		context: t,
 		scope: n,
 		store: r,
 		read: c
-	}), d = n.closed || n.epochOf() !== o, f = bs({
+	}), d = n.closed || n.epochOf() !== o, f = Hs({
 		held: n.version,
 		answered: u.version
 	});
-	if (d || f === "older") return l ? (await hs({
+	if (d || f === "older") return l ? (await Ls({
 		context: t,
 		scope: n,
 		store: r,
 		read: i
 	})).value : u.value;
 	if (f === "newer") {
-		if (vs({ scope: n }), n.version = u.version, l) return ms({
+		if (Bs({ scope: n }), n.version = u.version, l) return Is({
 			...e,
 			heldIds: /* @__PURE__ */ new Set()
 		});
-	} else if (l && n.version !== s) return ms({
+	} else if (l && n.version !== s) return Is({
 		...e,
 		heldIds: /* @__PURE__ */ new Set()
 	});
-	return _s({
+	return zs({
 		scope: n,
 		read: c,
 		value: u.value
-	}), ds({
+	}), Ns({
 		scope: n,
 		read: i
 	}).value;
 }
-async function hs(e) {
+async function Ls(e) {
 	let { context: t, scope: n, store: r, read: i } = e;
-	t.perf.count(`core::store::${Ho[i.member]}`);
+	t.perf.count(`core::store::${ls[i.member]}`);
 	let a = await r.readVersioned({
 		documentId: n.documentId,
 		read: i
 	});
-	return Ss({
+	return Ws({
 		context: t,
 		read: i,
 		value: a.value
 	}), a;
 }
-function gs(e) {
+function Rs(e) {
 	let { read: t, heldIds: n } = e;
 	if (t.member !== "getMany" || n.size === 0) return t;
 	let [r, i] = t.args;
@@ -10318,7 +10740,7 @@ function gs(e) {
 		args: [[...new Set(r.filter((e) => !n.has(e)))], i]
 	};
 }
-function _s(e) {
+function zs(e) {
 	let { scope: t, read: n, value: r } = e;
 	if (n.member === "get") {
 		t.records.set(n.args[0], r);
@@ -10332,36 +10754,36 @@ function _s(e) {
 	let i = r;
 	for (let e of i) t.records.set(e.id, e);
 	let a = i.map((e) => e.id);
-	n.member === "getByTagNameInDocument" ? t.tagAnswers.set(n.args[0], a) : n.member === "getByAttributes" ? t.attributeAnswers.set(ys({ read: n }), a) : t.documentAnswer = a;
+	n.member === "getByTagNameInDocument" ? t.tagAnswers.set(n.args[0], a) : n.member === "getByAttributes" ? t.attributeAnswers.set(Vs({ read: n }), a) : t.documentAnswer = a;
 }
-function vs(e) {
+function Bs(e) {
 	let { scope: t } = e;
 	t.records.clear(), t.tagAnswers.clear(), t.attributeAnswers.clear(), t.documentAnswer = void 0;
 }
-function ys(e) {
+function Vs(e) {
 	let [{ tagName: t, attributes: n }] = e.read.args;
 	return JSON.stringify([t, n]);
 }
-function bs(e) {
+function Hs(e) {
 	let { held: t, answered: n } = e;
 	return t === void 0 || t.engineId !== n.engineId ? "newer" : n.count === t.count ? "same" : n.count > t.count ? "newer" : "older";
 }
-function xs(e) {
-	return e && ro({ record: e });
+function Us(e) {
+	return e && bo({ record: e });
 }
-function Ss(e) {
+function Ws(e) {
 	let { context: t, read: n, value: r } = e, i = Array.isArray(r) ? r : [r];
-	ss({
+	ks({
 		perf: t.perf,
-		member: Ho[n.member],
+		member: ls[n.member],
 		records: i
 	});
 }
-function Cs(e) {
+function Gs(e) {
 	let { stagedOperations: t, tagName: n, id: r } = e, { log: i, byId: a } = t;
 	if (r !== void 0) {
 		let e = a.get(r);
-		return e ? ws({
+		return e ? Ks({
 			operation: e,
 			tagName: n,
 			id: r
@@ -10369,29 +10791,29 @@ function Cs(e) {
 	}
 	for (let e = i.length - 1; e >= 0; e--) {
 		let t = i[e];
-		if ((t.status === "created" || t.status === "updated") && ke(t.newRecord, n)) return {
+		if ((t.status === "created" || t.status === "updated") && Ae(t.newRecord, n)) return {
 			...t.newRecord,
 			status: t.status
 		};
-		if (t.status === "deleted" && ke(t.oldRecord, n)) return {
+		if (t.status === "deleted" && Ae(t.oldRecord, n)) return {
 			...t.oldRecord,
 			status: "deleted"
 		};
 	}
 }
-function ws(e) {
+function Ks(e) {
 	let { operation: t, tagName: n, id: r } = e;
-	if ((t.status === "created" || t.status === "updated") && t.newRecord.id === r) return Ts(t.newRecord.tagName, n, r), {
+	if ((t.status === "created" || t.status === "updated") && t.newRecord.id === r) return qs(t.newRecord.tagName, n, r), {
 		...t.newRecord,
 		status: t.status
 	};
-	if (t.status === "deleted" && t.oldRecord.id === r) return Ts(t.oldRecord.tagName, n, r), {
+	if (t.status === "deleted" && t.oldRecord.id === r) return qs(t.oldRecord.tagName, n, r), {
 		...t.oldRecord,
 		status: "deleted"
 	};
 }
-function Ts(e, t, n) {
-	e !== t && p("ELEMENT_TAGNAME_MISMATCH", {
+function qs(e, t, n) {
+	e !== t && l("ELEMENT_TAGNAME_MISMATCH", {
 		detail: `Expected tagName '${t}', got '${e}' for id '${n}'`,
 		ref: {
 			tagName: t,
@@ -10404,14 +10826,14 @@ function Ts(e, t, n) {
 		}
 	});
 }
-function Es(e) {
+function Js(e) {
 	let { rawRecords: t, stagedOperations: n, tagName: r } = e, i = new Map(t.map((e) => [e.id, {
 		...e,
 		status: "unchanged"
 	}]));
 	for (let e of n) {
 		if (e.status === "created" || e.status === "updated") {
-			if (!ke(e.newRecord, r)) continue;
+			if (!Ae(e.newRecord, r)) continue;
 			i.set(e.newRecord.id, {
 				...e.newRecord,
 				status: e.status
@@ -10421,7 +10843,7 @@ function Es(e) {
 	}
 	return Array.from(i.values());
 }
-function Ds(e) {
+function Ys(e) {
 	let { rawRecords: t, stagedOperations: n, includeDeleted: r = !1 } = e, { log: i, byId: a } = n, o = new Map(t.map((e) => [e.id, {
 		...e,
 		status: "unchanged"
@@ -10446,7 +10868,7 @@ function Ds(e) {
 		deleted: c
 	};
 }
-function Os(e) {
+function Xs(e) {
 	let t = /* @__PURE__ */ new Set();
 	for (let n of e) n.status === "created" && t.add(n.newRecord.id);
 	let n = /* @__PURE__ */ new Map();
@@ -10464,13 +10886,13 @@ function Os(e) {
 	}
 	return n;
 }
-var ks = 2e3, As = {
+var Zs = 2e3, Qs = {
 	hit: "core::transaction::readCache.hit",
 	complete: "core::transaction::readCache.complete",
 	dropped: "core::transaction::readCache.dropped",
 	storeCount: "core::store::count"
-}, js = Symbol("dialecte.transactionReadEpoch");
-function Ms() {
+}, $s = Symbol("dialecte.transactionReadEpoch");
+function ec() {
 	return {
 		records: /* @__PURE__ */ new Map(),
 		tags: /* @__PURE__ */ new Map(),
@@ -10481,58 +10903,58 @@ function Ms() {
 		documentCountRead: void 0
 	};
 }
-function Ns(e) {
+function tc(e) {
 	let { cache: t } = e;
 	t.records.clear(), t.tags.clear(), t.documentCount = void 0, t.completions.clear(), t.documentCountRead = void 0, t.generation += 1;
 }
-function Ps(e) {
+function nc(e) {
 	let { cache: t, readEpoch: n } = e;
 	if (!n) return !1;
 	let r = n(), i = t.epoch !== void 0 && t.epoch !== r;
-	return i && Ns({ cache: t }), t.epoch = r, i;
+	return i && tc({ cache: t }), t.epoch = r, i;
 }
-function Fs(e) {
+function rc(e) {
 	let { cache: t, records: n, completes: r } = e;
 	for (let e of n) {
 		let n = t.records.get(e.id);
 		t.records.set(e.id, e);
-		let r = Bs({
+		let r = cc({
 			cache: t,
 			tagName: e.tagName
 		});
-		r.ids.has(e.id) || (r.ids.add(e.id), r.sorted = void 0), n && !Ys({
+		r.ids.has(e.id) || (r.ids.add(e.id), r.sorted = void 0), n && !_c({
 			left: n.attributes,
 			right: e.attributes
 		}) && r.byAttribute.clear();
 	}
-	r !== void 0 && (Bs({
+	r !== void 0 && (cc({
 		cache: t,
 		tagName: r
 	}).complete = !0);
 }
-function Is(e) {
-	let t = Bs(e);
+function ic(e) {
+	let t = cc(e);
 	return t.lookups += 1, t.lookups;
 }
-function Ls(e) {
+function ac(e) {
 	let { documentCount: t } = e;
-	return t <= 25e4 ? 8 : Math.max(8, Math.ceil(t / ks));
+	return t <= 25e4 ? 8 : Math.max(8, Math.ceil(t / Zs));
 }
-function Rs(e) {
+function oc(e) {
 	let { cache: t, tagName: n } = e, r = t.tags.get(n);
-	if (r?.complete) return r.sorted ??= [...r.ids].sort(), Vs({
+	if (r?.complete) return r.sorted ??= [...r.ids].sort(), lc({
 		cache: t,
 		ids: r.sorted
 	});
 }
-function zs(e) {
+function sc(e) {
 	let { cache: t, tagName: n, attributes: r } = e, i = t.tags.get(n);
-	if (i?.complete) return Vs({
+	if (i?.complete) return lc({
 		cache: t,
-		ids: xo({
+		ids: Bo({
 			attributes: r,
 			byValueOf: function(e) {
-				let n = i.byAttribute.get(e) ?? bo({
+				let n = i.byAttribute.get(e) ?? zo({
 					ids: i.ids,
 					byId: t.records,
 					name: e
@@ -10542,7 +10964,7 @@ function zs(e) {
 		})
 	});
 }
-function Bs(e) {
+function cc(e) {
 	let { cache: t, tagName: n } = e, r = t.tags.get(n);
 	if (r) return r;
 	let i = {
@@ -10554,23 +10976,23 @@ function Bs(e) {
 	};
 	return t.tags.set(n, i), i;
 }
-function Vs(e) {
+function lc(e) {
 	let { cache: t, ids: n } = e;
 	return n.flatMap(function(e) {
 		let n = t.records.get(e);
 		return n ? [n] : [];
 	});
 }
-function Hs(e) {
+function uc(e) {
 	let { context: t } = e;
 	return t.kind === "transaction" ? t.readCache?.generation : void 0;
 }
-function Us(e) {
+function dc(e) {
 	let { context: t, records: n, readAt: r, completes: i, singletonKey: a } = e;
 	if (t.kind !== "transaction") return;
 	let o = t.readCache;
 	if (!(o && o.generation !== r)) {
-		if (o) Fs({
+		if (o) rc({
 			cache: o,
 			records: n,
 			completes: i
@@ -10579,31 +11001,31 @@ function Us(e) {
 		a && n[0] && t.recordCache.set(a, n[0]);
 	}
 }
-function Ws(e) {
-	Object.defineProperty(e.transaction, js, {
+function fc(e) {
+	Object.defineProperty(e.transaction, $s, {
 		value: e.readEpoch,
 		enumerable: !1,
 		writable: !0,
 		configurable: !0
 	});
 }
-function Gs(e) {
-	return Reflect.get(e.transaction, js);
+function pc(e) {
+	return Reflect.get(e.transaction, $s);
 }
-async function Ks(e) {
+async function mc(e) {
 	let { context: t, cache: n } = e;
-	return n.documentCount === void 0 ? (n.documentCountRead ??= qs({
+	return n.documentCount === void 0 ? (n.documentCountRead ??= hc({
 		context: t,
 		cache: n
 	}), n.documentCountRead) : n.documentCount;
 }
-async function qs(e) {
+async function hc(e) {
 	let { context: t, cache: n } = e, r = n.generation;
-	t.perf.count(As.storeCount);
+	t.perf.count(Qs.storeCount);
 	let i = await t.store.count(t.documentId);
 	return n.generation === r && (n.documentCount = i), i;
 }
-async function Js(e) {
+async function gc(e) {
 	let { cache: t, tagName: n, read: r } = e, i = t.completions.get(n);
 	if (i) return i;
 	let a = r().then(function() {
@@ -10611,17 +11033,17 @@ async function Js(e) {
 	});
 	return t.completions.set(n, a), a;
 }
-function Ys(e) {
+function _c(e) {
 	let { left: t, right: n } = e;
 	return t === n || t.length === n.length && t.every(function(e, t) {
 		let r = n[t];
 		return e.name === r.name && e.value === r.value && e.namespace?.uri === r.namespace?.uri && e.namespace?.prefix === r.namespace?.prefix;
 	});
 }
-async function Xs(e) {
+async function vc(e) {
 	let { context: t, tagName: n } = e;
-	return Es({
-		rawRecords: await Zs({
+	return Js({
+		rawRecords: await yc({
 			context: t,
 			tagName: n
 		}),
@@ -10629,20 +11051,20 @@ async function Xs(e) {
 		tagName: n
 	});
 }
-async function Zs(e) {
-	let { context: t, tagName: n } = e, r = t.kind === "transaction" ? t.readCache : void 0, i = r && Rs({
+async function yc(e) {
+	let { context: t, tagName: n } = e, r = t.kind === "transaction" ? t.readCache : void 0, i = r && oc({
 		cache: r,
 		tagName: n
 	});
-	if (i) return t.perf.count(As.hit), i;
-	let a = Hs({ context: t }), o = await cs({
+	if (i) return t.perf.count(Qs.hit), i;
+	let a = uc({ context: t }), o = await As({
 		context: t,
 		read: {
 			member: "getByTagNameInDocument",
 			args: [n, t.documentId]
 		}
 	});
-	return Us({
+	return dc({
 		context: t,
 		records: o,
 		readAt: a,
@@ -10652,7 +11074,7 @@ async function Zs(e) {
 async function Q(e) {
 	let { context: t, ref: n } = e;
 	if (t.stagedOperations.log.length > 0) {
-		let e = Cs({
+		let e = Gs({
 			stagedOperations: t.stagedOperations,
 			tagName: n.tagName,
 			id: n.id
@@ -10662,15 +11084,15 @@ async function Q(e) {
 	}
 	let r;
 	if (n.id === void 0) {
-		let e = `__singleton_${n.tagName}`, i = Fu(t) ? t.recordCache.get(e) : void 0;
+		let e = `__singleton_${n.tagName}`, i = cd(t) ? t.recordCache.get(e) : void 0;
 		if (i) t.perf.count("core::query::getRecord.cacheHit"), r = i;
 		else {
 			t.perf.count("core::query::getRecord.miss");
-			let i = Hs({ context: t });
-			r = (await Zs({
+			let i = uc({ context: t });
+			r = (await yc({
 				context: t,
 				tagName: n.tagName
-			}))[0], r && Us({
+			}))[0], r && dc({
 				context: t,
 				records: [r],
 				readAt: i,
@@ -10678,32 +11100,32 @@ async function Q(e) {
 			});
 		}
 	} else {
-		let e = Fu(t) ? t.recordCache.get(n.id) : void 0;
+		let e = cd(t) ? t.recordCache.get(n.id) : void 0;
 		if (e) t.perf.count("core::query::getRecord.cacheHit"), r = e;
 		else {
 			t.perf.count("core::query::getRecord.miss");
-			let e = Hs({ context: t });
-			r = await cs({
+			let e = uc({ context: t });
+			r = await As({
 				context: t,
 				read: {
 					member: "get",
 					args: [n.id, t.documentId]
 				}
-			}), r && Us({
+			}), r && dc({
 				context: t,
 				records: [r],
 				readAt: e
 			});
 		}
 	}
-	if (r) return Qs({
+	if (r) return bc({
 		raw: r,
 		ref: n
 	});
 }
-function Qs(e) {
+function bc(e) {
 	let { raw: t, ref: n } = e;
-	return t.tagName !== n.tagName && p("ELEMENT_TAGNAME_MISMATCH", {
+	return t.tagName !== n.tagName && l("ELEMENT_TAGNAME_MISMATCH", {
 		detail: `Expected tagName '${n.tagName}', got '${t.tagName}' for id '${n.id}'`,
 		ref: n,
 		meta: {
@@ -10716,14 +11138,14 @@ function Qs(e) {
 		status: "unchanged"
 	};
 }
-async function $s(e) {
+async function xc(e) {
 	let { context: t, ref: n } = e;
-	if (g(n, { detail: "The record or ref is undefined" }), !("attributes" in n) || !Array.isArray(n.attributes)) return Q({
+	if (m(n, { detail: "The record or ref is undefined" }), !("attributes" in n) || !Array.isArray(n.attributes)) return Q({
 		context: t,
 		ref: n
 	});
 	if (t.stagedOperations.log.length > 0) {
-		let e = Cs({
+		let e = Gs({
 			stagedOperations: t.stagedOperations,
 			tagName: n.tagName,
 			id: n.id
@@ -10736,14 +11158,14 @@ async function $s(e) {
 		status: "unchanged"
 	};
 }
-async function ec(e) {
+async function Sc(e) {
 	let { context: t, refs: n } = e, r = n.map(() => void 0), i = [], a = [];
 	for (let [e, o] of n.entries()) {
 		if (o.id === void 0) {
 			i.push(e);
 			continue;
 		}
-		let n = nc({
+		let n = wc({
 			context: t,
 			ref: o,
 			id: o.id
@@ -10754,50 +11176,50 @@ async function ec(e) {
 		});
 	}
 	let o = i.map(function(e) {
-		return tc({
+		return Cc({
 			context: t,
 			refs: n,
 			position: e,
 			results: r
 		});
 	});
-	return await Promise.all([...o, rc({
+	return await Promise.all([...o, Tc({
 		context: t,
 		refs: n,
 		storePositions: a,
 		results: r
 	})]), r;
 }
-async function tc(e) {
+async function Cc(e) {
 	let { context: t, refs: n, position: r, results: i } = e;
 	i[r] = await Q({
 		context: t,
 		ref: n[r]
 	});
 }
-function nc(e) {
+function wc(e) {
 	let { context: t, ref: n, id: r } = e;
 	if (t.stagedOperations.log.length > 0) {
-		let e = Cs({
+		let e = Gs({
 			stagedOperations: t.stagedOperations,
 			tagName: n.tagName,
 			id: r
 		});
 		if (e) return { record: e.status === "deleted" ? void 0 : e };
 	}
-	let i = Fu(t) ? t.recordCache.get(r) : void 0;
-	if (i) return t.perf.count("core::query::getRecord.cacheHit"), { record: Qs({
+	let i = cd(t) ? t.recordCache.get(r) : void 0;
+	if (i) return t.perf.count("core::query::getRecord.cacheHit"), { record: bc({
 		raw: i,
 		ref: n
 	}) };
 }
-async function rc(e) {
+async function Tc(e) {
 	let { context: t, refs: n, storePositions: r, results: i } = e, a = [...new Set(r.map(({ id: e }) => e))];
 	if (a.length === 0) return;
 	a.forEach(function() {
 		t.perf.count("core::query::getRecord.miss");
 	});
-	let o = Hs({ context: t }), s = await cs({
+	let o = uc({ context: t }), s = await As({
 		context: t,
 		read: {
 			member: "getMany",
@@ -10808,20 +11230,54 @@ async function rc(e) {
 		let n = s[e];
 		n && c.set(t, n);
 	}
-	Us({
+	dc({
 		context: t,
 		records: [...c.values()],
 		readAt: o
 	});
 	for (let { position: e, id: t } of r) {
 		let r = c.get(t);
-		i[e] = r ? Qs({
+		i[e] = r ? bc({
 			raw: r,
 			ref: n[e]
 		}) : void 0;
 	}
 }
-async function ic(e) {
+function Ec(e) {
+	let { dialecteConfig: t, tagNames: n } = e;
+	return new Map(n.map((e) => [e, kc({
+		dialecteConfig: t,
+		tagName: e
+	})]));
+}
+function Dc(e) {
+	let { record: t, unwrapSet: n } = e;
+	return n.get(t.tagName)?.has(t.namespace.uri) ?? !1;
+}
+function Oc(e) {
+	let { tree: t, unwrapSet: n } = e;
+	function r(e) {
+		return e.flatMap((e) => Dc({
+			record: e,
+			unwrapSet: n
+		}) ? r(e.tree) : [{
+			...e,
+			tree: r(e.tree)
+		}]);
+	}
+	return {
+		...t,
+		tree: r(t.tree)
+	};
+}
+function kc(e) {
+	let { dialecteConfig: t, tagName: n } = e, r = o({
+		dialecteConfig: t,
+		tagName: n
+	});
+	return r.length === 0 ? /* @__PURE__ */ new Set([t.namespaces.default.uri]) : new Set(r.map((e) => e.uri));
+}
+async function Ac(e) {
 	let { context: t, ref: n, tagName: r } = e, i = await Q({
 		context: t,
 		ref: n
@@ -10834,13 +11290,19 @@ async function ic(e) {
 	});
 	let o = t.dialecteConfig.transparentElements;
 	if (!o?.length) return;
-	let s = i.children.filter((e) => o.includes(e.tagName));
-	for (let e of s) {
+	let s = Ec({
+		dialecteConfig: t.dialecteConfig,
+		tagNames: o
+	}), c = i.children.filter((e) => o.includes(e.tagName));
+	for (let e of c) {
 		let n = await Q({
 			context: t,
 			ref: e
 		});
-		if (!n) continue;
+		if (!n || !Dc({
+			record: n,
+			unwrapSet: s
+		})) continue;
 		let i = n.children.find((e) => e.tagName === r);
 		if (i) return Q({
 			context: t,
@@ -10848,52 +11310,58 @@ async function ic(e) {
 		});
 	}
 }
-function ac(e) {
+function jc(e) {
 	return "parent" in e;
 }
-async function oc(e) {
+async function Mc(e) {
 	let { context: t, links: n, known: r } = e, i = new Map(n.filter((e) => !r.has(e.id)).map((e) => [e.id, e]));
 	if (i.size === 0) return /* @__PURE__ */ new Map();
-	let a = await ec({
+	let a = await Sc({
 		context: t,
 		refs: [...i.values()]
 	});
 	return new Map(a.flatMap((e) => e ? [[e.id, e]] : []));
 }
-async function sc(e) {
-	let { context: t, refsOrRecords: n, tagName: r } = e, i = t.dialecteConfig.transparentElements ?? [], { parents: a, read: o } = await dc({
+async function Nc(e) {
+	let { context: t, refsOrRecords: n, tagName: r } = e, i = t.dialecteConfig.transparentElements ?? [], a = Ec({
+		dialecteConfig: t.dialecteConfig,
+		tagNames: i
+	}), { parents: o, read: s } = await Rc({
 		context: t,
 		refsOrRecords: n
-	}), s = a.map((e) => cc({
+	}), c = o.map((e) => Pc({
 		parent: e,
 		tagName: r,
 		transparentElements: i
-	})), c = await oc({
+	})), l = await Mc({
 		context: t,
-		known: o,
-		links: s.flatMap(({ direct: e, wrappers: t }) => [...e, ...t])
-	}), l = new Map([...o, ...c]), u = s.map(({ direct: e, wrappers: t }) => e.length > 0 ? e : t.flatMap((e) => lc({
-		record: uc({
-			known: l,
-			link: e
+		known: s,
+		links: c.flatMap(({ direct: e, wrappers: t }) => [...e, ...t])
+	}), u = new Map([...s, ...l]), d = c.map(({ direct: e, wrappers: t }) => e.length > 0 ? e : t.flatMap((e) => Ic({
+		record: Fc({
+			record: Lc({
+				known: u,
+				link: e
+			}),
+			transparent: a
 		}),
 		tagName: r
-	}))), d = await oc({
+	}))), f = await Mc({
 		context: t,
-		known: l,
-		links: u.flat()
-	}), f = new Map([...l, ...d]), p = /* @__PURE__ */ new Set();
-	return u.map((e) => e.flatMap((e) => {
-		let t = uc({
-			known: f,
+		known: u,
+		links: d.flat()
+	}), p = new Map([...u, ...f]), m = /* @__PURE__ */ new Set();
+	return d.map((e) => e.flatMap((e) => {
+		let t = Lc({
+			known: p,
 			link: e
 		});
 		if (!t) return [];
-		let n = p.has(t.id) ? { ...t } : t;
-		return p.add(t.id), [n];
+		let n = m.has(t.id) ? { ...t } : t;
+		return m.add(t.id), [n];
 	}));
 }
-function cc(e) {
+function Pc(e) {
 	let { parent: t, tagName: n, transparentElements: r } = e;
 	if (!t) return {
 		direct: [],
@@ -10908,13 +11376,20 @@ function cc(e) {
 		wrappers: t.children.filter((e) => r.includes(e.tagName))
 	};
 }
-function lc(e) {
+function Fc(e) {
+	let { record: t, transparent: n } = e;
+	return t && Dc({
+		record: t,
+		unwrapSet: n
+	}) ? t : void 0;
+}
+function Ic(e) {
 	let { record: t, tagName: n } = e;
 	return t ? t.children.filter((e) => e.tagName === n) : [];
 }
-function uc(e) {
+function Lc(e) {
 	let { known: t, link: n } = e, r = t.get(n.id);
-	return r && r.tagName !== n.tagName && p("ELEMENT_TAGNAME_MISMATCH", {
+	return r && r.tagName !== n.tagName && l("ELEMENT_TAGNAME_MISMATCH", {
 		detail: `Expected tagName '${n.tagName}', got '${r.tagName}' for id '${n.id}'`,
 		ref: n,
 		meta: {
@@ -10924,13 +11399,13 @@ function uc(e) {
 		}
 	}), r;
 }
-async function dc(e) {
-	let { context: t, refsOrRecords: n } = e, r = n.map((e) => ac(e) ? { children: e.children } : void 0), i = [...n.keys()].filter((e) => !ac(n[e]));
+async function Rc(e) {
+	let { context: t, refsOrRecords: n } = e, r = n.map((e) => jc(e) ? { children: e.children } : void 0), i = [...n.keys()].filter((e) => !jc(n[e]));
 	if (i.length === 0) return {
 		parents: r,
 		read: /* @__PURE__ */ new Map()
 	};
-	let a = await ec({
+	let a = await Sc({
 		context: t,
 		refs: i.map((e) => I(n[e]))
 	});
@@ -10940,17 +11415,17 @@ async function dc(e) {
 		read: new Map(a.flatMap((e) => e ? [[e.id, e]] : []))
 	};
 }
-async function fc(e) {
-	let { context: t, ref: n, tagName: r } = e, [i] = await sc({
+async function zc(e) {
+	let { context: t, ref: n, tagName: r } = e, [i] = await Nc({
 		context: t,
 		refsOrRecords: [I(n)],
 		tagName: r
 	});
 	return i ?? [];
 }
-async function pc(e) {
-	let { live: t } = Ds({
-		rawRecords: await cs({
+async function Bc(e) {
+	let { live: t } = Ys({
+		rawRecords: await As({
 			context: e,
 			read: {
 				member: "getByDocumentId",
@@ -10961,929 +11436,7 @@ async function pc(e) {
 	});
 	return t;
 }
-async function mc(e) {
-	let { context: t, refsOrRecords: n, options: r } = e, i = r?.depth ?? Infinity, a = r?.stopAtTagName, o = n.map(() => []), { starts: s, read: c } = await hc({
-		context: t,
-		refsOrRecords: n
-	}), l = new Map(c), u = [];
-	if (i > 0) for (let [e, t] of s.entries()) t?.parent && u.push({
-		position: e,
-		parent: t.parent
-	});
-	let d = /* @__PURE__ */ new Set();
-	for (; u.length > 0;) {
-		let e = await oc({
-			context: t,
-			links: u.map(({ parent: e }) => e),
-			known: l
-		});
-		for (let [t, n] of e) l.set(t, n);
-		let n = [];
-		for (let { position: e, parent: t } of u) {
-			let r = l.get(t.id);
-			!r || o[e].length >= l.size || (o[e].push(d.has(r.id) ? { ...r } : r), d.add(r.id), !(o[e].length >= i || a !== void 0 && r.tagName === a) && r.parent && n.push({
-				position: e,
-				parent: r.parent
-			}));
-		}
-		u = n;
-	}
-	return r?.order === "top-down" ? o.map((e) => [...e].reverse()) : o;
-}
-async function hc(e) {
-	let { context: t, refsOrRecords: n } = e, r = /* @__PURE__ */ new Map(), i = n.map(() => void 0), a = [], o = [];
-	for (let [e, t] of n.entries()) ac(t) ? i[e] = { parent: t.parent } : (a.push(e), o.push(I(t)));
-	if (o.length === 0) return {
-		starts: i,
-		read: r
-	};
-	let s = await ec({
-		context: t,
-		refs: o
-	});
-	for (let [e, t] of s.entries()) t && (i[a[e]] = { parent: t.parent }, r.set(t.id, t));
-	return {
-		starts: i,
-		read: r
-	};
-}
-async function gc(e) {
-	let { context: t, ref: n, options: r } = e, [i] = await mc({
-		context: t,
-		refsOrRecords: [n],
-		options: r
-	});
-	return i;
-}
-function _c(e) {
-	let { dialecteConfig: t, tagName: n, attributes: r = {} } = e, i = fe({
-		dialecteConfig: t,
-		tagName: n
-	}), a = [];
-	for (let [e, t] of Object.entries(r)) {
-		if (t === void 0 || e === "xsi:type" || i.has(e)) continue;
-		let n = (Array.isArray(t) ? t : [t]).filter(vc);
-		if (n.length === 0) return { kind: "unmatchable" };
-		a.push({
-			name: e,
-			values: n
-		});
-	}
-	return a.length === 0 ? { kind: "kept" } : {
-		kind: "pushed",
-		attributes: a
-	};
-}
-function vc(e) {
-	return typeof e == "string" && e !== "";
-}
-function yc(e) {
-	let { stagedOperations: t, tagName: n, attributes: r } = e, i = t.byAttribute.get(n);
-	if (!i || r.length === 0) return /* @__PURE__ */ new Set();
-	let a = r.map(function({ name: e, values: t }) {
-		let n = i.get(e);
-		return new Set(t.flatMap((e) => [...n?.get(e) ?? []]));
-	});
-	return new Set(yo(a));
-}
-function bc(e) {
-	let { stagedOperations: t, tagName: n, matches: r, pushed: i, stored: a } = e, { byId: o, appended: s } = t, c = new Map(a.map((e) => [e.id, e])), l = /* @__PURE__ */ new Set([...c.keys(), ...yc({
-		stagedOperations: t,
-		tagName: n,
-		attributes: i
-	})]), u = [], d = [];
-	for (let e of l) {
-		let t = xc({
-			id: e,
-			tagName: n,
-			byId: o,
-			storedById: c
-		});
-		if (!t || !r(t)) continue;
-		let i = s.get(e);
-		i === void 0 ? u.push(t) : d.push({
-			place: i,
-			record: t
-		});
-	}
-	return u.sort(ha), d.sort((e, t) => e.place - t.place), [...u, ...d.map(({ record: e }) => e)];
-}
-function xc(e) {
-	let { id: t, tagName: n, byId: r, storedById: i } = e, a = r.get(t);
-	if (!a) {
-		let e = i.get(t);
-		return e && {
-			...e,
-			status: "unchanged"
-		};
-	}
-	if (a.status !== "deleted" && ke(a.newRecord, n)) return {
-		...a.newRecord,
-		status: a.status
-	};
-}
-async function Sc(e) {
-	let { context: t, tagName: n, attributes: r } = e, i = _c({
-		dialecteConfig: t.dialecteConfig,
-		tagName: n,
-		attributes: r
-	});
-	if (i.kind === "unmatchable") return [];
-	let a = Dc({
-		dialecteConfig: t.dialecteConfig,
-		tagName: n,
-		attributes: r
-	});
-	if (i.kind === "pushed" && t.store.getByAttributes) return Cc({
-		context: t,
-		tagName: n,
-		attributes: a,
-		pushed: i.attributes
-	});
-	let o = await Xs({
-		context: t,
-		tagName: n
-	}), s = [];
-	for (let e of o) Ec({
-		dialecteConfig: t.dialecteConfig,
-		record: e,
-		attributeFilter: a
-	}) && s.push(e);
-	return s;
-}
-async function Cc(e) {
-	let { context: t, tagName: n, attributes: r, pushed: i } = e, a = await wc({
-		context: t,
-		tagName: n,
-		pushed: i
-	});
-	return bc({
-		stagedOperations: t.stagedOperations,
-		tagName: n,
-		matches: function(e) {
-			return Ec({
-				dialecteConfig: t.dialecteConfig,
-				record: e,
-				attributeFilter: r
-			});
-		},
-		pushed: i,
-		stored: a
-	});
-}
-async function wc(e) {
-	let { context: t, tagName: n, pushed: r } = e, i = t.kind === "transaction" ? t.readCache : void 0;
-	if (i) {
-		let e = zs({
-			cache: i,
-			tagName: n,
-			attributes: r
-		});
-		if (e) return t.perf.count(As.hit), e;
-		if (await Tc({
-			context: t,
-			cache: i,
-			lookups: Is({
-				cache: i,
-				tagName: n
-			})
-		})) {
-			await Js({
-				cache: i,
-				tagName: n,
-				read: function() {
-					return t.perf.count(As.complete), Zs({
-						context: t,
-						tagName: n
-					});
-				}
-			});
-			let e = zs({
-				cache: i,
-				tagName: n,
-				attributes: r
-			});
-			if (e) return e;
-		}
-	}
-	let a = Hs({ context: t }), o = await cs({
-		context: t,
-		read: {
-			member: "getByAttributes",
-			args: [{
-				documentId: t.documentId,
-				tagName: n,
-				attributes: r
-			}]
-		}
-	});
-	return Us({
-		context: t,
-		records: o,
-		readAt: a
-	}), o;
-}
-async function Tc(e) {
-	let { context: t, cache: n, lookups: r } = e;
-	return r < 8 ? !1 : r >= Ls({ documentCount: await Ks({
-		context: t,
-		cache: n
-	}) });
-}
-function Ec(e) {
-	let { dialecteConfig: t, record: n, attributeFilter: r } = e;
-	if (!r || Object.keys(r).length === 0) return !0;
-	let i = kc({
-		dialecteConfig: t,
-		record: n
-	});
-	for (let [e, a] of Object.entries(r)) {
-		if (a === void 0) continue;
-		let r = i(e, a);
-		if (e === "xsi:type") {
-			if (!Oc({
-				dialecteConfig: t,
-				record: n,
-				expected: r
-			})) return !1;
-			continue;
-		}
-		let o = n.attributes.find((t) => t.name === e)?.value ?? "";
-		if (o === "") return !1;
-		if (r instanceof Set) {
-			if (!r.has(o)) return !1;
-		} else if (Array.isArray(r)) {
-			if (!r.some((e) => o === e)) return !1;
-		} else if (o !== r) return !1;
-	}
-	return !0;
-}
-function Dc(e) {
-	let { dialecteConfig: t, tagName: n, attributes: r } = e;
-	if (!r) return r;
-	let i = fe({
-		dialecteConfig: t,
-		tagName: n
-	}), a = Object.entries(r).map(function([e, t]) {
-		return [e, e !== "xsi:type" && !i.has(e) && Array.isArray(t) ? new Set(t) : t];
-	});
-	return Object.fromEntries(a);
-}
-function Oc(e) {
-	let { dialecteConfig: t, record: n, expected: r } = e, i = n.attributes.find(ie);
-	if (i === void 0 || i.value === "") return !1;
-	let a = me({
-		dialecteConfig: t,
-		value: i.value,
-		namespaceOf: k({ dialecteConfig: t })
-	}), o = k({ dialecteConfig: t });
-	return (Array.isArray(r) ? r : [r]).filter((e) => typeof e == "string").some((e) => me({
-		dialecteConfig: t,
-		value: e,
-		namespaceOf: o
-	}) === a);
-}
-function kc(e) {
-	let { dialecteConfig: t, record: n } = e, r = fe({
-		dialecteConfig: t,
-		tagName: n.tagName
-	});
-	if (r.size === 0) return Ac;
-	let i, a = !1;
-	function s() {
-		return a || (i = Te({
-			dialecteConfig: t,
-			record: n
-		})), a = !0, i;
-	}
-	let c = k({ dialecteConfig: t });
-	return function(e, i) {
-		if (!r.has(e)) return i;
-		let a = s();
-		if (a === void 0) return i;
-		let l = n.attributes.find((t) => t.name === e), u = l === void 0 ? void 0 : Ee({
-			definition: a,
-			attribute: l
-		});
-		if (u === void 0 || !o(u)) return i;
-		let d = u;
-		function f(e) {
-			return typeof e == "string" ? pe({
-				dialecteConfig: t,
-				type: d,
-				value: e,
-				namespaceOf: c
-			}) : e;
-		}
-		return Array.isArray(i) ? i.map(f) : f(i);
-	};
-}
-function Ac(e, t) {
-	return t;
-}
-function jc(e) {
-	let { omit: t, dialecteConfig: n } = e, r = /* @__PURE__ */ new Set(), i = [];
-	if (!t) return {
-		dialecteConfig: n,
-		unconditional: r,
-		conditional: i
-	};
-	for (let e of t) if (typeof e == "string") r.add(e);
-	else {
-		let t = Object.keys(e)[0], n = e[t];
-		n?.where ? i.push({
-			tagName: t,
-			where: n.where
-		}) : r.add(t);
-	}
-	return {
-		dialecteConfig: n,
-		unconditional: r,
-		conditional: i
-	};
-}
-function Mc(e) {
-	return e.unconditional.size > 0 || e.conditional.length > 0;
-}
-function Nc(e) {
-	let { record: t, omitSpec: n } = e;
-	if (n.unconditional.has(t.tagName)) return !0;
-	for (let e of n.conditional) if (e.tagName === t.tagName && Ec({
-		dialecteConfig: n.dialecteConfig,
-		record: t,
-		attributeFilter: e.where
-	})) return !0;
-	return !1;
-}
-function Pc(e) {
-	if (typeof e == "string") return {
-		mode: "flat",
-		targets: [{ tagName: e }],
-		allTags: /* @__PURE__ */ new Set([e])
-	};
-	if (Array.isArray(e)) {
-		let t = [], n = /* @__PURE__ */ new Set();
-		for (let r of e) if (typeof r == "string") t.push({ tagName: r }), n.add(r);
-		else for (let [e, i] of Object.entries(r)) t.push({
-			tagName: e,
-			where: i?.where
-		}), n.add(e);
-		return {
-			mode: "flat",
-			targets: t,
-			allTags: n
-		};
-	}
-	let t = e;
-	return {
-		mode: "path",
-		paths: Fc({ entries: t }),
-		allTags: new Set(Lc({ entries: t }))
-	};
-}
-function Fc(e) {
-	let t = [];
-	for (let [n, r] of Object.entries(e.entries)) {
-		if (n === "where") continue;
-		let e = Ic({
-			tagName: n,
-			value: r
-		});
-		e && t.push(e);
-	}
-	return t;
-}
-function Ic(e) {
-	let { tagName: t, value: n } = e;
-	if (n === !0) return {
-		tagName: t,
-		where: void 0,
-		children: [],
-		isLeaf: !0
-	};
-	if (typeof n != "object" || !n) return;
-	let r = n, i = r.where, a = Object.keys(r).filter((e) => e !== "where");
-	return a.length === 0 ? {
-		tagName: t,
-		where: i,
-		children: [],
-		isLeaf: !0
-	} : {
-		tagName: t,
-		where: i,
-		children: Fc({ entries: Object.fromEntries(a.map((e) => [e, r[e]])) }),
-		isLeaf: !1
-	};
-}
-function Lc(e) {
-	return Object.entries(e.entries).flatMap(function([e, t]) {
-		return e === "where" ? [] : [e, ...typeof t == "object" && t ? Lc({ entries: t }) : []];
-	});
-}
-function Rc(e) {
-	let { dialecteConfig: t, record: n, where: r } = e;
-	return !r || Ec({
-		dialecteConfig: t,
-		record: n,
-		attributeFilter: r
-	});
-}
-function zc(e) {
-	return new Map([...e.allTags].map((e) => [e, /* @__PURE__ */ new Map()]));
-}
-function Bc(e) {
-	let t = {};
-	for (let [n, r] of e.entries()) t[n] = Array.from(r.values());
-	return t;
-}
-var Vc = 1 / 17;
-function Hc(e) {
-	let { context: t } = e, n = /* @__PURE__ */ new Map(), r, i, a = 0, o;
-	function s(e) {
-		return !t.stagedOperations.byId.has(e) && !(Fu(t) && t.recordCache.has(e));
-	}
-	async function c(e) {
-		if (r) return r;
-		if (!(e === 0 || a + e <= 128)) {
-			if (o === void 0) {
-				t.perf.count("core::store::count");
-				let e = await t.store.count(t.documentId);
-				o = Math.max(128, Math.ceil(e * Vc));
-			}
-			if (!(a + e <= o)) return r = await pc(t), r;
-		}
-	}
-	function l(e, t) {
-		return t && t.tagName !== e.tagName && p("ELEMENT_TAGNAME_MISMATCH", {
-			detail: `Expected tagName '${e.tagName}', got '${t.tagName}' for id '${e.id}'`,
-			ref: e
-		}), t;
-	}
-	async function u(e) {
-		if (e.id === void 0) return Q({
-			context: t,
-			ref: e
-		});
-		let i = e;
-		if (r) return l(i, r.get(i.id));
-		if (n.has(i.id)) return l(i, n.get(i.id));
-		let o = s(i.id), u = o ? await c(1) : void 0;
-		if (u) return l(i, u.get(i.id));
-		o && a++;
-		let d = await Q({
-			context: t,
-			ref: i
-		});
-		return n.set(i.id, d), d;
-	}
-	async function d(e) {
-		if (!r) {
-			let r = /* @__PURE__ */ new Map();
-			for (let t of e) t.id === void 0 || n.has(t.id) || r.has(t.id) || r.set(t.id, t);
-			let i = [...r.keys()].filter(s).length;
-			if (!await c(i)) {
-				a += i;
-				let e = [...r.values()], o = await Promise.all(e.map((e) => Q({
-					context: t,
-					ref: e
-				})));
-				e.forEach((e, t) => n.set(e.id, o[t]));
-			}
-		}
-		return Promise.all(e.map((e) => u(e)));
-	}
-	function f(e, t) {
-		if (!i) {
-			i = /* @__PURE__ */ new Map();
-			for (let t of e.values()) {
-				let e = i.get(t.tagName);
-				e ? e.push(t) : i.set(t.tagName, [t]);
-			}
-		}
-		return i.get(t) ?? [];
-	}
-	async function m(e) {
-		let n = r ?? await c(1);
-		return n ? f(n, e) : (a++, Xs({
-			context: t,
-			tagName: e
-		}));
-	}
-	return {
-		get: u,
-		getMany: d,
-		byTag: m
-	};
-}
-async function Uc(e) {
-	let { context: t, root: n, collectSpec: r, omitSpec: i, collected: a } = e, o = Hc({ context: t });
-	r.mode === "flat" ? await Wc({
-		context: t,
-		source: o,
-		root: n,
-		collectSpec: r,
-		omitSpec: i,
-		collected: a
-	}) : await Kc({
-		context: t,
-		source: o,
-		record: n,
-		pathNodes: r.paths,
-		omitSpec: i,
-		collected: a
-	});
-}
-async function Wc(e) {
-	let { context: t, source: n, root: r, collectSpec: i, omitSpec: a, collected: o } = e, s = !r.parent && !Mc(a), c = Gc({
-		source: n,
-		rootId: r.id,
-		omitSpec: a
-	});
-	for (let e of i.targets) {
-		if (a.unconditional.has(e.tagName)) continue;
-		let r = await n.byTag(e.tagName);
-		for (let n of r) Rc({
-			dialecteConfig: t.dialecteConfig,
-			record: n,
-			where: e.where
-		}) && (s ? !Nc({
-			record: n,
-			omitSpec: a
-		}) : await c.isUnderRoot(n)) && o.get(e.tagName).set(n.id, n);
-	}
-}
-function Gc(e) {
-	let { source: t, rootId: n, omitSpec: r } = e, i = /* @__PURE__ */ new Map();
-	async function a(e) {
-		if (Nc({
-			record: e,
-			omitSpec: r
-		})) return !1;
-		if (e.id === n) return !0;
-		let a = [e.id], o = e, s;
-		for (;;) {
-			let e = o.parent;
-			if (!e || r.unconditional.has(e.tagName)) {
-				s = !1;
-				break;
-			}
-			if (e.id === n) {
-				s = !0;
-				break;
-			}
-			let c = i.get(e.id);
-			if (c !== void 0) {
-				s = c;
-				break;
-			}
-			let l = await t.get(I(e));
-			if (!l || Nc({
-				record: l,
-				omitSpec: r
-			})) {
-				i.set(e.id, !1), s = !1;
-				break;
-			}
-			a.push(l.id), o = l;
-		}
-		for (let e of a) i.set(e, s);
-		return s;
-	}
-	return { isUnderRoot: a };
-}
-async function Kc(e) {
-	let { context: t, source: n, record: r, pathNodes: i, omitSpec: a, collected: o } = e;
-	if (!r.children?.length) return;
-	let s = new Set(i.map((e) => e.tagName));
-	for (let e of i) {
-		let i = await qc({
-			context: t,
-			source: n,
-			record: r,
-			tagName: e.tagName,
-			where: e.where,
-			omitSpec: a,
-			stopAtTagNames: s
-		});
-		for (let r of i) o.get(e.tagName).set(r.id, r), !e.isLeaf && e.children.length > 0 && await Kc({
-			context: t,
-			source: n,
-			record: r,
-			pathNodes: e.children,
-			omitSpec: a,
-			collected: o
-		});
-	}
-}
-async function qc(e) {
-	let { context: t, source: n, record: r, tagName: i, where: a, omitSpec: o, stopAtTagNames: s } = e, c = [];
-	if (!r.children?.length) return c;
-	let l = [], u = await Jc({
-		source: n,
-		record: r,
-		omitSpec: o
-	});
-	for (l.push(...u); l.length > 0;) {
-		let e = l.shift();
-		if (e.tagName === i) Rc({
-			dialecteConfig: t.dialecteConfig,
-			record: e,
-			where: a
-		}) && c.push(e);
-		else if (!(s.has(e.tagName) && e.tagName !== i) && e.children?.length) {
-			let t = await Jc({
-				source: n,
-				record: e,
-				omitSpec: o
-			});
-			l.push(...t);
-		}
-	}
-	return c;
-}
-async function Jc(e) {
-	let { source: t, record: n, omitSpec: r } = e;
-	if (!n.children?.length) return [];
-	let i = n.children.filter((e) => !r.unconditional.has(e.tagName));
-	return i.length ? (await t.getMany(i.map((e) => I(e)))).filter((e) => e !== void 0 && !Nc({
-		record: e,
-		omitSpec: r
-	})) : [];
-}
-async function Yc(e) {
-	let { context: t, refsOrRecords: n, options: r } = e;
-	if (!r) return await Zc({
-		context: t,
-		refsOrRecords: n
-	});
-	let i = Pc(r.collect), a = jc({
-		omit: r.omit,
-		dialecteConfig: t.dialecteConfig
-	}), o = await Xc({
-		context: t,
-		refsOrRecords: n
-	}), s = o.map(() => zc(i)), c = [], l = [];
-	for (let [e, n] of o.entries()) n && (i.mode === "flat" && n.parent ? c.push({
-		position: e,
-		record: n
-	}) : l.push(Uc({
-		context: t,
-		root: n,
-		collectSpec: i,
-		omitSpec: a,
-		collected: s[e]
-	})));
-	let u = i.mode === "flat" ? Qc({ scopes: c }).map((e) => $c({
-		context: t,
-		scopes: e,
-		collectSpec: i,
-		omitSpec: a,
-		answers: s
-	})) : [];
-	return await Promise.all([...u, ...l]), s.map((e) => Bc(e));
-}
-async function Xc(e) {
-	let { context: t, refsOrRecords: n } = e, r = n.map((e) => ac(e) ? e : void 0), i = [...n.keys()].filter((e) => !ac(n[e]));
-	if (i.length === 0) return r;
-	let a = await ec({
-		context: t,
-		refs: i.map((e) => I(n[e]))
-	});
-	for (let [e, t] of a.entries()) r[i[e]] = t;
-	return r;
-}
-async function Zc(e) {
-	let { context: t, refsOrRecords: n } = e, r = /* @__PURE__ */ new Map();
-	for (let [e, t] of n.entries()) {
-		let n = r.get(t.tagName);
-		n ? n.push(e) : r.set(t.tagName, [e]);
-	}
-	let i = n.map(() => ({})), a = t.dialecteConfig.descendants;
-	return await Promise.all([...r].map(async function([e, r]) {
-		let o = [...a[e] ?? []], s = await Yc({
-			context: t,
-			refsOrRecords: r.map((e) => n[e]),
-			options: { collect: o }
-		});
-		for (let [e, t] of r.entries()) i[t] = s[e];
-	})), i;
-}
-function Qc(e) {
-	let t = [];
-	for (let n of e.scopes) {
-		let { id: e } = n.record, r = JSON.stringify([n.record.attributes, n.record.children]), i = t.find(({ contentById: t }) => {
-			let n = t.get(e);
-			return n === void 0 || n === r;
-		});
-		i ? (i.scopes.push(n), i.contentById.set(e, r)) : t.push({
-			scopes: [n],
-			contentById: /* @__PURE__ */ new Map([[e, r]])
-		});
-	}
-	return t.map(({ scopes: e }) => e);
-}
-async function $c(e) {
-	let { context: t, scopes: n, collectSpec: r, omitSpec: i, answers: a } = e, o = nl({
-		targets: r.targets,
-		omitSpec: i
-	});
-	if (o.size === 0) return;
-	let s = rl({
-		dialecteConfig: t.dialecteConfig,
-		collected: new Set(o.keys())
-	}), c = /* @__PURE__ */ new Map(), l = /* @__PURE__ */ new Map(), u = [];
-	for (let { position: e, record: t } of n) {
-		let n = c.get(t.id);
-		if (n) {
-			n.scopeOf.push(e);
-			continue;
-		}
-		let r = {
-			record: t,
-			scopeOf: [e]
-		};
-		c.set(t.id, r), l.set(t.id, t), i.unconditional.has(t.tagName) || u.push(r);
-	}
-	for (; u.length > 0;) {
-		let e = [], n = /* @__PURE__ */ new Map();
-		for (let t of u) for (let r of t.record.children ?? []) {
-			if (i.unconditional.has(r.tagName) || !o.has(r.tagName) && !s(r.tagName)) continue;
-			let a = c.get(r.id);
-			a ? Nc({
-				record: a.record,
-				omitSpec: i
-			}) || (a.parentId = t.record.id) : (e.push(r), n.set(r.id, t.record.id));
-		}
-		if (e.length === 0) break;
-		let r = await oc({
-			context: t,
-			links: e,
-			known: l
-		});
-		for (let [e, t] of r) l.set(e, t);
-		let a = [];
-		for (let e of r.values()) {
-			if (Nc({
-				record: e,
-				omitSpec: i
-			})) continue;
-			let t = {
-				record: e,
-				scopeOf: [],
-				parentId: n.get(e.id)
-			};
-			c.set(e.id, t), s(e.tagName) && a.push(t);
-		}
-		u = a;
-	}
-	el({
-		context: t,
-		nodes: c,
-		targets: o,
-		omitSpec: i,
-		answers: a
-	});
-}
-function el(e) {
-	let { context: t, nodes: n, targets: r, omitSpec: i, answers: a } = e, o = tl({ nodes: n }), s = /* @__PURE__ */ new Set(), c = [...n.values()].map(({ record: e }) => e).sort(ha);
-	for (let e of c) {
-		let n = r.get(e.tagName);
-		if (n && !Nc({
-			record: e,
-			omitSpec: i
-		}) && n.some((n) => Rc({
-			dialecteConfig: t.dialecteConfig,
-			record: e,
-			where: n
-		}))) for (let t of o(e.id)) a[t].get(e.tagName).set(e.id, s.has(e.id) ? { ...e } : e), s.add(e.id);
-	}
-}
-function tl(e) {
-	let { nodes: t } = e, n = /* @__PURE__ */ new Map();
-	function r(e) {
-		let i = n.get(e);
-		if (i) return i;
-		let a = t.get(e);
-		if (!a) return [];
-		let o = [...a.scopeOf];
-		if (n.set(e, o), a.parentId !== void 0) for (let e of r(a.parentId)) o.includes(e) || o.push(e);
-		return o;
-	}
-	return r;
-}
-function nl(e) {
-	let t = /* @__PURE__ */ new Map();
-	for (let { tagName: n, where: r } of e.targets) {
-		if (e.omitSpec.unconditional.has(n)) continue;
-		let i = t.get(n);
-		i ? i.push(r) : t.set(n, [r]);
-	}
-	return t;
-}
-function rl(e) {
-	let { dialecteConfig: t, collected: n } = e, r = t.descendants, i = new Set(t.transparentElements ?? []), a = [...n].some((e) => r[e] === void 0), o = /* @__PURE__ */ new Map();
-	function s(e) {
-		return r[e] === void 0 || i.has(e) || t.definition[e]?.children.any === !0;
-	}
-	return function(e) {
-		if (a) return !0;
-		let t = o.get(e);
-		if (t !== void 0) return t;
-		let i = r[e], c = s(e) || (i ?? []).some((e) => n.has(e) || s(e));
-		return o.set(e, c), c;
-	};
-}
-async function il(e) {
-	let { context: t, ref: n, options: r } = e, [i] = await Yc({
-		context: t,
-		refsOrRecords: [n],
-		options: r
-	});
-	return i;
-}
-async function al(e) {
-	let { context: t, ref: n, name: r, namespace: i, defaults: a } = e, o = await $s({
-		context: t,
-		ref: n
-	});
-	if (!o) return "";
-	let { dialecteConfig: s } = t;
-	return Ye({
-		record: o,
-		dialecteConfig: s,
-		name: r,
-		namespace: i,
-		defaults: a
-	});
-}
-async function ol(e) {
-	let { context: t, ref: n, name: r, namespace: i, defaults: a } = e, o = await $s({
-		context: t,
-		ref: n
-	});
-	if (!o) return;
-	let { dialecteConfig: s } = t;
-	return Ye({
-		record: o,
-		dialecteConfig: s,
-		name: r,
-		namespace: i,
-		defaults: a,
-		fullObject: !0
-	});
-}
-async function sl(e) {
-	let { context: t, ref: n, namespace: r, defaults: i } = e, a = await $s({
-		context: t,
-		ref: n
-	});
-	if (!a) return {};
-	let { dialecteConfig: o } = t;
-	return R({
-		record: a,
-		dialecteConfig: o,
-		namespace: r,
-		defaults: i
-	});
-}
-async function cl(e) {
-	let { context: t, ref: n, defaults: r } = e, i = await $s({
-		context: t,
-		ref: n
-	});
-	if (!i) return [];
-	let { dialecteConfig: a } = t;
-	return R({
-		record: i,
-		dialecteConfig: a,
-		defaults: r,
-		fullObject: !0
-	});
-}
-async function ll(e) {
-	let { context: t, ref: n } = e, r = await Q({
-		context: t,
-		ref: n
-	});
-	if (r) return O({
-		dialecteConfig: t.dialecteConfig,
-		record: r
-	});
-}
-function ul(e) {
-	let { tree: t, unwrapTagNames: n } = e;
-	function r(e) {
-		return e.flatMap((e) => n.includes(e.tagName) ? r(e.tree) : [{
-			...e,
-			tree: r(e.tree)
-		}]);
-	}
-	return {
-		...t,
-		tree: r(t.tree)
-	};
-}
-function dl(e) {
+function Vc(e) {
 	let { omit: t, dialecteConfig: n } = e, r = /* @__PURE__ */ new Set(), i = [];
 	if (!t) return {
 		dialecteConfig: n,
@@ -11908,38 +11461,38 @@ function dl(e) {
 		conditional: i
 	};
 }
-function fl(e) {
+function Hc(e) {
 	let { record: t, compiledOmit: n } = e;
-	return n.unconditional.has(t.tagName) ? !0 : n.conditional.some((e) => e.scope === "self" && e.tagName === t.tagName && Ec({
+	return n.unconditional.has(t.tagName) ? !0 : n.conditional.some((e) => e.scope === "self" && e.tagName === t.tagName && il({
 		dialecteConfig: n.dialecteConfig,
 		record: t,
 		attributeFilter: e.where
 	}));
 }
-function pl(e) {
+function Uc(e) {
 	let { record: t, compiledOmit: n } = e;
-	return n.conditional.some((e) => e.scope === "children" && e.tagName === t.tagName && Ec({
+	return n.conditional.some((e) => e.scope === "children" && e.tagName === t.tagName && il({
 		dialecteConfig: n.dialecteConfig,
 		record: t,
 		attributeFilter: e.where
 	}));
 }
-function ml(e) {
+function Wc(e) {
 	let { tree: t, omit: n, dialecteConfig: r } = e;
 	if (!n?.length) return t;
-	let i = dl({
+	let i = Vc({
 		omit: n,
 		dialecteConfig: r
 	});
 	function a(e) {
-		if (pl({
+		if (Uc({
 			record: e,
 			compiledOmit: i
 		})) return {
 			...e,
 			tree: []
 		};
-		let t = e.tree.filter((e) => !fl({
+		let t = e.tree.filter((e) => !Hc({
 			record: e,
 			compiledOmit: i
 		})).map((e) => a(e));
@@ -11950,11 +11503,11 @@ function ml(e) {
 	}
 	return a(t);
 }
-function hl(e) {
+function Gc(e) {
 	let { tree: t, childrenConfig: n, definition: r } = e;
 	function i(e) {
 		if (e.tree.length === 0) return e;
-		let t = ue({
+		let t = g({
 			parentTagName: e.tagName,
 			children: e.tree.map(i),
 			childrenConfig: n,
@@ -11967,69 +11520,993 @@ function hl(e) {
 	}
 	return i(t);
 }
-var gl = /* @__PURE__ */ new Set(["where", "recursive"]);
+async function Kc(e) {
+	let { context: t, refsOrRecords: n, options: r } = e, i = r?.depth ?? Infinity, a = r?.stopAtTagName, o = Ec({
+		dialecteConfig: t.dialecteConfig,
+		tagNames: r?.unwrap ?? t.dialecteConfig.transparentElements ?? []
+	}), s = n.map(() => []), { starts: c, read: l } = await qc({
+		context: t,
+		refsOrRecords: n
+	}), u = new Map(l), d = [];
+	if (i > 0) for (let [e, t] of c.entries()) t?.parent && d.push({
+		position: e,
+		parent: t.parent
+	});
+	let f = /* @__PURE__ */ new Set(), p = n.map(() => 0);
+	for (; d.length > 0;) {
+		let e = await Mc({
+			context: t,
+			links: d.map(({ parent: e }) => e),
+			known: u
+		});
+		for (let [t, n] of e) u.set(t, n);
+		let n = [];
+		for (let { position: e, parent: t } of d) {
+			let r = u.get(t.id);
+			!r || p[e] >= u.size || (p[e] += 1, Dc({
+				record: r,
+				unwrapSet: o
+			}) ? r.parent && n.push({
+				position: e,
+				parent: r.parent
+			}) : (s[e].push(f.has(r.id) ? { ...r } : r), f.add(r.id), !(s[e].length >= i || a !== void 0 && r.tagName === a) && r.parent && n.push({
+				position: e,
+				parent: r.parent
+			})));
+		}
+		d = n;
+	}
+	return r?.order === "top-down" ? s.map((e) => [...e].reverse()) : s;
+}
+async function qc(e) {
+	let { context: t, refsOrRecords: n } = e, r = /* @__PURE__ */ new Map(), i = n.map(() => void 0), a = [], o = [];
+	for (let [e, t] of n.entries()) jc(t) ? i[e] = { parent: t.parent } : (a.push(e), o.push(I(t)));
+	if (o.length === 0) return {
+		starts: i,
+		read: r
+	};
+	let s = await Sc({
+		context: t,
+		refs: o
+	});
+	for (let [e, t] of s.entries()) t && (i[a[e]] = { parent: t.parent }, r.set(t.id, t));
+	return {
+		starts: i,
+		read: r
+	};
+}
+async function Jc(e) {
+	let { context: t, ref: n, options: r } = e, [i] = await Kc({
+		context: t,
+		refsOrRecords: [n],
+		options: r
+	});
+	return i;
+}
+function Yc(e) {
+	let { dialecteConfig: t, tagName: n, attributes: r = {} } = e, i = S({
+		dialecteConfig: t,
+		tagName: n
+	}), a = [];
+	for (let [e, t] of Object.entries(r)) {
+		if (t === void 0 || e === "xsi:type" || i.has(e)) continue;
+		let n = (Array.isArray(t) ? t : [t]).filter(Xc);
+		if (n.length === 0) return { kind: "unmatchable" };
+		a.push({
+			name: e,
+			values: n
+		});
+	}
+	return a.length === 0 ? { kind: "kept" } : {
+		kind: "pushed",
+		attributes: a
+	};
+}
+function Xc(e) {
+	return typeof e == "string" && e !== "";
+}
+function Zc(e) {
+	let { stagedOperations: t, tagName: n, attributes: r } = e, i = t.byAttribute.get(n);
+	if (!i || r.length === 0) return /* @__PURE__ */ new Set();
+	let a = r.map(function({ name: e, values: t }) {
+		let n = i.get(e);
+		return new Set(t.flatMap((e) => [...n?.get(e) ?? []]));
+	});
+	return new Set(Ro(a));
+}
+function Qc(e) {
+	let { stagedOperations: t, tagName: n, matches: r, pushed: i, stored: a } = e, { byId: o, appended: s } = t, c = new Map(a.map((e) => [e.id, e])), l = /* @__PURE__ */ new Set([...c.keys(), ...Zc({
+		stagedOperations: t,
+		tagName: n,
+		attributes: i
+	})]), u = [], d = [];
+	for (let e of l) {
+		let t = $c({
+			id: e,
+			tagName: n,
+			byId: o,
+			storedById: c
+		});
+		if (!t || !r(t)) continue;
+		let i = s.get(e);
+		i === void 0 ? u.push(t) : d.push({
+			place: i,
+			record: t
+		});
+	}
+	return u.sort(_a), d.sort((e, t) => e.place - t.place), [...u, ...d.map(({ record: e }) => e)];
+}
+function $c(e) {
+	let { id: t, tagName: n, byId: r, storedById: i } = e, a = r.get(t);
+	if (!a) {
+		let e = i.get(t);
+		return e && {
+			...e,
+			status: "unchanged"
+		};
+	}
+	if (a.status !== "deleted" && Ae(a.newRecord, n)) return {
+		...a.newRecord,
+		status: a.status
+	};
+}
+async function el(e) {
+	let { context: t, tagName: n, attributes: r } = e, i = Yc({
+		dialecteConfig: t.dialecteConfig,
+		tagName: n,
+		attributes: r
+	});
+	if (i.kind === "unmatchable") return [];
+	let a = al({
+		dialecteConfig: t.dialecteConfig,
+		tagName: n,
+		attributes: r
+	});
+	if (i.kind === "pushed" && t.store.getByAttributes) return tl({
+		context: t,
+		tagName: n,
+		attributes: a,
+		pushed: i.attributes
+	});
+	let o = await vc({
+		context: t,
+		tagName: n
+	}), s = [];
+	for (let e of o) il({
+		dialecteConfig: t.dialecteConfig,
+		record: e,
+		attributeFilter: a
+	}) && s.push(e);
+	return s;
+}
+async function tl(e) {
+	let { context: t, tagName: n, attributes: r, pushed: i } = e, a = await nl({
+		context: t,
+		tagName: n,
+		pushed: i
+	});
+	return Qc({
+		stagedOperations: t.stagedOperations,
+		tagName: n,
+		matches: function(e) {
+			return il({
+				dialecteConfig: t.dialecteConfig,
+				record: e,
+				attributeFilter: r
+			});
+		},
+		pushed: i,
+		stored: a
+	});
+}
+async function nl(e) {
+	let { context: t, tagName: n, pushed: r } = e, i = t.kind === "transaction" ? t.readCache : void 0;
+	if (i) {
+		let e = sc({
+			cache: i,
+			tagName: n,
+			attributes: r
+		});
+		if (e) return t.perf.count(Qs.hit), e;
+		if (await rl({
+			context: t,
+			cache: i,
+			lookups: ic({
+				cache: i,
+				tagName: n
+			})
+		})) {
+			await gc({
+				cache: i,
+				tagName: n,
+				read: function() {
+					return t.perf.count(Qs.complete), yc({
+						context: t,
+						tagName: n
+					});
+				}
+			});
+			let e = sc({
+				cache: i,
+				tagName: n,
+				attributes: r
+			});
+			if (e) return e;
+		}
+	}
+	let a = uc({ context: t }), o = await As({
+		context: t,
+		read: {
+			member: "getByAttributes",
+			args: [{
+				documentId: t.documentId,
+				tagName: n,
+				attributes: r
+			}]
+		}
+	});
+	return dc({
+		context: t,
+		records: o,
+		readAt: a
+	}), o;
+}
+async function rl(e) {
+	let { context: t, cache: n, lookups: r } = e;
+	return r < 8 ? !1 : r >= ac({ documentCount: await mc({
+		context: t,
+		cache: n
+	}) });
+}
+function il(e) {
+	let { dialecteConfig: t, record: n, attributeFilter: r } = e;
+	if (!r || Object.keys(r).length === 0) return !0;
+	let i = sl({
+		dialecteConfig: t,
+		record: n
+	});
+	for (let [e, a] of Object.entries(r)) {
+		if (a === void 0) continue;
+		let r = i(e, a);
+		if (e === "xsi:type") {
+			if (!ol({
+				dialecteConfig: t,
+				record: n,
+				expected: r
+			})) return !1;
+			continue;
+		}
+		let o = n.attributes.find((t) => t.name === e)?.value ?? "";
+		if (o === "") return !1;
+		if (r instanceof Set) {
+			if (!r.has(o)) return !1;
+		} else if (Array.isArray(r)) {
+			if (!r.some((e) => o === e)) return !1;
+		} else if (o !== r) return !1;
+	}
+	return !0;
+}
+function al(e) {
+	let { dialecteConfig: t, tagName: n, attributes: r } = e;
+	if (!r) return r;
+	let i = S({
+		dialecteConfig: t,
+		tagName: n
+	}), a = Object.entries(r).map(function([e, t]) {
+		return [e, e !== "xsi:type" && !i.has(e) && Array.isArray(t) ? new Set(t) : t];
+	});
+	return Object.fromEntries(a);
+}
+function ol(e) {
+	let { dialecteConfig: t, record: r, expected: i } = e, a = r.attributes.find(ae);
+	if (a === void 0 || a.value === "") return !1;
+	let o = n({
+		dialecteConfig: t,
+		value: a.value,
+		namespaceOf: T({ dialecteConfig: t })
+	}), s = T({ dialecteConfig: t });
+	return (Array.isArray(i) ? i : [i]).filter((e) => typeof e == "string").some((e) => n({
+		dialecteConfig: t,
+		value: e,
+		namespaceOf: s
+	}) === o);
+}
+function sl(e) {
+	let { dialecteConfig: t, record: n } = e, r = S({
+		dialecteConfig: t,
+		tagName: n.tagName
+	});
+	if (r.size === 0) return cl;
+	let i, a = !1;
+	function o() {
+		return a || (i = Ee({
+			dialecteConfig: t,
+			record: n
+		})), a = !0, i;
+	}
+	let s = T({ dialecteConfig: t });
+	return function(e, i) {
+		if (!r.has(e)) return i;
+		let a = o();
+		if (a === void 0) return i;
+		let c = n.attributes.find((t) => t.name === e), l = c === void 0 ? void 0 : De({
+			definition: a,
+			attribute: c
+		});
+		if (l === void 0 || !v(l)) return i;
+		let u = l;
+		function d(e) {
+			return typeof e == "string" ? re({
+				dialecteConfig: t,
+				type: u,
+				value: e,
+				namespaceOf: s
+			}) : e;
+		}
+		return Array.isArray(i) ? i.map(d) : d(i);
+	};
+}
+function cl(e, t) {
+	return t;
+}
+function ll(e) {
+	let { omit: t, dialecteConfig: n } = e, r = /* @__PURE__ */ new Set(), i = [];
+	if (!t) return {
+		dialecteConfig: n,
+		unconditional: r,
+		conditional: i
+	};
+	for (let e of t) if (typeof e == "string") r.add(e);
+	else {
+		let t = Object.keys(e)[0], n = e[t];
+		n?.where ? i.push({
+			tagName: t,
+			where: n.where
+		}) : r.add(t);
+	}
+	return {
+		dialecteConfig: n,
+		unconditional: r,
+		conditional: i
+	};
+}
+function ul(e) {
+	return e.unconditional.size > 0 || e.conditional.length > 0;
+}
+function dl(e) {
+	let { record: t, omitSpec: n } = e;
+	if (n.unconditional.has(t.tagName)) return !0;
+	for (let e of n.conditional) if (e.tagName === t.tagName && il({
+		dialecteConfig: n.dialecteConfig,
+		record: t,
+		attributeFilter: e.where
+	})) return !0;
+	return !1;
+}
+function fl(e) {
+	if (typeof e == "string") return {
+		mode: "flat",
+		targets: [{ tagName: e }],
+		allTags: /* @__PURE__ */ new Set([e])
+	};
+	if (Array.isArray(e)) {
+		let t = [], n = /* @__PURE__ */ new Set();
+		for (let r of e) if (typeof r == "string") t.push({ tagName: r }), n.add(r);
+		else for (let [e, i] of Object.entries(r)) t.push({
+			tagName: e,
+			where: i?.where
+		}), n.add(e);
+		return {
+			mode: "flat",
+			targets: t,
+			allTags: n
+		};
+	}
+	let t = e;
+	return {
+		mode: "path",
+		paths: pl({ entries: t }),
+		allTags: new Set(hl({ entries: t }))
+	};
+}
+function pl(e) {
+	let t = [];
+	for (let [n, r] of Object.entries(e.entries)) {
+		if (n === "where") continue;
+		let e = ml({
+			tagName: n,
+			value: r
+		});
+		e && t.push(e);
+	}
+	return t;
+}
+function ml(e) {
+	let { tagName: t, value: n } = e;
+	if (n === !0) return {
+		tagName: t,
+		where: void 0,
+		children: [],
+		isLeaf: !0
+	};
+	if (typeof n != "object" || !n) return;
+	let r = n, i = r.where, a = Object.keys(r).filter((e) => e !== "where");
+	return a.length === 0 ? {
+		tagName: t,
+		where: i,
+		children: [],
+		isLeaf: !0
+	} : {
+		tagName: t,
+		where: i,
+		children: pl({ entries: Object.fromEntries(a.map((e) => [e, r[e]])) }),
+		isLeaf: !1
+	};
+}
+function hl(e) {
+	return Object.entries(e.entries).flatMap(function([e, t]) {
+		return e === "where" ? [] : [e, ...typeof t == "object" && t ? hl({ entries: t }) : []];
+	});
+}
+function gl(e) {
+	let { dialecteConfig: t, record: n, where: r } = e;
+	return !r || il({
+		dialecteConfig: t,
+		record: n,
+		attributeFilter: r
+	});
+}
 function _l(e) {
+	return new Map([...e.allTags].map((e) => [e, /* @__PURE__ */ new Map()]));
+}
+function vl(e) {
+	let t = {};
+	for (let [n, r] of e.entries()) t[n] = Array.from(r.values());
+	return t;
+}
+var yl = 1 / 17;
+function bl(e) {
+	let { context: t } = e, n = /* @__PURE__ */ new Map(), r, i, a = 0, o;
+	function s(e) {
+		return !t.stagedOperations.byId.has(e) && !(cd(t) && t.recordCache.has(e));
+	}
+	async function c(e) {
+		if (r) return r;
+		if (!(e === 0 || a + e <= 128)) {
+			if (o === void 0) {
+				t.perf.count("core::store::count");
+				let e = await t.store.count(t.documentId);
+				o = Math.max(128, Math.ceil(e * yl));
+			}
+			if (!(a + e <= o)) return r = await Bc(t), r;
+		}
+	}
+	function u(e, t) {
+		return t && t.tagName !== e.tagName && l("ELEMENT_TAGNAME_MISMATCH", {
+			detail: `Expected tagName '${e.tagName}', got '${t.tagName}' for id '${e.id}'`,
+			ref: e
+		}), t;
+	}
+	async function d(e) {
+		if (e.id === void 0) return Q({
+			context: t,
+			ref: e
+		});
+		let i = e;
+		if (r) return u(i, r.get(i.id));
+		if (n.has(i.id)) return u(i, n.get(i.id));
+		let o = s(i.id), l = o ? await c(1) : void 0;
+		if (l) return u(i, l.get(i.id));
+		o && a++;
+		let d = await Q({
+			context: t,
+			ref: i
+		});
+		return n.set(i.id, d), d;
+	}
+	async function f(e) {
+		if (!r) {
+			let r = /* @__PURE__ */ new Map();
+			for (let t of e) t.id === void 0 || n.has(t.id) || r.has(t.id) || r.set(t.id, t);
+			let i = [...r.keys()].filter(s).length;
+			if (!await c(i)) {
+				a += i;
+				let e = [...r.values()], o = await Promise.all(e.map((e) => Q({
+					context: t,
+					ref: e
+				})));
+				e.forEach((e, t) => n.set(e.id, o[t]));
+			}
+		}
+		return Promise.all(e.map((e) => d(e)));
+	}
+	function p(e, t) {
+		if (!i) {
+			i = /* @__PURE__ */ new Map();
+			for (let t of e.values()) {
+				let e = i.get(t.tagName);
+				e ? e.push(t) : i.set(t.tagName, [t]);
+			}
+		}
+		return i.get(t) ?? [];
+	}
+	async function m(e) {
+		let n = r ?? await c(1);
+		return n ? p(n, e) : (a++, vc({
+			context: t,
+			tagName: e
+		}));
+	}
+	return {
+		get: d,
+		getMany: f,
+		byTag: m
+	};
+}
+async function xl(e) {
+	let { context: t, root: n, collectSpec: r, omitSpec: i, collected: a } = e, o = bl({ context: t });
+	r.mode === "flat" ? await Sl({
+		context: t,
+		source: o,
+		root: n,
+		collectSpec: r,
+		omitSpec: i,
+		collected: a
+	}) : await wl({
+		context: t,
+		source: o,
+		record: n,
+		pathNodes: r.paths,
+		omitSpec: i,
+		collected: a
+	});
+}
+async function Sl(e) {
+	let { context: t, source: n, root: r, collectSpec: i, omitSpec: a, collected: o } = e, s = !r.parent && !ul(a), c = Cl({
+		source: n,
+		rootId: r.id,
+		omitSpec: a
+	});
+	for (let e of i.targets) {
+		if (a.unconditional.has(e.tagName)) continue;
+		let r = await n.byTag(e.tagName);
+		for (let n of r) gl({
+			dialecteConfig: t.dialecteConfig,
+			record: n,
+			where: e.where
+		}) && (s ? !dl({
+			record: n,
+			omitSpec: a
+		}) : await c.isUnderRoot(n)) && o.get(e.tagName).set(n.id, n);
+	}
+}
+function Cl(e) {
+	let { source: t, rootId: n, omitSpec: r } = e, i = /* @__PURE__ */ new Map();
+	async function a(e) {
+		if (dl({
+			record: e,
+			omitSpec: r
+		})) return !1;
+		if (e.id === n) return !0;
+		let a = [e.id], o = e, s;
+		for (;;) {
+			let e = o.parent;
+			if (!e || r.unconditional.has(e.tagName)) {
+				s = !1;
+				break;
+			}
+			if (e.id === n) {
+				s = !0;
+				break;
+			}
+			let c = i.get(e.id);
+			if (c !== void 0) {
+				s = c;
+				break;
+			}
+			let l = await t.get(I(e));
+			if (!l || dl({
+				record: l,
+				omitSpec: r
+			})) {
+				i.set(e.id, !1), s = !1;
+				break;
+			}
+			a.push(l.id), o = l;
+		}
+		for (let e of a) i.set(e, s);
+		return s;
+	}
+	return { isUnderRoot: a };
+}
+async function wl(e) {
+	let { context: t, source: n, record: r, pathNodes: i, omitSpec: a, collected: o } = e;
+	if (!r.children?.length) return;
+	let s = new Set(i.map((e) => e.tagName));
+	for (let e of i) {
+		let i = await Tl({
+			context: t,
+			source: n,
+			record: r,
+			tagName: e.tagName,
+			where: e.where,
+			omitSpec: a,
+			stopAtTagNames: s
+		});
+		for (let r of i) o.get(e.tagName).set(r.id, r), !e.isLeaf && e.children.length > 0 && await wl({
+			context: t,
+			source: n,
+			record: r,
+			pathNodes: e.children,
+			omitSpec: a,
+			collected: o
+		});
+	}
+}
+async function Tl(e) {
+	let { context: t, source: n, record: r, tagName: i, where: a, omitSpec: o, stopAtTagNames: s } = e, c = [];
+	if (!r.children?.length) return c;
+	let l = [], u = await El({
+		source: n,
+		record: r,
+		omitSpec: o
+	});
+	for (l.push(...u); l.length > 0;) {
+		let e = l.shift();
+		if (e.tagName === i) gl({
+			dialecteConfig: t.dialecteConfig,
+			record: e,
+			where: a
+		}) && c.push(e);
+		else if (!(s.has(e.tagName) && e.tagName !== i) && e.children?.length) {
+			let t = await El({
+				source: n,
+				record: e,
+				omitSpec: o
+			});
+			l.push(...t);
+		}
+	}
+	return c;
+}
+async function El(e) {
+	let { source: t, record: n, omitSpec: r } = e;
+	if (!n.children?.length) return [];
+	let i = n.children.filter((e) => !r.unconditional.has(e.tagName));
+	return i.length ? (await t.getMany(i.map((e) => I(e)))).filter((e) => e !== void 0 && !dl({
+		record: e,
+		omitSpec: r
+	})) : [];
+}
+async function Dl(e) {
+	let { context: t, refsOrRecords: n, options: r } = e;
+	if (!r) return await kl({
+		context: t,
+		refsOrRecords: n
+	});
+	let i = fl(r.collect), a = ll({
+		omit: r.omit,
+		dialecteConfig: t.dialecteConfig
+	}), o = await Ol({
+		context: t,
+		refsOrRecords: n
+	}), s = o.map(() => _l(i)), c = [], l = [];
+	for (let [e, n] of o.entries()) n && (i.mode === "flat" && n.parent ? c.push({
+		position: e,
+		record: n
+	}) : l.push(xl({
+		context: t,
+		root: n,
+		collectSpec: i,
+		omitSpec: a,
+		collected: s[e]
+	})));
+	let u = i.mode === "flat" ? Al({ scopes: c }).map((e) => jl({
+		context: t,
+		scopes: e,
+		collectSpec: i,
+		omitSpec: a,
+		answers: s
+	})) : [];
+	return await Promise.all([...u, ...l]), s.map((e) => vl(e));
+}
+async function Ol(e) {
+	let { context: t, refsOrRecords: n } = e, r = n.map((e) => jc(e) ? e : void 0), i = [...n.keys()].filter((e) => !jc(n[e]));
+	if (i.length === 0) return r;
+	let a = await Sc({
+		context: t,
+		refs: i.map((e) => I(n[e]))
+	});
+	for (let [e, t] of a.entries()) r[i[e]] = t;
+	return r;
+}
+async function kl(e) {
+	let { context: t, refsOrRecords: n } = e, r = /* @__PURE__ */ new Map();
+	for (let [e, t] of n.entries()) {
+		let n = r.get(t.tagName);
+		n ? n.push(e) : r.set(t.tagName, [e]);
+	}
+	let i = n.map(() => ({})), a = t.dialecteConfig.descendants;
+	return await Promise.all([...r].map(async function([e, r]) {
+		let o = [...a[e] ?? []], s = await Dl({
+			context: t,
+			refsOrRecords: r.map((e) => n[e]),
+			options: { collect: o }
+		});
+		for (let [e, t] of r.entries()) i[t] = s[e];
+	})), i;
+}
+function Al(e) {
+	let t = [];
+	for (let n of e.scopes) {
+		let { id: e } = n.record, r = JSON.stringify([n.record.attributes, n.record.children]), i = t.find(({ contentById: t }) => {
+			let n = t.get(e);
+			return n === void 0 || n === r;
+		});
+		i ? (i.scopes.push(n), i.contentById.set(e, r)) : t.push({
+			scopes: [n],
+			contentById: /* @__PURE__ */ new Map([[e, r]])
+		});
+	}
+	return t.map(({ scopes: e }) => e);
+}
+async function jl(e) {
+	let { context: t, scopes: n, collectSpec: r, omitSpec: i, answers: a } = e, o = Pl({
+		targets: r.targets,
+		omitSpec: i
+	});
+	if (o.size === 0) return;
+	let s = Fl({
+		dialecteConfig: t.dialecteConfig,
+		collected: new Set(o.keys())
+	}), c = /* @__PURE__ */ new Map(), l = /* @__PURE__ */ new Map(), u = [];
+	for (let { position: e, record: t } of n) {
+		let n = c.get(t.id);
+		if (n) {
+			n.scopeOf.push(e);
+			continue;
+		}
+		let r = {
+			record: t,
+			scopeOf: [e]
+		};
+		c.set(t.id, r), l.set(t.id, t), i.unconditional.has(t.tagName) || u.push(r);
+	}
+	for (; u.length > 0;) {
+		let e = [], n = /* @__PURE__ */ new Map();
+		for (let t of u) for (let r of t.record.children ?? []) {
+			if (i.unconditional.has(r.tagName) || !o.has(r.tagName) && !s(r.tagName)) continue;
+			let a = c.get(r.id);
+			a ? dl({
+				record: a.record,
+				omitSpec: i
+			}) || (a.parentId = t.record.id) : (e.push(r), n.set(r.id, t.record.id));
+		}
+		if (e.length === 0) break;
+		let r = await Mc({
+			context: t,
+			links: e,
+			known: l
+		});
+		for (let [e, t] of r) l.set(e, t);
+		let a = [];
+		for (let e of r.values()) {
+			if (dl({
+				record: e,
+				omitSpec: i
+			})) continue;
+			let t = {
+				record: e,
+				scopeOf: [],
+				parentId: n.get(e.id)
+			};
+			c.set(e.id, t), s(e.tagName) && a.push(t);
+		}
+		u = a;
+	}
+	Ml({
+		context: t,
+		nodes: c,
+		targets: o,
+		omitSpec: i,
+		answers: a
+	});
+}
+function Ml(e) {
+	let { context: t, nodes: n, targets: r, omitSpec: i, answers: a } = e, o = Nl({ nodes: n }), s = /* @__PURE__ */ new Set(), c = [...n.values()].map(({ record: e }) => e).sort(_a);
+	for (let e of c) {
+		let n = r.get(e.tagName);
+		if (n && !dl({
+			record: e,
+			omitSpec: i
+		}) && n.some((n) => gl({
+			dialecteConfig: t.dialecteConfig,
+			record: e,
+			where: n
+		}))) for (let t of o(e.id)) a[t].get(e.tagName).set(e.id, s.has(e.id) ? { ...e } : e), s.add(e.id);
+	}
+}
+function Nl(e) {
+	let { nodes: t } = e, n = /* @__PURE__ */ new Map();
+	function r(e) {
+		let i = n.get(e);
+		if (i) return i;
+		let a = t.get(e);
+		if (!a) return [];
+		let o = [...a.scopeOf];
+		if (n.set(e, o), a.parentId !== void 0) for (let e of r(a.parentId)) o.includes(e) || o.push(e);
+		return o;
+	}
+	return r;
+}
+function Pl(e) {
+	let t = /* @__PURE__ */ new Map();
+	for (let { tagName: n, where: r } of e.targets) {
+		if (e.omitSpec.unconditional.has(n)) continue;
+		let i = t.get(n);
+		i ? i.push(r) : t.set(n, [r]);
+	}
+	return t;
+}
+function Fl(e) {
+	let { dialecteConfig: t, collected: n } = e, r = t.descendants, i = new Set(t.transparentElements ?? []), a = [...n].some((e) => r[e] === void 0), o = /* @__PURE__ */ new Map();
+	function s(e) {
+		return r[e] === void 0 || i.has(e) || t.definition[e]?.children.any === !0;
+	}
+	return function(e) {
+		if (a) return !0;
+		let t = o.get(e);
+		if (t !== void 0) return t;
+		let i = r[e], c = s(e) || (i ?? []).some((e) => n.has(e) || s(e));
+		return o.set(e, c), c;
+	};
+}
+async function Il(e) {
+	let { context: t, ref: n, options: r } = e, [i] = await Dl({
+		context: t,
+		refsOrRecords: [n],
+		options: r
+	});
+	return i;
+}
+async function Ll(e) {
+	let { context: t, ref: n, name: r, namespace: i, defaults: a } = e, o = await xc({
+		context: t,
+		ref: n
+	});
+	if (!o) return "";
+	let { dialecteConfig: s } = t;
+	return R({
+		record: o,
+		dialecteConfig: s,
+		name: r,
+		namespace: i,
+		defaults: a
+	});
+}
+async function Rl(e) {
+	let { context: t, ref: n, name: r, namespace: i, defaults: a } = e, o = await xc({
+		context: t,
+		ref: n
+	});
+	if (!o) return;
+	let { dialecteConfig: s } = t;
+	return R({
+		record: o,
+		dialecteConfig: s,
+		name: r,
+		namespace: i,
+		defaults: a,
+		fullObject: !0
+	});
+}
+async function zl(e) {
+	let { context: t, ref: n, namespace: r, defaults: i } = e, a = await xc({
+		context: t,
+		ref: n
+	});
+	if (!a) return {};
+	let { dialecteConfig: o } = t;
+	return Ze({
+		record: a,
+		dialecteConfig: o,
+		namespace: r,
+		defaults: i
+	});
+}
+async function Bl(e) {
+	let { context: t, ref: n, defaults: r } = e, i = await xc({
+		context: t,
+		ref: n
+	});
+	if (!i) return [];
+	let { dialecteConfig: a } = t;
+	return Ze({
+		record: i,
+		dialecteConfig: a,
+		defaults: r,
+		fullObject: !0
+	});
+}
+async function Vl(e) {
+	let { context: t, ref: n } = e, r = await Q({
+		context: t,
+		ref: n
+	});
+	if (r) return D({
+		dialecteConfig: t.dialecteConfig,
+		record: r
+	});
+}
+var Hl = /* @__PURE__ */ new Set(["where", "recursive"]);
+function Ul(e) {
 	let { record: t, reach: n, shaping: r } = e, { compiledOmit: i, expanded: a } = r, o = n.hoisted || a === void 0 || a.has(t.id);
-	return n.remainingDepth > 0 && o && !pl({
+	return n.remainingDepth > 0 && o && !Uc({
 		record: t,
 		compiledOmit: i
 	});
 }
-function vl(e) {
-	let { tagName: t, reach: n, shaping: r } = e, i = r.unwrapTagNames.has(t);
+function Wl(e) {
+	let { record: t, reach: n, shaping: r } = e, i = Dc({
+		record: t,
+		unwrapSet: r.unwrapSet
+	});
 	return {
 		remainingDepth: i ? n.remainingDepth : n.remainingDepth - 1,
 		hoisted: i
 	};
 }
-function yl(e) {
+function Gl(e) {
 	let { record: t, select: n, shaping: r } = e;
 	if (!t.children?.length) return [];
-	let i = n ? xl({
+	let i = n ? ql({
 		record: t,
 		select: n,
 		shaping: r
 	}) : void 0;
-	return t.children.filter((e) => Sl({
+	return t.children.filter((e) => Jl({
 		tagName: e.tagName,
 		selectKeys: i,
 		shaping: r
 	}));
 }
-function bl(e) {
-	let { record: t, children: n, select: r, shaping: i } = e, a = n.filter((e) => !fl({
+function Kl(e) {
+	let { record: t, children: n, select: r, shaping: i } = e, a = n.filter((e) => !Hc({
 		record: e,
 		compiledOmit: i.compiledOmit
 	}));
-	return Cl({
+	return Yl({
 		filterConfig: i.compiledOmit.dialecteConfig,
 		children: a,
 		select: r,
 		record: t,
 		dialecteConfig: i.dialecteConfig,
-		transparentElements: i.transparentElements
+		transparent: i.transparent
 	});
 }
-function xl(e) {
-	let { record: t, select: n, shaping: r } = e, i = new Set(Object.keys(n).filter((e) => !gl.has(e))), { dialecteConfig: a } = r;
+function ql(e) {
+	let { record: t, select: n, shaping: r } = e, i = new Set(Object.keys(n).filter((e) => !Hl.has(e))), { dialecteConfig: a } = r;
 	if (!a || n.recursive === !1) return i;
 	let o = t.tagName, s = a.children[o], c = n[o] !== void 0;
 	return s?.includes(o) && !c && i.add(o), i;
 }
-function Sl(e) {
+function Jl(e) {
 	let { tagName: t, selectKeys: n, shaping: r } = e;
-	return r.compiledOmit.unconditional.has(t) ? !1 : !n || n.has(t) ? !0 : r.transparentElements?.includes(t) ?? !1;
+	return r.compiledOmit.unconditional.has(t) ? !1 : !n || n.has(t) ? !0 : r.transparent.has(t);
 }
-function Cl(e) {
-	let { children: t, select: n, record: r, dialecteConfig: i, filterConfig: a, transparentElements: o } = e;
+function Yl(e) {
+	let { children: t, select: n, record: r, dialecteConfig: i, filterConfig: a, transparent: o } = e;
 	return n ? t.flatMap((e) => {
 		let t = n[e.tagName];
-		if (t === void 0 && o?.includes(e.tagName)) return [{
+		if (t === void 0 && Dc({
+			record: e,
+			unwrapSet: o
+		})) return [{
 			record: e,
 			select: n
 		}];
 		if (t === void 0 && e.tagName === r.tagName) {
-			let t = wl({
+			let t = Xl({
 				child: e,
 				select: n,
 				dialecteConfig: i,
@@ -12042,7 +12519,7 @@ function Cl(e) {
 			record: e,
 			select: void 0
 		}];
-		let s = Tl({
+		let s = Zl({
 			child: e,
 			entry: t,
 			parentRecord: r,
@@ -12054,9 +12531,9 @@ function Cl(e) {
 		select: void 0
 	}));
 }
-function wl(e) {
+function Xl(e) {
 	let { child: t, select: n, dialecteConfig: r, filterConfig: i } = e;
-	if (r && n.recursive !== !1 && r.children[t.tagName]?.includes(t.tagName) && (!n.where || Ec({
+	if (r && n.recursive !== !1 && r.children[t.tagName]?.includes(t.tagName) && (!n.where || il({
 		dialecteConfig: i,
 		record: t,
 		attributeFilter: n.where
@@ -12065,9 +12542,9 @@ function wl(e) {
 		select: n
 	};
 }
-function Tl(e) {
+function Zl(e) {
 	let { child: t, entry: n, parentRecord: r, filterConfig: i } = e, a = n;
-	if (!a.where || Ec({
+	if (!a.where || il({
 		dialecteConfig: i,
 		record: t,
 		attributeFilter: a.where
@@ -12097,22 +12574,22 @@ function Tl(e) {
 		};
 	}
 }
-async function El(e) {
+async function Ql(e) {
 	let { context: t, ref: n, select: r, depth: i, shaping: a } = e;
-	if (!(r !== void 0 || i !== void 0 || a.expanded !== void 0 || a.compiledOmit.unconditional.size > 0 || Dl({
+	if (!(r !== void 0 || i !== void 0 || a.expanded !== void 0 || a.compiledOmit.unconditional.size > 0 || $l({
 		context: t,
 		ref: n
 	}))) {
-		let e = await pc(t);
+		let e = await Bc(t);
 		return {
-			root: Al({
+			root: nu({
 				recordsById: e,
 				ref: n
 			}),
 			recordsById: e
 		};
 	}
-	let o = await Ol({
+	let o = await eu({
 		context: t,
 		ref: n
 	});
@@ -12127,7 +12604,7 @@ async function El(e) {
 			remainingDepth: i ?? Infinity,
 			hoisted: !1
 		}
-	}, c = await kl({
+	}, c = await tu({
 		context: t,
 		frontier: [s],
 		shaping: a
@@ -12137,40 +12614,40 @@ async function El(e) {
 		recordsById: new Map([[o.id, s.record], ...c.flatMap((e) => [...e])])
 	};
 }
-function Dl(e) {
+function $l(e) {
 	let { context: t, ref: n } = e;
 	return n.id !== void 0 && n.tagName !== t.dialecteConfig.rootElementName;
 }
-async function Ol(e) {
+async function eu(e) {
 	try {
 		return await Q(e);
 	} catch (e) {
-		if (l(e)?.key === "ELEMENT_TAGNAME_MISMATCH") return;
+		if (j(e)?.key === "ELEMENT_TAGNAME_MISMATCH") return;
 		throw e;
 	}
 }
-async function kl(e) {
-	let { context: t, frontier: n, shaping: r } = e, i = n.filter((e) => _l({
+async function tu(e) {
+	let { context: t, frontier: n, shaping: r } = e, i = n.filter((e) => Ul({
 		record: e.record,
 		reach: e.reach,
 		shaping: r
 	})).map((e) => ({
 		node: e,
-		links: yl({
+		links: Gl({
 			record: e.record,
 			select: e.select,
 			shaping: r
 		})
 	})), a = i.flatMap((e) => e.links);
 	if (a.length === 0) return [];
-	let o = await oc({
+	let o = await Mc({
 		context: t,
 		links: a,
 		known: /* @__PURE__ */ new Map()
 	});
-	return [o, ...await kl({
+	return [o, ...await tu({
 		context: t,
-		frontier: i.flatMap(({ node: e, links: t }) => bl({
+		frontier: i.flatMap(({ node: e, links: t }) => Kl({
 			record: e.record,
 			children: t.flatMap((e) => {
 				let t = o.get(e.id);
@@ -12180,8 +12657,8 @@ async function kl(e) {
 			shaping: r
 		}).map((t) => ({
 			...t,
-			reach: vl({
-				tagName: t.record.tagName,
+			reach: Wl({
+				record: t.record,
 				reach: e.reach,
 				shaping: r
 			})
@@ -12189,61 +12666,67 @@ async function kl(e) {
 		shaping: r
 	})];
 }
-function Al(e) {
+function nu(e) {
 	let { recordsById: t, ref: n } = e, r = n.id === void 0 ? [...t.values()].find((e) => e.tagName === n.tagName) : t.get(n.id);
 	return r?.tagName === n.tagName ? r : void 0;
 }
-async function jl(e) {
-	let { context: t, ref: n, options: r = {}, dialecteConfig: i } = e, { omit: a, unwrap: o, depth: s, expanded: c } = r, l = r.select, u = t.dialecteConfig.transparentElements, d = o ?? (u?.length ? u : void 0), f = {
-		compiledOmit: dl({
+async function ru(e) {
+	let { context: t, ref: n, options: r = {}, dialecteConfig: i } = e, { omit: a, unwrap: o, depth: s, expanded: c } = r, l = r.select, u = t.dialecteConfig.transparentElements ?? [], d = Ec({
+		dialecteConfig: t.dialecteConfig,
+		tagNames: u
+	}), f = o ? Ec({
+		dialecteConfig: t.dialecteConfig,
+		tagNames: o
+	}) : d, p = {
+		compiledOmit: Vc({
 			omit: a,
 			dialecteConfig: t.dialecteConfig
 		}),
 		dialecteConfig: i,
-		transparentElements: u,
-		unwrapTagNames: new Set(d),
+		transparent: d,
+		unwrapSet: f,
 		expanded: c
-	}, { root: p, recordsById: m } = await El({
+	}, { root: h, recordsById: g } = await Ql({
 		context: t,
 		ref: n,
 		select: l,
 		depth: s,
-		shaping: f
+		shaping: p
 	});
-	g(p, {
+	m(h, {
 		detail: "No record found for provided ref",
 		key: "ELEMENT_NOT_FOUND"
 	});
-	let h = Ml({
-		recordsById: m,
-		record: p,
+	let _ = iu({
+		recordsById: g,
+		record: h,
 		select: l,
-		shaping: f,
+		shaping: p,
 		reach: {
 			remainingDepth: s ?? Infinity,
 			hoisted: !1
 		}
 	});
-	return hl({
-		tree: d ? ul({
-			tree: h,
-			unwrapTagNames: d
-		}) : h,
+	return Gc({
+		tree: f.size > 0 ? Oc({
+			tree: _,
+			unwrapSet: f
+		}) : _,
 		childrenConfig: t.dialecteConfig.children,
 		definition: t.dialecteConfig.definition
 	});
 }
-function Ml(e) {
+function iu(e) {
 	let { recordsById: t, record: n, select: r, shaping: i, reach: a } = e;
-	return _l({
+	return Ul({
 		record: n,
 		reach: a,
 		shaping: i
-	}) ? Re({
+	}) ? F({
 		record: n,
-		tree: bl({
+		tree: Kl({
 			record: n,
-			children: yl({
+			children: Gl({
 				record: n,
 				select: r,
 				shaping: i
@@ -12253,61 +12736,62 @@ function Ml(e) {
 			}),
 			select: r,
 			shaping: i
-		}).map((e) => Ml({
+		}).map((e) => iu({
 			recordsById: t,
 			record: e.record,
 			select: e.select,
 			shaping: i,
-			reach: vl({
-				tagName: e.record.tagName,
+			reach: Wl({
+				record: e.record,
 				reach: a,
 				shaping: i
 			})
 		}))
-	}) : Re({ record: n });
+	}) : F({ record: n });
 }
-async function Nl(e) {
+async function au(e) {
 	let { context: t, ref: n, ancestors: r = 0, depth: i, includeDeleted: a = !1 } = e;
-	if (!n && i === void 0) return Pl({
+	if (!n && i === void 0) return ou({
 		context: t,
 		includeDeleted: a
 	});
-	let o = e.siblings ?? !1, s = o === !0 || typeof o == "object" && !!o, c = typeof o == "object" && !!o && o.expand === !0, l = n ?? { tagName: t.dialecteConfig.rootElementName }, u = /* @__PURE__ */ new Map(), d = /* @__PURE__ */ new Map(), f = a ? Os(t.stagedOperations.log) : void 0;
+	let o = e.siblings ?? !1, s = o === !0 || typeof o == "object" && !!o, c = typeof o == "object" && !!o && o.expand === !0, l = n ?? { tagName: t.dialecteConfig.rootElementName }, u = /* @__PURE__ */ new Map(), d = /* @__PURE__ */ new Map(), f = a ? Xs(t.stagedOperations.log) : void 0;
 	function p(e) {
 		if (f) for (let t of f.get(e) ?? []) d.has(t.id) || (d.set(t.id, t), p(t.id));
 	}
-	async function m(e, n) {
+	async function h(e, n) {
 		if (u.set(e.id, e), p(e.id), !(i !== void 0 && n >= i)) for (let r of e.children) {
 			let e = await Q({
 				context: t,
 				ref: I(r)
 			});
-			e && await m(e, n + 1);
+			e && await h(e, n + 1);
 		}
 	}
-	let h = await Q({
+	let g = await Q({
 		context: t,
 		ref: l
 	});
-	g(h, {
+	m(g, {
 		key: "ELEMENT_NOT_FOUND",
 		detail: "No record found for the provided ref"
 	});
-	let _ = h.id;
-	await m(h, 0);
+	let _ = g.id;
+	await h(g, 0);
 	let v = Math.max(r, +!!s);
 	if (v > 0) {
-		let e = await gc({
+		let e = await Jc({
 			context: t,
 			ref: l,
 			options: {
 				depth: v,
-				order: "bottom-up"
+				order: "bottom-up",
+				unwrap: []
 			}
 		});
 		for (let t of e) u.set(t.id, t), _ = t.id;
 		if (s) {
-			let n = [h, ...e];
+			let n = [g, ...e];
 			for (let e = 0; e < n.length - 1; e++) {
 				let r = n[e], i = n[e + 1];
 				for (let e of i.children) {
@@ -12316,20 +12800,20 @@ async function Nl(e) {
 						context: t,
 						ref: I(e)
 					});
-					n && (c ? await m(n, 0) : u.set(n.id, n));
+					n && (c ? await h(n, 0) : u.set(n.id, n));
 				}
 			}
 		}
 	}
-	return Fl({
+	return su({
 		live: u,
 		deletedById: d,
 		rootId: _
 	});
 }
-async function Pl(e) {
-	let { context: t, includeDeleted: n = !1 } = e, { live: r, deleted: i } = Ds({
-		rawRecords: await cs({
+async function ou(e) {
+	let { context: t, includeDeleted: n = !1 } = e, { live: r, deleted: i } = Ys({
+		rawRecords: await As({
 			context: t,
 			read: {
 				member: "getByDocumentId",
@@ -12343,16 +12827,16 @@ async function Pl(e) {
 		a = e.id;
 		break;
 	}
-	return g(a, {
+	return m(a, {
 		key: "ROOT_NOT_FOUND",
 		detail: `No ${t.dialecteConfig.rootElementName} root element found in document`
-	}), Fl({
+	}), su({
 		live: r,
 		deletedById: new Map(i.map((e) => [e.id, e])),
 		rootId: a
 	});
 }
-function Fl(e) {
+function su(e) {
 	let { live: t, deletedById: n, rootId: r } = e, i = new Set(t.keys()), a = Array.from(t.values()).map((e) => ({
 		...e,
 		children: e.children.filter((e) => i.has(e.id))
@@ -12366,7 +12850,7 @@ function Fl(e) {
 		rootId: r
 	};
 }
-function Il(e) {
+function cu(e) {
 	let { liveRecords: t, deletedRecords: n, rootId: r } = e, i = new Map(t.map((e) => [e.id, e])), a = new Map(n.map((e) => [e.id, e])), o = /* @__PURE__ */ new Map();
 	for (let e of n) {
 		let t = e.parent?.id;
@@ -12375,31 +12859,31 @@ function Il(e) {
 		n.push(e), o.set(t, n);
 	}
 	let s = i.get(r);
-	g(s, {
+	m(s, {
 		key: "ROOT_NOT_FOUND",
 		detail: `No record found for rootId "${r}"`
 	});
 	function c(e, t) {
 		let n = t === "live" ? i : a, r = e.children.filter((e) => n.has(e.id)).map((e) => c(n.get(e.id), t)), s = t === "live" ? (o.get(e.id) ?? []).map((e) => c(e, "deleted")) : [];
-		return Re({
+		return F({
 			record: e,
 			tree: [...r, ...s]
 		});
 	}
 	return c(s, "live");
 }
-function Ll(e) {
+function lu(e) {
 	let { records: t, config: n, rootId: r, indent: i, declareNamespaces: a, includeXmlDeclaration: o, withDatabaseIds: s } = e, c = /* @__PURE__ */ new Map();
 	for (let e of t) c.set(e.id, e);
-	let l = r ? c.get(r) : Rl({
+	let l = r ? c.get(r) : uu({
 		records: t,
 		config: n
 	});
-	g(l, {
+	m(l, {
 		detail: r ? `No record found for rootId "${r}"` : `No ${n.rootElementName} root element found in records`,
 		key: "EXPORT_ROOT_NOT_FOUND"
 	});
-	let u = xr({
+	let u = Cr({
 		config: n,
 		documentRoot: l.tagName === n.rootElementName ? l : void 0,
 		indent: i,
@@ -12407,7 +12891,7 @@ function Ll(e) {
 		includeXmlDeclaration: o,
 		withDatabaseIds: s
 	});
-	zl({
+	du({
 		writer: u,
 		record: l,
 		index: c,
@@ -12416,17 +12900,17 @@ function Ll(e) {
 	let d = u.take();
 	return u.head() + d;
 }
-function Rl(e) {
+function uu(e) {
 	let { records: t, config: n } = e;
-	return t.find((e) => cn({
+	return t.find((e) => un({
 		record: e,
 		config: n
 	}));
 }
-function zl(e) {
+function du(e) {
 	let { writer: t, record: n, index: r, config: i } = e;
 	t.openElement({ record: n });
-	let a = ue({
+	let a = g({
 		parentTagName: n.tagName,
 		children: n.children,
 		childrenConfig: i.children,
@@ -12434,14 +12918,14 @@ function zl(e) {
 	});
 	for (let e of a) {
 		let a = r.get(e.id);
-		g(a, {
+		m(a, {
 			detail: `Parent '${n.tagName}' references non-existent child '${e.tagName}' (id: ${e.id})`,
 			key: "EXPORT_ORPHAN_CHILD_REF",
 			ref: {
 				tagName: n.tagName,
 				id: n.id
 			}
-		}), zl({
+		}), du({
 			writer: t,
 			record: a,
 			index: r,
@@ -12450,8 +12934,8 @@ function zl(e) {
 	}
 	t.closeElement();
 }
-async function Bl(e) {
-	let { context: t, options: n = {} } = e, { ref: r, ancestors: i, siblings: a, depth: o, includeDeleted: s, omit: c, unwrap: l, as: u = "tree" } = n, d = await Nl({
+async function fu(e) {
+	let { context: t, options: n = {} } = e, { ref: r, ancestors: i, siblings: a, depth: o, includeDeleted: s, omit: c, unwrap: l, as: u = "tree" } = n, d = await au({
 		context: t,
 		ref: r ? I(r) : void 0,
 		ancestors: i,
@@ -12459,35 +12943,38 @@ async function Bl(e) {
 		depth: o,
 		includeDeleted: s
 	});
-	if (u === "xml") return Hl(t, d, n.declareNamespaces, n.includeXmlDeclaration);
-	let f = Vl(t, d, {
+	if (u === "xml") return mu(t, d, n.declareNamespaces, n.includeXmlDeclaration);
+	let f = pu(t, d, {
 		omit: c,
 		unwrap: l
 	});
 	return u === "tree" ? f : {
 		tree: f,
-		xmlString: Hl(t, d, n.declareNamespaces, n.includeXmlDeclaration)
+		xmlString: mu(t, d, n.declareNamespaces, n.includeXmlDeclaration)
 	};
 }
-function Vl(e, t, n) {
-	let r = Il(t);
-	r = ml({
+function pu(e, t, n) {
+	let r = cu(t);
+	r = Wc({
 		tree: r,
 		omit: n.omit,
 		dialecteConfig: e.dialecteConfig
 	});
 	let i = e.dialecteConfig.transparentElements, a = n.unwrap ?? (i?.length ? [...i] : void 0);
-	return a?.length && (r = ul({
+	return a?.length && (r = Oc({
 		tree: r,
-		unwrapTagNames: a
-	})), r = hl({
+		unwrapSet: Ec({
+			dialecteConfig: e.dialecteConfig,
+			tagNames: a
+		})
+	})), r = Gc({
 		tree: r,
 		childrenConfig: e.dialecteConfig.children,
 		definition: e.dialecteConfig.definition
 	}), r;
 }
-function Hl(e, t, n, r) {
-	return Ll({
+function mu(e, t, n, r) {
+	return lu({
 		records: t.liveRecords,
 		config: e.dialecteConfig,
 		rootId: t.rootId,
@@ -12495,7 +12982,7 @@ function Hl(e, t, n, r) {
 		includeXmlDeclaration: r
 	});
 }
-var Ul = class {
+var hu = class {
 	constructor(e, t) {
 		this.getContext = e, this.dialecteConfig = t;
 	}
@@ -12506,51 +12993,51 @@ var Ul = class {
 		});
 	}
 	async getDefinition(e) {
-		return ll({
+		return Vl({
 			context: this.getContext(),
 			ref: I(e)
 		});
 	}
 	async getRecords(e) {
-		return ec({
+		return Sc({
 			context: this.getContext(),
 			refs: e
 		});
 	}
 	async getChild(e, t) {
-		return ic({
+		return Ac({
 			context: this.getContext(),
 			ref: I(e),
 			tagName: t
 		});
 	}
 	async getChildren(e, t) {
-		return fc({
+		return zc({
 			context: this.getContext(),
 			ref: I(e),
 			tagName: t
 		});
 	}
 	async getChildrenOfEach(e, t) {
-		return sc({
+		return Nc({
 			context: this.getContext(),
 			refsOrRecords: e,
 			tagName: t.tagName
 		});
 	}
 	async getRecordsByTagName(e) {
-		return Xs({
+		return vc({
 			context: this.getContext(),
 			tagName: e
 		});
 	}
 	async getAttribute(e, t) {
 		let n = e, { fullObject: r } = t;
-		return r ? ol({
+		return r ? Rl({
 			context: this.getContext(),
 			ref: n,
 			...t
-		}) : al({
+		}) : Ll({
 			context: this.getContext(),
 			ref: n,
 			...t
@@ -12558,18 +13045,18 @@ var Ul = class {
 	}
 	async getAttributes(e, t) {
 		let n = e, { fullObject: r } = t || {};
-		return r ? cl({
+		return r ? Bl({
 			context: this.getContext(),
 			ref: n,
 			...t
-		}) : sl({
+		}) : zl({
 			context: this.getContext(),
 			ref: n,
 			...t
 		});
 	}
 	async getTree(e, t) {
-		return jl({
+		return ru({
 			context: this.getContext(),
 			ref: I(e),
 			options: t,
@@ -12577,106 +13064,106 @@ var Ul = class {
 		});
 	}
 	async getSnapshot(e) {
-		return Bl({
+		return fu({
 			context: this.getContext(),
 			options: e
 		});
 	}
 	async findDescendants(e) {
 		let t = I(e), n = this.dialecteConfig.descendants[t.tagName] ?? [];
-		return il({
+		return Il({
 			context: this.getContext(),
 			ref: t,
 			options: { collect: n }
 		});
 	}
 	async findDescendantsOfEach(e) {
-		return Yc({
+		return Dl({
 			context: this.getContext(),
 			refsOrRecords: e
 		});
 	}
 	async findAncestors(e) {
-		return e ? gc({
+		return e ? Jc({
 			context: this.getContext(),
 			ref: I(e)
 		}) : [];
 	}
 	async findAncestorsOfEach(e) {
-		return mc({
+		return Kc({
 			context: this.getContext(),
 			refsOrRecords: e
 		});
 	}
 	async findByAttributes(e) {
-		return Sc({
+		return el({
 			context: this.getContext(),
 			tagName: e.tagName,
 			attributes: e.attributes
 		});
 	}
 };
-function Wl(e) {
-	let { dialecteConfig: t, parent: n, tagName: r, xsiType: i, attribute: a } = e, { child: o, parentDefinition: s, definition: c } = Kl(e), l = a === void 0 ? void 0 : $l({
+function gu(e) {
+	let { dialecteConfig: t, parent: n, tagName: r, xsiType: i, attribute: a } = e, { child: o, parentDefinition: s, definition: d } = vu(e), f = a === void 0 ? void 0 : Tu({
 		dialecteConfig: t,
 		tagName: r,
 		attribute: a
 	});
-	if (i !== void 0 && Zl({
+	if (i !== void 0 && Cu({
 		dialecteConfig: t,
 		value: i
 	}) === void 0) return {
 		kind: "refused",
-		issue: Ql(i)
+		issue: wu(i)
 	};
-	if (c === void 0) return u;
-	if (l === void 0) return Jl(ql({
+	if (d === void 0) return u;
+	if (f === void 0) return bu(yu({
 		dialecteConfig: t,
 		child: o,
 		parentDefinition: s,
 		xsiType: i
-	}) ?? c.textContent?.type);
-	let { name: d, namespaceUri: f } = l;
-	if (d === D) return {
+	}) ?? d.textContent?.type);
+	let { name: p, namespaceUri: m } = f;
+	if (p === c) return {
 		kind: "xsiType",
 		child: o,
 		parentDefinition: s
 	};
-	if (f === A.uri) return u;
-	let m = c.attributes.details[d];
-	return m === void 0 ? ne({
-		wildcard: c.attributes.any,
-		namespaceUri: f
-	}) ? u : p("INVALID_ATTRIBUTE", {
-		detail: `'${r}' under '${n.tagName}' declares no attribute '${d}'.`,
+	if (m === A.uri) return u;
+	let h = d.attributes.details[p];
+	return h === void 0 ? M({
+		wildcard: d.attributes.any,
+		namespaceUri: m
+	}) ? u : l("INVALID_ATTRIBUTE", {
+		detail: `'${r}' under '${n.tagName}' declares no attribute '${p}'.`,
 		ref: { tagName: r },
 		meta: {
 			parent: n.tagName,
 			tagName: r,
-			attribute: d
+			attribute: p
 		}
-	}) : Jl(m.type);
+	}) : bu(h.type);
 }
-function Gl(e) {
+function _u(e) {
 	let { dialecteConfig: t, target: n, value: r } = e;
 	if (n.kind === "refused") return n.issue;
-	if (n.kind === "xsiType") return Xl({
+	if (n.kind === "xsiType") return Su({
 		dialecteConfig: t,
 		child: n.child,
 		parentDefinition: n.parentDefinition,
 		value: r
 	});
 	if (n.kind !== "datatype") return;
-	let i = k({ dialecteConfig: t });
-	return h({
+	let i = T({ dialecteConfig: t });
+	return he({
 		value: r,
 		type: n.type,
 		namespaces: i,
 		clarkNames: !0
 	}).issue;
 }
-function Kl(e) {
-	let { dialecteConfig: t, parent: n, tagName: r, xsiType: i } = e, a = O({
+function vu(e) {
+	let { dialecteConfig: t, parent: n, tagName: r, xsiType: i } = e, a = D({
 		dialecteConfig: t,
 		record: n
 	}), o = {
@@ -12686,51 +13173,51 @@ function Kl(e) {
 			tagName: n.tagName
 		},
 		attributes: i === void 0 ? [] : [{
-			name: D,
+			name: c,
 			value: i,
 			namespace: A
 		}]
 	};
-	return Yl({
+	return xu({
 		parent: n,
 		parentDefinition: a,
 		tagName: r
 	}), {
 		child: o,
 		parentDefinition: a,
-		definition: O({
+		definition: D({
 			dialecteConfig: t,
 			record: o,
 			parentDefinition: a
 		})
 	};
 }
-function ql(e) {
-	let { dialecteConfig: t, child: n, parentDefinition: r, xsiType: i } = e;
-	if (i === void 0) return;
-	let a = Zl({
+function yu(e) {
+	let { dialecteConfig: t, child: n, parentDefinition: r, xsiType: a } = e;
+	if (a === void 0) return;
+	let o = Cu({
 		dialecteConfig: t,
-		value: i
+		value: a
 	});
-	if (!(a === void 0 || a.namespace !== "http://www.w3.org/2001/XMLSchema") && ae({
+	if (!(o === void 0 || o.namespace !== "http://www.w3.org/2001/XMLSchema") && i({
 		dialecteConfig: t,
 		record: {
 			...n,
 			attributes: []
 		},
 		parentDefinition: r,
-		typeName: a.clark
-	})) return { builtin: a.local };
+		typeName: o.clark
+	})) return { builtin: o.local };
 }
-function Jl(e) {
+function bu(e) {
 	return e === void 0 ? u : {
 		kind: "datatype",
 		type: e
 	};
 }
-function Yl(e) {
+function xu(e) {
 	let { parent: t, parentDefinition: n, tagName: r } = e;
-	n === void 0 || n.children.any || n.children.sequence.includes(r) || p("INVALID_PARENT_CHILD", {
+	n === void 0 || n.children.any || n.children.sequence.includes(r) || l("INVALID_PARENT_CHILD", {
 		detail: `'${t.tagName}' cannot hold '${r}'.`,
 		ref: {
 			tagName: t.tagName,
@@ -12742,42 +13229,42 @@ function Yl(e) {
 		}
 	});
 }
-function Xl(e) {
-	let { dialecteConfig: t, child: n, parentDefinition: r, value: i } = e, a = Zl({
+function Su(e) {
+	let { dialecteConfig: t, child: n, parentDefinition: r, value: a } = e, o = Cu({
 		dialecteConfig: t,
-		value: i
+		value: a
 	})?.clark;
-	if (a === void 0) return Ql(i);
-	let o = {
+	if (o === void 0) return wu(a);
+	let s = {
 		...n,
 		attributes: []
 	};
-	if (!ae({
+	if (!i({
 		dialecteConfig: t,
-		record: o,
+		record: s,
 		parentDefinition: r,
-		typeName: a
+		typeName: o
 	})) return {
 		reason: "datatype",
 		actual: w({
-			value: i,
+			value: a,
 			whiteSpace: "collapse"
 		}),
-		expected: b({
+		expected: fe({
 			dialecteConfig: t,
-			record: o,
+			record: s,
 			parentDefinition: r
 		})
 	};
 }
-function Zl(e) {
-	let { dialecteConfig: t, value: n } = e;
-	return S({
-		value: n,
-		namespaceOf: k({ dialecteConfig: t })
+function Cu(t) {
+	let { dialecteConfig: n, value: r } = t;
+	return e({
+		value: r,
+		namespaceOf: T({ dialecteConfig: n })
 	});
 }
-function Ql(e) {
+function wu(e) {
 	return {
 		reason: "datatype",
 		actual: w({
@@ -12787,8 +13274,8 @@ function Ql(e) {
 		expected: "QName"
 	};
 }
-function $l(e) {
-	let { dialecteConfig: t, tagName: n, attribute: r } = e, i = typeof r != "string", { name: a, namespace: o } = Ne({
+function Tu(e) {
+	let { dialecteConfig: t, tagName: n, attribute: r } = e, i = typeof r != "string", { name: a, namespace: o } = Pe({
 		dialecteConfig: t,
 		attribute: i ? r : { name: r },
 		tagName: n,
@@ -12799,7 +13286,7 @@ function $l(e) {
 		namespaceUri: o?.prefix ? o.uri : ""
 	};
 }
-var eu = class {
+var Eu = class {
 	constructor(e, t) {
 		this.getContext = e, this.dialecteConfig = t;
 	}
@@ -12808,13 +13295,13 @@ var eu = class {
 			context: a,
 			ref: s
 		});
-		return g(c, {
+		return m(c, {
 			key: "ELEMENT_NOT_FOUND",
 			detail: `validate.value: parent '${s.tagName}' not found`,
 			ref: s
-		}), Gl({
+		}), _u({
 			dialecteConfig: o,
-			target: Wl({
+			target: gu({
 				dialecteConfig: o,
 				parent: c,
 				tagName: t,
@@ -12824,38 +13311,38 @@ var eu = class {
 			value: i
 		});
 	}
-}, tu = class {
-	constructor(e, t, n, r = nn) {
+}, Du = class {
+	constructor(e, t, n, r = an) {
 		this.store = e, this.dialecteConfig = t, this.documentId = n, this._perf = r;
 	}
 	get perf() {
 		return this._perf;
 	}
 	get any() {
-		return Object.hasOwn(this, "_any") && this._any || (this._any = new Ul(() => this.context, this.dialecteConfig)), this._any;
+		return Object.hasOwn(this, "_any") && this._any || (this._any = new hu(() => this.context, this.dialecteConfig)), this._any;
 	}
 	get validate() {
-		return Object.hasOwn(this, "_validate") && this._validate || (this._validate = new eu(() => this.context, this.dialecteConfig)), this._validate;
+		return Object.hasOwn(this, "_validate") && this._validate || (this._validate = new Eu(() => this.context, this.dialecteConfig)), this._validate;
 	}
 	getOperations() {
-		return is();
+		return Es();
 	}
 	get context() {
 		return {
 			kind: "query",
-			readScope: Jo(this),
+			readScope: hs(this),
 			store: this.store,
 			dialecteConfig: this.dialecteConfig,
 			documentId: this.documentId,
 			recordCache: void 0,
 			stagedOperations: this.getOperations(),
-			progress: rs,
+			progress: Ts,
 			perf: this.perf
 		};
 	}
 	async getDocumentInfo() {
 		let e = await this.store.getDocument(this.documentId);
-		return g(e, {
+		return m(e, {
 			key: "DOCUMENT_NOT_REGISTERED",
 			detail: `Expected document id: ${this.documentId}`
 		}), e;
@@ -12865,7 +13352,7 @@ var eu = class {
 			context: this.context,
 			ref: { tagName: this.dialecteConfig.rootElementName }
 		});
-		return g(e, {
+		return m(e, {
 			key: "ROOT_NOT_FOUND",
 			detail: `Expected tag name: ${this.dialecteConfig.rootElementName}`
 		}), e;
@@ -12877,41 +13364,41 @@ var eu = class {
 		});
 	}
 	async getDefinition(e) {
-		return ll({
+		return Vl({
 			context: this.context,
 			ref: I(e)
 		});
 	}
 	async getRecords(e) {
 		let t = e.map((e) => I(e));
-		return ec({
+		return Sc({
 			context: this.context,
 			refs: t
 		});
 	}
 	async getChild(e, t) {
-		if (e) return ic({
+		if (e) return Ac({
 			context: this.context,
 			ref: I(e),
 			tagName: t
 		});
 	}
 	async getChildren(e, t) {
-		return e ? fc({
+		return e ? zc({
 			context: this.context,
 			ref: I(e),
 			tagName: t
 		}) : [];
 	}
 	async getChildrenOfEach(e, t) {
-		return sc({
+		return Nc({
 			context: this.context,
 			refsOrRecords: e,
 			tagName: t.tagName
 		});
 	}
 	async getRecordsByTagName(e) {
-		return Xs({
+		return vc({
 			context: this.context,
 			tagName: e
 		});
@@ -12920,41 +13407,41 @@ var eu = class {
 		let n = I(e);
 		if (!t) {
 			let e = this.dialecteConfig.descendants[n.tagName] ?? [];
-			return il({
+			return Il({
 				context: this.context,
 				ref: n,
 				options: { collect: e }
 			});
 		}
-		return il({
+		return Il({
 			context: this.context,
 			ref: n,
 			options: t
 		});
 	}
 	async findDescendantsOfEach(e, t) {
-		return Yc({
+		return Dl({
 			context: this.context,
 			refsOrRecords: e,
 			options: t
 		});
 	}
 	async findAncestors(e, t) {
-		return e ? gc({
+		return e ? Jc({
 			context: this.context,
 			ref: I(e),
 			options: t
 		}) : [];
 	}
 	async findAncestorsOfEach(e, t) {
-		return mc({
+		return Kc({
 			context: this.context,
 			refsOrRecords: e,
 			options: t
 		});
 	}
 	async getTree(e, t) {
-		return jl({
+		return ru({
 			context: this.context,
 			ref: I(e),
 			options: t,
@@ -12962,18 +13449,18 @@ var eu = class {
 		});
 	}
 	async getSnapshot(e) {
-		return Bl({
+		return fu({
 			context: this.context,
 			options: e
 		});
 	}
 	async getAttribute(e, t) {
 		let { fullObject: n } = t;
-		return n ? ol({
+		return n ? Rl({
 			context: this.context,
 			ref: e,
 			...t
-		}) : al({
+		}) : Ll({
 			context: this.context,
 			ref: e,
 			...t
@@ -12981,59 +13468,59 @@ var eu = class {
 	}
 	async getAttributes(e, t) {
 		let { fullObject: n } = t || {};
-		return n ? cl({
+		return n ? Bl({
 			context: this.context,
 			ref: e,
 			...t
-		}) : sl({
+		}) : zl({
 			context: this.context,
 			ref: e,
 			...t
 		});
 	}
 	async findByAttributes(e) {
-		return Sc({
+		return el({
 			context: this.context,
 			...e
 		});
 	}
 };
-Xo({
-	prototype: tu.prototype,
-	names: Uo
+_s({
+	prototype: Du.prototype,
+	names: us
 });
-function nu(e) {
+function Ou(e) {
 	let { context: t, status: n, record: r, oldRecord: i, newRecord: a } = e, o, s, c;
-	if (r && (o = N(r)), i && (s = N(i)), a && (c = N(a)), n === "created") {
-		g(o, {
+	if (r && (o = Le(r)), i && (s = Le(i)), a && (c = Le(a)), n === "created") {
+		m(o, {
 			detail: "Record is required for created",
 			key: "ELEMENT_NOT_FOUND"
-		}), gr({ record: o });
+		}), vr({ record: o });
 		let e = {
 			status: n,
 			oldRecord: void 0,
 			newRecord: o
 		};
-		as({
+		Ds({
 			stagedOperations: t.stagedOperations,
 			operation: e
 		});
 	} else if (n === "updated") {
-		g(s && c, {
+		m(s && c, {
 			detail: "Old record and new record are required for updated",
 			key: "ELEMENT_NOT_FOUND"
-		}), gr({ record: c });
+		}), vr({ record: c });
 		let e = {
 			status: n,
 			oldRecord: s,
 			newRecord: c
 		};
-		as({
+		Ds({
 			stagedOperations: t.stagedOperations,
 			operation: e
 		});
 	} else if (n === "deleted" && o) {
-		g(o, {
+		m(o, {
 			detail: "Record is required for deleted",
 			key: "ELEMENT_NOT_FOUND"
 		});
@@ -13042,40 +13529,40 @@ function nu(e) {
 			oldRecord: o,
 			newRecord: void 0
 		};
-		as({
+		Ds({
 			stagedOperations: t.stagedOperations,
 			operation: e
 		});
 	}
 }
-function ru(e) {
+function ku(e) {
 	let { context: t, operations: n } = e;
 	for (let e of n) switch (e.status) {
 		case "created":
-			nu({
+			Ou({
 				context: t,
 				status: "created",
 				record: e.newRecord
 			});
 			break;
 		case "updated":
-			nu({
+			Ou({
 				context: t,
 				status: "updated",
 				oldRecord: e.oldRecord,
 				newRecord: e.newRecord
 			});
 			break;
-		case "deleted": nu({
+		case "deleted": Ou({
 			context: t,
 			status: "deleted",
 			record: e.oldRecord
 		});
 	}
 }
-async function iu(e) {
+async function Au(e) {
 	let { dialecteConfig: t, hooks: n, context: r, query: i, parentRef: a, params: o, copiesStoredValues: s = !1 } = e, { id: c, tagName: l, attributes: u, namespace: d, value: f } = o;
-	ou({
+	Mu({
 		dialecteConfig: t,
 		attributes: u,
 		tagName: l
@@ -13084,12 +13571,12 @@ async function iu(e) {
 		context: r,
 		ref: a
 	});
-	g(p, {
+	m(p, {
 		detail: "Parent record not found",
 		key: "ELEMENT_NOT_FOUND",
 		ref: a
 	});
-	let m = Ve({
+	let h = Ue({
 		dialecteConfig: t,
 		hooks: n,
 		record: {
@@ -13105,94 +13592,97 @@ async function iu(e) {
 			children: []
 		}
 	});
-	au({
+	ju({
 		dialecteConfig: t,
-		record: m,
+		record: h,
 		copiesStoredValues: s
-	}), nu({
+	}), Ou({
 		context: r,
 		status: "created",
-		record: m
+		record: h
 	});
-	let h = {
+	let g = {
 		...p,
 		children: [...p.children, {
-			id: m.id,
-			tagName: m.tagName
+			id: h.id,
+			tagName: h.tagName
 		}]
 	};
-	return nu({
+	return Ou({
 		context: r,
 		status: "updated",
 		oldRecord: p,
-		newRecord: h
-	}), n?.afterCreated && ru({
+		newRecord: g
+	}), n?.afterCreated && ku({
 		context: r,
 		operations: await n.afterCreated({
-			childRecord: m,
-			parentRecord: h,
+			childRecord: h,
+			parentRecord: g,
 			query: i
 		})
-	}), m;
+	}), h;
 }
-function au(e) {
+function ju(e) {
 	let { dialecteConfig: t, record: n, copiesStoredValues: r } = e;
-	Ue({
+	Ge({
 		dialecteConfig: t,
 		record: n,
 		attributes: n.attributes
-	}), r || (re({
+	}), r || (k({
 		dialecteConfig: t,
 		record: n
-	}), Oe({
+	}), ke({
 		dialecteConfig: t,
 		record: n
-	})), We({
+	})), Ke({
 		dialecteConfig: t,
 		record: n
 	});
 }
-function ou(e) {
+function Mu(e) {
 	let { dialecteConfig: t, attributes: n, tagName: r } = e;
-	if (n && Array.isArray(n)) for (let e of n) Ne({
+	if (n && Array.isArray(n)) for (let e of n) Pe({
 		dialecteConfig: t,
 		attribute: e,
 		tagName: r,
 		authored: !0
 	});
 }
-async function su(e) {
+async function Nu(e) {
 	let { dialecteConfig: t, hooks: n, context: r, query: i, parentRef: a, record: o } = e, s = [];
 	r.perf.start("core::deepClone"), r.perf.start("core::deepClone::countNodes");
-	let c = cu(o);
-	r.perf.stop("core::deepClone::countNodes"), r.progress.plan({ steps: c });
-	let l = await lu({
-		dialecteConfig: t,
-		hooks: n,
-		context: r,
-		query: i,
-		parentRef: a,
-		record: o,
-		mappings: s
+	let c = Pu(o);
+	r.perf.stop("core::deepClone::countNodes");
+	let l = await r.progress.runInPlan({
+		plan: { steps: c },
+		run: () => Fu({
+			dialecteConfig: t,
+			hooks: n,
+			context: r,
+			query: i,
+			parentRef: a,
+			record: o,
+			mappings: s
+		})
 	});
-	return r.progress.endPlan(), r.perf.stop("core::deepClone"), {
+	return r.perf.stop("core::deepClone"), {
 		record: l,
 		mappings: s
 	};
 }
-function cu(e) {
+function Pu(e) {
 	let t = 1;
-	for (let n of e.tree) t += cu(n);
+	for (let n of e.tree) t += Pu(n);
 	return t;
 }
-async function lu(e) {
+async function Fu(e) {
 	let { dialecteConfig: t, hooks: n, context: r, query: i, parentRef: a, record: o, mappings: s } = e, c = !0, l = o;
 	if (n?.beforeClone) {
 		let e = n.beforeClone({ record: o });
 		c = e.shouldBeCloned, l = e.transformedRecord;
 	}
 	if (!c) return l;
-	let u = await iu({
+	let u = await Au({
 		dialecteConfig: t,
 		hooks: n,
 		context: r,
@@ -13210,7 +13700,7 @@ async function lu(e) {
 		source: Object.assign(d, { attributes: [...o.attributes] }),
 		target: I(u)
 	}), r.progress.nextStep();
-	for (let e of l.tree) await lu({
+	for (let e of l.tree) await Fu({
 		dialecteConfig: t,
 		hooks: n,
 		context: r,
@@ -13221,28 +13711,28 @@ async function lu(e) {
 	});
 	return u;
 }
-async function uu(e) {
+async function Iu(e) {
 	let { hooks: t, context: n, query: r, ref: i } = e, a = await Q({
 		context: n,
 		ref: i
 	});
-	g(a, {
+	m(a, {
 		detail: `Record not found (tagName=${i.tagName}, id=${i.id})`,
 		key: "ELEMENT_NOT_FOUND",
 		ref: i
-	}), g(a.parent, {
+	}), m(a.parent, {
 		detail: "Cannot delete root element",
 		key: "PROTECTED_ROOT"
-	}), t?.beforeDelete && ru({
+	}), t?.beforeDelete && ku({
 		context: n,
 		operations: await t.beforeDelete({
 			record: a,
 			query: r
 		})
-	}), await du({
+	}), await Lu({
 		context: n,
 		record: a
-	}), nu({
+	}), Ou({
 		context: n,
 		status: "deleted",
 		record: a
@@ -13251,7 +13741,7 @@ async function uu(e) {
 		context: n,
 		ref: I(a.parent)
 	});
-	g(o, {
+	m(o, {
 		detail: `Parent record not found (tagName=${a.parent.tagName}, id=${a.parent.id})`,
 		key: "ELEMENT_NOT_FOUND"
 	});
@@ -13259,12 +13749,12 @@ async function uu(e) {
 		...o,
 		children: o.children.filter((e) => e.id !== a.id)
 	};
-	return nu({
+	return Ou({
 		context: n,
 		status: "updated",
 		oldRecord: o,
 		newRecord: s
-	}), t?.afterDelete && ru({
+	}), t?.afterDelete && ku({
 		context: n,
 		operations: await t.afterDelete({
 			record: a,
@@ -13273,34 +13763,34 @@ async function uu(e) {
 		})
 	}), s;
 }
-async function du(e) {
+async function Lu(e) {
 	let { context: t, record: n } = e;
 	for (let e of n.children) {
 		let n = await Q({
 			context: t,
 			ref: I(e)
 		});
-		n && (n.children.length > 0 && await du({
+		n && (n.children.length > 0 && await Lu({
 			context: t,
 			record: n
-		}), nu({
+		}), Ou({
 			context: t,
 			status: "deleted",
 			record: n
 		}));
 	}
 }
-async function fu(e) {
-	let { dialecteConfig: t, hooks: n, context: r, query: i, parentRef: a, params: o } = e, s = pu(o.attributes), c = await fc({
+async function Ru(e) {
+	let { dialecteConfig: t, hooks: n, context: r, query: i, parentRef: a, params: o } = e, s = zu(o.attributes), c = await zc({
 		context: r,
 		ref: a,
 		tagName: o.tagName
 	});
-	return (s ? c.find((e) => Ec({
+	return (s ? c.find((e) => il({
 		dialecteConfig: t,
 		record: e,
 		attributeFilter: s
-	})) : o.id === void 0 ? c[0] : c.find((e) => e.id === o.id)) || iu({
+	})) : o.id === void 0 ? c[0] : c.find((e) => e.id === o.id)) || Au({
 		dialecteConfig: t,
 		hooks: n,
 		context: r,
@@ -13309,54 +13799,54 @@ async function fu(e) {
 		params: o
 	});
 }
-function pu(e) {
+function zu(e) {
 	if (!e) return;
 	let t = Array.isArray(e) ? Object.fromEntries(e.map((e) => [e.name, e.value])) : e;
 	return Object.values(t).some((e) => e !== void 0 && e !== "") ? t : void 0;
 }
-async function mu(e) {
-	let { context: t, ref: n, parentRef: r, beforeRef: i } = e, [a, o] = await ec({
+async function Bu(e) {
+	let { context: t, ref: n, parentRef: r, beforeRef: i } = e, [a, o] = await Sc({
 		context: t,
 		refs: [n, r]
 	});
-	g(a, {
+	m(a, {
 		detail: `Record to move not found (tagName=${n.tagName}, id=${n.id})`,
 		key: "ELEMENT_NOT_FOUND",
 		ref: n
-	}), g(a.parent, {
+	}), m(a.parent, {
 		detail: "Cannot move the root element",
 		key: "PROTECTED_ROOT"
-	}), g(o, {
+	}), m(o, {
 		detail: `New parent not found (tagName=${r.tagName}, id=${r.id})`,
 		key: "ELEMENT_NOT_FOUND",
 		ref: r
-	}), hu({
+	}), Vu({
 		context: t,
 		record: a,
 		newParent: o
-	}), await gu({
+	}), await Hu({
 		context: t,
 		record: a,
 		newParent: o
-	}), _u({
+	}), Uu({
 		record: a,
 		newParent: o,
 		beforeRef: i
 	});
-	let s = N(a), c = o.id === a.parent.id;
+	let s = Le(a), c = o.id === a.parent.id;
 	if (c && i?.id === a.id) return s;
-	let l = vu({
+	let l = Wu({
 		record: a,
 		newParent: o,
 		beforeRef: i
 	});
-	if (c) return yu({
+	if (c) return Gu({
 		tagName: a.tagName,
 		left: l,
 		right: o.children
-	}) || ru({
+	}) || ku({
 		context: t,
-		operations: [xu({
+		operations: [qu({
 			record: o,
 			change: { children: l }
 		})]
@@ -13365,7 +13855,7 @@ async function mu(e) {
 		context: t,
 		ref: I(a.parent)
 	});
-	g(u, {
+	m(u, {
 		detail: `Parent of the moved record not found (tagName=${a.parent.tagName}, id=${a.parent.id})`,
 		key: "ELEMENT_NOT_FOUND"
 	});
@@ -13373,18 +13863,18 @@ async function mu(e) {
 		id: o.id,
 		tagName: o.tagName
 	};
-	return ru({
+	return ku({
 		context: t,
 		operations: [
-			xu({
+			qu({
 				record: a,
 				change: { parent: d }
 			}),
-			xu({
+			qu({
 				record: u,
 				change: { children: u.children.filter((e) => e.id !== a.id) }
 			}),
-			xu({
+			qu({
 				record: o,
 				change: { children: l }
 			})
@@ -13394,33 +13884,34 @@ async function mu(e) {
 		parent: d
 	};
 }
-function hu(e) {
+function Vu(e) {
 	let { context: t, record: n, newParent: r } = e, i = {
 		tagName: r.tagName,
 		id: r.id
-	}, a = O({
+	}, a = D({
 		dialecteConfig: t.dialecteConfig,
 		record: r
 	});
-	g(a !== void 0 && (a.children.any === !0 || a.children.sequence.includes(n.tagName)), {
+	m(a !== void 0 && (a.children.any === !0 || a.children.sequence.includes(n.tagName)), {
 		detail: `${r.tagName} may not hold ${n.tagName}`,
 		key: "INVALID_PARENT_CHILD",
 		ref: i
 	});
-	let o = s({ definition: a })[n.tagName]?.max;
+	let o = x({ definition: a })[n.tagName]?.max;
 	if (o === void 0) return;
-	let c = r.children.filter((e) => e.tagName === n.tagName && e.id !== n.id).length;
-	g(c < o, {
-		detail: `${r.tagName} already holds ${c} ${n.tagName}, the most it may`,
+	let s = r.children.filter((e) => e.tagName === n.tagName && e.id !== n.id).length;
+	m(s < o, {
+		detail: `${r.tagName} already holds ${s} ${n.tagName}, the most it may`,
 		key: "MAX_OCCURRENCES_REACHED",
 		ref: i
 	});
 }
-async function gu(e) {
+async function Hu(e) {
 	let { context: t, record: n, newParent: r } = e;
-	r.id !== n.parent?.id && g(!(r.id === n.id || (await gc({
+	r.id !== n.parent?.id && m(!(r.id === n.id || (await Jc({
 		context: t,
-		ref: I(r)
+		ref: I(r),
+		options: { unwrap: [] }
 	})).some((e) => e.id === n.id)), {
 		detail: `Cannot move ${n.tagName} under itself or one of its descendants (${r.tagName} ${r.id})`,
 		key: "MOVE_INTO_OWN_SUBTREE",
@@ -13430,9 +13921,9 @@ async function gu(e) {
 		}
 	});
 }
-function _u(e) {
+function Uu(e) {
 	let { record: t, newParent: n, beforeRef: r } = e;
-	r !== void 0 && g(r.tagName === t.tagName && n.children.some((e) => e.id === r.id && e.tagName === t.tagName), {
+	r !== void 0 && m(r.tagName === t.tagName && n.children.some((e) => e.id === r.id && e.tagName === t.tagName), {
 		detail: `${r.tagName} ${r.id} is no ${t.tagName} child of ${n.tagName} ${n.id}`,
 		key: "MOVE_BEFORE_NOT_SIBLING",
 		ref: {
@@ -13441,7 +13932,7 @@ function _u(e) {
 		}
 	});
 }
-function vu(e) {
+function Wu(e) {
 	let { record: t, newParent: n, beforeRef: r } = e, i = n.children.filter((e) => e.id !== t.id), a = i.findLastIndex((e) => e.tagName === t.tagName), o = a === -1 ? i.length : a + 1, s = r === void 0 ? o : i.findIndex((e) => e.id === r.id), c = {
 		id: t.id,
 		tagName: t.tagName
@@ -13452,21 +13943,21 @@ function vu(e) {
 		...i.slice(s)
 	];
 }
-function yu(e) {
-	let { tagName: t, left: n, right: r } = e, i = bu({
+function Gu(e) {
+	let { tagName: t, left: n, right: r } = e, i = Ku({
 		tagName: t,
 		children: n
-	}), a = bu({
+	}), a = Ku({
 		tagName: t,
 		children: r
 	});
 	return i.length === a.length && i.every((e, t) => e === a[t]);
 }
-function bu(e) {
+function Ku(e) {
 	let { tagName: t, children: n } = e;
 	return n.filter((e) => e.tagName === t).map((e) => e.id);
 }
-function xu(e) {
+function qu(e) {
 	let { record: t, change: n } = e;
 	return {
 		status: "updated",
@@ -13477,23 +13968,23 @@ function xu(e) {
 		}
 	};
 }
-async function Su(e) {
+async function Ju(e) {
 	let { dialecteConfig: t, hooks: n, context: r, query: i, ref: a, params: o } = e, { attributes: s, value: c } = o, l = await Q({
 		context: r,
 		ref: a
 	});
-	g(l, {
+	m(l, {
 		detail: `Record not found (tagName=${a.tagName}, id=${a.id})`,
 		key: "ELEMENT_NOT_FOUND",
 		ref: a
 	});
-	let u = s ? ze({
+	let u = s ? Be({
 		dialecteConfig: t,
 		tagName: l.tagName,
 		attributes: s,
 		stored: l.attributes
 	}) : [], d = l.attributes;
-	s && (d = [...l.attributes.filter((e) => !u.some((t) => t.name === e.name)), ...u].filter((e) => e.value !== void 0 && e.value !== null), Ue({
+	s && (d = [...l.attributes.filter((e) => !u.some((t) => t.name === e.name)), ...u].filter((e) => e.value !== void 0 && e.value !== null), Ge({
 		dialecteConfig: t,
 		record: {
 			...l,
@@ -13501,7 +13992,7 @@ async function Su(e) {
 		},
 		attributes: u
 	}));
-	let f = u.some(ie), p = Ve({
+	let f = u.some(ae), p = Ue({
 		dialecteConfig: t,
 		hooks: n,
 		record: {
@@ -13510,29 +14001,29 @@ async function Su(e) {
 			value: c === void 0 ? l.value : c
 		}
 	});
-	return Oe({
+	return ke({
 		dialecteConfig: t,
 		record: p,
 		authored: {
 			attributes: new Set(u.map((e) => e.name)),
 			text: c !== void 0
 		}
-	}), f && (re({
+	}), f && (k({
 		dialecteConfig: t,
 		record: p
-	}), We({
+	}), Ke({
 		dialecteConfig: t,
 		record: p
-	}), Ge({
+	}), qe({
 		dialecteConfig: t,
 		merged: d,
 		record: p
-	})), Cu(l, p) || (nu({
+	})), Yu(l, p) || (Ou({
 		context: r,
 		status: "updated",
 		oldRecord: l,
 		newRecord: p
-	}), n?.afterUpdated && ru({
+	}), n?.afterUpdated && ku({
 		context: r,
 		operations: await n.afterUpdated({
 			oldRecord: l,
@@ -13541,18 +14032,18 @@ async function Su(e) {
 		})
 	})), p;
 }
-function Cu(e, t) {
-	return e.value !== t.value || e.attributes.length !== t.attributes.length ? !1 : e.attributes.every((e, n) => wu(e, t.attributes[n]));
+function Yu(e, t) {
+	return e.value !== t.value || e.attributes.length !== t.attributes.length ? !1 : e.attributes.every((e, n) => Xu(e, t.attributes[n]));
 }
-function wu(e, t) {
+function Xu(e, t) {
 	return e.name === t.name && e.value === t.value && e.namespace?.uri === t.namespace?.uri && e.namespace?.prefix === t.namespace?.prefix;
 }
-var Tu = class extends Ul {
+var Zu = class extends hu {
 	constructor(e, t, n, r) {
 		super(e, t), this.hooks = n, this.query = r;
 	}
 	async addChild(e, t) {
-		return iu({
+		return Au({
 			context: this.getContext(),
 			parentRef: I(e),
 			params: {
@@ -13568,7 +14059,7 @@ var Tu = class extends Ul {
 		});
 	}
 	async ensureChild(e, t) {
-		return fu({
+		return Ru({
 			context: this.getContext(),
 			parentRef: I(e),
 			params: {
@@ -13584,7 +14075,7 @@ var Tu = class extends Ul {
 		});
 	}
 	async update(e, t) {
-		return Su({
+		return Ju({
 			context: this.getContext(),
 			ref: I(e),
 			params: {
@@ -13597,7 +14088,7 @@ var Tu = class extends Ul {
 		});
 	}
 	async delete(e) {
-		return uu({
+		return Iu({
 			context: this.getContext(),
 			ref: I(e),
 			hooks: this.hooks,
@@ -13605,7 +14096,7 @@ var Tu = class extends Ul {
 		});
 	}
 	async move(e, t) {
-		return mu({
+		return Bu({
 			context: this.getContext(),
 			ref: I(e),
 			parentRef: I(t.parent),
@@ -13613,7 +14104,7 @@ var Tu = class extends Ul {
 		});
 	}
 	async deepClone(e, t) {
-		return await su({
+		return await Nu({
 			dialecteConfig: this.dialecteConfig,
 			hooks: this.hooks,
 			context: this.getContext(),
@@ -13623,9 +14114,9 @@ var Tu = class extends Ul {
 		});
 	}
 };
-async function Eu(e) {
+async function Qu(e) {
 	let { hooks: t, context: n, query: r } = e;
-	t?.beforeCommit && ru({
+	t?.beforeCommit && ku({
 		context: n,
 		operations: await t.beforeCommit({
 			operations: n.stagedOperations.log,
@@ -13633,7 +14124,7 @@ async function Eu(e) {
 		})
 	});
 }
-function Du(e) {
+function $u(e) {
 	let t = /* @__PURE__ */ new Map();
 	for (let n of e) {
 		let e = (n.status === "deleted" ? n.oldRecord : n.newRecord).id, r = t.get(e);
@@ -13658,15 +14149,15 @@ function Du(e) {
 		deletes: n.filter((e) => e.status === "deleted")
 	};
 }
-function Ou(e) {
-	return l(e.thrown)?.key === "STORE_CONNECTION_LOST";
+function ed(e) {
+	return j(e.thrown)?.key === "STORE_CONNECTION_LOST";
 }
-function ku(e) {
-	let t = l(e.thrown);
+function td(e) {
+	let t = j(e.thrown);
 	return t?.key === "STORE_CONNECTION_LOST" && t.meta?.outcome === "not-applied";
 }
-function Au() {}
-async function ju(e) {
+function nd() {}
+async function rd(e) {
 	let { store: t, writeId: n } = e;
 	try {
 		return await t.getWriteOutcome({ writeId: n });
@@ -13674,83 +14165,107 @@ async function ju(e) {
 		return "unknown";
 	}
 }
-function Mu(e) {
-	let { thrown: t, writeId: n, outcome: r, meta: a } = e, o = l(t);
-	return i("STORE_CONNECTION_LOST", {
-		detail: `${o?.detail ?? "The connection was lost"} - the write's outcome: ${r}`,
+function id(e) {
+	let { thrown: t, writeId: n, outcome: r, meta: i } = e, a = j(t);
+	return se("STORE_CONNECTION_LOST", {
+		detail: `${a?.detail ?? "The connection was lost"} - the write's outcome: ${r}`,
 		meta: {
-			...o?.meta,
-			...a,
+			...a?.meta,
+			...i,
 			writeId: n,
 			outcome: r
 		},
 		cause: t instanceof Error ? t : void 0
 	});
 }
-async function Nu(e) {
-	let { writeId: t, stagedOperations: n, store: r, documentId: i, documentState: a, progress: o, perf: s = nn } = e;
+async function ad(e) {
+	let { writeId: t, stagedOperations: n, store: r, documentId: i, documentState: a, progress: o, perf: s = an } = e;
 	s.start("core::commit"), s.start("core::commit::merge");
-	let { creates: c, updates: l, deletes: u } = Du(n);
+	let { creates: c, updates: l, deletes: u } = $u(n);
 	s.stop("core::commit::merge");
 	let d = {
 		creates: c.map((e) => e.newRecord),
 		updates: l.map((e) => e.newRecord),
-		deletes: u.map((e) => Qr(e.oldRecord))
+		deletes: u.map((e) => ei(e.oldRecord))
 	}, f = c.length + l.length + u.length;
-	a.loading = !0, o.plan({ steps: f });
-	let p = 0;
-	function m(e) {
-		for (; p < e;) o.nextStep(), p++;
-	}
+	a.loading = !0;
+	let p;
 	try {
-		s.count("core::store::commit"), s.start("core::store::commit");
-		try {
-			await r.commit({
-				documentId: i,
+		p = await o.runInPlan({
+			plan: { steps: f },
+			run: () => od({
 				writeId: t,
-				creates: d.creates,
-				updates: d.updates,
-				deletes: d.deletes,
+				store: r,
+				documentId: i,
+				documentState: a,
+				progress: o,
+				perf: s,
+				writes: d
+			})
+		});
+	} finally {
+		s.stop("core::commit");
+	}
+	return {
+		changes: Qr(d),
+		version: p?.version
+	};
+}
+async function od(e) {
+	let { writeId: t, store: n, documentId: r, documentState: i, progress: a, perf: o, writes: s } = e, c = 0;
+	function l(e) {
+		for (; c < e;) a.nextStep(), c++;
+	}
+	let u;
+	try {
+		o.count("core::store::commit"), o.start("core::store::commit");
+		try {
+			u = await n.commit({
+				documentId: r,
+				writeId: t,
+				creates: s.creates,
+				updates: s.updates,
+				deletes: s.deletes,
 				onProgress: (e) => {
-					m(e);
+					l(e);
 				}
 			});
 		} catch (e) {
-			if (!Ou({ thrown: e })) throw e;
-			let n = await ju({
-				store: r,
+			if (!ed({ thrown: e })) throw e;
+			let r = await rd({
+				store: n,
 				writeId: t
 			});
-			if (n !== "applied") throw Mu({
+			if (r !== "applied") throw id({
 				thrown: e,
 				writeId: t,
-				outcome: n
+				outcome: r
 			});
 		}
-		s.stop("core::store::commit");
+		o.stop("core::store::commit");
 	} catch (e) {
-		throw a.loading = !1, o.endPlan(), s.stop("core::commit"), e;
+		throw i.loading = !1, e;
 	}
-	return a.lastUpdate = Date.now(), o.endPlan(), s.stop("core::commit"), Xr(d);
+	return i.lastUpdate = Date.now(), u;
 }
-var Pu = class extends tu {
-	constructor(e, t, n, r, i, a = nn, o = () => {}) {
-		super(e, t, n, a), this.stagedOperations = is(), this.readCache = Ms(), this.stagingFinished = !1, this.documentActivity = r, this.hooks = i, this.progressReporter = ns(r, o);
+var sd = class extends Du {
+	constructor(e, t, n, r, i, a = an, o = () => {}) {
+		super(e, t, n, a), this.stagedOperations = Es(), this.readCache = ec(), this.stagingFinished = !1, this.documentActivity = r, this.hooks = i, this.progressReporter = Cs(r, o);
 	}
 	get progress() {
 		return this.progressReporter;
 	}
 	get any() {
-		return this._anyTx ??= new Tu(() => this.context, this.dialecteConfig, this.hooks, this);
+		return this._anyTx ??= new Zu(() => this.context, this.dialecteConfig, this.hooks, this);
 	}
 	getOperations() {
 		return this.stagedOperations;
 	}
 	get context() {
-		return Ps({
+		return nc({
 			cache: this.readCache,
-			readEpoch: Gs({ transaction: this })
-		}) && this.perf.count(As.dropped), {
+			readEpoch: pc({ transaction: this })
+		}) && this.perf.count(Qs.dropped), {
 			kind: "transaction",
 			store: this.store,
 			dialecteConfig: this.dialecteConfig,
@@ -13763,7 +14278,7 @@ var Pu = class extends tu {
 		};
 	}
 	async addChild(e, t) {
-		return iu({
+		return Au({
 			context: this.context,
 			parentRef: I(e),
 			params: t,
@@ -13773,7 +14288,7 @@ var Pu = class extends tu {
 		});
 	}
 	async ensureChild(e, t) {
-		return fu({
+		return Ru({
 			context: this.context,
 			parentRef: I(e),
 			params: t,
@@ -13783,7 +14298,7 @@ var Pu = class extends tu {
 		});
 	}
 	async update(e, t) {
-		return Su({
+		return Ju({
 			context: this.context,
 			ref: I(e),
 			params: t,
@@ -13793,7 +14308,7 @@ var Pu = class extends tu {
 		});
 	}
 	async delete(e) {
-		return uu({
+		return Iu({
 			context: this.context,
 			ref: I(e),
 			hooks: this.hooks,
@@ -13801,7 +14316,7 @@ var Pu = class extends tu {
 		});
 	}
 	async move(e, t) {
-		return mu({
+		return Bu({
 			context: this.context,
 			ref: I(e),
 			parentRef: I(t.parent),
@@ -13809,7 +14324,7 @@ var Pu = class extends tu {
 		});
 	}
 	async deepClone(e, t) {
-		return su({
+		return Nu({
 			dialecteConfig: this.dialecteConfig,
 			hooks: this.hooks,
 			context: this.context,
@@ -13819,7 +14334,7 @@ var Pu = class extends tu {
 		});
 	}
 	async finishStaging() {
-		this.stagingFinished || (this.stagingFinished = !0, await Eu({
+		this.stagingFinished || (this.stagingFinished = !0, await Qu({
 			hooks: this.hooks,
 			context: this.context,
 			query: this
@@ -13829,13 +14344,13 @@ var Pu = class extends tu {
 		return this.stagedOperations.log;
 	}
 	clearStagedOperations() {
-		this.stagedOperations = is();
+		this.stagedOperations = Es();
 	}
 	clearRecordCache() {
-		Ns({ cache: this.readCache });
+		tc({ cache: this.readCache });
 	}
 	async commit(e) {
-		return Nu({
+		return ad({
 			writeId: e.writeId,
 			stagedOperations: this.stagedOperations.log,
 			store: this.store,
@@ -13846,11 +14361,11 @@ var Pu = class extends tu {
 		});
 	}
 };
-function Fu(e) {
+function cd(e) {
 	return e.kind === "transaction";
 }
-function Iu(e) {
-	let { creates: t, updates: n, deletes: r } = Du(e), i = /* @__PURE__ */ new Map();
+function ld(e) {
+	let { creates: t, updates: n, deletes: r } = $u(e), i = /* @__PURE__ */ new Map();
 	for (let e of [
 		...t,
 		...n,
@@ -13870,20 +14385,20 @@ function Iu(e) {
 		byTag: Object.fromEntries([...i].sort(([e], [t]) => e.localeCompare(t)))
 	};
 }
-var Lu = class {
+var ud = class {
 	constructor(e, t, n, r, i, a) {
 		this.activeTransactions = 0, this.store = e, this.config = t, this.documentId = n, this.hooks = i, this.extensionsRegistry = r, this.state = a.state, this.channelName = a.channelName, this.broadcast = a.broadcast, this.refreshHistoryStatus = a.refreshHistoryStatus, this.perf = a.perf, this.subscribe = a.subscribeState, this.signalStateChange = a.signalStateChange, this.startWrite = a.startWrite, this.voidReadScopes = a.voidReadScopes, this.readScopeWiring = {
 			documentId: n,
 			epochOf: a.readEpoch,
-			bindQueryExtensions: (e) => es(this.extensionsRegistry?.query, e)
+			bindQueryExtensions: (e) => xs(this.extensionsRegistry?.query, e)
 		};
 	}
 	withQueryExtensions(e) {
-		let t = es(this.extensionsRegistry?.query, e);
+		let t = xs(this.extensionsRegistry?.query, e);
 		return Object.assign(e, t);
 	}
 	withAllExtensions(e) {
-		let t = es(this.extensionsRegistry?.query, e), n = es(this.extensionsRegistry?.transaction, e), r = {};
+		let t = xs(this.extensionsRegistry?.query, e), n = xs(this.extensionsRegistry?.transaction, e), r = {};
 		for (let [e, n] of Object.entries(t)) r[e] = {
 			...r[e],
 			...n
@@ -13895,41 +14410,42 @@ var Lu = class {
 		return Object.assign(e, r);
 	}
 	createQuery() {
-		return new tu(this.store, this.config, this.documentId, this.perf);
+		return new Du(this.store, this.config, this.documentId, this.perf);
 	}
 	get query() {
 		let e = this.withQueryExtensions(this.createQuery());
-		return typeof this.store.readVersioned == "function" && qo({
+		return typeof this.store.readVersioned == "function" && ms({
 			query: e,
 			wiring: this.readScopeWiring
 		}), e;
 	}
 	makeTransaction() {
 		let e = this.createTransaction();
-		return Ws({
+		return fc({
 			transaction: e,
 			readEpoch: this.readScopeWiring.epochOf
 		}), e;
 	}
 	createTransaction() {
-		return new Pu(this.store, this.config, this.documentId, this.state, this.hooks, this.perf, this.signalStateChange);
+		return new sd(this.store, this.config, this.documentId, this.state, this.hooks, this.perf, this.signalStateChange);
 	}
 	async transaction(e, t) {
 		this.assertNoActiveTransaction();
-		let n = this.startWrite(), r, i = Ot();
+		let n = this.startWrite(), r, i = At();
 		try {
 			this.activeTransactions++, this.state.loading = !0, this.state.error = null, this.signalStateChange(!1);
 			let n = this.withAllExtensions(this.makeTransaction());
 			r = n;
 			let a = await e(n);
 			await n.finishStaging();
-			let o = await n.commit({ writeId: i });
+			let { changes: o, version: s } = await n.commit({ writeId: i });
 			return this.voidReadScopes(), await this.refreshHistoryStatus(), this.broadcast({
 				type: "commit",
 				documentId: this.documentId,
 				timestamp: this.state.lastUpdate ?? Date.now(),
 				changeId: i,
-				changes: o
+				changes: o,
+				version: s
 			}), n.clearStagedOperations(), n.clearRecordCache(), this.state.history.push({
 				method: "commit",
 				message: t?.label ?? "Changes committed",
@@ -13945,7 +14461,7 @@ var Lu = class {
 		}
 	}
 	async readAgainAfterLoss(e) {
-		Ou(e) && !ku(e) && (this.voidReadScopes(), await this.refreshHistoryStatus().catch(Au), this.broadcast({
+		ed(e) && !td(e) && (this.voidReadScopes(), await this.refreshHistoryStatus().catch(nd), this.broadcast({
 			type: "commit",
 			documentId: this.documentId,
 			timestamp: Date.now(),
@@ -13959,10 +14475,12 @@ var Lu = class {
 		try {
 			await e(this.withAllExtensions(n)), await n.finishStaging();
 		} catch (e) {
-			throw this.activeTransactions--, this.state.loading = !1, this.reportFailure(e);
+			this.activeTransactions--, this.state.loading = !1;
+			let t = this.reportFailure(e);
+			throw n.progress.forceClear(), t;
 		}
 		this.activeTransactions--, this.state.loading = !1;
-		let r = n.getStagedOperations(), i = Iu(r), a = !1;
+		let r = n.getStagedOperations(), i = ld(r), a = !1;
 		return {
 			operations: r,
 			summary: i,
@@ -13972,45 +14490,46 @@ var Lu = class {
 				this.assertNoActiveTransaction();
 				let e = this.startWrite();
 				a = !0, this.activeTransactions++, this.state.loading = !0;
-				let r = Ot();
+				let r = At();
 				try {
-					let e = await n.commit({ writeId: r });
+					let { changes: e, version: i } = await n.commit({ writeId: r });
 					this.voidReadScopes(), await this.refreshHistoryStatus(), this.broadcast({
 						type: "commit",
 						documentId: this.documentId,
 						timestamp: this.state.lastUpdate ?? Date.now(),
 						changeId: r,
-						changes: e
+						changes: e,
+						version: i
 					}), n.clearStagedOperations(), n.clearRecordCache(), this.state.history.push({
 						method: "commit",
 						message: t?.label ?? "Changes committed",
 						timestamp: Date.now()
 					});
 				} catch (e) {
-					throw ku({ thrown: e }) && (a = !1), await this.readAgainAfterLoss({
+					throw td({ thrown: e }) && (a = !1), await this.readAgainAfterLoss({
 						thrown: e,
 						changeId: r
 					}), this.reportFailure(e);
 				} finally {
-					this.activeTransactions--, this.state.loading = !1, e();
+					this.activeTransactions--, this.state.loading = !1, e(), n.progress.forceClear();
 				}
 			},
 			discard: () => {
-				a || (a = !0, n.clearStagedOperations(), n.clearRecordCache());
+				a || (a = !0, n.clearStagedOperations(), n.clearRecordCache(), this.activeTransactions === 0 && n.progress.forceClear());
 			}
 		};
 	}
 	reportFailure(e) {
-		let t = l(e);
+		let t = j(e);
 		if (e instanceof Error && t) return this.state.error = t, e;
-		let n = i("UNKNOWN", {
+		let n = se("UNKNOWN", {
 			detail: e instanceof Error ? e.message : String(e),
 			cause: e instanceof Error ? e : void 0
 		});
-		return this.state.error = l(n) ?? null, n;
+		return this.state.error = j(n) ?? null, n;
 	}
 	assertNoActiveTransaction() {
-		this.activeTransactions > 0 && p("CONCURRENT_TRANSACTION", { detail: `${this.activeTransactions} transaction(s) already active. Concurrent transactions risk lost updates — serialize them or implement a transaction queue.` });
+		this.activeTransactions > 0 && l("CONCURRENT_TRANSACTION", { detail: `${this.activeTransactions} transaction(s) already active. Concurrent transactions risk lost updates — serialize them or implement a transaction queue.` });
 	}
 	close() {
 		return this.store.close();
@@ -14018,15 +14537,15 @@ var Lu = class {
 	async destroy() {
 		await this.store.destroy();
 	}
-}, Ru = class {
+}, dd = class {
 	get name() {
-		return g(this._name !== void 0, {
+		return m(this._name !== void 0, {
 			key: "PROJECT_NOT_OPENED",
 			detail: "Call project.open(name) before accessing project properties."
 		}), this._name;
 	}
 	get store() {
-		return g(this._store !== void 0 && !this.closing && this.openSettled, {
+		return m(this._store !== void 0 && !this.closing && this.openSettled, {
 			key: "PROJECT_NOT_OPENED",
 			detail: this.closing ? "The project is closed: open it again before using it." : "Call project.open(name), and await it, before accessing project properties."
 		}), this._store;
@@ -14072,13 +14591,13 @@ var Lu = class {
 		return this.importChain.then(e, e);
 	}
 	get channel() {
-		return g(this._channel !== void 0, {
+		return m(this._channel !== void 0, {
 			key: "PROJECT_NOT_OPENED",
 			detail: "Call project.open(name) before accessing project properties."
 		}), this._channel;
 	}
 	get channelName() {
-		return g(this._channelName !== void 0, {
+		return m(this._channelName !== void 0, {
 			key: "PROJECT_NOT_OPENED",
 			detail: "Call project.open(name) before accessing project properties."
 		}), this._channelName;
@@ -14091,7 +14610,7 @@ var Lu = class {
 	}
 	postToldChanges(e) {
 		let { own: t } = e, n = this.ownChangesTold.splice(0), r = t ? n.findIndex(function(e) {
-			return Uu({
+			return gd({
 				first: e,
 				second: t
 			});
@@ -14189,12 +14708,12 @@ var Lu = class {
 		if (r.length > 0) throw r[0];
 	}
 	constructor(e) {
-		this.closing = !1, this.announcing = !1, this.stopStoreNotices = Gu, this.ownChangesTold = [], this.openSettled = !1, this.toldWhileOpening = [], this.resyncWhenSettled = !1, this.pendingBroadcastWork = /* @__PURE__ */ new Set(), this.importChain = Promise.resolve(), this.importsInFlight = /* @__PURE__ */ new Set(), this.readEpochs = /* @__PURE__ */ new Map(), this.lifecycle = Promise.resolve(), this.opens = 0, this.lifecycleTurns = 0, this.writes = dt(), this.state = {
+		this.closing = !1, this.announcing = !1, this.stopStoreNotices = vd, this.ownChangesTold = [], this.openSettled = !1, this.toldWhileOpening = [], this.resyncWhenSettled = !1, this.pendingBroadcastWork = /* @__PURE__ */ new Set(), this.importChain = Promise.resolve(), this.importsInFlight = /* @__PURE__ */ new Set(), this.readEpochs = /* @__PURE__ */ new Map(), this.lifecycle = Promise.resolve(), this.opens = 0, this.lifecycleTurns = 0, this.writes = mt(), this.state = {
 			documents: /* @__PURE__ */ new Map(),
 			activeTransactions: 0
 		}, this.stateSubscribers = /* @__PURE__ */ new Map();
 		let t = Object.keys(e.configs);
-		this.dialecteId = e.dialecteId, this.dialecteVersion = e.dialecteVersion, this.storage = e.storage, this.configs = e.configs, this.defaultConfigKey = e.defaultConfigKey ?? t[0], this.hooks = e.hooks, this.perfEnabled = e.dev?.perf ?? !1, this.perf = an({ enabled: this.perfEnabled }), this.mergedExtensions = e.extensions ? qe({
+		this.dialecteId = e.dialecteId, this.dialecteVersion = e.dialecteVersion, this.storage = e.storage, this.configs = e.configs, this.defaultConfigKey = e.defaultConfigKey ?? t[0], this.hooks = e.hooks, this.perfEnabled = e.dev?.perf ?? !1, this.perf = sn({ enabled: this.perfEnabled }), this.mergedExtensions = e.extensions ? Ye({
 			base: e.extensions.base,
 			custom: e.extensions.custom
 		}) : void 0;
@@ -14207,25 +14726,25 @@ var Lu = class {
 		await this.closeNow(), this._store = void 0, this.refusedStore = void 0, this._name = t;
 		let n, r;
 		try {
-			n = this.resolveProjectStore({ name: t }), this.announcing = typeof n.subscribe == "function", this.ownChangesTold = [], this.openSettled = !1, this.toldWhileOpening = [], this.resyncWhenSettled = !1, this._channelName = zo({
+			n = this.resolveProjectStore({ name: t }), this.announcing = typeof n.subscribe == "function", this.ownChangesTold = [], this.openSettled = !1, this.toldWhileOpening = [], this.resyncWhenSettled = !1, this._channelName = os({
 				name: t,
 				instance: this.announcing ? crypto.randomUUID() : void 0
 			}), n.subscribe && (this.stopStoreNotices = n.subscribe((e) => this.onStoreNotice(e))), r = new BroadcastChannel(this._channelName), this.announcing || r.addEventListener("message", (e) => {
 				this.onChannelHeard(e.data);
 			}), await n.open();
 		} catch (e) {
-			throw this.stopListeningToStore(), r?.close(), this.refusedStore = n, await Bu({ store: n }), e;
+			throw this.stopListeningToStore(), r?.close(), this.refusedStore = n, await pd({ store: n }), e;
 		}
 		this._channel = r, this._store = n, this.opens += 1, this.closing = this.lifecycleTurns > 1;
 		try {
-			let e = Vo(await n.getDocuments());
-			for (let t of e) this.state.documents.set(t.id, Fo(t));
+			let e = cs(await n.getDocuments());
+			for (let t of e) this.state.documents.set(t.id, ts(t));
 			await Promise.all(e.map((e) => this.readHistoryStatus({
 				store: n,
 				documentId: e.id
 			})));
 		} catch (e) {
-			throw this.closing = !0, this.stopListeningToStore(), r.close(), this._channel = void 0, this._store = void 0, this.state.documents.clear(), this.refusedStore = n, await Bu({ store: n }), e;
+			throw this.closing = !0, this.stopListeningToStore(), r.close(), this._channel = void 0, this._store = void 0, this.state.documents.clear(), this.refusedStore = n, await pd({ store: n }), e;
 		}
 		this.openSettled = !0;
 		let i = this.toldWhileOpening.splice(0), a = this.resyncWhenSettled;
@@ -14238,7 +14757,7 @@ var Lu = class {
 		return this;
 	}
 	resolveProjectStore(e) {
-		return Oo({
+		return Jo({
 			name: e.name,
 			dialecteId: this.dialecteId,
 			storage: this.storage,
@@ -14253,7 +14772,7 @@ var Lu = class {
 		});
 	}
 	onChannelMessage(e) {
-		if (!this.closing) switch (e && Wo.has(e.type) && "documentId" in e && this.voidReadScopes(e.documentId), e?.type) {
+		if (!this.closing) switch (e && ds.has(e.type) && "documentId" in e && this.voidReadScopes(e.documentId), e?.type) {
 			case "document-updated":
 				this.trackBroadcastWork({
 					work: this.refreshDocumentRecord(e.documentId),
@@ -14279,11 +14798,11 @@ var Lu = class {
 		}
 	}
 	stopListeningToStore() {
-		this.stopStoreNotices(), this.stopStoreNotices = Gu;
+		this.stopStoreNotices(), this.stopStoreNotices = vd;
 	}
 	trackBroadcastWork(e) {
 		let { work: t, told: n } = e, r = t.catch((e) => {
-			this.closing || Ou({ thrown: e }) || this.reportFoldFailure({
+			this.closing || ed({ thrown: e }) || this.reportFoldFailure({
 				told: n,
 				thrown: e
 			});
@@ -14326,7 +14845,7 @@ var Lu = class {
 	}
 	async closeNow() {
 		if (this.closing = !0, this._channel === void 0) return;
-		let e = setTimeout(() => this.reportCloseWait(), Yr);
+		let e = setTimeout(() => this.reportCloseWait(), Zr);
 		try {
 			await this.settledImports(), await this.writes.whenIdle(), await Promise.allSettled(this.pendingBroadcastWork), this.stopListeningToStore(), this._channel?.close(), this._channel = void 0, await this._store?.close();
 		} finally {
@@ -14338,7 +14857,7 @@ var Lu = class {
 		let e = [...this.importsInFlight].map(function({ fileName: e }) {
 			return `"${e}"`;
 		}), t = e.length === 0 ? "0 import(s)" : `${e.length} import(s) (${e.join(", ")}: an import hook that never settles keeps it waiting)`;
-		console.warn(`Project "${this._name}" has waited ${Yr} ms to close for ${t}, ${this.writes.count} write(s) and ${this.pendingBroadcastWork.size} other-tab update(s) in flight, then its store's close; it goes on waiting. If it never ends, a hook or a transaction callback is awaiting this Project's open, close or destroy.`);
+		console.warn(`Project "${this._name}" has waited ${Zr} ms to close for ${t}, ${this.writes.count} write(s) and ${this.pendingBroadcastWork.size} other-tab update(s) in flight, then its store's close; it goes on waiting. If it never ends, a hook or a transaction callback is awaiting this Project's open, close or destroy.`);
 	}
 	async destroy() {
 		return this.closing = !0, this.inLifecycleTurn(() => this.destroyNow());
@@ -14349,7 +14868,7 @@ var Lu = class {
 	}
 	async initEmptyDocument(e) {
 		return this.counted(async () => {
-			let t = await Lo({
+			let t = await rs({
 				store: this.store,
 				configs: this.configs,
 				defaultConfigKey: this.defaultConfigKey,
@@ -14374,58 +14893,58 @@ var Lu = class {
 	}
 	importStore(e) {
 		let t = this.store;
-		return on({
+		return cn({
 			configs: this.configs,
 			defaultConfigKey: this.defaultConfigKey,
 			configKey: e?.configKey
 		}), t;
 	}
 	async import(e, t) {
-		this.importStore(t), zu({ options: t });
-		let n = this.opens, { onProgress: r, onFile: a, ...o } = t ?? {}, s = {}, c = [];
-		for (let [t, u] of e.entries()) {
-			let d = {
+		this.importStore(t), fd({ options: t });
+		let n = this.opens, { onProgress: r, onFile: i, ...a } = t ?? {}, o = {}, s = [];
+		for (let [t, c] of e.entries()) {
+			let l = {
 				fileIndex: t,
 				fileCount: e.length,
-				fileName: u.name
+				fileName: c.name
 			};
 			try {
 				this.refuseClosedOpen({ opened: n });
-				let e = await this.importFile(u, {
-					...o,
+				let e = await this.importFile(c, {
+					...a,
 					...r && { onProgress: function(e) {
 						r({
 							...e,
-							...d
+							...l
 						});
 					} }
 				});
-				c.push({
+				s.push({
 					status: "imported",
 					...e
 				});
 			} catch (e) {
-				let t = l(e) ?? l(i("IMPORT_FAILED", {
+				let t = j(e) ?? j(se("IMPORT_FAILED", {
 					detail: e instanceof Error ? e.message : String(e),
 					cause: e instanceof Error ? e : void 0
 				}));
-				c.push({
+				s.push({
 					status: "failed",
-					fileName: u.name,
+					fileName: c.name,
 					error: t
 				});
 			}
-			Vt({
-				listener: a,
+			Ut({
+				listener: i,
 				value: {
-					...c.at(-1),
+					...s.at(-1),
 					fileIndex: t
 				},
-				of: G.importedFile,
-				call: s
+				of: Kt.importedFile,
+				call: o
 			});
 		}
-		return c;
+		return s;
 	}
 	async importFile(e, t) {
 		let n = this.importStore(t);
@@ -14437,14 +14956,14 @@ var Lu = class {
 				store: n
 			}),
 			onWait: function() {
-				Vt({
+				Ut({
 					listener: t?.onProgress,
 					value: {
 						phase: "waiting",
 						bytesRead: 0,
 						totalBytes: e.size
 					},
-					of: G.importProgress
+					of: Kt.importProgress
 				});
 			}
 		});
@@ -14460,7 +14979,7 @@ var Lu = class {
 				signal: a
 			});
 		} catch (e) {
-			throw Ou({ thrown: e }) ? await this.lostImportError({
+			throw ed({ thrown: e }) ? await this.lostImportError({
 				store: r,
 				thrown: e,
 				writeId: s
@@ -14469,7 +14988,7 @@ var Lu = class {
 		return c.perf && this.perf.merge({
 			report: c.perf,
 			prefix: "store"
-		}), this.voidReadScopes(c.record.id), this.state.documents.set(c.record.id, Fo(c.record)), this.broadcast({
+		}), this.voidReadScopes(c.record.id), this.state.documents.set(c.record.id, ts(c.record)), this.broadcast({
 			type: "document-imported",
 			documentId: c.record.id,
 			timestamp: Date.now()
@@ -14485,9 +15004,9 @@ var Lu = class {
 		try {
 			return await t();
 		} catch (e) {
-			if (!Ou({ thrown: e })) throw e;
-			if (this.voidReadScopes(n), await this.refreshState().catch(Au), this.announcing && this.postToldChanges({}), n !== void 0) {
-				await this.refreshHistoryStatus(n).catch(Au);
+			if (!ed({ thrown: e })) throw e;
+			if (this.voidReadScopes(n), await this.refreshState().catch(nd), this.announcing && this.postToldChanges({}), n !== void 0) {
+				await this.refreshHistoryStatus(n).catch(nd);
 				try {
 					this.signalStateChange(n, !0);
 				} catch (e) {
@@ -14501,16 +15020,16 @@ var Lu = class {
 		}
 	}
 	async lostImportError(e) {
-		let { store: t, thrown: n, writeId: r } = e, i = await ju({
+		let { store: t, thrown: n, writeId: r } = e, i = await rd({
 			store: t,
 			writeId: r
 		});
-		if (i !== "applied") return this.announcing && this.postToldChanges({}), Mu({
+		if (i !== "applied") return this.announcing && this.postToldChanges({}), id({
 			thrown: n,
 			writeId: r,
 			outcome: i
 		});
-		await this.refreshState().catch(Au);
+		await this.refreshState().catch(nd);
 		let a = Array.from(this.state.documents.values()).find(function(e) {
 			return e.record.writeId === r;
 		});
@@ -14518,7 +15037,7 @@ var Lu = class {
 			type: "document-imported",
 			documentId: a.record.id,
 			timestamp: Date.now()
-		})) : this.announcing && this.postToldChanges({}), Mu({
+		})) : this.announcing && this.postToldChanges({}), id({
 			thrown: n,
 			writeId: r,
 			outcome: i,
@@ -14526,7 +15045,7 @@ var Lu = class {
 		});
 	}
 	async export(e) {
-		return ko({
+		return Yo({
 			store: this.store,
 			state: this.state,
 			projectName: this.name,
@@ -14535,20 +15054,20 @@ var Lu = class {
 		});
 	}
 	async getDocuments() {
-		return Vo(await this.store.getDocuments());
+		return cs(await this.store.getDocuments());
 	}
 	async getDocument(e) {
 		let t = await this.store.getDocument(e);
-		return t && !Bo(t) ? t : void 0;
+		return t && !ss(t) ? t : void 0;
 	}
 	openDocument(e) {
 		let t = this.store, n = this.state.documents.get(e);
-		g(n, {
+		m(n, {
 			key: "DOCUMENT_NOT_REGISTERED",
 			detail: `Document "${e}" not registered in project "${this.name}"`
 		});
 		let r = this.configs[n.record.configKey], i = this.opens;
-		return new Lu(t, r, e, this.mergedExtensions, this.hooks, {
+		return new ud(t, r, e, this.mergedExtensions, this.hooks, {
 			state: n,
 			channelName: this.channelName,
 			broadcast: (e) => {
@@ -14558,13 +15077,13 @@ var Lu = class {
 				this.isCurrentOpen({ opened: i }) && await this.refreshHistoryStatus(e);
 			},
 			perf: this.perf,
-			subscribeState: (t) => this.isCurrentOpen({ opened: i }) ? this.subscribeState(e, t) : Vu,
+			subscribeState: (t) => this.isCurrentOpen({ opened: i }) ? this.subscribeState(e, t) : md,
 			signalStateChange: (t) => {
 				this.isCurrentOpen({ opened: i }) && this.signalStateChange(e, t);
 			},
 			readEpoch: () => this.readEpochOf(e),
 			voidReadScopes: () => this.voidReadScopes(e),
-			startWrite: () => this.isCurrentOpen({ opened: i }) ? (this.refuseClosedOpen({ opened: i }), this.startCountedWrite()) : Hu
+			startWrite: () => this.isCurrentOpen({ opened: i }) ? (this.refuseClosedOpen({ opened: i }), this.startCountedWrite()) : hd
 		});
 	}
 	async getDocumentStatus(e) {
@@ -14582,11 +15101,11 @@ var Lu = class {
 	async undo(e) {
 		return this.counted(async () => {
 			let t = this.state.documents.get(e);
-			g(t, {
+			m(t, {
 				key: "DOCUMENT_NOT_REGISTERED",
 				detail: `Document "${e}" not registered in project "${this.name}"`
 			});
-			let n = Ot(), r = await this.writeOrReadAgain({
+			let n = At(), r = await this.writeOrReadAgain({
 				documentId: e,
 				write: () => this.store.undo({
 					documentId: e,
@@ -14601,18 +15120,19 @@ var Lu = class {
 				documentId: e,
 				timestamp: i,
 				changeId: r.changeId,
-				changes: r.changes
+				changes: r.changes,
+				version: r.version
 			}), this.signalStateChange(e, !0);
 		});
 	}
 	async redo(e) {
 		return this.counted(async () => {
 			let t = this.state.documents.get(e);
-			g(t, {
+			m(t, {
 				key: "DOCUMENT_NOT_REGISTERED",
 				detail: `Document "${e}" not registered in project "${this.name}"`
 			});
-			let n = Ot(), r = await this.writeOrReadAgain({
+			let n = At(), r = await this.writeOrReadAgain({
 				documentId: e,
 				write: () => this.store.redo({
 					documentId: e,
@@ -14627,7 +15147,8 @@ var Lu = class {
 				documentId: e,
 				timestamp: i,
 				changeId: r.changeId,
-				changes: r.changes
+				changes: r.changes,
+				version: r.version
 			}), this.signalStateChange(e, !0);
 		});
 	}
@@ -14654,7 +15175,7 @@ var Lu = class {
 		return this.store.getBlob(e);
 	}
 	async exportBlob(e) {
-		return await Po({
+		return await es({
 			store: this.store,
 			request: e
 		});
@@ -14721,7 +15242,7 @@ var Lu = class {
 		return this.opens === e.opened && this._channel !== void 0;
 	}
 	refuseClosedOpen(e) {
-		g(this.opens === e.opened && !this.closing, {
+		m(this.opens === e.opened && !this.closing, {
 			key: "PROJECT_NOT_OPENED",
 			detail: "The project was closed, or another one opened, while this call ran: open it again."
 		});
@@ -14731,50 +15252,50 @@ var Lu = class {
 	}
 	async refreshState() {
 		let e = await this.store.getDocuments();
-		Io(this.state.documents, Vo(e));
+		ns(this.state.documents, cs(e));
 	}
 	async reconcileFromBroadcast(e) {
 		this.closing || (await this.store.reconcile(e), await this.refreshState());
 	}
 };
-function zu(e) {
+function fd(e) {
 	let { options: t } = e;
-	t && "path" in t && t.path !== void 0 && p("DOCUMENT_PATH_INVALID", {
+	t && "path" in t && t.path !== void 0 && l("DOCUMENT_PATH_INVALID", {
 		detail: "An import of several files takes no path: a path names one file, give it to importFile",
 		meta: { path: t.path }
 	});
 }
-async function Bu(e) {
+async function pd(e) {
 	try {
 		await e.store?.close();
 	} catch {}
 }
-function Vu() {}
-function Hu() {}
-function Uu(e) {
+function md() {}
+function hd() {}
+function gd(e) {
 	let { first: t, second: n } = e;
-	return t.type === "commit" || n.type === "commit" ? t.type === "commit" && n.type === "commit" && t.changeId === n.changeId : t.type === n.type && Wu({
+	return t.type === "commit" || n.type === "commit" ? t.type === "commit" && n.type === "commit" && t.changeId === n.changeId : t.type === n.type && _d({
 		message: t,
 		field: "documentId"
-	}) === Wu({
+	}) === _d({
 		message: n,
 		field: "documentId"
-	}) && Wu({
+	}) && _d({
 		message: t,
 		field: "blobId"
-	}) === Wu({
+	}) === _d({
 		message: n,
 		field: "blobId"
 	});
 }
-function Wu(e) {
+function _d(e) {
 	let { message: t, field: n } = e;
 	return n in t ? t[n] : void 0;
 }
-function Gu() {}
-function Ku(e) {
+function vd() {}
+function yd(e) {
 	let { dialecte: t, storage: n = { type: "local" }, extensions: r, dev: i } = e;
-	return new Ru({
+	return new dd({
 		configs: t.configs,
 		defaultConfigKey: t.defaultConfigKey,
 		storage: n,
@@ -14788,17 +15309,17 @@ function Ku(e) {
 		dialecteVersion: t.version
 	});
 }
-function qu(e) {
+function bd(e) {
 	let { dialecte: t } = e;
 	function n(e) {
-		return Ku({
+		return yd({
 			...e,
 			dialecte: t
 		});
 	}
 	async function r(e) {
 		let { name: n, storage: r } = e;
-		await Oo({
+		await Jo({
 			name: n,
 			dialecteId: t.id,
 			storage: r,
@@ -14815,10 +15336,10 @@ function qu(e) {
 	});
 }
 //#endregion
-//#region node_modules/.pnpm/@dialecte+core@0.14.0/node_modules/@dialecte/core/dist/index.js
-function Ju(e, t, n) {
+//#region node_modules/.pnpm/@dialecte+core@0.17.1/node_modules/@dialecte/core/dist/index.js
+function xd(e, t, n) {
 	let r = e.codes[t];
-	r || p("ASSERTION_FAILED", { detail: `createDiagnostic: "${t}" is not a code of the "${e.source}" catalogue` });
+	r || l("ASSERTION_FAILED", { detail: `createDiagnostic: "${t}" is not a code of the "${e.source}" catalogue` });
 	let { ref: i, message: a = r.message, related: o, meta: s } = n;
 	return {
 		code: t,
@@ -14831,8 +15352,8 @@ function Ju(e, t, n) {
 	};
 }
 //#endregion
-//#region node_modules/.pnpm/@dialecte+nsd@0.8.0/node_modules/@dialecte/nsd/dist/config-C31RHX7E.js
-var Yu = "0.8.0", Xu = /* @__PURE__ */ "Abbreviation.Abbreviations.AbstractLNClass.ApplicableServiceNS.ApplicableServices.AppliesTo.BasicType.BasicTypes.CDC.CDCs.Changes.ConstructedAttribute.ConstructedAttributes.Copyright.DataAttribute.DataObject.DataSetMemberOf.DependsOn.Doc.Enumeration.Enumerations.FunctionalConstraint.FunctionalConstraints.LNClass.LNClasses.License.Literal.NS.NSDoc.Notice.PresenceCondition.PresenceConditions.Service.ServiceCDC.ServiceCDCs.ServiceConstructedAttribute.ServiceConstructedAttributes.ServiceDataAttribute.ServiceNS.ServiceNsUsage.ServiceParameter.ServiceTypeRealization.ServiceTypeRealizations.SubDataAttribute.SubDataObject".split("."), Zu = {
+//#region node_modules/.pnpm/@dialecte+nsd@0.9.1/node_modules/@dialecte/nsd/dist/config-DWGRRVu8.js
+var Sd = "0.9.1", Cd = /* @__PURE__ */ "Abbreviation.Abbreviations.AbstractLNClass.ApplicableServiceNS.ApplicableServices.AppliesTo.BasicType.BasicTypes.CDC.CDCs.Changes.ConstructedAttribute.ConstructedAttributes.Copyright.DataAttribute.DataObject.DataSetMemberOf.DependsOn.Doc.Enumeration.Enumerations.FunctionalConstraint.FunctionalConstraints.LNClass.LNClasses.License.Literal.NS.NSDoc.Notice.PresenceCondition.PresenceConditions.Service.ServiceCDC.ServiceCDCs.ServiceConstructedAttribute.ServiceConstructedAttributes.ServiceDataAttribute.ServiceNS.ServiceNsUsage.ServiceParameter.ServiceTypeRealization.ServiceTypeRealizations.SubDataAttribute.SubDataObject".split("."), wd = {
 	Abbreviation: [],
 	Abbreviations: ["Abbreviation"],
 	AbstractLNClass: ["DataObject"],
@@ -14903,7 +15424,7 @@ var Yu = "0.8.0", Xu = /* @__PURE__ */ "Abbreviation.Abbreviations.AbstractLNCla
 	ServiceTypeRealizations: ["ServiceTypeRealization"],
 	SubDataAttribute: [],
 	SubDataObject: []
-}, Qu = {
+}, Td = {
 	Abbreviation: ["Abbreviations"],
 	Abbreviations: ["NS", "ServiceNS"],
 	AbstractLNClass: ["LNClasses"],
@@ -14958,7 +15479,7 @@ var Yu = "0.8.0", Xu = /* @__PURE__ */ "Abbreviation.Abbreviations.AbstractLNCla
 		"ServiceTypeRealization"
 	],
 	SubDataObject: ["CDC"]
-}, $u = {
+}, Ed = {
 	Abbreviation: [],
 	Abbreviations: ["Abbreviation"],
 	AbstractLNClass: ["DataObject"],
@@ -15059,7 +15580,7 @@ var Yu = "0.8.0", Xu = /* @__PURE__ */ "Abbreviation.Abbreviations.AbstractLNCla
 	ServiceTypeRealizations: ["ServiceTypeRealization", "SubDataAttribute"],
 	SubDataAttribute: [],
 	SubDataObject: []
-}, ed = {
+}, Dd = {
 	Abbreviation: [
 		"Abbreviations",
 		"NS",
@@ -15185,7 +15706,7 @@ var Yu = "0.8.0", Xu = /* @__PURE__ */ "Abbreviation.Abbreviations.AbstractLNCla
 		"CDCs",
 		"NS"
 	]
-}, td = [
+}, Od = [
 	"BasicTypes",
 	"CDCs",
 	"ConstructedAttributes",
@@ -15468,7 +15989,7 @@ var Yu = "0.8.0", Xu = /* @__PURE__ */ "Abbreviation.Abbreviations.AbstractLNCla
 		underlyingType: "",
 		underlyingTypeKind: ""
 	}
-}, nd = {
+}, kd = {
 	byTag: $,
 	byParent: {
 		Abbreviations: { Abbreviation: $.Abbreviation },
@@ -15539,7 +16060,7 @@ var Yu = "0.8.0", Xu = /* @__PURE__ */ "Abbreviation.Abbreviations.AbstractLNCla
 		ServiceTypeRealization: { SubDataAttribute: $.SubDataAttribute },
 		ServiceTypeRealizations: { ServiceTypeRealization: $.ServiceTypeRealization }
 	}
-}, rd = {
+}, Ad = {
 	Abbreviation: {
 		tag: "Abbreviation",
 		namespace: {
@@ -18820,7 +19341,7 @@ var Yu = "0.8.0", Xu = /* @__PURE__ */ "Abbreviation.Abbreviations.AbstractLNCla
 		},
 		type: "{http://www.iec.ch/61850/2016/NSD}tSubDataObject"
 	}
-}, id = { "{http://www.iec.ch/61850/2016/NSD}tServiceConstructedAttribute": {
+}, jd = { "{http://www.iec.ch/61850/2016/NSD}tServiceConstructedAttribute": {
 	attributes: {
 		sequence: [
 			"deprecated",
@@ -18885,9 +19406,9 @@ var Yu = "0.8.0", Xu = /* @__PURE__ */ "Abbreviation.Abbreviations.AbstractLNCla
 			}]
 		}]
 	}
-} }, ad = { supportedFileExtensions: [".nsd", ".nsdoc"] }, od = {
-	singletonElements: td,
-	elements: Xu,
+} }, Md = { supportedFileExtensions: [".nsd", ".nsdoc"] }, Nd = {
+	singletonElements: Od,
+	elements: Cd,
 	namespaces: {
 		default: {
 			uri: "http://www.iec.ch/61850/2016/NSD",
@@ -18895,11 +19416,11 @@ var Yu = "0.8.0", Xu = /* @__PURE__ */ "Abbreviation.Abbreviations.AbstractLNCla
 		},
 		xsi: A
 	},
-	attributes: nd,
-	children: Zu,
-	parents: Qu,
-	descendants: $u,
-	ancestors: ed,
+	attributes: kd,
+	children: wd,
+	parents: Td,
+	descendants: Ed,
+	ancestors: Dd,
 	database: { recordSchema: {
 		primaryKey: "id",
 		indexes: [
@@ -18910,35 +19431,35 @@ var Yu = "0.8.0", Xu = /* @__PURE__ */ "Abbreviation.Abbreviations.AbstractLNCla
 		compoundIndexes: [["id", "tagName"]],
 		arrayIndexes: ["children.id", "children.tagName"]
 	} },
-	io: ad,
-	definition: rd,
-	types: id
-}, sd = /* @__PURE__ */ qu({ dialecte: ba({
+	io: Md,
+	definition: Ad,
+	types: jd
+}, Pd = /* @__PURE__ */ bd({ dialecte: Sa({
 	id: "nsd/v2017A",
-	version: Yu,
+	version: Sd,
 	configs: {
 		nsd: {
-			...od,
+			...Nd,
 			rootElementName: "NS"
 		},
 		nsdoc: {
-			...od,
+			...Nd,
 			rootElementName: "NSDoc"
 		}
 	},
 	defaultConfigKey: "nsd",
 	extensions: {}
-}) }), cd = "SET-LIBRARY-NSD", ld = null;
-function ud() {
-	return ld ||= sd({ storage: le() }).open(cd), ld;
+}) }), Fd = "SET-LIBRARY-NSD", Id = null;
+function Ld() {
+	return Id ||= Pd({ storage: ue() }).open(Fd), Id;
 }
-var dd = y(0);
-function fd() {
-	dd.value++;
+var Rd = s(0);
+function zd() {
+	Rd.value++;
 }
 //#endregion
 //#region src/nsd/utils/query-nsd-metadata.ts
-async function pd(e) {
+async function Bd(e) {
 	let { query: t } = e, n = await t.getRoot(), r = await t.getAttribute(n, { name: "id" }), i = await t.getAttribute(n, { name: "version" }), a = await t.getAttribute(n, { name: "revision" }), o = await t.getAttribute(n, { name: "release" });
 	if (!r || !i || !a) throw Error("Missing required NS attributes. Expected id, version, revision.");
 	if (n.tagName === "NSDoc") return {
@@ -18975,10 +19496,10 @@ async function pd(e) {
 		isNsdoc: !1
 	};
 }
-function md(e) {
+function Vd(e) {
 	return e.replace(/__+/g, "-").replace(/[\s_]/g, "").toLowerCase();
 }
-function hd(e) {
+function Hd(e) {
 	let t = [
 		e.version,
 		e.revision?.toUpperCase(),
@@ -18986,19 +19507,19 @@ function hd(e) {
 	].filter((e) => !!e);
 	return t.length ? t.join(".") : "-";
 }
-function gd(e, t) {
+function Ud(e, t) {
 	return {
 		fileName: e,
 		isExtension: t.isExtension,
 		isNsdoc: t.isNsdoc,
-		versionRevisionRelease: hd(t)
+		versionRevisionRelease: Hd(t)
 	};
 }
-function _d(e) {
+function Wd(e) {
 	let t = e.id.replace(/\s+/g, "_");
 	if (!e.version || !e.revision) return `${t}.nsd`;
 	let n = e.revision.toUpperCase();
 	return `${t}_${e.version}${n}${e.release}.nsd`;
 }
 //#endregion
-export { je as _, pd as a, be as b, fd as c, N as d, Ae as f, R as g, Je as h, md as i, ad as l, Ye as m, hd as n, ud as o, I as p, _d as r, dd as s, gd as t, Ju as u, P as v, we as y };
+export { Me as _, Bd as a, xe as b, zd as c, Le as d, je as f, Ze as g, L as h, Vd as i, Md as l, R as m, Hd as n, Ld as o, I as p, Wd as r, Rd as s, Ud as t, xd as u, Re as v, Te as y };
