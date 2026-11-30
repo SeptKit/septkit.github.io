@@ -1,6 +1,6 @@
 {
 	"name": "@septkit/ext-compare",
-	"version": "19",
+	"version": "20",
 	"displayName": "Compare",
 	"description": "Compare two SCL files side by side",
 	"private": true,
