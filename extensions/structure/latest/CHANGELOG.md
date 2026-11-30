@@ -7,6 +7,12 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## [UNRELEASED]
 
+## [134] - 2026-11-30
+
+### Changed
+
+- Review assigned Functions in a collapsible hierarchy with descendant counts and search by name or path with highlighted matches.
+
 ## [133] - 2026-11-30
 
 ### Added
