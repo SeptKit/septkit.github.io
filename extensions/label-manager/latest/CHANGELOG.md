@@ -7,6 +7,16 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## [UNRELEASED]
 
+## [52] - 2026-11-30
+
+### Changed
+
+- The label side panel shows the language first, before the text, when creating or editing a label.
+
+### Fixed
+
+- A label's instance number can no longer be changed to one already used by another label of the same language; a message explains why.
+
 ## [48] - 2026-11-19
 
 ### Changed
