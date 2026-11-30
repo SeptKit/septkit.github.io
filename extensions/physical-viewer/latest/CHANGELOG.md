@@ -7,6 +7,12 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## [UNRELEASED]
 
+## [9] - 2026-11-30
+
+### Changed
+
+- Physical resources of the same LD are now listed together under one LD heading, and each label is shown as a colored tag above its LN.
+
 ## [3] - 2026-11-18
 
 ### Added
