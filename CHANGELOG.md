@@ -7,12 +7,6 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## [UNRELEASED]
 
-## [83] - 2026-12-01
-
-### Added
-
-- The status bar says "Building IID" while an IID export builds its file.
-
 ## [82] - 2026-12-01
 
 ### Added
