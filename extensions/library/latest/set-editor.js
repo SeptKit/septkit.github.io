@@ -1,11 +1,11 @@
-(function(){try{if(typeof document<`u`){var e=document.createElement(`style`);e.appendChild(document.createTextNode(`.lnode-type-list-layout[data-v-61ca118a]{border:1px solid var(--color-base-300,#e5e7eb);border-radius:.5rem;flex-direction:column;height:100%;display:flex;overflow:hidden}.lnode-type-list-layout__header[data-v-61ca118a]{border-bottom:1px solid var(--color-base-300,#e5e7eb);padding:.75rem}.lnode-type-list-layout__list[data-v-61ca118a]{flex:1;min-height:0;overflow-y:auto}.lnode-type-list-header[data-v-73c437e5]{align-items:center;gap:.5rem;display:flex}.lnode-type-list-header__search[data-v-73c437e5]{flex:1;min-width:0}.lnode-type-list-header__sort[data-v-73c437e5]{white-space:nowrap}ul[data-v-9a863e39]{margin:0;padding:0;list-style:none}li[data-v-9a863e39]{cursor:pointer;border-bottom:1px solid var(--color-base-300,#e5e7eb);justify-content:space-between;align-items:center;padding:.5rem .75rem;display:flex}li[data-v-9a863e39]:nth-child(2n){background:var(--color-base-200,#f5f5f5)}li.selected[data-v-9a863e39]{background:var(--color-primary,#2563eb);color:var(--color-primary-content,#fff)}span[data-v-9a863e39]{text-overflow:ellipsis;white-space:nowrap;overflow:hidden}button[data-v-9a863e39]{visibility:hidden}button[data-v-9a863e39]:not(:disabled){color:var(--color-error)}li:hover button[data-v-9a863e39]{visibility:visible}li.empty[data-v-9a863e39]{text-align:center;opacity:.6;cursor:default;background:0 0;border:none;padding:1rem;display:block}.ln-class-dialog[data-v-b9c4a18b]{flex-direction:column;gap:.75rem;max-height:80vh;display:flex}.ln-class-dialog__close[data-v-b9c4a18b]{position:absolute;top:.5rem;right:.5rem}.ln-class-dialog__title[data-v-b9c4a18b]{font-weight:600}.ln-class-dialog__search[data-v-b9c4a18b],.ln-class-dialog__name-input[data-v-b9c4a18b]{width:100%}.ln-class-dialog__list[data-v-b9c4a18b]{border:1px solid var(--color-base-300,#e5e7eb);border-radius:.25rem;flex:1;min-height:8rem;max-height:40vh;margin:0;padding:0;list-style:none;overflow-y:auto}.ln-class-dialog__row[data-v-b9c4a18b]{cursor:pointer;border-bottom:1px solid var(--color-base-300,#e5e7eb);flex-direction:column;padding:.4rem .6rem;display:flex}.ln-class-dialog__row--selected[data-v-b9c4a18b]{background:var(--color-primary,#2563eb);color:var(--color-primary-content,#fff)}.ln-class-dialog__namespace[data-v-b9c4a18b]{opacity:.7;font-size:.75rem}.ln-class-dialog__extended-by[data-v-b9c4a18b]{opacity:.7;font-size:.7rem;font-style:italic}.ln-class-dialog__empty[data-v-b9c4a18b]{text-align:center;opacity:.6;padding:1rem}.ln-class-dialog__actions[data-v-b9c4a18b]{justify-content:flex-end;display:flex}.lnode-type-list__error[data-v-d3cfc3c5]{color:var(--color-error,#dc2626);margin-top:.5rem;font-size:.75rem}.add-do-dialog[data-v-f9c51e84]{flex-direction:column;gap:.75rem;max-height:80vh;display:flex}.add-do-dialog__close[data-v-f9c51e84]{position:absolute;top:.5rem;right:.5rem}.add-do-dialog__title[data-v-f9c51e84]{font-weight:600}.add-do-dialog__search[data-v-f9c51e84],.add-do-dialog__name[data-v-f9c51e84]{width:100%}.add-do-dialog__list[data-v-f9c51e84]{border:1px solid var(--color-base-300,#e5e7eb);border-radius:.25rem;min-height:8rem;max-height:40vh;margin:0;padding:0;list-style:none;overflow-y:auto}.add-do-dialog__row[data-v-f9c51e84]{cursor:pointer;border-bottom:1px solid var(--color-base-300,#e5e7eb);grid-template-columns:minmax(3rem,max-content) 1fr max-content;gap:.75rem;padding:.4rem .6rem;display:grid}.add-do-dialog__row--selected[data-v-f9c51e84]{background:var(--color-primary,#2563eb);color:var(--color-primary-content,#fff)}.add-do-dialog__description[data-v-f9c51e84]{text-overflow:ellipsis;white-space:nowrap;opacity:.75;font-size:.75rem;overflow:hidden}.add-do-dialog__namespace[data-v-f9c51e84]{opacity:.7;font-size:.75rem}.add-do-dialog__empty[data-v-f9c51e84]{text-align:center;opacity:.6;padding:1rem}.add-do-dialog__error[data-v-f9c51e84]{color:var(--color-error,#dc2626);font-size:.75rem}.add-do-dialog__actions[data-v-f9c51e84]{justify-content:flex-end;display:flex}.enum-editor[data-v-fb6c3661]{flex-direction:column;gap:.75rem;display:flex}.enum-editor__close[data-v-fb6c3661]{position:absolute;top:.5rem;right:.5rem}.enum-editor__title[data-v-fb6c3661]{font-weight:600}.enum-editor__list[data-v-fb6c3661]{flex-direction:column;gap:.3rem;max-height:50vh;margin:0;padding:0;list-style:none;display:flex;overflow-y:auto}.enum-editor__row[data-v-fb6c3661]{align-items:center;gap:.4rem;display:flex}.enum-editor__ord[data-v-fb6c3661]{width:4rem}.enum-editor__value[data-v-fb6c3661]{flex:1}.enum-editor__actions[data-v-fb6c3661]{justify-content:space-between;display:flex}.lnode-type-details-header[data-v-9b5aed3f]{flex-direction:column;gap:.5rem;display:flex}.lnode-type-details-header__row[data-v-9b5aed3f]{flex-wrap:wrap;align-items:center;gap:.5rem;display:flex}.lnode-type-details-header__title-group[data-v-9b5aed3f]{flex:1;align-items:baseline;gap:.5rem;min-width:0;display:flex}.lnode-type-details-header__title[data-v-9b5aed3f]{text-overflow:ellipsis;white-space:nowrap;font-weight:600;overflow:hidden}.lnode-type-details-header__namespace[data-v-9b5aed3f]{opacity:.7;white-space:nowrap;text-overflow:ellipsis;min-width:0;font-size:.75rem;overflow:hidden}.lnode-type-details-header__search[data-v-9b5aed3f]{flex:1;min-width:8rem}.info-popup__close[data-v-612a6466]{position:absolute;top:.5rem;right:.5rem}.info-popup__title[data-v-612a6466]{margin-bottom:.75rem;font-weight:600}.info-popup__grid[data-v-612a6466]{grid-template-columns:max-content 1fr;gap:.3rem .75rem;font-size:.85rem;display:grid}.info-popup__grid dt[data-v-612a6466]{text-align:right;font-weight:600}.info-popup__grid dd[data-v-612a6466]{margin:0}.info-popup__condition-description[data-v-612a6466],.info-popup__meta[data-v-612a6466]{opacity:.75}.lnode-type-details-layout[data-v-ce2d87fb]{border:1px solid var(--color-base-300,#e5e7eb);border-radius:.5rem;flex-direction:column;height:100%;display:flex;overflow:hidden}.lnode-type-details-layout__header[data-v-ce2d87fb]{border-bottom:1px solid var(--color-base-300,#e5e7eb);padding:.75rem}.lnode-type-details-layout__body[data-v-ce2d87fb]{flex:1;min-height:0;display:flex}.lnode-type-details-layout__tree[data-v-ce2d87fb]{flex:1;min-width:0;overflow-y:auto}.lnode-type-details-layout__references[data-v-ce2d87fb]:empty{display:none}.reference-panel[data-v-4531446f]{border-left:1px solid var(--color-base-300,#e5e7eb);flex-direction:column;width:18rem;height:100%;display:flex}.reference-panel__header[data-v-4531446f]{border-bottom:1px solid var(--color-base-300,#e5e7eb);justify-content:space-between;align-items:center;padding:.5rem .75rem;font-size:.85rem;font-weight:600;display:flex}.reference-panel__list[data-v-4531446f]{flex:1;margin:0;padding:0;list-style:none;overflow-y:auto}.reference-panel__list li[data-v-4531446f]{border-bottom:1px solid var(--color-base-300,#e5e7eb);align-items:center;gap:.4rem;padding:.35rem .75rem;font-size:.8rem;display:flex}.reference-panel__path[data-v-4531446f]{text-overflow:ellipsis;white-space:nowrap;overflow:hidden}.reference-panel__empty[data-v-4531446f]{opacity:.6}.tree-node__row[data-v-b9b7a52f]{border-bottom:1px solid var(--color-base-300,#e5e7eb);align-items:center;gap:.4rem;padding:.35rem .5rem;display:flex}.tree-node__expander--leaf[data-v-b9b7a52f]{cursor:default;width:1rem}.tree-node__name[data-v-b9b7a52f]{text-overflow:ellipsis;white-space:nowrap;overflow:hidden}.tree-node__allatleastonegroup-select[data-v-b9b7a52f]{max-width:16rem}.tree-node__row[data-v-11e35bff]{border-bottom:1px solid var(--color-base-300,#e5e7eb);align-items:center;gap:.4rem;padding:.35rem .5rem;display:flex}.tree-node__expander--leaf[data-v-11e35bff]{cursor:default;width:1rem}.tree-node__name[data-v-11e35bff]{text-overflow:ellipsis;white-space:nowrap;overflow:hidden}.tree-node__allonlyonegroup-select[data-v-11e35bff]{max-width:16rem}.tree-node__row[data-v-db425c93]{border-bottom:1px solid var(--color-base-300,#e5e7eb);align-items:center;gap:.4rem;padding:.35rem .5rem;display:flex}.tree-node__expander--leaf[data-v-db425c93]{cursor:default;width:1rem}.tree-node__name[data-v-db425c93]{text-overflow:ellipsis;white-space:nowrap;overflow:hidden}.tree-node__row[data-v-21c19575]{border-bottom:1px solid var(--color-base-300,#e5e7eb);align-items:center;gap:.4rem;padding:.35rem .5rem;display:flex}.tree-node__expander--leaf[data-v-21c19575]{cursor:default;width:1rem}.tree-node__name[data-v-21c19575]{text-overflow:ellipsis;white-space:nowrap;overflow:hidden}.tree-node__atleastone-select[data-v-21c19575]{max-width:16rem}.tree-node__row[data-v-f54796ac]{border-bottom:1px solid var(--color-base-300,#e5e7eb);align-items:center;gap:.4rem;padding:.35rem .5rem;display:flex}.tree-node__expander--leaf[data-v-f54796ac]{cursor:default;width:1rem}.tree-node__name[data-v-f54796ac]{text-overflow:ellipsis;white-space:nowrap;overflow:hidden}.tree-node__atmostone-select[data-v-f54796ac]{max-width:16rem}.tree-node__row[data-v-a7b7cab3]{border-bottom:1px solid var(--color-base-300,#e5e7eb);align-items:center;gap:.4rem;padding:.35rem .5rem;display:flex}.tree-node__row[data-v-a7b7cab3]:hover{background:var(--color-base-200,#f5f5f5)}.tree-node__expander[data-v-a7b7cab3]{cursor:pointer;background:0 0;border:none;width:1rem;padding:0;font-size:.7rem}.tree-node__expander--leaf[data-v-a7b7cab3]{cursor:default}.tree-node__name[data-v-a7b7cab3]{text-overflow:ellipsis;white-space:nowrap;overflow:hidden}.tree-node__info[data-v-a7b7cab3]{visibility:hidden;cursor:pointer;opacity:.7;background:0 0;border:none;font-size:.75rem}.tree-node__row:hover .tree-node__info[data-v-a7b7cab3]{visibility:visible}.tree-node__cdc[data-v-a7b7cab3]{opacity:.6;font-size:.75rem}.tree-node__enum[data-v-a7b7cab3]{margin-left:auto}.tree-node__setting-fc[data-v-a7b7cab3]{width:auto}.tree-node__instance-count[data-v-a7b7cab3]{align-items:center;gap:.25rem;font-size:.75rem;display:inline-flex}.tree-node__instance-count-input[data-v-a7b7cab3]{width:3.5rem}.tree-node__enum-val[data-v-a7b7cab3]{border-bottom:1px solid var(--color-base-300,#e5e7eb);opacity:.9;align-items:center;gap:.4rem;padding:.25rem .5rem;display:flex}.tree-node__enum-ord[data-v-a7b7cab3]{font-variant-numeric:tabular-nums}.lnode-type-tree__warning[data-v-c215ebbd]{color:var(--color-warning,#b45309);padding:.4rem .75rem;font-size:.75rem}.lnode-type-tree__group-header[data-v-c215ebbd]{border-top:1px solid var(--color-base-300,#e5e7eb);border-bottom:1px solid var(--color-base-300,#e5e7eb);background:var(--color-base-200,#f3f4f6);padding:.35rem .75rem;font-size:.75rem;font-weight:600}.lnode-type-tree__empty[data-v-c215ebbd]{text-align:center;opacity:.6;padding:1rem}.lnode-type-details__error[data-v-3831da5c]{color:var(--color-error,#dc2626);margin-top:.5rem;font-size:.75rem}.lnode-type-details__placeholder[data-v-3831da5c]{text-align:center;opacity:.6;padding:2rem}main[data-v-c82fcc52]{grid-template-columns:minmax(16rem,1fr) 2fr;gap:1rem;height:100%;padding:1rem;display:grid;overflow:hidden}.pane[data-v-c82fcc52]{min-height:0;overflow:hidden}p[data-v-c82fcc52]{text-align:center;opacity:.6;grid-column:1/-1;align-self:center}`)),document.head.appendChild(e)}}catch(e){console.error(`vite-plugin-css-injected-by-js`,e)}})();import { $t as e, A as t, Ct as n, E as r, Et as i, F as a, Ft as o, G as s, Gt as c, I as l, It as u, L as d, Lt as f, Mt as p, Nt as m, O as h, Ot as g, Pt as _, Q as v, Qt as y, Rt as b, S as x, St as S, Tt as C, Xt as w, Yt as T, Zt as E, _t as D, at as O, bt as k, ct as A, dt as j, ft as ee, h as te, ht as ne, it as re, jt as M, kt as ie, lt as N, mt as ae, o as oe, pt as se, st as ce, t as le, ut as ue, vt as P, wt as de, xt as F, yt as I, z as fe } from "./main-BSjStDy0.js";
-import { _ as pe, a as me, b as he, d as L, f as ge, g as _e, h as ve, m as ye, n as be, o as xe, p as R, s as Se, u as Ce, v as we, y as Te } from "./query-nsd-metadata-2KvveDhY.js";
+(function(){try{if(typeof document<`u`){var e=document.createElement(`style`);e.appendChild(document.createTextNode(`.lnode-type-list-layout[data-v-61ca118a]{border:1px solid var(--color-base-300,#e5e7eb);border-radius:.5rem;flex-direction:column;height:100%;display:flex;overflow:hidden}.lnode-type-list-layout__header[data-v-61ca118a]{border-bottom:1px solid var(--color-base-300,#e5e7eb);padding:.75rem}.lnode-type-list-layout__list[data-v-61ca118a]{flex:1;min-height:0;overflow-y:auto}.lnode-type-list-header[data-v-73c437e5]{align-items:center;gap:.5rem;display:flex}.lnode-type-list-header__search[data-v-73c437e5]{flex:1;min-width:0}.lnode-type-list-header__sort[data-v-73c437e5]{white-space:nowrap}ul[data-v-9a863e39]{margin:0;padding:0;list-style:none}li[data-v-9a863e39]{cursor:pointer;border-bottom:1px solid var(--color-base-300,#e5e7eb);justify-content:space-between;align-items:center;padding:.5rem .75rem;display:flex}li[data-v-9a863e39]:nth-child(2n){background:var(--color-base-200,#f5f5f5)}li.selected[data-v-9a863e39]{background:var(--color-primary,#2563eb);color:var(--color-primary-content,#fff)}span[data-v-9a863e39]{text-overflow:ellipsis;white-space:nowrap;overflow:hidden}button[data-v-9a863e39]{visibility:hidden}button[data-v-9a863e39]:not(:disabled){color:var(--color-error)}li:hover button[data-v-9a863e39]{visibility:visible}li.empty[data-v-9a863e39]{text-align:center;opacity:.6;cursor:default;background:0 0;border:none;padding:1rem;display:block}.ln-class-dialog[data-v-b9c4a18b]{flex-direction:column;gap:.75rem;max-height:80vh;display:flex}.ln-class-dialog__close[data-v-b9c4a18b]{position:absolute;top:.5rem;right:.5rem}.ln-class-dialog__title[data-v-b9c4a18b]{font-weight:600}.ln-class-dialog__search[data-v-b9c4a18b],.ln-class-dialog__name-input[data-v-b9c4a18b]{width:100%}.ln-class-dialog__list[data-v-b9c4a18b]{border:1px solid var(--color-base-300,#e5e7eb);border-radius:.25rem;flex:1;min-height:8rem;max-height:40vh;margin:0;padding:0;list-style:none;overflow-y:auto}.ln-class-dialog__row[data-v-b9c4a18b]{cursor:pointer;border-bottom:1px solid var(--color-base-300,#e5e7eb);flex-direction:column;padding:.4rem .6rem;display:flex}.ln-class-dialog__row--selected[data-v-b9c4a18b]{background:var(--color-primary,#2563eb);color:var(--color-primary-content,#fff)}.ln-class-dialog__namespace[data-v-b9c4a18b]{opacity:.7;font-size:.75rem}.ln-class-dialog__extended-by[data-v-b9c4a18b]{opacity:.7;font-size:.7rem;font-style:italic}.ln-class-dialog__empty[data-v-b9c4a18b]{text-align:center;opacity:.6;padding:1rem}.ln-class-dialog__actions[data-v-b9c4a18b]{justify-content:flex-end;display:flex}.lnode-type-list__error[data-v-d3cfc3c5]{color:var(--color-error,#dc2626);margin-top:.5rem;font-size:.75rem}.add-do-dialog[data-v-f9c51e84]{flex-direction:column;gap:.75rem;max-height:80vh;display:flex}.add-do-dialog__close[data-v-f9c51e84]{position:absolute;top:.5rem;right:.5rem}.add-do-dialog__title[data-v-f9c51e84]{font-weight:600}.add-do-dialog__search[data-v-f9c51e84],.add-do-dialog__name[data-v-f9c51e84]{width:100%}.add-do-dialog__list[data-v-f9c51e84]{border:1px solid var(--color-base-300,#e5e7eb);border-radius:.25rem;min-height:8rem;max-height:40vh;margin:0;padding:0;list-style:none;overflow-y:auto}.add-do-dialog__row[data-v-f9c51e84]{cursor:pointer;border-bottom:1px solid var(--color-base-300,#e5e7eb);grid-template-columns:minmax(3rem,max-content) 1fr max-content;gap:.75rem;padding:.4rem .6rem;display:grid}.add-do-dialog__row--selected[data-v-f9c51e84]{background:var(--color-primary,#2563eb);color:var(--color-primary-content,#fff)}.add-do-dialog__description[data-v-f9c51e84]{text-overflow:ellipsis;white-space:nowrap;opacity:.75;font-size:.75rem;overflow:hidden}.add-do-dialog__namespace[data-v-f9c51e84]{opacity:.7;font-size:.75rem}.add-do-dialog__empty[data-v-f9c51e84]{text-align:center;opacity:.6;padding:1rem}.add-do-dialog__error[data-v-f9c51e84]{color:var(--color-error,#dc2626);font-size:.75rem}.add-do-dialog__actions[data-v-f9c51e84]{justify-content:flex-end;display:flex}.enum-editor[data-v-fb6c3661]{flex-direction:column;gap:.75rem;display:flex}.enum-editor__close[data-v-fb6c3661]{position:absolute;top:.5rem;right:.5rem}.enum-editor__title[data-v-fb6c3661]{font-weight:600}.enum-editor__list[data-v-fb6c3661]{flex-direction:column;gap:.3rem;max-height:50vh;margin:0;padding:0;list-style:none;display:flex;overflow-y:auto}.enum-editor__row[data-v-fb6c3661]{align-items:center;gap:.4rem;display:flex}.enum-editor__ord[data-v-fb6c3661]{width:4rem}.enum-editor__value[data-v-fb6c3661]{flex:1}.enum-editor__actions[data-v-fb6c3661]{justify-content:space-between;display:flex}.lnode-type-details-header[data-v-9b5aed3f]{flex-direction:column;gap:.5rem;display:flex}.lnode-type-details-header__row[data-v-9b5aed3f]{flex-wrap:wrap;align-items:center;gap:.5rem;display:flex}.lnode-type-details-header__title-group[data-v-9b5aed3f]{flex:1;align-items:baseline;gap:.5rem;min-width:0;display:flex}.lnode-type-details-header__title[data-v-9b5aed3f]{text-overflow:ellipsis;white-space:nowrap;font-weight:600;overflow:hidden}.lnode-type-details-header__namespace[data-v-9b5aed3f]{opacity:.7;white-space:nowrap;text-overflow:ellipsis;min-width:0;font-size:.75rem;overflow:hidden}.lnode-type-details-header__search[data-v-9b5aed3f]{flex:1;min-width:8rem}.info-popup__close[data-v-612a6466]{position:absolute;top:.5rem;right:.5rem}.info-popup__title[data-v-612a6466]{margin-bottom:.75rem;font-weight:600}.info-popup__grid[data-v-612a6466]{grid-template-columns:max-content 1fr;gap:.3rem .75rem;font-size:.85rem;display:grid}.info-popup__grid dt[data-v-612a6466]{text-align:right;font-weight:600}.info-popup__grid dd[data-v-612a6466]{margin:0}.info-popup__condition-description[data-v-612a6466],.info-popup__meta[data-v-612a6466]{opacity:.75}.lnode-type-details-layout[data-v-ce2d87fb]{border:1px solid var(--color-base-300,#e5e7eb);border-radius:.5rem;flex-direction:column;height:100%;display:flex;overflow:hidden}.lnode-type-details-layout__header[data-v-ce2d87fb]{border-bottom:1px solid var(--color-base-300,#e5e7eb);padding:.75rem}.lnode-type-details-layout__body[data-v-ce2d87fb]{flex:1;min-height:0;display:flex}.lnode-type-details-layout__tree[data-v-ce2d87fb]{flex:1;min-width:0;overflow-y:auto}.lnode-type-details-layout__references[data-v-ce2d87fb]:empty{display:none}.reference-panel[data-v-4531446f]{border-left:1px solid var(--color-base-300,#e5e7eb);flex-direction:column;width:18rem;height:100%;display:flex}.reference-panel__header[data-v-4531446f]{border-bottom:1px solid var(--color-base-300,#e5e7eb);justify-content:space-between;align-items:center;padding:.5rem .75rem;font-size:.85rem;font-weight:600;display:flex}.reference-panel__list[data-v-4531446f]{flex:1;margin:0;padding:0;list-style:none;overflow-y:auto}.reference-panel__list li[data-v-4531446f]{border-bottom:1px solid var(--color-base-300,#e5e7eb);align-items:center;gap:.4rem;padding:.35rem .75rem;font-size:.8rem;display:flex}.reference-panel__path[data-v-4531446f]{text-overflow:ellipsis;white-space:nowrap;overflow:hidden}.reference-panel__empty[data-v-4531446f]{opacity:.6}.tree-node__row[data-v-b9b7a52f]{border-bottom:1px solid var(--color-base-300,#e5e7eb);align-items:center;gap:.4rem;padding:.35rem .5rem;display:flex}.tree-node__expander--leaf[data-v-b9b7a52f]{cursor:default;width:1rem}.tree-node__name[data-v-b9b7a52f]{text-overflow:ellipsis;white-space:nowrap;overflow:hidden}.tree-node__allatleastonegroup-select[data-v-b9b7a52f]{max-width:16rem}.tree-node__row[data-v-11e35bff]{border-bottom:1px solid var(--color-base-300,#e5e7eb);align-items:center;gap:.4rem;padding:.35rem .5rem;display:flex}.tree-node__expander--leaf[data-v-11e35bff]{cursor:default;width:1rem}.tree-node__name[data-v-11e35bff]{text-overflow:ellipsis;white-space:nowrap;overflow:hidden}.tree-node__allonlyonegroup-select[data-v-11e35bff]{max-width:16rem}.tree-node__row[data-v-db425c93]{border-bottom:1px solid var(--color-base-300,#e5e7eb);align-items:center;gap:.4rem;padding:.35rem .5rem;display:flex}.tree-node__expander--leaf[data-v-db425c93]{cursor:default;width:1rem}.tree-node__name[data-v-db425c93]{text-overflow:ellipsis;white-space:nowrap;overflow:hidden}.tree-node__row[data-v-21c19575]{border-bottom:1px solid var(--color-base-300,#e5e7eb);align-items:center;gap:.4rem;padding:.35rem .5rem;display:flex}.tree-node__expander--leaf[data-v-21c19575]{cursor:default;width:1rem}.tree-node__name[data-v-21c19575]{text-overflow:ellipsis;white-space:nowrap;overflow:hidden}.tree-node__atleastone-select[data-v-21c19575]{max-width:16rem}.tree-node__row[data-v-f54796ac]{border-bottom:1px solid var(--color-base-300,#e5e7eb);align-items:center;gap:.4rem;padding:.35rem .5rem;display:flex}.tree-node__expander--leaf[data-v-f54796ac]{cursor:default;width:1rem}.tree-node__name[data-v-f54796ac]{text-overflow:ellipsis;white-space:nowrap;overflow:hidden}.tree-node__atmostone-select[data-v-f54796ac]{max-width:16rem}.tree-node__row[data-v-a7b7cab3]{border-bottom:1px solid var(--color-base-300,#e5e7eb);align-items:center;gap:.4rem;padding:.35rem .5rem;display:flex}.tree-node__row[data-v-a7b7cab3]:hover{background:var(--color-base-200,#f5f5f5)}.tree-node__expander[data-v-a7b7cab3]{cursor:pointer;background:0 0;border:none;width:1rem;padding:0;font-size:.7rem}.tree-node__expander--leaf[data-v-a7b7cab3]{cursor:default}.tree-node__name[data-v-a7b7cab3]{text-overflow:ellipsis;white-space:nowrap;overflow:hidden}.tree-node__info[data-v-a7b7cab3]{visibility:hidden;cursor:pointer;opacity:.7;background:0 0;border:none;font-size:.75rem}.tree-node__row:hover .tree-node__info[data-v-a7b7cab3]{visibility:visible}.tree-node__cdc[data-v-a7b7cab3]{opacity:.6;font-size:.75rem}.tree-node__enum[data-v-a7b7cab3]{margin-left:auto}.tree-node__setting-fc[data-v-a7b7cab3]{width:auto}.tree-node__instance-count[data-v-a7b7cab3]{align-items:center;gap:.25rem;font-size:.75rem;display:inline-flex}.tree-node__instance-count-input[data-v-a7b7cab3]{width:3.5rem}.tree-node__enum-val[data-v-a7b7cab3]{border-bottom:1px solid var(--color-base-300,#e5e7eb);opacity:.9;align-items:center;gap:.4rem;padding:.25rem .5rem;display:flex}.tree-node__enum-ord[data-v-a7b7cab3]{font-variant-numeric:tabular-nums}.lnode-type-tree__warning[data-v-c215ebbd]{color:var(--color-warning,#b45309);padding:.4rem .75rem;font-size:.75rem}.lnode-type-tree__group-header[data-v-c215ebbd]{border-top:1px solid var(--color-base-300,#e5e7eb);border-bottom:1px solid var(--color-base-300,#e5e7eb);background:var(--color-base-200,#f3f4f6);padding:.35rem .75rem;font-size:.75rem;font-weight:600}.lnode-type-tree__empty[data-v-c215ebbd]{text-align:center;opacity:.6;padding:1rem}.lnode-type-details__error[data-v-3831da5c]{color:var(--color-error,#dc2626);margin-top:.5rem;font-size:.75rem}.lnode-type-details__placeholder[data-v-3831da5c]{text-align:center;opacity:.6;padding:2rem}main[data-v-c82fcc52]{grid-template-columns:minmax(16rem,1fr) 2fr;gap:1rem;height:100%;padding:1rem;display:grid;overflow:hidden}.pane[data-v-c82fcc52]{min-height:0;overflow:hidden}p[data-v-c82fcc52]{text-align:center;opacity:.6;grid-column:1/-1;align-self:center}`)),document.head.appendChild(e)}}catch(e){console.error(`vite-plugin-css-injected-by-js`,e)}})();import { $t as e, A as t, Ct as n, E as r, Et as i, F as a, Ft as o, G as s, Gt as c, I as l, It as u, L as d, Lt as f, Mt as p, Nt as m, O as h, Ot as g, Pt as _, Q as v, Qt as y, Rt as b, S as x, St as S, Tt as C, Xt as w, Yt as T, Zt as E, _t as D, at as O, bt as k, ct as A, dt as j, ft as ee, h as te, ht as ne, it as re, jt as M, kt as ie, lt as N, mt as ae, o as oe, pt as se, st as ce, t as le, ut as ue, vt as P, wt as de, xt as F, yt as I, z as fe } from "./main-B2nXXjfk.js";
+import { S as pe, _ as me, a as he, b as ge, d as L, g as _e, h as ve, m as R, n as ye, o as be, p as xe, s as Se, u as Ce, v as we, x as Te, y as Ee } from "./query-nsd-metadata-Crb3AQr0.js";
 //#region src/data-type-templates/lnode-type-list/layout.vue
-var Ee = {}, De = { class: "lnode-type-list-layout" }, Oe = { class: "lnode-type-list-layout__header" }, ke = { class: "lnode-type-list-layout__list" };
-function Ae(e, t) {
-	return M(), n("section", De, [k("header", Oe, [m(e.$slots, "header", {}, void 0, !0)]), k("div", ke, [m(e.$slots, "list", {}, void 0, !0)])]);
+var De = {}, Oe = { class: "lnode-type-list-layout" }, ke = { class: "lnode-type-list-layout__header" }, Ae = { class: "lnode-type-list-layout__list" };
+function je(e, t) {
+	return M(), n("section", Oe, [k("header", ke, [m(e.$slots, "header", {}, void 0, !0)]), k("div", Ae, [m(e.$slots, "list", {}, void 0, !0)])]);
 }
-var je = /* @__PURE__ */ N(Ee, [["render", Ae], ["__scopeId", "data-v-61ca118a"]]), Me = { class: "lnode-type-list-header" }, Ne = ["value"], Pe = ["title"], Fe = /* @__PURE__ */ N(/* @__PURE__ */ i({
+var Me = /* @__PURE__ */ N(De, [["render", je], ["__scopeId", "data-v-61ca118a"]]), Ne = { class: "lnode-type-list-header" }, Pe = ["value"], Fe = ["title"], Ie = /* @__PURE__ */ N(/* @__PURE__ */ i({
 	__name: "header",
 	props: {
 		search: { default: "" },
@@ -24,7 +24,7 @@ var je = /* @__PURE__ */ N(Ee, [["render", Ae], ["__scopeId", "data-v-61ca118a"]
 		function a(e) {
 			i("search", e.target.value);
 		}
-		return (e, t) => (M(), n("div", Me, [
+		return (e, t) => (M(), n("div", Ne, [
 			k("input", {
 				class: "input input-sm lnode-type-list-header__search",
 				type: "search",
@@ -32,13 +32,13 @@ var je = /* @__PURE__ */ N(Ee, [["render", Ae], ["__scopeId", "data-v-61ca118a"]
 				value: r.search,
 				"data-testid": "dtt-list-search",
 				onInput: a
-			}, null, 40, Ne),
+			}, null, 40, Pe),
 			k("button", {
 				class: "btn btn-sm lnode-type-list-header__sort",
 				title: r.ascending ? "Ascending" : "Descending",
 				"data-testid": "dtt-list-sort",
 				onClick: t[0] ||= (e) => i("sort", !r.ascending)
-			}, y(r.ascending ? "Ascending ▲" : "Descending ▼"), 9, Pe),
+			}, y(r.ascending ? "Ascending ▲" : "Descending ▼"), 9, Fe),
 			k("button", {
 				class: "btn btn-sm btn-primary",
 				"data-testid": "dtt-list-new",
@@ -46,15 +46,15 @@ var je = /* @__PURE__ */ N(Ee, [["render", Ae], ["__scopeId", "data-v-61ca118a"]
 			}, " New ")
 		]));
 	}
-}), [["__scopeId", "data-v-73c437e5"]]), Ie = ["onClick"], Le = [
+}), [["__scopeId", "data-v-73c437e5"]]), Le = ["onClick"], Re = [
 	"title",
 	"disabled",
 	"onClick"
-], Re = {
+], ze = {
 	key: 0,
 	class: "empty",
 	"data-testid": "dtt-list-empty"
-}, ze = /* @__PURE__ */ N(/* @__PURE__ */ i({
+}, Be = /* @__PURE__ */ N(/* @__PURE__ */ i({
 	__name: "list",
 	props: {
 		lNodeTypes: { default: () => [] },
@@ -74,17 +74,17 @@ var je = /* @__PURE__ */ N(Ee, [["render", Ae], ["__scopeId", "data-v-61ca118a"]
 			disabled: e.isReferenced,
 			"data-testid": "dtt-lnode-type-delete",
 			onClick: D((t) => i("delete", e.id), ["stop"])
-		}, [C(Te, { class: "w-5 h-5" })], 8, Le)], 10, Ie))), 128)), r.lNodeTypes.length ? S("", !0) : (M(), n("li", Re, " No LNodeTypes found. "))]));
+		}, [C(Te, { class: "w-5 h-5" })], 8, Re)], 10, Le))), 128)), r.lNodeTypes.length ? S("", !0) : (M(), n("li", ze, " No LNodeTypes found. "))]));
 	}
-}), [["__scopeId", "data-v-9a863e39"]]), Be = { class: "modal-box ln-class-dialog" }, Ve = { class: "ln-class-dialog__list" }, He = ["onClick"], Ue = { class: "ln-class-dialog__name" }, We = { class: "ln-class-dialog__namespace" }, Ge = {
+}), [["__scopeId", "data-v-9a863e39"]]), Ve = { class: "modal-box ln-class-dialog" }, He = { class: "ln-class-dialog__list" }, Ue = ["onClick"], We = { class: "ln-class-dialog__name" }, Ge = { class: "ln-class-dialog__namespace" }, Ke = {
 	key: 0,
 	class: "ln-class-dialog__extended-by",
 	"data-testid": "dtt-ln-class-extended-by"
-}, Ke = {
+}, qe = {
 	key: 0,
 	class: "ln-class-dialog__empty",
 	"data-testid": "dtt-ln-class-empty"
-}, qe = { class: "ln-class-dialog__actions" }, Je = ["disabled"], Ye = /* @__PURE__ */ N(/* @__PURE__ */ i({
+}, Je = { class: "ln-class-dialog__actions" }, Ye = ["disabled"], Xe = /* @__PURE__ */ N(/* @__PURE__ */ i({
 	__name: "ln-class-dialog",
 	props: { lnClasses: { default: () => [] } },
 	emits: ["create"],
@@ -119,12 +119,12 @@ var je = /* @__PURE__ */ N(Ee, [["render", Ae], ["__scopeId", "data-v-61ca118a"]
 			ref: o,
 			class: "modal",
 			"data-testid": "dtt-ln-class-dialog"
-		}, [k("div", Be, [
+		}, [k("div", Ve, [
 			k("button", {
 				class: "btn btn-sm btn-circle btn-ghost ln-class-dialog__close",
 				"data-testid": "dtt-ln-class-close",
 				onClick: h
-			}, [C(he)]),
+			}, [C(pe)]),
 			t[2] ||= k("h3", { class: "ln-class-dialog__title" }, "LNClass", -1),
 			b(k("input", {
 				"onUpdate:modelValue": t[0] ||= (e) => s.value = e,
@@ -133,16 +133,16 @@ var je = /* @__PURE__ */ N(Ee, [["render", Ae], ["__scopeId", "data-v-61ca118a"]
 				placeholder: "Search...",
 				"data-testid": "dtt-ln-class-search"
 			}, null, 512), [[ne, s.value]]),
-			k("ul", Ve, [(M(!0), n(P, null, p(d.value, (e) => (M(), n("li", {
+			k("ul", He, [(M(!0), n(P, null, p(d.value, (e) => (M(), n("li", {
 				key: `${e.lnClass}:${e.documentId}`,
 				class: w(["ln-class-dialog__row", { "ln-class-dialog__row--selected": e === u.value }]),
 				"data-testid": "dtt-ln-class-row",
 				onClick: (t) => g(e)
 			}, [
-				k("span", Ue, y(e.lnClass), 1),
-				k("span", We, "[" + y(e.namespace.label) + "]", 1),
-				e.extendedBy.length ? (M(), n("span", Ge, " Extended by: " + y(e.extendedBy.map((e) => e.label).join(", ")), 1)) : S("", !0)
-			], 10, He))), 128)), d.value.length ? S("", !0) : (M(), n("li", Ke, " No LNClasses found. Import NSD files first. "))]),
+				k("span", We, y(e.lnClass), 1),
+				k("span", Ge, "[" + y(e.namespace.label) + "]", 1),
+				e.extendedBy.length ? (M(), n("span", Ke, " Extended by: " + y(e.extendedBy.map((e) => e.label).join(", ")), 1)) : S("", !0)
+			], 10, Ue))), 128)), d.value.length ? S("", !0) : (M(), n("li", qe, " No LNClasses found. Import NSD files first. "))]),
 			b(k("input", {
 				"onUpdate:modelValue": t[1] ||= (e) => l.value = e,
 				class: "input input-sm ln-class-dialog__name-input",
@@ -150,15 +150,15 @@ var je = /* @__PURE__ */ N(Ee, [["render", Ae], ["__scopeId", "data-v-61ca118a"]
 				placeholder: "LNodeType base name",
 				"data-testid": "dtt-ln-class-name-input"
 			}, null, 512), [[ne, l.value]]),
-			k("div", qe, [k("button", {
+			k("div", Je, [k("button", {
 				class: "btn btn-sm btn-primary",
 				disabled: !f.value,
 				"data-testid": "dtt-ln-class-create",
 				onClick: _
-			}, " Create ", 8, Je)])
+			}, " Create ", 8, Ye)])
 		])], 512));
 	}
-}), [["__scopeId", "data-v-b9c4a18b"]]), Xe = { class: "modal-box" }, Ze = { class: "py-4" }, Qe = /* @__PURE__ */ i({
+}), [["__scopeId", "data-v-b9c4a18b"]]), Ze = { class: "modal-box" }, Qe = { class: "py-4" }, $e = /* @__PURE__ */ i({
 	__name: "delete-confirm-dialog",
 	emits: ["confirm"],
 	setup(e, { expose: t, emit: r }) {
@@ -177,9 +177,9 @@ var je = /* @__PURE__ */ N(Ee, [["render", Ae], ["__scopeId", "data-v-61ca118a"]
 			ref: a,
 			class: "modal",
 			"data-testid": "dtt-delete-confirm-dialog"
-		}, [k("div", Xe, [
+		}, [k("div", Ze, [
 			t[2] ||= k("h3", { class: "font-bold text-lg" }, "Delete LNodeType", -1),
-			k("p", Ze, [
+			k("p", Qe, [
 				t[0] ||= de(" Delete ", -1),
 				k("strong", null, y(o.value), 1),
 				t[1] ||= de(" ? ", -1)
@@ -201,7 +201,7 @@ var je = /* @__PURE__ */ N(Ee, [["render", Ae], ["__scopeId", "data-v-61ca118a"]
 });
 //#endregion
 //#region src/data-type-templates/dialecte/query/type-id.ts
-function $e(e) {
+function et(e) {
 	let t = e.lastIndexOf("_#v");
 	if (t === -1) return { baseName: e };
 	let n = e.slice(t + 3);
@@ -210,23 +210,23 @@ function $e(e) {
 		version: Number(n)
 	} : { baseName: e };
 }
-function et(e, t) {
+function tt(e, t) {
 	return `${e}_#v${t}`;
 }
-async function tt(e, t, n) {
+async function nt(e, t, n) {
 	let r = await e.getRecordsByTagName(t), i = 0;
 	for (let e of r) {
 		let t = e.attributes.find((e) => e.name === "id")?.value;
 		if (!t) continue;
-		let r = $e(t);
+		let r = et(t);
 		r.baseName === n && (i = Math.max(i, r.version ?? 0));
 	}
 	return i + 1;
 }
 //#endregion
 //#region src/data-type-templates/dialecte/query/read-type-payloads.ts
-async function nt(e, t) {
-	let n = await ot(e, "LNodeType", t);
+async function rt(e, t) {
+	let n = await st(e, "LNodeType", t);
 	if (!n) return;
 	let r = [], i = {
 		id: t,
@@ -236,7 +236,7 @@ async function nt(e, t) {
 		warnings: r
 	}, a = await e.getChildren(n, "DO");
 	for (let t of a) {
-		let n = z(t, "name"), a = z(t, "type"), o = await rt(e, a, /* @__PURE__ */ new Set(), r);
+		let n = z(t, "name"), a = z(t, "type"), o = await it(e, a, /* @__PURE__ */ new Set(), r);
 		if (!o) {
 			r.push(`DO "${n}": DOType "${a}" not found`);
 			continue;
@@ -248,26 +248,26 @@ async function nt(e, t) {
 	}
 	return i;
 }
-async function rt(e, t, n, r) {
-	let i = await ot(e, "DOType", t);
+async function it(e, t, n, r) {
+	let i = await st(e, "DOType", t);
 	if (!i) return;
 	if (n.has(`DOType:${t}`)) return r.push(`Cycle detected at DOType "${t}"`), {
-		baseName: $e(t).baseName,
+		baseName: et(t).baseName,
 		cdc: z(i, "cdc"),
 		das: [],
 		sdos: [],
 		cyclic: !0
 	};
 	let a = new Set(n).add(`DOType:${t}`), o = {
-		baseName: $e(t).baseName,
+		baseName: et(t).baseName,
 		cdc: z(i, "cdc"),
 		das: [],
 		sdos: []
 	}, s = await e.getChildren(i, "DA");
-	for (let t of s) o.das.push(await st(e, t, a, r));
+	for (let t of s) o.das.push(await ct(e, t, a, r));
 	let c = await e.getChildren(i, "SDO");
 	for (let t of c) {
-		let n = z(t, "name"), i = z(t, "type"), s = await rt(e, i, a, r);
+		let n = z(t, "name"), i = z(t, "type"), s = await it(e, i, a, r);
 		if (!s) {
 			r.push(`SDO "${n}": DOType "${i}" not found`);
 			continue;
@@ -279,27 +279,27 @@ async function rt(e, t, n, r) {
 	}
 	return o;
 }
-async function it(e, t, n, r) {
-	let i = await ot(e, "DAType", t);
+async function at(e, t, n, r) {
+	let i = await st(e, "DAType", t);
 	if (!i) return;
 	if (n.has(`DAType:${t}`)) return r.push(`Cycle detected at DAType "${t}"`), {
-		baseName: $e(t).baseName,
+		baseName: et(t).baseName,
 		bdas: [],
 		cyclic: !0
 	};
 	let a = new Set(n).add(`DAType:${t}`), o = {
-		baseName: $e(t).baseName,
+		baseName: et(t).baseName,
 		bdas: []
 	}, s = await e.getChildren(i, "BDA");
-	for (let t of s) o.bdas.push(await st(e, t, a, r));
+	for (let t of s) o.bdas.push(await ct(e, t, a, r));
 	return o;
 }
-async function at(e, t) {
-	let n = await ot(e, "EnumType", t);
+async function ot(e, t) {
+	let n = await st(e, "EnumType", t);
 	if (!n) return;
 	let r = await e.getChildren(n, "EnumVal");
 	return {
-		baseName: $e(t).baseName,
+		baseName: et(t).baseName,
 		vals: r.map(function(e) {
 			return {
 				ord: Number(z(e, "ord")),
@@ -308,23 +308,23 @@ async function at(e, t) {
 		})
 	};
 }
-async function ot(e, t, n) {
+async function st(e, t, n) {
 	return (await e.findByAttributes({
 		tagName: t,
 		attributes: { id: n }
 	}))[0];
 }
-async function st(e, t, n, r) {
+async function ct(e, t, n, r) {
 	let i = z(t, "name"), a = z(t, "bType"), o = z(t, "type"), s = {
 		name: i,
 		bType: a,
 		fc: z(t, "fc") || void 0,
 		valKind: z(t, "valKind") || void 0,
-		vals: await ct(e, t)
+		vals: await lt(e, t)
 	};
-	return a === "Enum" && o && (s.enumType = await at(e, o)), a === "Struct" && o && (s.daType = await it(e, o, n, r), s.daType || r.push(`DA "${i}": DAType "${o}" not found`)), s;
+	return a === "Enum" && o && (s.enumType = await ot(e, o)), a === "Struct" && o && (s.daType = await at(e, o, n, r), s.daType || r.push(`DA "${i}": DAType "${o}" not found`)), s;
 }
-async function ct(e, t) {
+async function lt(e, t) {
 	return (await e.getChildren(t, "Val")).map((e) => {
 		let t = z(e, "sGroup");
 		return t ? {
@@ -338,8 +338,8 @@ function z(e, t) {
 }
 //#endregion
 //#region src/data-type-templates/dialecte/query/find-referencing-lnodes.ts
-var lt = "None";
-async function ut(e, t) {
+var ut = "None";
+async function dt(e, t) {
 	let n = [], r = await e.findByAttributes({
 		tagName: "LNode",
 		attributes: { lnType: t }
@@ -348,9 +348,9 @@ async function ut(e, t) {
 		let r = z(t, "iedName");
 		n.push({
 			tagName: "LNode",
-			path: await gt(e, t, mt(t)),
+			path: await _t(e, t, ht(t)),
 			iedName: r || void 0,
-			isLocked: pt(r),
+			isLocked: mt(r),
 			recordId: t.id
 		});
 	}
@@ -360,11 +360,11 @@ async function ut(e, t) {
 			attributes: { lnType: t }
 		});
 		for (let t of i) {
-			let i = await gt(e, t, ht(t));
+			let i = await _t(e, t, gt(t));
 			n.push({
 				tagName: r,
 				path: i,
-				iedName: await _t(e, t),
+				iedName: await vt(e, t),
 				isLocked: !0,
 				recordId: t.id
 			});
@@ -372,7 +372,7 @@ async function ut(e, t) {
 	}
 	return n;
 }
-async function dt(e) {
+async function ft(e) {
 	let t = /* @__PURE__ */ new Set();
 	for (let n of [
 		"LNode",
@@ -387,21 +387,21 @@ async function dt(e) {
 	}
 	return t;
 }
-async function ft(e, t) {
-	let n = await ut(e, t), r = n.some((e) => e.tagName !== "LNode"), i = n.some((e) => e.tagName === "LNode");
+async function pt(e, t) {
+	let n = await dt(e, t), r = n.some((e) => e.tagName !== "LNode"), i = n.some((e) => e.tagName === "LNode");
 	return r && !i;
 }
-function pt(e) {
-	return !!e && e !== lt;
-}
 function mt(e) {
-	return `LNode.${z(e, "prefix")}${z(e, "lnClass")}${z(e, "lnInst")}`;
+	return !!e && e !== ut;
 }
 function ht(e) {
+	return `LNode.${z(e, "prefix")}${z(e, "lnClass")}${z(e, "lnInst")}`;
+}
+function gt(e) {
 	let t = z(e, "prefix"), n = z(e, "lnClass"), r = z(e, "inst");
 	return `${e.tagName}.${t}${n}${r}`;
 }
-async function gt(e, t, n) {
+async function _t(e, t, n) {
 	let r = await e.findAncestors(t, { order: "top-down" }), i = [];
 	for (let e of r) {
 		let t = z(e, "name") || z(e, "inst");
@@ -409,16 +409,16 @@ async function gt(e, t, n) {
 	}
 	return [...i, n].join("/");
 }
-async function _t(e, t) {
+async function vt(e, t) {
 	let n = (await e.findAncestors(t)).find((e) => e.tagName === "IED");
 	if (n) return z(n, "name") || void 0;
 }
 //#endregion
 //#region src/data-type-templates/dialecte/query/find-lnode-types.ts
-async function vt(e) {
-	let t = await e.getRecordsByTagName("LNodeType"), n = await dt(e);
+async function yt(e) {
+	let t = await e.getRecordsByTagName("LNodeType"), n = await ft(e);
 	return t.map(function(e) {
-		let t = z(e, "id"), r = $e(t);
+		let t = z(e, "id"), r = et(t);
 		return {
 			id: t,
 			lnClass: z(e, "lnClass"),
@@ -430,15 +430,15 @@ async function vt(e) {
 	});
 }
 //#endregion
-//#region node_modules/.pnpm/@dialecte+scl@0.32.0_libxml2-wasm@0.7.2_vitest@4.1.4/node_modules/@dialecte/scl/dist/declaration.constants-Bac-WIue.js
-var yt = Object.defineProperty, bt = (e, t) => {
+//#region node_modules/.pnpm/@dialecte+scl@0.33.0_libxml2-wasm@0.7.2_vitest@4.1.4/node_modules/@dialecte/scl/dist/declaration.constants-bBUtB9NR.js
+var bt = Object.defineProperty, xt = (e, t) => {
 	let n = {};
-	for (var r in e) yt(n, r, {
+	for (var r in e) bt(n, r, {
 		get: e[r],
 		enumerable: !0
 	});
-	return t || yt(n, Symbol.toStringTag, { value: "Module" }), n;
-}, xt = /* @__PURE__ */ "AccessControl.AccessPoint.Address.AllocationRole.AllocationRoleRef.AnalogueWiringParameters.AnalogueWiringParametersRef.Application.ApplicationSclRef.Association.Authentication.BDA.Bay.BayType.BehaviorDescription.BehaviorDescriptionRef.BehaviorReference.BinaryWiringParameters.BinaryWiringParametersRef.BitRate.CheckoutID.ClientLN.ClientServices.CommProt.Communication.CommunicationServiceSpecifications.ConductingEquipment.ConfDataSet.ConfLNs.ConfLdName.ConfLogControl.ConfReportControl.ConfSG.ConfSigRef.ConnectedAP.ConnectivityNode.ControlRef.ControllingLNode.DA.DAI.DAS.DAType.DO.DOI.DOS.DOType.DataObjectDirectory.DataSet.DataSetDirectory.DataTypeTemplates.DynAssociation.DynDataSet.EnumType.EnumVal.EqFunction.EqSubFunction.ExtCtrl.ExtRef.FCDA.FileHandling.Function.FunctionCatRef.FunctionCategory.FunctionCategoryRef.FunctionRef.FunctionRole.FunctionRoleContent.FunctionSclRef.FunctionTemplate.FunctionalSubVariant.FunctionalVariant.FunctionalVariantGroup.FunctionalVariantRef.GOOSE.GOOSEMcSecurity.GOOSESecurity.GSE.GSEControl.GSEDir.GSESettings.GSSE.GeneralEquipment.GetCBValues.GetDataObjectDefinition.GetDataSetValue.GetDirectory.GooseParameters.GooseParametersRef.Header.History.Hitem.IED.IEDName.IEDSourceFiles.InputVar.InputVarRef.Inputs.IssuerName.KDC.L2CommParameters.L3IPv4CommParameters.L3IPv6CommParameters.LDevice.LN.LN0.LNode.LNodeDataRef.LNodeInputRef.LNodeInputs.LNodeOutputRef.LNodeOutputs.LNodeSpecNaming.LNodeType.Label.Labels.Line.Log.LogControl.LogParameters.LogParametersRef.LogSettings.MaxTime.McSecurity.MinRequestedSCDFile.MinRequestedSCDFiles.MinTime.MultiAPPerSubNet.NeutralPoint.OptFields.OutputVar.OutputVarRef.Outputs.P.PhysConn.PowerSystemRelation.PowerSystemRelationRef.PowerSystemRelations.PowerTransformer.Private.Process.ProcessEcho.ProcessResource.ProcessResourceRef.ProcessResources.Project.ProjectProcessReference.ProtNs.Protocol.ReadWrite.RedProt.ReportControl.ReportParameters.ReportParametersRef.ReportSettings.Resource.RptEnabled.SCL.SCSM.SDI.SDO.SDS.SGEdit.SMV.SMVParameters.SMVParametersRef.SMVSecurity.SMVSettings.SMVsc.SVMcSecurity.SampledValueControl.SamplesPerSec.SclFileReference.SecPerSamples.Security.Server.ServerAt.ServiceSpecifications.Services.SetDataSetValue.SettingControl.SettingGroups.SignalRole.SmpRate.SmvOpts.SourceFiles.SourceRef.SubCategory.SubCheckoutID.SubEquipment.SubFunction.SubFunctionTemplate.SubNetwork.Subject.SubscriberLNode.Substation.SupSubscription.TapChanger.Terminal.Text.TimeSyncProt.TimerActivatedControl.TransformerWinding.TrgOps.Val.ValueHandling.Variable.VariableApplyTo.VariableRef.Voltage.VoltageLevel".split("."), St = {
+	return t || bt(n, Symbol.toStringTag, { value: "Module" }), n;
+}, St = /* @__PURE__ */ "AccessControl.AccessPoint.Address.AllocationRole.AllocationRoleRef.AnalogueWiringParameters.AnalogueWiringParametersRef.Application.ApplicationSclRef.Association.Authentication.BDA.Bay.BayType.BehaviorDescription.BehaviorDescriptionRef.BehaviorReference.BinaryWiringParameters.BinaryWiringParametersRef.BitRate.CheckoutID.ClientLN.ClientServices.CommProt.Communication.CommunicationServiceSpecifications.ConductingEquipment.ConfDataSet.ConfLNs.ConfLdName.ConfLogControl.ConfReportControl.ConfSG.ConfSigRef.ConnectedAP.ConnectivityNode.ControlRef.ControllingLNode.DA.DAI.DAS.DAType.DO.DOI.DOS.DOType.DataObjectDirectory.DataSet.DataSetDirectory.DataTypeTemplates.DynAssociation.DynDataSet.EnumType.EnumVal.EqFunction.EqSubFunction.ExtCtrl.ExtRef.FCDA.FileHandling.Function.FunctionCatRef.FunctionCategory.FunctionCategoryRef.FunctionRef.FunctionRole.FunctionRoleContent.FunctionSclRef.FunctionTemplate.FunctionalSubVariant.FunctionalVariant.FunctionalVariantGroup.FunctionalVariantRef.GOOSE.GOOSEMcSecurity.GOOSESecurity.GSE.GSEControl.GSEDir.GSESettings.GSSE.GeneralEquipment.GetCBValues.GetDataObjectDefinition.GetDataSetValue.GetDirectory.GooseParameters.GooseParametersRef.Header.History.Hitem.IED.IEDName.IEDSourceFiles.InputVar.InputVarRef.Inputs.IssuerName.KDC.L2CommParameters.L3IPv4CommParameters.L3IPv6CommParameters.LDevice.LN.LN0.LNode.LNodeDataRef.LNodeInputRef.LNodeInputs.LNodeOutputRef.LNodeOutputs.LNodeSpecNaming.LNodeType.Label.Labels.Line.Log.LogControl.LogParameters.LogParametersRef.LogSettings.MaxTime.McSecurity.MinRequestedSCDFile.MinRequestedSCDFiles.MinTime.MultiAPPerSubNet.NeutralPoint.OptFields.OutputVar.OutputVarRef.Outputs.P.PhysConn.PowerSystemRelation.PowerSystemRelationRef.PowerSystemRelations.PowerTransformer.Private.Process.ProcessEcho.ProcessResource.ProcessResourceRef.ProcessResources.Project.ProjectProcessReference.ProtNs.Protocol.ReadWrite.RedProt.ReportControl.ReportParameters.ReportParametersRef.ReportSettings.Resource.RptEnabled.SCL.SCSM.SDI.SDO.SDS.SGEdit.SMV.SMVParameters.SMVParametersRef.SMVSecurity.SMVSettings.SMVsc.SVMcSecurity.SampledValueControl.SamplesPerSec.SclFileReference.SecPerSamples.Security.Server.ServerAt.ServiceSpecifications.Services.SetDataSetValue.SettingControl.SettingGroups.SignalRole.SmpRate.SmvOpts.SourceFiles.SourceRef.SubCategory.SubCheckoutID.SubEquipment.SubFunction.SubFunctionTemplate.SubNetwork.Subject.SubscriberLNode.Substation.SupSubscription.TapChanger.Terminal.Text.TimeSyncProt.TimerActivatedControl.TransformerWinding.TrgOps.Val.ValueHandling.Variable.VariableApplyTo.VariableRef.Voltage.VoltageLevel".split("."), Ct = {
 	AccessControl: [],
 	AccessPoint: [
 		"Text",
@@ -1229,7 +1229,7 @@ var yt = Object.defineProperty, bt = (e, t) => {
 		"ProcessResources",
 		"Variable"
 	]
-}, Ct = {
+}, wt = {
 	AccessControl: ["LDevice"],
 	AccessPoint: ["IED"],
 	Address: [
@@ -1627,7 +1627,7 @@ var yt = Object.defineProperty, bt = (e, t) => {
 	],
 	Voltage: ["Line", "VoltageLevel"],
 	VoltageLevel: ["Substation"]
-}, wt = {
+}, Tt = {
 	AccessControl: [],
 	AccessPoint: /* @__PURE__ */ "AccessControl.Association.Authentication.ClientLN.ClientServices.CommProt.ConfDataSet.ConfLNs.ConfLdName.ConfLogControl.ConfReportControl.ConfSG.ConfSigRef.DAI.DOI.DataObjectDirectory.DataSet.DataSetDirectory.DynAssociation.DynDataSet.ExtCtrl.ExtRef.FCDA.FileHandling.GOOSE.GOOSEMcSecurity.GOOSESecurity.GSEControl.GSEDir.GSESettings.GSSE.GetCBValues.GetDataObjectDefinition.GetDataSetValue.GetDirectory.IEDName.Inputs.IssuerName.LDevice.LN.LN0.Label.Labels.Log.LogControl.LogSettings.McSecurity.MultiAPPerSubNet.OptFields.Outputs.Private.Protocol.ReadWrite.RedProt.ReportControl.ReportSettings.RptEnabled.SCSM.SDI.SGEdit.SMVSecurity.SMVSettings.SMVsc.SVMcSecurity.SampledValueControl.SamplesPerSec.SecPerSamples.Security.Server.ServerAt.Services.SetDataSetValue.SettingControl.SettingGroups.SmpRate.SmvOpts.Subject.SupSubscription.Text.TimeSyncProt.TimerActivatedControl.TrgOps.Val.ValueHandling".split("."),
 	Address: ["P"],
@@ -2359,7 +2359,7 @@ var yt = Object.defineProperty, bt = (e, t) => {
 	VariableRef: ["FunctionalVariantRef", "Text"],
 	Voltage: [],
 	VoltageLevel: /* @__PURE__ */ "AllocationRole.AllocationRoleRef.AnalogueWiringParametersRef.Application.ApplicationSclRef.Bay.BehaviorDescription.BehaviorDescriptionRef.BehaviorReference.BinaryWiringParametersRef.ConductingEquipment.ConnectivityNode.ControlRef.ControllingLNode.DAS.DOS.EqFunction.EqSubFunction.Function.FunctionCatRef.FunctionCategory.FunctionCategoryRef.FunctionRef.FunctionRole.FunctionRoleContent.FunctionSclRef.FunctionalSubVariant.FunctionalVariant.FunctionalVariantGroup.FunctionalVariantRef.GeneralEquipment.GooseParametersRef.InputVar.InputVarRef.LNode.LNodeDataRef.LNodeInputRef.LNodeInputs.LNodeOutputRef.LNodeOutputs.LNodeSpecNaming.Label.Labels.LogParametersRef.NeutralPoint.OutputVar.OutputVarRef.PowerSystemRelation.PowerSystemRelationRef.PowerSystemRelations.PowerTransformer.Private.ProcessEcho.ProcessResource.ProcessResourceRef.ProcessResources.ReportParametersRef.Resource.SDS.SMVParametersRef.SclFileReference.SignalRole.SourceRef.SubCategory.SubCheckoutID.SubEquipment.SubFunction.SubscriberLNode.TapChanger.Terminal.Text.TransformerWinding.Val.Variable.VariableApplyTo.VariableRef.Voltage".split(".")
-}, Tt = {
+}, Et = {
 	AccessControl: [
 		"AccessPoint",
 		"IED",
@@ -4132,7 +4132,7 @@ var yt = Object.defineProperty, bt = (e, t) => {
 		"SCL",
 		"Substation"
 	]
-}, Et = [
+}, Dt = [
 	"Communication",
 	"DataTypeTemplates",
 	"Header",
@@ -5591,7 +5591,7 @@ var yt = Object.defineProperty, bt = (e, t) => {
 		templateUuid: "",
 		uuid: ""
 	}
-}, Dt = {
+}, Ot = {
 	byTag: B,
 	byParent: {
 		AccessPoint: {
@@ -6445,7 +6445,7 @@ var yt = Object.defineProperty, bt = (e, t) => {
 			Variable: B.Variable
 		}
 	}
-}, Ot = {
+}, kt = {
 	AccessControl: [],
 	AccessPoint: ["name"],
 	Address: [],
@@ -6710,7 +6710,7 @@ var yt = Object.defineProperty, bt = (e, t) => {
 	VariableRef: [],
 	Voltage: ["unit"],
 	VoltageLevel: ["name"]
-}, kt = {
+}, At = {
 	AccessControl: {
 		tag: "AccessControl",
 		namespace: {
@@ -42505,7 +42505,7 @@ var yt = Object.defineProperty, bt = (e, t) => {
 		}],
 		type: "{http://www.iec.ch/61850/2003/SCL}tVoltageLevel"
 	}
-}, At = {
+}, jt = {
 	"{http://www.iec.ch/61850/2003/SCL}tCommProt": {
 		attributes: {
 			sequence: ["ipv6"],
@@ -43864,7 +43864,7 @@ var yt = Object.defineProperty, bt = (e, t) => {
 			}]
 		}
 	}
-}, jt = { supportedFileExtensions: [
+}, Mt = { supportedFileExtensions: [
 	".fsd",
 	".asd",
 	".ssd",
@@ -43873,7 +43873,7 @@ var yt = Object.defineProperty, bt = (e, t) => {
 	".icd",
 	".iid",
 	".xml"
-] }, Mt = {
+] }, Nt = {
 	recordSchema: {
 		primaryKey: "id",
 		indexes: [
@@ -43891,7 +43891,7 @@ var yt = Object.defineProperty, bt = (e, t) => {
 		},
 		additionalTables: { attachedFiles: { schema: "id, filename, file" } }
 	}
-}, Nt = {
+}, Pt = {
 	default: {
 		uri: "http://www.iec.ch/61850/2003/SCL",
 		prefix: ""
@@ -43903,24 +43903,24 @@ var yt = Object.defineProperty, bt = (e, t) => {
 	xsi: oe
 }, V = {
 	rootElementName: "SCL",
-	singletonElements: Et,
+	singletonElements: Dt,
 	transparentElements: ["Private"],
-	elements: xt,
-	namespaces: Nt,
-	attributes: Dt,
-	children: St,
-	parents: Ct,
-	descendants: wt,
-	ancestors: Tt,
-	database: Mt,
-	io: jt,
-	definition: kt,
-	types: At
-}, Pt = /* @__PURE__ */ new WeakMap(), Ft = kt.LNode?.attributes?.identityFields ?? [], It = new Map(Ft.map((e) => [e, zt(e)]).filter(([, e]) => e in Dt.byTag.LNodeSpecNaming)), Lt = zt("iedName"), Rt = zt("ldInst");
-function zt(e) {
+	elements: St,
+	namespaces: Pt,
+	attributes: Ot,
+	children: Ct,
+	parents: wt,
+	descendants: Tt,
+	ancestors: Et,
+	database: Nt,
+	io: Mt,
+	definition: At,
+	types: jt
+}, Ft = /* @__PURE__ */ new WeakMap(), It = At.LNode?.attributes?.identityFields ?? [], Lt = new Map(It.map((e) => [e, Bt(e)]).filter(([, e]) => e in Ot.byTag.LNodeSpecNaming)), Rt = Bt("iedName"), zt = Bt("ldInst");
+function Bt(e) {
 	return `s${e.charAt(0).toUpperCase()}${e.slice(1)}`;
 }
-var Bt = "TEMPLATE", Vt = "None", Ht = "grounded", Ut = {
+var Vt = "TEMPLATE", Ht = "None", Ut = "grounded", Wt = {
 	AccessPoint: { type: "transparent" },
 	Server: { type: "transparent" },
 	Private: { type: "transparent" },
@@ -44015,15 +44015,15 @@ var Bt = "TEMPLATE", Vt = "None", Ht = "grounded", Ut = {
 	PowerSystemRelation: { type: "name" },
 	Variable: { type: "name" },
 	Process: { type: "name" }
-}, Wt = new Set(Object.entries(Ut).filter(([, e]) => e.type === "signal").map(([e]) => e)), Gt = [
+}, Gt = new Set(Object.entries(Wt).filter(([, e]) => e.type === "signal").map(([e]) => e)), Kt = [
 	"lnClass",
 	"prefix",
 	"inst"
-], Kt = new Set(Object.values(Ut).flatMap((e) => {
+], qt = new Set(Object.values(Wt).flatMap((e) => {
 	switch (e.type) {
 		case "transparent": return [];
 		case "name": return ["name"];
-		case "lnClass": return [...Gt];
+		case "lnClass": return [...Kt];
 		case "lnode": return [
 			e.prefix,
 			e.lnClass,
@@ -44040,7 +44040,7 @@ var Bt = "TEMPLATE", Vt = "None", Ht = "grounded", Ut = {
 }));
 function H(e) {
 	let { fullObject: t, ...n } = e;
-	return ye({
+	return ve({
 		...n,
 		dialecteConfig: V,
 		fullObject: t
@@ -44048,53 +44048,53 @@ function H(e) {
 }
 function U(e) {
 	let { fullObject: t, ...n } = e;
-	return _e({
+	return we({
 		...n,
 		dialecteConfig: V,
 		fullObject: t
 	});
 }
-function qt(e) {
-	return Jt(e) > 0;
-}
 function Jt(e) {
+	return Yt(e) > 0;
+}
+function Yt(e) {
 	if (!e) return 0;
 	let t = e.minOccurs ?? 0;
 	if (e.kind === "element" || e.kind === "any") return t;
-	let n = e.particles.map((e) => Jt(e));
+	let n = e.particles.map((e) => Yt(e));
 	return e.kind === "choice" ? n.length === 0 ? 0 : t * Math.min(...n) : t * n.reduce((e, t) => e + t, 0);
 }
-function Yt(e) {
+function Xt(e) {
 	let t = /* @__PURE__ */ new Set();
-	return Xt({
+	return Zt({
 		particle: e,
 		tags: t
 	}), t;
 }
-function Xt(e) {
+function Zt(e) {
 	let { particle: t, tags: n } = e;
 	if (!(!t || (t.minOccurs ?? 0) === 0)) if (t.kind === "element") n.add(t.name);
 	else if (t.kind === "any") n.add("");
-	else for (let e of t.particles) Xt({
+	else for (let e of t.particles) Zt({
 		particle: e,
 		tags: n
 	});
 }
-function Zt(e) {
-	return !e || (e.minOccurs ?? 0) === 0 ? [] : e.kind === "element" ? [new Set([e.name])] : e.kind === "any" ? [new Set([""])] : e.kind === "choice" ? [new Set(Qt(e))] : e.particles.flatMap((e) => Zt(e));
-}
 function Qt(e) {
-	return e.kind === "element" ? [e.name] : e.kind === "any" ? [""] : e.particles.flatMap((e) => Qt(e));
+	return !e || (e.minOccurs ?? 0) === 0 ? [] : e.kind === "element" ? [new Set([e.name])] : e.kind === "any" ? [new Set([""])] : e.kind === "choice" ? [new Set($t(e))] : e.particles.flatMap((e) => Qt(e));
 }
-var $t = ["LN", "LN0"], en = new Set($t), tn = [
+function $t(e) {
+	return e.kind === "element" ? [e.name] : e.kind === "any" ? [""] : e.particles.flatMap((e) => $t(e));
+}
+var en = ["LN", "LN0"], tn = new Set(en), nn = [
 	"Substation",
 	"Line",
 	"Process"
-], nn = new Set(tn), rn = [
+], rn = new Set(nn), an = [
 	"DOS",
 	"SDS",
 	"DAS"
-], an = new Set(Ct.DAS), on = "AccessPoint", sn = "LDevice", cn = "LNode", ln = new Set(["Function", "EqFunction"]), W = {
+], on = new Set(wt.DAS), sn = "AccessPoint", cn = "LDevice", ln = "LNode", un = new Set(["Function", "EqFunction"]), W = {
 	AllocationRoleRef: [{
 		attribute: {
 			path: "allocationRole",
@@ -44169,7 +44169,7 @@ var $t = ["LN", "LN0"], en = new Set($t), tn = [
 			uuid: "mappedLnUuid"
 		},
 		resolution: "lnode",
-		target: $t,
+		target: en,
 		companions: []
 	}],
 	DOS: [{
@@ -44178,7 +44178,7 @@ var $t = ["LN", "LN0"], en = new Set($t), tn = [
 			uuid: "mappedLnUuid"
 		},
 		resolution: "lnode",
-		target: $t,
+		target: en,
 		companions: []
 	}],
 	FunctionCategoryRef: [{
@@ -44399,7 +44399,7 @@ var $t = ["LN", "LN0"], en = new Set($t), tn = [
 			uuid: "mappedLnUuid"
 		},
 		resolution: "lnode",
-		target: $t,
+		target: en,
 		companions: []
 	}],
 	SourceRef: [
@@ -44461,7 +44461,7 @@ var $t = ["LN", "LN0"], en = new Set($t), tn = [
 			uuid: "elementUuid"
 		},
 		resolution: "unsupported",
-		target: xt,
+		target: St,
 		companions: [{
 			name: "doName",
 			required: !1
@@ -44482,7 +44482,7 @@ var $t = ["LN", "LN0"], en = new Set($t), tn = [
 }, G = {
 	Association: [{
 		attribute: { uuid: "lnUuid" },
-		target: $t,
+		target: en,
 		tuple: {
 			ied: { attribute: "iedName" },
 			lDevice: "ldInst",
@@ -44493,7 +44493,7 @@ var $t = ["LN", "LN0"], en = new Set($t), tn = [
 	}],
 	ClientLN: [{
 		attribute: { uuid: "lnUuid" },
-		target: $t,
+		target: en,
 		tuple: {
 			ied: { attribute: "iedName" },
 			lDevice: "ldInst",
@@ -44512,7 +44512,7 @@ var $t = ["LN", "LN0"], en = new Set($t), tn = [
 	}],
 	ExtCtrl: [{
 		attribute: { uuid: "lnUuid" },
-		target: $t,
+		target: en,
 		tuple: {
 			ied: { attribute: "iedName" },
 			lDevice: "ldInst",
@@ -44523,7 +44523,7 @@ var $t = ["LN", "LN0"], en = new Set($t), tn = [
 	}],
 	ExtRef: [{
 		attribute: { uuid: "lnUuid" },
-		target: $t,
+		target: en,
 		tuple: {
 			ied: { attribute: "iedName" },
 			lDevice: "ldInst",
@@ -44558,7 +44558,7 @@ var $t = ["LN", "LN0"], en = new Set($t), tn = [
 	}],
 	FCDA: [{
 		attribute: { uuid: "lnUuid" },
-		target: $t,
+		target: en,
 		tuple: {
 			ied: { ancestor: !0 },
 			lDevice: "ldInst",
@@ -44597,7 +44597,7 @@ var $t = ["LN", "LN0"], en = new Set($t), tn = [
 		},
 		{
 			attribute: { uuid: "lnUuid" },
-			target: $t,
+			target: en,
 			tuple: {
 				ied: { text: !0 },
 				lDevice: "ldInst",
@@ -44609,7 +44609,7 @@ var $t = ["LN", "LN0"], en = new Set($t), tn = [
 	],
 	LNode: [{
 		attribute: { uuid: "lnUuid" },
-		target: $t,
+		target: en,
 		tuple: {
 			ied: { attribute: "iedName" },
 			lDevice: "ldInst",
@@ -44645,7 +44645,7 @@ var $t = ["LN", "LN0"], en = new Set($t), tn = [
 			controlBlock: "cbName"
 		}
 	}]
-}, un = new Set(["InputVar", "OutputVar"]), dn = new Set([
+}, dn = new Set(["InputVar", "OutputVar"]), fn = new Set([
 	"SourceRef",
 	"ControlRef",
 	"DOS",
@@ -44654,23 +44654,23 @@ var $t = ["LN", "LN0"], en = new Set($t), tn = [
 	"InputVar",
 	"OutputVar",
 	"ProcessEcho"
-]), fn = Object.keys(W), pn = new Set(fn), mn = new Set(Object.values(W).flatMap((e) => e.flatMap((e) => e.target))), hn = [
+]), pn = Object.keys(W), mn = new Set(pn), hn = new Set(Object.values(W).flatMap((e) => e.flatMap((e) => e.target))), gn = [
 	"Substation",
 	"VoltageLevel",
 	"Bay"
-], gn = [
+], _n = [
 	"Application",
 	"Function",
 	"FunctionCategory",
 	"AllocationRole",
 	"Variable",
 	"BehaviorDescription"
-], _n = new Set([
+], vn = new Set([
 	"Text",
 	"Private",
 	"Labels",
 	"Label"
-]), vn = xn({ roots: [
+]), yn = Tn({ roots: [
 	"ReportControl",
 	"LogControl",
 	"GSEControl",
@@ -44679,39 +44679,38 @@ var $t = ["LN", "LN0"], en = new Set($t), tn = [
 	"DataSet",
 	"ExtRef",
 	"DAI"
-] }), yn = xn({
+] }), bn = Tn({
 	roots: ["ConnectedAP"],
-	excluded: new Set([..._n, "PhysConn"])
-}), bn = xn({
+	excluded: new Set([...vn, "PhysConn"])
+}), xn = Tn({
 	roots: ["SubNetwork"],
-	excluded: xn({ roots: ["ConnectedAP"] })
-});
-Sn();
-function xn(e) {
-	let { roots: t, excluded: n } = e, r = wt, i = t.flatMap((e) => [e, ...r[e] ?? []]);
-	return new Set(i.filter((e) => !_n.has(e) && !n?.has(e)));
+	excluded: Tn({ roots: ["ConnectedAP"] })
+}), Sn = new Set(["desc"]), Cn = new Set(["engRight", "owner"]), wn = En();
+function Tn(e) {
+	let { roots: t, excluded: n } = e, r = Tt, i = t.flatMap((e) => [e, ...r[e] ?? []]);
+	return new Set(i.filter((e) => !vn.has(e) && !n?.has(e)));
 }
-function Sn() {
-	let e = kt.MinRequestedSCDFile.attributes.identityFields, t = Ot.MinRequestedSCDFile;
-	return Object.keys(Dt.byTag.MinRequestedSCDFile).filter((n) => !e.includes(n) && !t.includes(n));
+function En() {
+	let e = At.MinRequestedSCDFile.attributes.identityFields, t = kt.MinRequestedSCDFile;
+	return Object.keys(Ot.byTag.MinRequestedSCDFile).filter((n) => !e.includes(n) && !t.includes(n));
 }
 function K(e) {
-	return hn.includes(e);
+	return gn.includes(e);
 }
-function Cn(e) {
+function Dn(e) {
 	let { tagName: t, definition: n } = e;
-	if (K(t) || !qt(n.contentModel)) return !1;
+	if (K(t) || !Jt(n.contentModel)) return !1;
 	let { identityFields: r = [], sequence: i } = n.attributes;
-	return r.length === 0 && !i.includes("uuid") ? !0 : [...Yt(n.contentModel)].every((e) => pn.has(e));
+	return r.length === 0 && !i.includes("uuid") ? !0 : [...Xt(n.contentModel)].every((e) => mn.has(e));
 }
-var wn = V.definition, Tn = new Set(Object.entries(wn).filter(([e, t]) => Cn({
+var On = V.definition, kn = new Set(Object.entries(On).filter(([e, t]) => Dn({
 	tagName: e,
 	definition: t
-})).map(([e]) => e)), En = new Set(Object.values(V.namespaces).map((e) => e.prefix).filter((e) => e !== V.namespaces.default.prefix)), Dn = new Set(["DataSet", "SubNetwork"]), On = new Set([
+})).map(([e]) => e)), An = new Set(Object.values(V.namespaces).map((e) => e.prefix).filter((e) => e !== V.namespaces.default.prefix)), jn = new Set(["DataSet", "SubNetwork"]), Mn = new Set([
 	...V.transparentElements,
-	...Tn,
-	...Dn
-]), kn = new Set(Object.entries(wn).filter(([, e]) => (e.attributes.identityFields ?? []).length > 0 || e.attributes.sequence.includes("uuid")).map(([e]) => e)), An = new Map([...Tn, ...Dn].map((e) => [e, Zt(wn[e]?.contentModel)])), jn = new Map(V.transparentElements.map(function(e) {
+	...kn,
+	...jn
+]), Nn = new Set(Object.entries(On).filter(([, e]) => (e.attributes.identityFields ?? []).length > 0 || e.attributes.sequence.includes("uuid")).map(([e]) => e)), Pn = new Map([...kn, ...jn].map((e) => [e, Qt(On[e]?.contentModel)])), Fn = new Map(V.transparentElements.map(function(e) {
 	let t = s({
 		dialecteConfig: V,
 		tagName: e
@@ -44720,29 +44719,29 @@ var wn = V.definition, Tn = new Set(Object.entries(wn).filter(([e, t]) => Cn({
 	});
 	return [e, new Set(t)];
 }));
-function Mn(e) {
+function In(e) {
 	return V.transparentElements.includes(e);
 }
-function Nn(e) {
+function Ln(e) {
 	let { record: t } = e;
-	return jn.get(t.tagName)?.has(t.namespace.uri) ?? !1;
+	return Fn.get(t.tagName)?.has(t.namespace.uri) ?? !1;
 }
-function Pn(e) {
-	return Tn.has(e.tagName) || Dn.has(e.tagName) || zn({ record: e });
+function Rn(e) {
+	return kn.has(e.tagName) || jn.has(e.tagName) || Un({ record: e });
 }
-function Fn(e) {
-	return In(e) !== void 0;
+function zn(e) {
+	return Bn(e) !== void 0;
 }
-function In(e) {
+function Bn(e) {
 	let { record: t, gone: n, removed: r = [] } = e;
-	if (!t.parent || !Pn(t)) return;
-	if (Ln({
+	if (!t.parent || !Rn(t)) return;
+	if (Vn({
 		record: t,
 		gone: n
 	})) return { rule: "holds-nothing" };
 	let i = new Set(r.flatMap((e) => e.id ? [e.id] : [])), a = t.children.filter((e) => !n.has(e.id) && !i.has(e.id));
-	if (a.some((e) => kn.has(e.tagName))) return;
-	let [o] = Rn({
+	if (a.some((e) => Nn.has(e.tagName))) return;
+	let [o] = Hn({
 		record: t,
 		staying: a,
 		removed: r
@@ -44752,38 +44751,38 @@ function In(e) {
 		group: [...o]
 	} : void 0;
 }
-function Ln(e) {
+function Vn(e) {
 	let { record: t, gone: n } = e;
 	return !t.parent || t.value.trim() !== "" ? !1 : t.children.every((e) => n.has(e.id));
 }
-function Rn(e) {
+function Hn(e) {
 	let { record: t, staying: n, removed: r } = e;
-	return (An.get(t.tagName) ?? []).filter((e) => !n.some((t) => e.has(t.tagName)) && [...t.children, ...r].some((t) => e.has(t.tagName)));
+	return (Pn.get(t.tagName) ?? []).filter((e) => !n.some((t) => e.has(t.tagName)) && [...t.children, ...r].some((t) => e.has(t.tagName)));
 }
-function zn(e) {
+function Un(e) {
 	let { record: t } = e;
-	if (!Nn({ record: t })) return !1;
+	if (!Ln({ record: t })) return !1;
 	let n = H({
 		record: t,
 		name: "type",
 		defaults: "none"
 	});
-	return n !== void 0 && En.has(n);
+	return n !== void 0 && An.has(n);
 }
-var Bn = new Set(["true", "1"]), Vn = "valImport";
-function Hn(e) {
+var Wn = new Set(["true", "1"]), Gn = "valImport";
+function Kn(e) {
 	let { instance: t, dataAttribute: n } = e, r = H({
 		record: t,
-		name: Vn,
+		name: Gn,
 		defaults: "none"
 	}), i = n ? H({
 		record: n,
-		name: Vn,
+		name: Gn,
 		defaults: "none"
 	}) : "";
-	return Bn.has(r || i);
+	return Wn.has(r || i);
 }
-function Un(e) {
+function qn(e) {
 	switch (e.type) {
 		case "transparent": return () => null;
 		case "name": {
@@ -44806,7 +44805,7 @@ function Un(e) {
 				defaults: "none"
 			});
 			return t ? {
-				segment: Zn({
+				segment: tr({
 					prefix: H({
 						record: e,
 						name: "prefix",
@@ -44829,7 +44828,7 @@ function Un(e) {
 			} : null;
 		};
 		case "lnode": return (t, n) => {
-			let r = Jn({
+			let r = Qn({
 				strategy: e,
 				record: t,
 				specNaming: n?.specNaming
@@ -44851,7 +44850,7 @@ function Un(e) {
 			} : null;
 		};
 		case "signal": return (t, n) => {
-			let r = Wn({
+			let r = Jn({
 				strategy: e,
 				record: t,
 				siblings: n?.siblings ?? [t]
@@ -44863,24 +44862,24 @@ function Un(e) {
 		};
 	}
 }
-function Wn(e) {
+function Jn(e) {
 	let { strategy: t, record: n, siblings: r } = e, i = H({
 		record: n,
 		name: t.name,
 		defaults: "none"
 	});
-	return i ? (Gn({ siblings: r }).get(`${n.tagName}\u0000${i}`) ?? 0) <= 1 ? i : qn({
+	return i ? (Yn({ siblings: r }).get(`${n.tagName}\u0000${i}`) ?? 0) <= 1 ? i : Zn({
 		strategy: t,
 		record: n,
 		name: i
 	}) : null;
 }
-function Gn(e) {
-	let { siblings: t } = e, n = Pt.get(t);
+function Yn(e) {
+	let { siblings: t } = e, n = Ft.get(t);
 	if (n) return n;
 	let r = /* @__PURE__ */ new Map();
 	for (let e of t) {
-		let t = Ut[e.tagName];
+		let t = Wt[e.tagName];
 		if (t?.type !== "signal") continue;
 		let n = H({
 			record: e,
@@ -44889,36 +44888,36 @@ function Gn(e) {
 		}), i = `${e.tagName}\u0000${n}`;
 		r.set(i, (r.get(i) ?? 0) + 1);
 	}
-	return Object.isFrozen(t) && Pt.set(t, r), r;
+	return Object.isFrozen(t) && Ft.set(t, r), r;
 }
-function Kn(e) {
-	let t = Ut[e.tagName];
+function Xn(e) {
+	let t = Wt[e.tagName];
 	if (t?.type !== "signal") return null;
 	let n = H({
 		record: e,
 		name: t.name,
 		defaults: "none"
 	});
-	return n ? qn({
+	return n ? Zn({
 		strategy: t,
 		record: e,
 		name: n
 	}) : null;
 }
-function qn(e) {
+function Zn(e) {
 	let { strategy: t, record: n, name: r } = e, i = H({
 		record: n,
 		name: t.instance,
 		defaults: "none",
 		fullObject: !0
-	})?.value ?? Xn(n, t.instance), a = t.data ? H({
+	})?.value ?? er(n, t.instance), a = t.data ? H({
 		record: n,
 		name: t.data,
 		defaults: "none"
 	}) : void 0;
 	return `${r}${i ? `(${i})` : ""}${a ? `.${a}` : ""}`;
 }
-function Jn(e) {
+function Qn(e) {
 	let { strategy: t, record: n, specNaming: r } = e, i = H({
 		record: n,
 		name: t.ied,
@@ -44926,12 +44925,12 @@ function Jn(e) {
 	}), a = i && i !== "None" && r ? {
 		prefix: H({
 			record: r,
-			name: Yn(t.prefix),
+			name: $n(t.prefix),
 			defaults: "none"
 		}),
 		lnClass: H({
 			record: r,
-			name: Yn(t.lnClass),
+			name: $n(t.lnClass),
 			defaults: "none",
 			fullObject: !0
 		})?.value ?? H({
@@ -44941,7 +44940,7 @@ function Jn(e) {
 		}),
 		inst: H({
 			record: r,
-			name: Yn(t.inst),
+			name: $n(t.inst),
 			defaults: "none"
 		})
 	} : {
@@ -44961,35 +44960,35 @@ function Jn(e) {
 			defaults: "none"
 		})
 	};
-	return a.lnClass ? Zn({
+	return a.lnClass ? tr({
 		prefix: a.prefix,
 		lnClass: a.lnClass,
 		inst: a.inst
 	}) : null;
 }
-function Yn(e) {
-	return It.get(e) ?? e;
+function $n(e) {
+	return Lt.get(e) ?? e;
 }
-function Xn(e, t) {
+function er(e, t) {
 	return r({
 		dialecteConfig: V,
 		record: e,
 		attributeName: t
 	}).default;
 }
-function Zn(e) {
+function tr(e) {
 	let { prefix: t, lnClass: n, inst: r } = e;
 	return `${t ?? ""}${n}${r ?? ""}`;
 }
-var Qn = Object.fromEntries(Object.entries(Ut).map(([e, t]) => [e, Un(t)]));
-function $n(e, t) {
-	let n = Qn[e.tagName];
+var nr = Object.fromEntries(Object.entries(Wt).map(([e, t]) => [e, qn(t)]));
+function rr(e, t) {
+	let n = nr[e.tagName];
 	return n ? n(e, t) : null;
 }
-function er(e) {
+function ir(e) {
 	let { record: t, ancestry: n, siblings: r, specNamings: i } = e, a = [];
 	for (let e of n) {
-		let t = $n(e, { specNaming: i?.get(e.id) });
+		let t = rr(e, { specNaming: i?.get(e.id) });
 		t && a.push({
 			...t,
 			ref: {
@@ -44998,7 +44997,7 @@ function er(e) {
 			}
 		});
 	}
-	let o = $n(t, {
+	let o = rr(t, {
 		siblings: r,
 		specNaming: i?.get(t.id)
 	});
@@ -45009,33 +45008,33 @@ function er(e) {
 			id: t.id
 		}
 	}), a.length === 0 ? null : {
-		path: tr(a),
+		path: ar(a),
 		segments: a
 	};
 }
-function tr(e) {
+function ar(e) {
 	let t = e[0].segment;
 	for (let n = 1; n < e.length; n++) t += e[n].separator + e[n].segment;
 	return t;
 }
-async function nr(e) {
-	let { query: t, parents: n } = e, r = [...new Map(n.flatMap((e) => e.id ? [[e.id, e]] : [])).values()], i = r.length > 0 ? await t.getRecords(r) : [], a = new Map(i.flatMap((e) => e ? [[e.id, e]] : [])), o = await Promise.all([...Wt].map(function(e) {
-		return ir({
+async function or(e) {
+	let { query: t, parents: n } = e, r = [...new Map(n.flatMap((e) => e.id ? [[e.id, e]] : [])).values()], i = r.length > 0 ? await t.getRecords(r) : [], a = new Map(i.flatMap((e) => e ? [[e.id, e]] : [])), o = await Promise.all([...Gt].map(function(e) {
+		return cr({
 			query: t,
 			parents: [...a.values()],
 			tagName: e
 		});
 	})), s = new Map(o.flatMap((e) => [...e])), c = new Map([...a.values()].map(function(e) {
 		let t = e.children.flatMap((e) => {
-			let t = Wt.has(e.tagName) ? s.get(e.id) : void 0;
+			let t = Gt.has(e.tagName) ? s.get(e.id) : void 0;
 			return t ? [t] : [];
 		});
 		return [e.id, Object.freeze(t)];
 	}));
 	return n.map((e) => (e.id ? c.get(e.id) : void 0) ?? []);
 }
-async function rr(e) {
-	let { query: t, records: n } = e, r = n.filter((e) => !!e.parent), i = await nr({
+async function sr(e) {
+	let { query: t, records: n } = e, r = n.filter((e) => !!e.parent), i = await or({
 		query: t,
 		parents: r.map((e) => e.parent)
 	}), a = new Map(r.map((e, t) => [e.id, i[t]]));
@@ -45044,13 +45043,13 @@ async function rr(e) {
 		return t && t.length > 0 ? t : [e];
 	});
 }
-async function ir(e) {
+async function cr(e) {
 	let { query: t, tagName: n } = e, r = e.parents.filter((e) => e.children.some((e) => e.tagName === n));
 	if (r.length === 0) return /* @__PURE__ */ new Map();
 	let i = await t.getChildrenOfEach(r, { tagName: n });
 	return new Map(i.flat().map((e) => [e.id, L(e)]));
 }
-async function ar(e, t) {
+async function lr(e, t) {
 	let { held: n } = t, r = /* @__PURE__ */ new Map(), i = [], a = [];
 	for (let e of t.records) if (e.tagName === "LNode") for (let t of e.children) {
 		if (t.tagName === "LNodeSpecNaming") i.push(t);
@@ -45058,11 +45057,11 @@ async function ar(e, t) {
 		else continue;
 		r.set(t.id, e.id);
 	}
-	let o = or({ held: n });
+	let o = ur({ held: n });
 	function s(e) {
 		return n?.has(r.get(e.id) ?? "") ? o.get(e.id) : void 0;
 	}
-	let c = await sr(e, {
+	let c = await dr(e, {
 		refs: a.filter((e) => !s(e)),
 		held: n
 	}), l = [...a.flatMap((e) => {
@@ -45071,9 +45070,9 @@ async function ar(e, t) {
 			id: e.id,
 			children: t
 		}] : [];
-	}), ...c.flatMap((e) => e && Nn({ record: e }) ? [e] : [])];
+	}), ...c.flatMap((e) => e && Ln({ record: e }) ? [e] : [])];
 	for (let e of l) for (let t of e.children) t.tagName === "LNodeSpecNaming" && (i.push(t), r.set(t.id, r.get(e.id) ?? ""));
-	let u = await sr(e, {
+	let u = await dr(e, {
 		refs: i,
 		held: n
 	}), d = /* @__PURE__ */ new Map();
@@ -45083,7 +45082,7 @@ async function ar(e, t) {
 	}
 	return d;
 }
-function or(e) {
+function ur(e) {
 	let t = /* @__PURE__ */ new Map();
 	for (let n of e.held?.values() ?? []) {
 		let e = n.parent?.id;
@@ -45096,30 +45095,30 @@ function or(e) {
 	}
 	return t;
 }
-async function sr(e, t) {
-	let { refs: n, held: r } = t, i = n.filter((e) => !r?.has(e.id)), a = i.length > 0 ? await e.getRecords(cr(i)) : [], o = new Map(a.flatMap((e) => e ? [[e.id, e]] : []));
+async function dr(e, t) {
+	let { refs: n, held: r } = t, i = n.filter((e) => !r?.has(e.id)), a = i.length > 0 ? await e.getRecords(fr(i)) : [], o = new Map(a.flatMap((e) => e ? [[e.id, e]] : []));
 	return n.map((e) => r?.get(e.id) ?? o.get(e.id));
 }
-function cr(e) {
+function fr(e) {
 	return e;
 }
-async function lr(e, t) {
-	let [n] = await ur(e, { refs: [t] });
+async function pr(e, t) {
+	let [n] = await mr(e, { refs: [t] });
 	return n;
 }
-async function ur(e, t) {
+async function mr(e, t) {
 	let n = await e.getRecords([...t.refs]), r = n.flatMap(function(e, t) {
-		return e && $n(L(e)) ? [{
+		return e && rr(L(e)) ? [{
 			position: t,
 			record: e
 		}] : [];
 	});
 	if (r.length === 0) return n.map(() => null);
-	let i = await e.findAncestorsOfEach(r.map((e) => e.record), { order: "top-down" }), a = r.map((e) => L(e.record)), o = i.map((e) => e.map(L)), s = a.filter((e) => Wt.has(e.tagName)), c = await rr({
+	let i = await e.findAncestorsOfEach(r.map((e) => e.record), { order: "top-down" }), a = r.map((e) => L(e.record)), o = i.map((e) => e.map(L)), s = a.filter((e) => Gt.has(e.tagName)), c = await sr({
 		query: e,
 		records: s
-	}), l = new Map(s.map((e, t) => [e.id, c[t]])), u = await ar(e, { records: dr([...o.flat(), ...a]) }), d = n.map(() => null);
-	for (let [e, t] of r.entries()) d[t.position] = er({
+	}), l = new Map(s.map((e, t) => [e.id, c[t]])), u = await lr(e, { records: hr([...o.flat(), ...a]) }), d = n.map(() => null);
+	for (let [e, t] of r.entries()) d[t.position] = ir({
 		record: a[e],
 		ancestry: o[e],
 		siblings: l.get(a[e].id),
@@ -45127,24 +45126,24 @@ async function ur(e, t) {
 	});
 	return d;
 }
-function dr(e) {
+function hr(e) {
 	return [...new Map(e.map((e) => [e.id, e])).values()];
 }
-function fr(e) {
+function gr(e) {
 	let t = e.iedName;
 	if (!t || t === "None") return null;
 	let n = e.ldInst, r = e.lnClass;
 	return !n || !r ? null : `${t}/${n}/${`${e.prefix ?? ""}${r}${e.lnInst ?? ""}`}`;
 }
-function pr(e) {
+function _r(e) {
 	return "nameScope" in e ? e.nameScope : void 0;
 }
-function mr(e) {
+function vr(e) {
 	let { scopePath: t, name: n } = e;
 	return `${t}
 ${n}`;
 }
-function hr(e) {
+function yr(e) {
 	if (!e) return [];
 	let t = [], n = "", r = "/";
 	for (let i of e) i === "/" || i === "." ? (n && t.push({
@@ -45156,7 +45155,7 @@ function hr(e) {
 		separator: r
 	}), t;
 }
-function gr(e) {
+function br(e) {
 	let t = e.split("/"), n = t[t.length - 1], r = n.indexOf(".");
 	if (r === -1) return { path: e };
 	let i = n.substring(0, r), a = n.substring(r + 1);
@@ -45165,51 +45164,51 @@ function gr(e) {
 		qualifier: a || void 0
 	};
 }
-function _r(e) {
+function xr(e) {
 	let { resolution: t, pathAttribute: n, pathValue: r, ancestry: i, specNamings: a, functionBase: o, formerFunctionBase: s, nameScope: c } = e;
-	return !t || t === q.unsupported ? null : o === void 0 ? t === q.direct ? { lookupKey: r } : t === q.iedAddress ? Cr({
+	return !t || t === q.unsupported ? null : o === void 0 ? t === q.direct ? { lookupKey: r } : t === q.iedAddress ? Dr({
 		pathValue: r,
 		ancestry: i
-	}) : t === q.lnode ? Sr(r) : t === q.behaviorDescription ? wr({
+	}) : t === q.lnode ? Er(r) : t === q.behaviorDescription ? Or({
 		pathAttribute: n,
 		pathValue: r,
 		ancestry: i,
 		specNamings: a
-	}) : t === q.ancestorName ? br({
+	}) : t === q.ancestorName ? wr({
 		pathValue: r,
 		ancestry: i,
 		specNamings: a
-	}) : t === q.scopedName ? vr({
+	}) : t === q.scopedName ? Sr({
 		pathValue: r,
 		ancestry: i,
 		specNamings: a,
 		nameScope: c
-	}) : null : yr({
+	}) : null : Cr({
 		resolution: t,
 		pathValue: r,
 		functionBase: o,
 		formerFunctionBase: s
 	});
 }
-function vr(e) {
+function Sr(e) {
 	let { pathValue: t, ancestry: n, specNamings: r, nameScope: i } = e, a = n?.findLastIndex((e) => e.tagName === i) ?? -1;
 	if (!n || a === -1) return null;
-	let o = xr({
+	let o = Tr({
 		ancestors: n.slice(0, a + 1),
 		specNamings: r
 	});
 	return o ? {
-		lookupKey: mr({
+		lookupKey: vr({
 			scopePath: o,
 			name: t
 		}),
 		fallbackLookupKeys: t.startsWith(`${o}/`) ? [t] : []
 	} : null;
 }
-function yr(e) {
+function Cr(e) {
 	let { resolution: t, pathValue: n, functionBase: r, formerFunctionBase: i } = e, a = [r, i].filter((e) => e !== void 0);
 	if (t === q.lnode) {
-		let [e, ...t] = [...a.map((e) => `${e}/${n}`), n].map(Sr);
+		let [e, ...t] = [...a.map((e) => `${e}/${n}`), n].map(Er);
 		return {
 			...e,
 			fallbackLookupKeys: [...new Set(t.map((e) => e.lookupKey))].filter((t) => t !== e.lookupKey)
@@ -45222,12 +45221,12 @@ function yr(e) {
 		fallbackLookupKeys: u
 	};
 }
-function br(e) {
+function wr(e) {
 	let { pathValue: t, ancestry: n, specNamings: r } = e;
 	if (!n) return null;
 	let i = t.includes("/") ? [t] : [];
 	for (let e = n.length; e > 0; e--) {
-		let a = xr({
+		let a = Tr({
 			ancestors: n.slice(0, e),
 			specNamings: r
 		});
@@ -45239,45 +45238,45 @@ function br(e) {
 		fallbackLookupKeys: o
 	} : null;
 }
-function xr(e) {
-	let { ancestors: t, specNamings: n } = e, r = t.map((e) => $n(e, { specNaming: n?.get(e.id) })).filter((e) => e !== null);
-	return r.length > 0 ? tr(r) : null;
+function Tr(e) {
+	let { ancestors: t, specNamings: n } = e, r = t.map((e) => rr(e, { specNaming: n?.get(e.id) })).filter((e) => e !== null);
+	return r.length > 0 ? ar(r) : null;
 }
-function Sr(e) {
-	let { path: t, qualifier: n } = gr(e);
+function Er(e) {
+	let { path: t, qualifier: n } = br(e);
 	return {
 		lookupKey: t,
 		qualifier: n
 	};
 }
-function Cr(e) {
+function Dr(e) {
 	let { pathValue: t, ancestry: n } = e, r = n?.findLast((e) => e.tagName === "LNode");
 	if (!r) return { lookupKey: t };
-	let i = t.startsWith("@") ? t.slice(1) : void 0, a = fr(U({
+	let i = t.startsWith("@") ? t.slice(1) : void 0, a = gr(U({
 		record: r,
 		defaults: "none"
 	})), o = a ? `${a}.${i ?? t}` : void 0;
 	if (i !== void 0) return { lookupKey: o ?? i };
-	let s = Dr(n ?? []);
+	let s = jr(n ?? []);
 	return {
 		lookupKey: t,
 		fallbackLookupKeys: [s ? `${s}/${t}` : void 0, o].filter((e) => e !== void 0)
 	};
 }
-function wr(e) {
+function Or(e) {
 	let { pathAttribute: t, pathValue: n, ancestry: r, specNamings: i } = e;
 	if (!r) return null;
-	let a = Tr({
+	let a = kr({
 		ancestry: r,
 		specNamings: i
 	});
 	if (!a) return null;
 	if (t === "dataName") {
-		if (Er({ ancestry: r })?.tagName === "LNode") return {
+		if (Ar({ ancestry: r })?.tagName === "LNode") return {
 			lookupKey: a,
 			qualifier: n
 		};
-		let { path: e, qualifier: t } = gr(n);
+		let { path: e, qualifier: t } = br(n);
 		return {
 			lookupKey: `${a}/${e}`,
 			...t ? { qualifier: t } : {}
@@ -45288,7 +45287,7 @@ function wr(e) {
 		fallbackLookupKeys: [`${a}/${n}`]
 	} : null;
 }
-function Tr(e) {
+function kr(e) {
 	let { ancestry: t, specNamings: n } = e, r = -1;
 	for (let e = t.length - 1; e >= 0; e--) if (t[e].tagName === "BehaviorDescription") {
 		r = e;
@@ -45297,16 +45296,16 @@ function Tr(e) {
 	if (r === -1) return null;
 	let i = [];
 	for (let e = 0; e < r; e++) {
-		let r = $n(t[e], { specNaming: n?.get(t[e].id) });
+		let r = rr(t[e], { specNaming: n?.get(t[e].id) });
 		r && i.push(r);
 	}
-	return i.length === 0 ? null : tr(i);
+	return i.length === 0 ? null : ar(i);
 }
-function Er(e) {
+function Ar(e) {
 	let { ancestry: t } = e, n = t.findLastIndex((e) => e.tagName === "BehaviorDescription");
-	if (n !== -1) return t.slice(0, n).findLast((e) => $n(e) !== null);
+	if (n !== -1) return t.slice(0, n).findLast((e) => rr(e) !== null);
 }
-function Dr(e) {
+function jr(e) {
 	for (let t = e.length - 1; t >= 0; t--) if (e[t].tagName === "LNode") return H({
 		record: e[t],
 		name: "iedName",
@@ -45315,7 +45314,7 @@ function Dr(e) {
 	})?.value ?? null;
 	return null;
 }
-function Or(e) {
+function Mr(e) {
 	let [t, n] = e.companions;
 	return {
 		doAttribute: t?.name,
@@ -45323,28 +45322,28 @@ function Or(e) {
 		doRequired: t?.required === !0
 	};
 }
-function kr(e) {
+function Nr(e) {
 	let { context: t, segments: n } = e;
 	return t.every((e, t) => n[t]?.ref.id === e.ref.id) ? n.slice(t.length) : null;
 }
-function Ar(e) {
+function Pr(e) {
 	return "scope" in e && e.scope === "function";
 }
-function jr(e) {
-	let { targetPath: t, base: n } = e, r = kr({
+function Fr(e) {
+	let { targetPath: t, base: n } = e, r = Nr({
 		context: n,
 		segments: t.segments
 	});
 	return !r || r.length === 0 ? null : {
-		path: tr(r),
+		path: ar(r),
 		segments: r
 	};
 }
-function Mr(e) {
-	let t = e.segments.findLastIndex((e) => ln.has(e.ref.tagName));
-	return t === -1 ? null : tr(e.segments.slice(0, t + 1));
+function Ir(e) {
+	let t = e.segments.findLastIndex((e) => un.has(e.ref.tagName));
+	return t === -1 ? null : ar(e.segments.slice(0, t + 1));
 }
-var Nr = [
+var Lr = [
 	{
 		name: "processName",
 		from: "Process"
@@ -45369,7 +45368,7 @@ var Nr = [
 		name: "cNodeName",
 		from: "ConnectivityNode"
 	}
-], Pr = {
+], Rr = {
 	ConnectivityNode: {
 		follows: "self",
 		attributes: [{
@@ -45379,11 +45378,11 @@ var Nr = [
 	},
 	NeutralPoint: {
 		follows: "connectivityNode",
-		attributes: Nr
+		attributes: Lr
 	},
 	Terminal: {
 		follows: "connectivityNode",
-		attributes: Nr
+		attributes: Lr
 	}
 }, q = {
 	direct: "direct",
@@ -45393,7 +45392,7 @@ var Nr = [
 	ancestorName: "ancestor-name",
 	scopedName: "scoped-name",
 	unsupported: "unsupported"
-}, Fr = {
+}, zr = {
 	LN: [{
 		attribute: "lnType",
 		target: "LNodeType"
@@ -45445,7 +45444,7 @@ var Nr = [
 		}
 	}]
 };
-function Ir(e) {
+function Br(e) {
 	let t = {};
 	for (let [n, r] of Object.entries(e)) for (let e of r) {
 		let r = t[e.resolution] ??= /* @__PURE__ */ new Map();
@@ -45460,7 +45459,7 @@ function Ir(e) {
 	}
 	return t;
 }
-function Lr(e) {
+function Vr(e) {
 	let t = /* @__PURE__ */ new Map();
 	for (let [n, r] of Object.entries(e)) t.set(n, r.map((e) => ({
 		uuidAttr: e.attribute.uuid,
@@ -45470,7 +45469,7 @@ function Lr(e) {
 	})));
 	return t;
 }
-function Rr(e) {
+function Hr(e) {
 	let t = /* @__PURE__ */ new Map();
 	for (let [n, r] of Object.entries(e)) for (let e of r) {
 		let r = t.get(e.target) ?? [];
@@ -45482,11 +45481,11 @@ function Rr(e) {
 	}
 	return t;
 }
-function zr(e) {
+function Ur(e) {
 	let { tagName: t, derived: n, rootConstraints: r } = e;
 	return {
 		...n,
-		attributes: n.attributes.map((e) => Br({
+		attributes: n.attributes.map((e) => Wr({
 			tagName: t,
 			attribute: e,
 			rootConstraints: r
@@ -45496,49 +45495,49 @@ function zr(e) {
 		} : e)
 	};
 }
-function Br(e) {
+function Wr(e) {
 	let { rootConstraints: t } = e;
-	return t.some((t) => Vr({
+	return t.some((t) => Gr({
 		...e,
 		keyref: t
 	}));
 }
-function Vr(e) {
+function Gr(e) {
 	let { keyref: t, tagName: n, attribute: r, rootConstraints: i } = e;
 	if (t.kind !== "keyref" || t.fields.length !== 1) return !1;
 	let a = t.selector.some((e) => e.steps.at(-1)?.name === n), o = t.fields[0].some((e) => e.steps.length === 0 && e.attribute?.name === r.name), s = i.find((e) => e.kind !== "keyref" && e.name === t.refer?.name), c = s?.selector.every((e) => !e.deep && e.steps.length === 1), l = s?.selector.some((e) => e.steps[0]?.name === r.from);
 	return a && o && c === !0 && l === !0;
 }
-var Hr = Ir(W), Ur = [...[
+var Kr = Br(W), qr = [...[
 	q.direct,
 	q.lnode,
 	q.iedAddress,
 	q.behaviorDescription,
 	q.ancestorName,
 	q.scopedName
-], q.unsupported], Wr = $r(), Gr = new Map(Object.values(W).flatMap((e) => e.flatMap((e) => "nameScope" in e ? e.target.map((t) => [t, e.nameScope]) : []))), Kr = Lr(W), J = new Map(Object.entries(W).flatMap(([e, t]) => t.filter((e) => e.attribute.path === "mappedDoName" || e.attribute.path === "mappedDaName").map((t) => [e, {
+], q.unsupported], Jr = ri(), Yr = new Map(Object.values(W).flatMap((e) => e.flatMap((e) => "nameScope" in e ? e.target.map((t) => [t, e.nameScope]) : []))), Xr = Vr(W), J = new Map(Object.entries(W).flatMap(([e, t]) => t.filter((e) => e.attribute.path === "mappedDoName" || e.attribute.path === "mappedDaName").map((t) => [e, {
 	path: t.attribute.path,
 	uuid: t.attribute.uuid
-}]))), qr = [...Ft, "lnUuid"];
-ei();
-var Jr = new Map([...J].map(([e, t]) => {
-	let n = kt[e]?.attributes.details[t.path]?.type;
+}]))), Zr = [...It, "lnUuid"];
+ii();
+var Qr = new Map([...J].map(([e, t]) => {
+	let n = At[e]?.attributes.details[t.path]?.type;
 	return [e, a(n)];
 }));
 [...new Set(Object.values(W).flatMap((e) => e.map((e) => e.attribute.uuid)))];
-var Yr = new Map(Object.entries(Pr).map(([e, t]) => [e, zr({
+var $r = new Map(Object.entries(Rr).map(([e, t]) => [e, Ur({
 	tagName: e,
 	derived: t,
-	rootConstraints: kt.SCL?.constraints ?? []
-})])), Xr = new Map(Object.entries(Fr).map(([e, t]) => [e, [...new Set(t.map((e) => e.attribute))]])), Zr = Rr(Fr), Qr = new Set(Zr.keys());
-function $r() {
+	rootConstraints: At.SCL?.constraints ?? []
+})])), ei = new Map(Object.entries(zr).map(([e, t]) => [e, [...new Set(t.map((e) => e.attribute))]])), ti = Hr(zr), ni = new Set(ti.keys());
+function ri() {
 	let e = /* @__PURE__ */ new Map();
-	for (let t of Ur) for (let [n, r] of Hr[t] ?? []) e.set(n, [...e.get(n) ?? [], ...r]);
+	for (let t of qr) for (let [n, r] of Kr[t] ?? []) e.set(n, [...e.get(n) ?? [], ...r]);
 	return e;
 }
-function ei() {
-	let e = [["LNode", qr]];
-	for (let t of an) {
+function ii() {
+	let e = [["LNode", Zr]];
+	for (let t of on) {
 		let n = J.get(t);
 		n && e.push([t, [
 			"name",
@@ -45549,67 +45548,67 @@ function ei() {
 	}
 	return new Map(e);
 }
-function ti(e) {
-	let { pair: t, referenceAttributes: n, behaviorContext: r } = e, i = Ar(t) && e.functionBase ? jr({
+function ai(e) {
+	let { pair: t, referenceAttributes: n, behaviorContext: r } = e, i = Pr(t) && e.functionBase ? Fr({
 		targetPath: e.targetPath,
 		base: e.functionBase
 	}) ?? e.targetPath : e.targetPath;
-	if (t.resolution === q.behaviorDescription) return r ? ri({
+	if (t.resolution === q.behaviorDescription) return r ? si({
 		pair: t,
 		referenceAttributes: n,
 		targetPath: i,
 		behaviorContext: r
 	}) : null;
 	if (t.resolution === q.ancestorName || t.resolution === q.scopedName) return i.segments.at(-1)?.segment ?? null;
-	if (t.resolution === q.iedAddress) return ni({
+	if (t.resolution === q.iedAddress) return oi({
 		pair: t,
 		targetPath: i,
 		referrerContext: e.referrerContext
 	});
 	let a = i.path;
 	if (t.resolution !== q.lnode) return a;
-	let o = ai(n, t);
+	let o = li(n, t);
 	if (!o) {
-		let e = ii(n, t);
+		let e = ci(n, t);
 		return e ? `${a}.${e}` : a;
 	}
-	let s = gr(o).qualifier;
-	return s ? `${a}.${ii(n, t) ?? s}` : a;
+	let s = br(o).qualifier;
+	return s ? `${a}.${ci(n, t) ?? s}` : a;
 }
-function ni(e) {
+function oi(e) {
 	let { pair: t, targetPath: n, referrerContext: r } = e, { segments: i } = n, a = i.at(-1);
 	if (!a || !t.target.includes(a.ref.tagName)) return null;
 	let o = r?.mappedLnPath;
 	if (!o) return n.path;
-	if (tr(i.slice(0, -1)) === o) return a.segment;
+	if (ar(i.slice(0, -1)) === o) return a.segment;
 	let s = i[0].segment === o.split("/")[0], c = i[1]?.ref.tagName === "LDevice";
-	return s && c ? tr(i.slice(1)) : n.path;
+	return s && c ? ar(i.slice(1)) : n.path;
 }
-function ri(e) {
-	let { pair: t, referenceAttributes: n, targetPath: r, behaviorContext: i } = e, a = kr({
+function si(e) {
+	let { pair: t, referenceAttributes: n, targetPath: r, behaviorContext: i } = e, a = Nr({
 		context: i,
 		segments: r.segments
 	});
 	if (!a) return null;
-	let o = [a.length > 0 ? tr(a) : void 0, ii(n, t)].filter((e) => !!e);
+	let o = [a.length > 0 ? ar(a) : void 0, ci(n, t)].filter((e) => !!e);
 	return o.length > 0 ? o.join(".") : null;
 }
-function ii(e, t) {
-	let { doAttribute: n, daAttribute: r } = Or(t);
+function ci(e, t) {
+	let { doAttribute: n, daAttribute: r } = Mr(t);
 	if (!n) return;
 	let i = e.find((e) => e.name === n)?.value;
 	if (!i) return;
 	let a = r ? e.find((e) => e.name === r)?.value : void 0;
 	return a ? `${i}.${a}` : i;
 }
-function ai(e, t) {
+function li(e, t) {
 	return e.find((e) => e.name === t.attribute.path)?.value;
 }
-function oi(e) {
-	return $n(e.record, { siblings: e.siblings })?.segment ?? null;
+function ui(e) {
+	return rr(e.record, { siblings: e.siblings })?.segment ?? null;
 }
-async function si(e) {
-	let { query: t, items: n, resolve: r } = e, i = ci({
+async function di(e) {
+	let { query: t, items: n, resolve: r } = e, i = fi({
 		query: t,
 		live: n.length
 	}), a = await Promise.allSettled(n.map(async function(e) {
@@ -45622,7 +45621,7 @@ async function si(e) {
 	if (o) throw o.reason;
 	return a.map((e) => e.value);
 }
-function ci(e) {
+function fi(e) {
 	let { query: t } = e, n = {
 		live: e.live,
 		waiting: 0,
@@ -45659,7 +45658,7 @@ function ci(e) {
 	}
 	async function s(e) {
 		let n = /* @__PURE__ */ new Map();
-		for (let [r, i] of ui(e)) for (let [e, a] of await di({
+		for (let [r, i] of mi(e)) for (let [e, a] of await hi({
 			query: t,
 			kind: r,
 			reads: i
@@ -45680,21 +45679,21 @@ function ci(e) {
 		}
 	}
 	return {
-		...li(a),
+		...pi(a),
 		leave: function() {
 			--n.live, o();
 		}
 	};
 }
-function li(e) {
+function pi(e) {
 	return {
 		findByAttribute: (t) => e({
-			kind: hi([
+			kind: yi([
 				"value",
 				t.tagName,
 				t.attribute
 			]),
-			key: hi([
+			key: yi([
 				"value",
 				t.tagName,
 				t.attribute,
@@ -45703,13 +45702,13 @@ function li(e) {
 			arg: t
 		}),
 		recordsOfTag: (t) => e({
-			kind: hi(["tag", t]),
-			key: hi(["tag", t]),
+			kind: yi(["tag", t]),
+			key: yi(["tag", t]),
 			arg: t
 		}),
 		ancestorsOf: (t) => e({
 			kind: "ancestors",
-			key: hi(["ancestors", t.id]),
+			key: yi(["ancestors", t.id]),
 			arg: {
 				tagName: t.tagName,
 				id: t.id
@@ -45717,7 +45716,7 @@ function li(e) {
 		}),
 		getRecord: (t) => e({
 			kind: "record",
-			key: hi([
+			key: yi([
 				"record",
 				t.tagName,
 				t.id
@@ -45729,12 +45728,12 @@ function li(e) {
 		}),
 		elementPathOf: (t) => e({
 			kind: "path",
-			key: hi(["path", t.id]),
+			key: yi(["path", t.id]),
 			arg: t
 		}),
 		specNamingsOf: ({ records: t, tagName: n }) => e({
 			kind: "namings",
-			key: hi(n === void 0 ? ["namings", ...t.map((e) => e.id)] : [
+			key: yi(n === void 0 ? ["namings", ...t.map((e) => e.id)] : [
 				"namings",
 				"tag",
 				n
@@ -45743,7 +45742,7 @@ function li(e) {
 		})
 	};
 }
-function ui(e) {
+function mi(e) {
 	let t = /* @__PURE__ */ new Map();
 	for (let n of e) {
 		let e = t.get(n.kind) ?? [];
@@ -45751,10 +45750,10 @@ function ui(e) {
 	}
 	return t;
 }
-async function di(e) {
+async function hi(e) {
 	let { query: t, kind: n, reads: r } = e;
 	try {
-		let e = await fi({
+		let e = await gi({
 			query: t,
 			kind: n,
 			reads: r
@@ -45770,28 +45769,28 @@ async function di(e) {
 		}]));
 	}
 }
-async function fi(e) {
+async function gi(e) {
 	let { query: t, kind: n, reads: r } = e, i = r.map((e) => e.arg);
-	if (n.startsWith(hi(["value", ""]))) {
+	if (n.startsWith(yi(["value", ""]))) {
 		let e = i, { tagName: n, attribute: r } = e[0], a = e.map((e) => e.value), o = await t.findByAttributes({
 			tagName: n,
 			attributes: { [r]: a.length === 1 ? a[0] : a }
 		});
 		if (a.length === 1) return [o];
-		let s = pi({
+		let s = _i({
 			records: o,
 			attribute: r
 		});
 		return a.map((e) => s.get(e) ?? []);
 	}
-	if (n.startsWith(hi(["tag", ""]))) return [await t.getRecordsByTagName(i[0])];
+	if (n.startsWith(yi(["tag", ""]))) return [await t.getRecordsByTagName(i[0])];
 	if (n === "ancestors") return t.findAncestorsOfEach(i);
 	if (n === "record") return t.getRecords(i);
-	if (n === "path") return ur(t, { refs: i });
-	let a = await ar(t, { records: mi(i.flat()) });
+	if (n === "path") return mr(t, { refs: i });
+	let a = await lr(t, { records: vi(i.flat()) });
 	return r.map(() => a);
 }
-function pi(e) {
+function _i(e) {
 	let { records: t, attribute: n } = e, r = /* @__PURE__ */ new Map();
 	for (let e of t) {
 		let t = e.attributes.find((e) => e.name === n)?.value;
@@ -45801,22 +45800,22 @@ function pi(e) {
 	}
 	return r;
 }
-function mi(e) {
+function vi(e) {
 	let t = /* @__PURE__ */ new Map();
 	for (let n of e) t.has(n.id) || t.set(n.id, n);
 	return [...t.values()];
 }
-function hi(e) {
+function yi(e) {
 	return e.join("\0");
 }
-function gi(e) {
-	let t = er(e);
+function bi(e) {
+	let t = ir(e);
 	return t?.segments.at(-1)?.ref.id === e.record.id ? t.path : void 0;
 }
-function _i() {
+function xi() {
 	return [];
 }
-function vi(e) {
+function Si(e) {
 	return L(e);
 }
 function Y(e) {
@@ -45826,39 +45825,39 @@ function Y(e) {
 	});
 	return e.namespace.uri === t?.namespace.uri;
 }
-function yi(e) {
+function Ci(e) {
 	let { element: t, above: n, root: r } = e;
 	return t.parent?.id !== n.id && t.namespace.uri === r.namespace.uri ? !1 : Y(t);
 }
-var bi = { IED: { AccessPoint: {
+var wi = { IED: { AccessPoint: {
 	Server: { LDevice: {
 		LN0: {},
 		LN: {}
 	} },
 	LN: {}
 } } };
-async function xi(e, t) {
-	return Si(e, {
-		chain: [vi(await e.getRoot())],
-		select: bi,
+async function Ti(e, t) {
+	return Ei(e, {
+		chain: [Si(await e.getRoot())],
+		select: wi,
 		path: t.path
 	});
 }
-async function Si(e, t) {
+async function Ei(e, t) {
 	let { chain: n, select: r, path: i } = t, a = n[n.length - 1], o = a.children.filter((e) => Object.hasOwn(r, e.tagName)), s = await e.any.getRecords(o), c = v({
 		parentTagName: a.tagName,
 		children: s.filter((e) => e !== void 0),
-		childrenConfig: St
+		childrenConfig: Ct
 	});
 	for (let t of c) {
-		let o = vi(t);
-		if (!yi({
+		let o = Si(t);
+		if (!Ci({
 			element: o,
 			above: a,
 			root: n[0]
 		})) continue;
 		if (t.tagName === "LN" || t.tagName === "LN0") {
-			if (gi({
+			if (bi({
 				record: o,
 				ancestry: n
 			}) !== i) continue;
@@ -45870,14 +45869,14 @@ async function Si(e, t) {
 				}
 			};
 		}
-		if (!Ci({
+		if (!Di({
 			record: o,
 			chain: n,
 			path: i
 		})) continue;
 		let s = r[t.tagName];
 		if (typeof s != "object") continue;
-		let c = await Si(e, {
+		let c = await Ei(e, {
 			chain: [...n, o],
 			select: s,
 			path: i
@@ -45885,38 +45884,38 @@ async function Si(e, t) {
 		if (c) return c;
 	}
 }
-function Ci(e) {
-	let t = er({
+function Di(e) {
+	let t = ir({
 		record: e.record,
 		ancestry: e.chain
 	})?.path;
 	return t === void 0 || e.path.startsWith(`${t}/`);
 }
-function wi(e) {
+function Oi(e) {
 	let { first: t, second: n } = e, r = t.findIndex((e, t) => e.id !== n[t]?.id);
 	if (r <= 0) return t.length - n.length;
 	let i = t[r - 1];
-	return Ti({
+	return ki({
 		parent: i,
 		child: t[r]
-	}) - Ti({
+	}) - ki({
 		parent: i,
 		child: n[r]
 	});
 }
-function Ti(e) {
-	let { parent: t, child: n } = e, r = St[t.tagName] ?? [], i = t.children.findIndex((e) => e.id === n.id);
+function ki(e) {
+	let { parent: t, child: n } = e, r = Ct[t.tagName] ?? [], i = t.children.findIndex((e) => e.id === n.id);
 	return r.indexOf(n.tagName) * t.children.length + i;
 }
-function Ei(e) {
+function Ai(e) {
 	let { record: t, ancestry: n } = e, r = [...n, t];
-	return r.every((e, t) => t === 0 || yi({
+	return r.every((e, t) => t === 0 || Ci({
 		element: e,
 		above: r[t - 1],
 		root: r[0]
 	}));
 }
-async function Di(e, t) {
+async function ji(e, t) {
 	let { uuid: n } = t, r = await e.findByAttributes({
 		tagName: "LN",
 		attributes: { uuid: n }
@@ -45927,8 +45926,8 @@ async function Di(e, t) {
 	if (i.length === 0) return;
 	let a = await e.findAncestorsOfEach(i), o = [];
 	for (let [e, t] of i.entries()) {
-		let n = [...a[e] ?? []].reverse().map(vi), r = vi(t), i = n.find((e) => e.tagName === "IED");
-		!i || !Ei({
+		let n = [...a[e] ?? []].reverse().map(Si), r = Si(t), i = n.find((e) => e.tagName === "IED");
+		!i || !Ai({
 			record: r,
 			ancestry: n
 		}) || o.push({
@@ -45942,23 +45941,23 @@ async function Di(e, t) {
 			chain: [...n, r]
 		});
 	}
-	let [s] = o.sort((e, t) => wi({
+	let [s] = o.sort((e, t) => Oi({
 		first: e.chain,
 		second: t.chain
 	}));
 	return s?.found;
 }
-async function Oi(e, t) {
+async function Mi(e, t) {
 	let { node: n } = t, r = await e.readNode(n);
 	if (!r?.name) return {};
-	let i = await ki(e, {
+	let i = await Ni(e, {
 		node: n,
 		name: r.name,
 		ix: r.ix,
 		parent: r.parent
 	});
 	if (!i) return {};
-	let a = r.mappedName ? Ai(r.mappedName) : void 0;
+	let a = r.mappedName ? Pi(r.mappedName) : void 0;
 	if (r.mappedLnUuid) {
 		let t = await e.findLnByUuid(r.mappedLnUuid);
 		return t ? {
@@ -45990,10 +45989,10 @@ async function Oi(e, t) {
 		defaultData: i
 	} : { defaultData: i };
 }
-async function ki(e, t) {
+async function Ni(e, t) {
 	let { node: n, name: r, ix: i, parent: a } = t, o = i === void 0 ? r : `${r}(${i})`;
 	if (a !== void 0) {
-		let t = await Oi(e, { node: a });
+		let t = await Mi(e, { node: a });
 		return t.mappedData ? {
 			ln: t.mappedData.ln,
 			dataPath: [...t.mappedData.dataPath, o]
@@ -46004,15 +46003,15 @@ async function ki(e, t) {
 		dataPath: [o]
 	};
 }
-function Ai(e) {
+function Pi(e) {
 	if (!e.includes("/")) return { dataPath: e.split(".") };
-	let { path: t, qualifier: n } = gr(e);
+	let { path: t, qualifier: n } = br(e);
 	return {
 		lnPath: t,
 		dataPath: n ? n.split(".") : []
 	};
 }
-function ji(e) {
+function Fi(e) {
 	let t = U({
 		record: e,
 		defaults: "none"
@@ -46021,23 +46020,23 @@ function ji(e) {
 		kind: "uuid",
 		uuid: t.lnUuid
 	};
-	let n = fr(t);
+	let n = gr(t);
 	return n ? {
 		kind: "path",
 		path: n
 	} : void 0;
 }
-async function Mi(e, t) {
-	let n = ji(t.lnode);
-	if (n) return n.kind === "uuid" ? Di(e, { uuid: n.uuid }) : xi(e, { path: n.path });
+async function Ii(e, t) {
+	let n = Fi(t.lnode);
+	if (n) return n.kind === "uuid" ? ji(e, { uuid: n.uuid }) : Ti(e, { path: n.path });
 }
-async function Ni(e, t) {
-	return (await Mi(e, { lnode: t }))?.ln;
+async function Li(e, t) {
+	return (await Ii(e, { lnode: t }))?.ln;
 }
-async function Pi(e, t) {
-	return Oi(Fi(e, t), { node: t.reference });
+async function Ri(e, t) {
+	return Mi(zi(e, t), { node: t.reference });
 }
-function Fi(e, t) {
+function zi(e, t) {
 	let { mappedLNodes: n } = t;
 	return {
 		async readNode(t) {
@@ -46059,15 +46058,15 @@ function Fi(e, t) {
 			let r = (await e.findAncestors(t)).find((e) => e.tagName === "LNode");
 			if (!r) return;
 			if (n) return n.get(r.id)?.ln;
-			let i = await Ni(e, r);
+			let i = await Li(e, r);
 			return i && {
 				tagName: i.tagName,
 				id: i.id
 			};
 		},
-		findLnByUuid: (t) => Ii(e, t),
+		findLnByUuid: (t) => Bi(e, t),
 		async findLnByPath(t) {
-			let n = await xi(e, { path: t });
+			let n = await Ti(e, { path: t });
 			return n && {
 				tagName: n.ln.tagName,
 				id: n.ln.id
@@ -46075,34 +46074,34 @@ function Fi(e, t) {
 		}
 	};
 }
-async function Ii(e, t) {
-	let n = await Di(e, { uuid: t });
+async function Bi(e, t) {
+	let n = await ji(e, { uuid: t });
 	return n && {
 		tagName: n.ln.tagName,
 		id: n.ln.id
 	};
 }
-async function Li(e, t) {
-	let { mappedData: n } = await Pi(e, t);
+async function Vi(e, t) {
+	let { mappedData: n } = await Ri(e, t);
 	return n;
 }
-var Ri = new Set(d(kt.LNode.attributes.details.lnClass.type)), zi = {
+var Hi = new Set(d(At.LNode.attributes.details.lnClass.type)), Ui = {
 	LN: "inst",
 	LN0: "inst"
 };
-async function Bi(e, t, n) {
-	let [r] = await Vi(e, {
+async function Wi(e, t, n) {
+	let [r] = await Gi(e, {
 		records: [t],
 		pathAttribute: n
 	});
 	return r;
 }
-async function Vi(e, t) {
+async function Gi(e, t) {
 	let { pathAttribute: n } = t, r = /* @__PURE__ */ new Map();
-	return (await si({
+	return (await di({
 		query: e,
 		items: t.records,
-		resolve: (t, i) => Hi({
+		resolve: (t, i) => Ki({
 			query: e,
 			reads: t,
 			record: i,
@@ -46114,11 +46113,11 @@ async function Vi(e, t) {
 		record: structuredClone(e.record)
 	} : void 0);
 }
-async function Hi(e) {
-	let { query: t, reads: n, record: r, pathAttribute: i, cache: a } = e, o = Xi(r.tagName, i);
+async function Ki(e) {
+	let { query: t, reads: n, record: r, pathAttribute: i, cache: a } = e, o = ea(r.tagName, i);
 	if (!o) return;
 	if (J.has(r.tagName)) {
-		let e = await Li(t, { reference: {
+		let e = await Vi(t, { reference: {
 			tagName: r.tagName,
 			id: r.id
 		} });
@@ -46135,21 +46134,21 @@ async function Hi(e) {
 		defaults: "none"
 	});
 	if (!s) return;
-	let c = await Qi({
+	let c = await na({
 		reads: n,
 		record: r,
 		pair: o
 	});
 	return c ? {
 		record: c,
-		qualifier: await $i({
+		qualifier: await ra({
 			reads: n,
 			record: r,
 			pair: o,
 			pathAttribute: i,
 			pathValue: s
 		})
-	} : Ui({
+	} : qi({
 		query: t,
 		reads: n,
 		record: r,
@@ -46159,15 +46158,15 @@ async function Hi(e) {
 		cache: a
 	});
 }
-async function Ui(e) {
+async function qi(e) {
 	let { query: t, reads: n, record: r, pair: i, pathAttribute: a, pathValue: o, cache: s } = e, c, l;
 	(i.resolution === q.behaviorDescription || i.resolution === q.iedAddress || i.resolution === q.ancestorName || i.resolution === q.scopedName) && (c = [...await n.ancestorsOf(r)].reverse().map((e) => L(e)), l = await n.specNamingsOf({ records: c }));
-	let u = Ar(i) ? await Gi({
+	let u = Pr(i) ? await Yi({
 		query: t,
 		reads: n,
 		record: r,
 		cache: s
-	}) : void 0, d = _r({
+	}) : void 0, d = xr({
 		resolution: i.resolution,
 		pathAttribute: a,
 		pathValue: o,
@@ -46175,12 +46174,12 @@ async function Ui(e) {
 		specNamings: l,
 		functionBase: u?.functionPath.path,
 		formerFunctionBase: u?.formerBase,
-		nameScope: pr(i)
+		nameScope: _r(i)
 	});
 	if (!d) return;
 	let f = i.resolution === q.scopedName;
 	if (f) {
-		let e = await Ji({
+		let e = await Qi({
 			reads: n,
 			pair: i,
 			name: o,
@@ -46188,8 +46187,8 @@ async function Ui(e) {
 		});
 		if (e) return { record: e };
 	}
-	if (i.target.every((e) => Wt.has(e))) {
-		let e = await ia({
+	if (i.target.every((e) => Gt.has(e))) {
+		let e = await ca({
 			reads: n,
 			targets: i.target,
 			paths: [d.lookupKey, ...d.fallbackLookupKeys ?? []]
@@ -46201,9 +46200,9 @@ async function Ui(e) {
 	}
 	let p = f ? d.fallbackLookupKeys ?? [] : [d.lookupKey, ...d.fallbackLookupKeys ?? []];
 	for (let e of p) {
-		let t = hr(e);
+		let t = yr(e);
 		if (t.length === 0) continue;
-		let r = await na({
+		let r = await oa({
 			reads: n,
 			targets: i.target,
 			segment: t[t.length - 1],
@@ -46215,11 +46214,11 @@ async function Ui(e) {
 		};
 	}
 }
-async function Wi(e, t) {
-	let [n] = await si({
+async function Ji(e, t) {
+	let [n] = await di({
 		query: e,
 		items: [t.record],
-		resolve: (n, r) => Gi({
+		resolve: (n, r) => Yi({
 			query: e,
 			reads: n,
 			record: r,
@@ -46228,8 +46227,8 @@ async function Wi(e, t) {
 	});
 	return n;
 }
-async function Gi(e) {
-	let { query: t, reads: n, cache: r } = e, i = await Yi({
+async function Yi(e) {
+	let { query: t, reads: n, cache: r } = e, i = await $i({
 		reads: n,
 		record: e.record,
 		tagName: "FunctionRef"
@@ -46249,18 +46248,18 @@ async function Gi(e) {
 		})
 	]);
 	if (r?.has(o)) return r.get(o);
-	let s = await qi({
+	let s = await Zi({
 		query: t,
 		reads: n,
 		functionRef: a
 	});
 	return r?.set(o, s), s;
 }
-async function Ki(e, t) {
-	let [n] = await si({
+async function Xi(e, t) {
+	let [n] = await di({
 		query: e,
 		items: [t.functionRef],
-		resolve: (t, n) => qi({
+		resolve: (t, n) => Zi({
 			query: e,
 			reads: t,
 			functionRef: n
@@ -46268,8 +46267,8 @@ async function Ki(e, t) {
 	});
 	return n;
 }
-async function qi(e) {
-	let { query: t, reads: n, functionRef: r } = e, i = await Hi({
+async function Zi(e) {
+	let { query: t, reads: n, functionRef: r } = e, i = await Ki({
 		query: t,
 		reads: n,
 		record: r,
@@ -46279,38 +46278,38 @@ async function qi(e) {
 	let a = await n.elementPathOf(i.record);
 	if (a) return {
 		functionPath: a,
-		formerBase: Mr(a) ?? void 0
+		formerBase: Ir(a) ?? void 0
 	};
 }
-async function Ji(e) {
-	let { reads: t, pair: n, name: r, ancestry: i } = e, a = pr(n), o = i?.findLast((e) => e.tagName === a);
+async function Qi(e) {
+	let { reads: t, pair: n, name: r, ancestry: i } = e, a = _r(n), o = i?.findLast((e) => e.tagName === a);
 	if (!(!a || !o)) for (let e of n.target) {
 		let n = await t.findByAttribute({
 			tagName: e,
 			attribute: "name",
 			value: r
 		});
-		for (let e of n) if ((await Yi({
+		for (let e of n) if ((await $i({
 			reads: t,
 			record: e,
 			tagName: a
 		}))?.id === o.id) return e;
 	}
 }
-async function Yi(e) {
+async function $i(e) {
 	let { reads: t, tagName: n } = e, r = e.record.parent;
 	for (; r && r.tagName !== n;) r = (await t.getRecord(r))?.parent ?? null;
 	return r ?? void 0;
 }
-function Xi(e, t) {
+function ea(e, t) {
 	let n = W[e];
 	if (n) return n.find((e) => e.attribute.path === t);
 }
-async function Zi(e, t, n) {
-	let [r] = await si({
+async function ta(e, t, n) {
+	let [r] = await di({
 		query: e,
 		items: [t],
-		resolve: (e, t) => Qi({
+		resolve: (e, t) => na({
 			reads: e,
 			record: t,
 			pair: n
@@ -46318,7 +46317,7 @@ async function Zi(e, t, n) {
 	});
 	return r;
 }
-async function Qi(e) {
+async function na(e) {
 	let { reads: t, record: n, pair: r } = e, i = H({
 		record: n,
 		name: r.attribute.uuid,
@@ -46333,30 +46332,30 @@ async function Qi(e) {
 		if (n.length > 0) return n[0];
 	}
 }
-async function $i(e) {
+async function ra(e) {
 	let { reads: t, record: n, pair: r, pathAttribute: i, pathValue: a } = e;
-	if (r.resolution !== q.behaviorDescription || i !== "dataName") return ea({
+	if (r.resolution !== q.behaviorDescription || i !== "dataName") return ia({
 		pair: r,
 		pathAttribute: i,
 		pathValue: a
 	});
 	let o = [...await t.ancestorsOf(n)].reverse().map((e) => L(e));
-	return _r({
+	return xr({
 		resolution: r.resolution,
 		pathAttribute: i,
 		pathValue: a,
 		ancestry: o
 	})?.qualifier;
 }
-function ea(e) {
+function ia(e) {
 	let { pair: t, pathAttribute: n, pathValue: r } = e;
-	if (t.resolution === q.lnode) return gr(r).qualifier;
+	if (t.resolution === q.lnode) return br(r).qualifier;
 	if (t.resolution === q.behaviorDescription && n === "dataName") return r;
 }
-function ta(e) {
+function aa(e) {
 	for (let t = 0; t <= e.length - 4; t++) {
 		let n = e.substring(t, t + 4);
-		if (Ri.has(n)) return {
+		if (Hi.has(n)) return {
 			prefix: e.substring(0, t),
 			lnClass: n,
 			inst: e.substring(t + 4)
@@ -46364,16 +46363,16 @@ function ta(e) {
 	}
 	return null;
 }
-async function na(e) {
+async function oa(e) {
 	let { reads: t, targets: n, segment: r, expectedAncestry: i } = e;
 	for (let e of n) {
-		let n = zi[e], a = n ? await ra({
+		let n = Ui[e], a = n ? await sa({
 			reads: t,
 			tagName: e,
 			segment: r,
 			instanceAttribute: n,
 			expectedAncestry: i
-		}) : await sa({
+		}) : await da({
 			reads: t,
 			tagName: e,
 			segment: r,
@@ -46382,8 +46381,8 @@ async function na(e) {
 		if (a) return a;
 	}
 }
-async function ra(e) {
-	let { reads: t, tagName: n, segment: r, instanceAttribute: i, expectedAncestry: a } = e, o = ta(r.segment);
+async function sa(e) {
+	let { reads: t, tagName: n, segment: r, instanceAttribute: i, expectedAncestry: a } = e, o = aa(r.segment);
 	if (!o) return;
 	let s = await t.findByAttribute({
 		tagName: n,
@@ -46400,25 +46399,25 @@ async function ra(e) {
 			name: i,
 			defaults: "none"
 		});
-		if (!(n !== o.prefix || r !== o.inst) && await ca({
+		if (!(n !== o.prefix || r !== o.inst) && await fa({
 			reads: t,
 			candidate: e,
 			expectedSegments: a
 		})) return e;
 	}
 }
-async function ia(e) {
+async function ca(e) {
 	let { reads: t, targets: n, paths: r } = e, i;
 	for (let e of n) {
 		let n = await t.recordsOfTag(e);
 		for (let e of n) {
-			if (!aa({
+			if (!la({
 				record: e,
 				paths: r
 			})) continue;
 			let n = await t.elementPathOf(e);
 			if (!n) continue;
-			let a = oa({
+			let a = ua({
 				record: L(e),
 				elementPath: n
 			}), o = [n.path, a].map((e) => e === null ? -1 : r.indexOf(e)).filter((e) => e !== -1).reduce((e, t) => Math.min(e, t), r.length);
@@ -46430,53 +46429,53 @@ async function ia(e) {
 	}
 	return i?.record;
 }
-function aa(e) {
-	let { record: t, paths: n } = e, r = L(t), i = oi({
+function la(e) {
+	let { record: t, paths: n } = e, r = L(t), i = ui({
 		record: r,
 		siblings: [r]
-	}), a = Kn(r);
+	}), a = Xn(r);
 	return !i || !a ? !1 : n.some((e) => e.endsWith(i) || e.endsWith(a));
 }
-function oa(e) {
-	let { record: t, elementPath: n } = e, r = Kn(t), i = n.segments.slice(0, -1);
-	return !r || i.length === 0 ? null : `${tr(i)}.${r}`;
+function ua(e) {
+	let { record: t, elementPath: n } = e, r = Xn(t), i = n.segments.slice(0, -1);
+	return !r || i.length === 0 ? null : `${ar(i)}.${r}`;
 }
-async function sa(e) {
+async function da(e) {
 	let { reads: t, tagName: n, segment: r, expectedAncestry: i } = e, a = await t.recordsOfTag(n), o = await t.specNamingsOf({
 		records: a.map(L),
 		tagName: n
 	});
 	for (let e of a) {
-		let n = $n(L(e), { specNaming: o.get(e.id) });
-		if (!(!n || n.segment !== r.segment) && await ca({
+		let n = rr(L(e), { specNaming: o.get(e.id) });
+		if (!(!n || n.segment !== r.segment) && await fa({
 			reads: t,
 			candidate: e,
 			expectedSegments: i
 		})) return e;
 	}
 }
-async function ca(e) {
+async function fa(e) {
 	let { reads: t, candidate: n, expectedSegments: r } = e;
 	if (r.length === 0) return !0;
 	let i = await t.ancestorsOf(n), a = await t.specNamingsOf({ records: i.map(L) }), o = [];
 	for (let e of [...i].reverse()) {
-		let t = $n(L(e), { specNaming: a.get(e.id) });
+		let t = rr(L(e), { specNaming: a.get(e.id) });
 		t && o.push(t);
 	}
 	return o.length === r.length ? o.every((e, t) => e.segment === r[t].segment) : !1;
 }
-async function la(e, t) {
+async function pa(e, t) {
 	let { reference: n, target: r } = t;
 	if (J.has(n.tagName)) return null;
-	let i = fa(n.tagName, r.tagName);
+	let i = ga(n.tagName, r.tagName);
 	if (!i) return null;
-	let a = t.targetPath ?? await lr(e, r);
+	let a = t.targetPath ?? await pr(e, r);
 	if (!a) return null;
-	let o = t.referenceRecord ?? await e.getRecord(n), s = i.resolution === q.behaviorDescription && o?.parent ? await da(e, o.parent) : void 0, c = t.referrerContext ?? (i.resolution === q.iedAddress && o?.parent ? await ua(e, o.parent) : void 0), l = t.functionBases ?? (Ar(i) && o ? await Wi(e, {
+	let o = t.referenceRecord ?? await e.getRecord(n), s = i.resolution === q.behaviorDescription && o?.parent ? await ha(e, o.parent) : void 0, c = t.referrerContext ?? (i.resolution === q.iedAddress && o?.parent ? await ma(e, o.parent) : void 0), l = t.functionBases ?? (Pr(i) && o ? await Ji(e, {
 		record: o,
 		cache: t.functionBasesCache
 	}) : void 0);
-	return ti({
+	return ai({
 		pair: i,
 		referenceAttributes: o?.attributes ?? [],
 		targetPath: a,
@@ -46485,46 +46484,46 @@ async function la(e, t) {
 		functionBase: l?.functionPath.segments
 	});
 }
-async function ua(e, t) {
+async function ma(e, t) {
 	let n = t;
 	for (; n && n.tagName !== "LNode";) n = (await e.getRecord(n))?.parent ?? void 0;
-	if (n) return { mappedLnPath: fr(await e.getAttributes(n)) };
+	if (n) return { mappedLnPath: gr(await e.getAttributes(n)) };
 }
-async function da(e, t) {
-	return (await lr(e, t))?.segments.slice(0, -1);
+async function ha(e, t) {
+	return (await pr(e, t))?.segments.slice(0, -1);
 }
-function fa(e, t) {
+function ga(e, t) {
 	let n = W[e];
 	return n ? n.find((e) => e.target.includes(t)) ?? null : null;
 }
-async function pa(e, t) {
-	return (await e.getChildrenOfEach(t.lnodes, { tagName: "LNodeSpecNaming" })).map(ma);
+async function _a(e, t) {
+	return (await e.getChildrenOfEach(t.lnodes, { tagName: "LNodeSpecNaming" })).map(va);
 }
-function ma(e) {
+function va(e) {
 	return e[0];
 }
-async function ha(e, t) {
-	let n = hr(t);
-	if (n.length !== 0) return ga({
+async function ya(e, t) {
+	let n = yr(t);
+	if (n.length !== 0) return ba({
 		query: e,
 		current: await e.getRoot(),
 		segments: n,
 		index: 0
 	});
 }
-async function ga(e) {
+async function ba(e) {
 	let { query: t, current: n, segments: r, index: i } = e;
 	if (i >= r.length) return n;
 	let a = n.children ?? [];
 	if (a.length === 0) return;
-	let o = (await t.getRecords(a)).filter((e) => e !== void 0), s = o.map(L), c = await ar(t, { records: s });
+	let o = (await t.getRecords(a)).filter((e) => e !== void 0), s = o.map(L), c = await lr(t, { records: s });
 	for (let e of o) {
-		let n = $n(L(e), {
+		let n = rr(L(e), {
 			siblings: s,
 			specNaming: c.get(e.id)
 		});
 		if (!n) {
-			let n = await ga({
+			let n = await ba({
 				query: t,
 				current: e,
 				segments: r,
@@ -46533,13 +46532,13 @@ async function ga(e) {
 			if (n) return n;
 			continue;
 		}
-		let a = _a({
+		let a = xa({
 			segment: n,
 			segments: r,
 			index: i
 		});
 		if (a > 0) {
-			let n = await ga({
+			let n = await ba({
 				query: t,
 				current: e,
 				segments: r,
@@ -46549,21 +46548,21 @@ async function ga(e) {
 		}
 	}
 }
-function _a(e) {
-	let { segment: t, segments: n, index: r } = e, i = hr(t.segment), a = n.slice(r, r + i.length);
+function xa(e) {
+	let { segment: t, segments: n, index: r } = e, i = yr(t.segment), a = n.slice(r, r + i.length);
 	return i.length === 0 || a.length !== i.length || a[0].separator !== t.separator ? 0 : i.every((e, t) => a[t].segment === e.segment && (t === 0 || a[t].separator === e.separator)) ? i.length : 0;
 }
-var va = new Set(V.transparentElements);
-async function ya(e, t) {
+var Sa = new Set(V.transparentElements);
+async function Ca(e, t) {
 	let { select: n } = t, r = { tagName: "SCL" }, i = await e.getRecord(r);
 	if (!i) return {
 		records: [],
-		ancestryOf: _i
+		ancestryOf: xi
 	};
-	let a = await e.findDescendants(r, { collect: ba(n) }), o = /* @__PURE__ */ new Map();
+	let a = await e.findDescendants(r, { collect: wa(n) }), o = /* @__PURE__ */ new Map();
 	for (let e of Object.values(a)) for (let t of e) o.set(t.id, t);
-	let s = vi(i), c = [s], l = new Map([[s.id, []]]);
-	Ea({
+	let s = Si(i), c = [s], l = new Map([[s.id, []]]);
+	Aa({
 		record: s,
 		state: {
 			select: n,
@@ -46582,32 +46581,32 @@ async function ya(e, t) {
 		ancestryOf: u
 	};
 }
-function ba(e) {
-	let t = new Set(va);
-	return xa({
+function wa(e) {
+	let t = new Set(Sa);
+	return Ta({
 		select: e,
 		tags: t
 	}), [...t];
 }
-function xa(e) {
+function Ta(e) {
 	let { select: t, tags: n } = e;
-	for (let [e, r] of Object.entries(t)) if (r !== !1) if (n.add(e), r === !0) for (let t of Sa(e)) n.add(t);
-	else xa({
+	for (let [e, r] of Object.entries(t)) if (r !== !1) if (n.add(e), r === !0) for (let t of Ea(e)) n.add(t);
+	else Ta({
 		select: r,
 		tags: n
 	});
 }
-function Sa(e) {
-	return wt[e] ?? [];
+function Ea(e) {
+	return Tt[e] ?? [];
 }
-function Ca(e) {
-	return St[e]?.includes(e) ?? !1;
+function Da(e) {
+	return Ct[e]?.includes(e) ?? !1;
 }
-function wa(e) {
+function Oa(e) {
 	let { record: t, state: n, tagName: r, transparent: i } = e, { select: a, recursive: o } = n;
 	if (!a) return n;
 	let s = a[r];
-	if (s === void 0) return i || o && r === t.tagName && Ca(r) ? n : void 0;
+	if (s === void 0) return i || o && r === t.tagName && Da(r) ? n : void 0;
 	if (s !== !1) return s === !0 ? {
 		select: void 0,
 		recursive: !0
@@ -46616,20 +46615,20 @@ function wa(e) {
 		recursive: r !== t.tagName
 	};
 }
-function Ta(e) {
+function ka(e) {
 	let { record: t, state: n, recordsById: r } = e, i = [];
 	for (let e of t.children) {
 		let a = r.get(e.id);
 		if (!a) continue;
-		let o = Nn({ record: a }), s = wa({
+		let o = Ln({ record: a }), s = Oa({
 			record: t,
 			state: n,
 			tagName: a.tagName,
 			transparent: o
 		});
 		if (!s) continue;
-		let c = vi(a);
-		o ? i.push(...Ta({
+		let c = Si(a);
+		o ? i.push(...ka({
 			record: c,
 			state: s,
 			recordsById: r
@@ -46642,16 +46641,16 @@ function Ta(e) {
 	return v({
 		parentTagName: t.tagName,
 		children: i,
-		childrenConfig: St
+		childrenConfig: Ct
 	});
 }
-function Ea(e) {
+function Aa(e) {
 	let { record: t, state: n, ancestry: r, recordsById: i, records: a, ancestryById: o } = e;
-	for (let e of Ta({
+	for (let e of ka({
 		record: t,
 		state: n,
 		recordsById: i
-	})) a.push(e.record), o.set(e.record.id, r), Ea({
+	})) a.push(e.record), o.set(e.record.id, r), Aa({
 		record: e.record,
 		state: e.state,
 		ancestry: [...r, e.record],
@@ -46660,11 +46659,11 @@ function Ea(e) {
 		ancestryById: o
 	});
 }
-async function Da(e, t) {
+async function ja(e, t) {
 	let { root: n, select: r } = t, i = await e.any.getTree(n, r ? { select: r } : {});
 	i || l("ELEMENT_NOT_FOUND", { detail: "No record found for provided ref" });
-	let a = [...i.parent ? await e.any.findAncestors(n) : []].reverse().map(vi), o = [], s = /* @__PURE__ */ new Map();
-	Oa({
+	let a = [...i.parent ? await e.any.findAncestors(n) : []].reverse().map(Si), o = [], s = /* @__PURE__ */ new Map();
+	Ma({
 		node: i,
 		ancestry: a,
 		records: o,
@@ -46678,28 +46677,28 @@ async function Da(e, t) {
 		ancestryOf: c
 	};
 }
-function Oa(e) {
-	let { node: t, ancestry: n, records: r, ancestryById: i } = e, a = vi(t);
+function Ma(e) {
+	let { node: t, ancestry: n, records: r, ancestryById: i } = e, a = Si(t);
 	r.push(a), i.set(a.id, n);
 	let o = [...n, a];
-	for (let e of t.tree) Oa({
+	for (let e of t.tree) Ma({
 		node: e,
 		ancestry: o,
 		records: r,
 		ancestryById: i
 	});
 }
-async function ka(e, t) {
+async function Na(e, t) {
 	let { root: n = { tagName: "SCL" }, select: r } = t;
-	return r !== void 0 && n.tagName === "SCL" ? ya(e, { select: r }) : Da(e, {
+	return r !== void 0 && n.tagName === "SCL" ? Ca(e, { select: r }) : ja(e, {
 		root: n,
 		select: r
 	});
 }
-async function Aa(e, t) {
-	let n = (await e.getRecords([...t.lnodes])).filter((e) => e !== void 0), r = await ja(e), i = /* @__PURE__ */ new Map();
+async function Pa(e, t) {
+	let n = (await e.getRecords([...t.lnodes])).filter((e) => e !== void 0), r = await Fa(e), i = /* @__PURE__ */ new Map();
 	for (let e of n) {
-		let t = Ma({
+		let t = Ia({
 			lnode: e,
 			index: r
 		});
@@ -46707,21 +46706,21 @@ async function Aa(e, t) {
 	}
 	return i;
 }
-async function ja(e, t = {}) {
+async function Fa(e, t = {}) {
 	let { ieds: n } = t;
 	if (n?.length === 0) return {
 		byUuid: /* @__PURE__ */ new Map(),
 		byPath: /* @__PURE__ */ new Map(),
 		ldInstById: /* @__PURE__ */ new Map()
 	};
-	let [r] = n?.length === 1 ? n : [], i = n && new Set(n.map((e) => e.id)), { records: a, ancestryOf: o } = await ka(e, r ? {
+	let [r] = n?.length === 1 ? n : [], i = n && new Set(n.map((e) => e.id)), { records: a, ancestryOf: o } = await Na(e, r ? {
 		root: r,
-		select: bi.IED
-	} : { select: bi }), s = /* @__PURE__ */ new Map(), c = /* @__PURE__ */ new Map(), l = /* @__PURE__ */ new Map();
+		select: wi.IED
+	} : { select: wi }), s = /* @__PURE__ */ new Map(), c = /* @__PURE__ */ new Map(), l = /* @__PURE__ */ new Map();
 	for (let e of a) {
 		if (e.tagName !== "LN" && e.tagName !== "LN0") continue;
 		let t = o(e.id), n = t.find((e) => e.tagName === "IED");
-		if (!n || !Ei({
+		if (!n || !Ai({
 			record: e,
 			ancestry: t
 		}) || i && !i.has(n.id)) continue;
@@ -46744,7 +46743,7 @@ async function ja(e, t = {}) {
 			defaults: "none"
 		});
 		d && !s.has(d) && s.set(d, r);
-		let f = gi({
+		let f = bi({
 			record: e,
 			ancestry: t
 		});
@@ -46756,17 +46755,17 @@ async function ja(e, t = {}) {
 		ldInstById: l
 	};
 }
-function Ma(e) {
-	let { lnode: t, index: n } = e, r = ji(t);
+function Ia(e) {
+	let { lnode: t, index: n } = e, r = Fi(t);
 	if (r) return r.kind === "uuid" ? n.byUuid.get(r.uuid) : n.byPath.get(r.path);
 }
-function Na(e) {
+function La(e) {
 	return `${e.tagName}|${e.address}`;
 }
-function Pa(e) {
+function Ra(e) {
 	return e.controlBlock ? "cb" : e.accessPoint ? "ap" : e.lnClass ? "ln" : "ld";
 }
-var Fa = new Map(Object.values(G).flatMap((e) => e.flatMap((e) => e.target.map((t) => [t, Pa(e.tuple)])))), Ia = new Map([...new Set(Fa.values())].map((e) => [e, [...Fa].flatMap(([t, n]) => n === e ? [t] : [])])), La = r({
+var za = new Map(Object.values(G).flatMap((e) => e.flatMap((e) => e.target.map((t) => [t, Ra(e.tuple)])))), Ba = new Map([...new Set(za.values())].map((e) => [e, [...za].flatMap(([t, n]) => n === e ? [t] : [])])), Va = r({
 	dialecteConfig: V,
 	record: {
 		tagName: "LN0",
@@ -46774,28 +46773,28 @@ var Fa = new Map(Object.values(G).flatMap((e) => e.flatMap((e) => e.target.map((
 		attributes: []
 	},
 	attributeName: "lnClass"
-}).fixed ?? "", Ra = [...new Set(Object.values(G).flatMap((e) => e.flatMap((e) => Object.keys(e.tuple).filter((e) => e !== "ied"))))];
-function za(e) {
-	let t = Va(e);
-	return t ? Ba({ parts: t }) : void 0;
+}).fixed ?? "", Ha = [...new Set(Object.values(G).flatMap((e) => e.flatMap((e) => Object.keys(e.tuple).filter((e) => e !== "ied"))))];
+function Ua(e) {
+	let t = Ga(e);
+	return t ? Wa({ parts: t }) : void 0;
 }
-function Ba(e) {
+function Wa(e) {
 	let { parts: t } = e, { kind: n, ied: r, lDevice: i, accessPoint: a, controlBlock: o } = t;
 	switch (n) {
 		case "ap": return a ? `ap:${r}/${a}` : void 0;
 		case "ld": return i ? `ld:${r}/${i}` : void 0;
 		case "ln": {
-			let e = Ua(t);
+			let e = qa(t);
 			return i && e ? `ln:${r}/${i}/${e}` : void 0;
 		}
 		case "cb": {
-			let e = Ua(t);
+			let e = qa(t);
 			return i && e && o ? `cb:${r}/${i}/${e}.${o}` : void 0;
 		}
 	}
 }
-function Va(e) {
-	let { record: t, ancestry: n } = e, r = Fa.get(t.tagName), i = Wa({
+function Ga(e) {
+	let { record: t, ancestry: n } = e, r = za.get(t.tagName), i = Ja({
 		ancestry: n,
 		tagNames: ["IED"]
 	}), a = i ? H({
@@ -46805,10 +46804,10 @@ function Va(e) {
 		fullObject: !0
 	})?.value : void 0;
 	if (!r || !a) return;
-	let o = r === "ld" ? t : Wa({
+	let o = r === "ld" ? t : Ja({
 		ancestry: n,
-		tagNames: Ia.get("ld") ?? []
-	}), s = o ? $n(o)?.segment : void 0;
+		tagNames: Ba.get("ld") ?? []
+	}), s = o ? rr(o)?.segment : void 0;
 	switch (r) {
 		case "ap": return {
 			kind: r,
@@ -46829,18 +46828,18 @@ function Va(e) {
 			kind: r,
 			ied: a,
 			lDevice: s,
-			...Ha(t)
+			...Ka(t)
 		};
 		case "cb": {
-			let e = Wa({
+			let e = Ja({
 				ancestry: n,
-				tagNames: Ia.get("ln") ?? []
+				tagNames: Ba.get("ln") ?? []
 			});
 			return {
 				kind: r,
 				ied: a,
 				lDevice: s,
-				...e ? Ha(e) : {},
+				...e ? Ka(e) : {},
 				controlBlock: H({
 					record: t,
 					name: "name",
@@ -46851,7 +46850,7 @@ function Va(e) {
 		}
 	}
 }
-function Ha(e) {
+function Ka(e) {
 	return {
 		prefix: H({
 			record: e,
@@ -46873,32 +46872,32 @@ function Ha(e) {
 		})?.value
 	};
 }
-function Ua(e) {
+function qa(e) {
 	let { prefix: t, lnClass: n, lnInst: r } = e;
-	return n ? Zn({
+	return n ? tr({
 		prefix: t,
 		lnClass: n,
 		inst: r
 	}) : void 0;
 }
-function Wa(e) {
+function Ja(e) {
 	return e.ancestry.findLast((t) => e.tagNames.includes(t.tagName));
 }
-function Ga(e) {
+function Ya(e) {
 	let t = /* @__PURE__ */ new Map(), n = /* @__PURE__ */ new Set(), r = /* @__PURE__ */ new Map();
 	for (let i of e.targets) {
 		let a = e.ancestries.get(i.id) ?? [];
 		if (a.some((e) => e.tagName === "Private")) continue;
-		let o = Va({
+		let o = Ga({
 			record: i,
 			ancestry: a
-		}), s = o ? Ba({ parts: o }) : void 0;
+		}), s = o ? Wa({ parts: o }) : void 0;
 		if (!o || !s) continue;
 		let c = H({
 			record: i,
 			name: "uuid",
 			defaults: "none"
-		}), l = Na({
+		}), l = La({
 			address: s,
 			tagName: i.tagName
 		}), u = t.get(l);
@@ -46919,7 +46918,7 @@ function Ga(e) {
 		shared: n
 	};
 }
-function Ka(e) {
+function Xa(e) {
 	let t = e.ancestry.find((e) => e.tagName === "IED");
 	return t ? H({
 		record: t,
@@ -46928,14 +46927,14 @@ function Ka(e) {
 		fullObject: !0
 	})?.value : void 0;
 }
-async function qa(e, t) {
+async function Za(e, t) {
 	let { record: n, pairs: r } = t;
-	if (Ja({
+	if (Qa({
 		record: n,
 		pairs: r
-	})) return Ka({ ancestry: await e.findAncestors(R(n)) });
+	})) return Xa({ ancestry: await e.findAncestors(R(n)) });
 }
-function Ja(e) {
+function Qa(e) {
 	let { record: t, pairs: n } = e;
 	return n.some(({ tuple: e }) => {
 		let { ied: n } = e;
@@ -46947,7 +46946,7 @@ function Ja(e) {
 		})?.value === "@" : !1;
 	});
 }
-function Ya(e) {
+function $a(e) {
 	let { role: t, record: n, ancestry: r } = e;
 	if ("attribute" in t) {
 		let e = H({
@@ -46956,10 +46955,10 @@ function Ya(e) {
 			defaults: "none",
 			fullObject: !0
 		})?.value;
-		return e === "@" ? Ka({ ancestry: r }) : e;
+		return e === "@" ? Xa({ ancestry: r }) : e;
 	}
 	if ("text" in t) return n.value || void 0;
-	if ("ancestor" in t) return Ka({ ancestry: r });
+	if ("ancestor" in t) return Xa({ ancestry: r });
 	let i = r.at(-1);
 	return i ? H({
 		record: i,
@@ -46968,7 +46967,7 @@ function Ya(e) {
 		fullObject: !0
 	})?.value : void 0;
 }
-function Xa(e) {
+function eo(e) {
 	let { record: t, pair: n } = e;
 	return !n.onlyWithout?.some((e) => H({
 		record: t,
@@ -46977,7 +46976,7 @@ function Xa(e) {
 		fullObject: !0
 	}) !== void 0);
 }
-function Za(e) {
+function to(e) {
 	let { record: t, pair: n, role: i } = e, a = n.tuple[i];
 	if (!a) return;
 	let o = H({
@@ -47001,20 +47000,20 @@ function Za(e) {
 	});
 	return l.fixed ?? l.default;
 }
-function Qa(e) {
+function no(e) {
 	let { pair: t, record: n, ancestry: r } = e;
-	if (!Xa({
+	if (!eo({
 		record: n,
 		pair: t
 	})) return;
-	let i = Ya({
+	let i = $a({
 		role: t.tuple.ied,
 		record: n,
 		ancestry: r
 	});
-	if (i) switch (Pa(t.tuple)) {
+	if (i) switch (Ra(t.tuple)) {
 		case "ap": {
-			let e = Za({
+			let e = to({
 				record: n,
 				pair: t,
 				role: "accessPoint"
@@ -47022,7 +47021,7 @@ function Qa(e) {
 			return e ? `ap:${i}/${e}` : void 0;
 		}
 		case "ld": {
-			let e = Za({
+			let e = to({
 				record: n,
 				pair: t,
 				role: "lDevice"
@@ -47030,29 +47029,29 @@ function Qa(e) {
 			return e ? `ld:${i}/${e}` : void 0;
 		}
 		case "ln": {
-			let e = Za({
+			let e = to({
 				record: n,
 				pair: t,
 				role: "lDevice"
-			}), r = $a({
+			}), r = ro({
 				record: n,
 				pair: t
 			});
 			return e && r ? `ln:${i}/${e}/${r}` : void 0;
 		}
 		case "cb": {
-			let e = Za({
+			let e = to({
 				record: n,
 				pair: t,
 				role: "lDevice"
-			}), r = $a({
+			}), r = ro({
 				record: n,
 				pair: t
-			}) ?? Zn({
+			}) ?? tr({
 				prefix: void 0,
-				lnClass: La,
+				lnClass: Va,
 				inst: void 0
-			}), a = Za({
+			}), a = to({
 				record: n,
 				pair: t,
 				role: "controlBlock"
@@ -47061,27 +47060,27 @@ function Qa(e) {
 		}
 	}
 }
-function $a(e) {
-	let { record: t, pair: n } = e, r = Za({
+function ro(e) {
+	let { record: t, pair: n } = e, r = to({
 		record: t,
 		pair: n,
 		role: "lnClass"
 	});
-	if (r) return Zn({
-		prefix: Za({
+	if (r) return tr({
+		prefix: to({
 			record: t,
 			pair: n,
 			role: "prefix"
 		}),
 		lnClass: r,
-		inst: Za({
+		inst: to({
 			record: t,
 			pair: n,
 			role: "lnInst"
 		})
 	});
 }
-function eo(e) {
+function io(e) {
 	let { pair: t, record: n } = e;
 	if (!t.targetByAttribute) return t.target;
 	let r = H({
@@ -47094,9 +47093,9 @@ function eo(e) {
 	let i = t.targetByAttribute.tags[r];
 	return i ? [i] : [];
 }
-function to(e) {
+function ao(e) {
 	let { address: t, targetTags: n, targetsByAddress: r } = e, i = n.flatMap((e) => {
-		let n = r.get(Na({
+		let n = r.get(La({
 			address: t,
 			tagName: e
 		}));
@@ -47104,38 +47103,38 @@ function to(e) {
 	});
 	return i.length === 1 ? i[0] : void 0;
 }
-async function no(e, t) {
-	let [n = []] = await ro(e, { references: [t] });
+async function oo(e, t) {
+	let [n = []] = await so(e, { references: [t] });
 	return n;
 }
-async function ro(e, t) {
+async function so(e, t) {
 	let n = t.references.map(({ reference: e, parent: t }) => ({
 		reference: e,
 		parent: t,
 		pairs: (G[e.tagName] ?? []).filter((e) => !e.followsOnly)
 	})), r = n.filter(({ pairs: e }) => e.length > 0);
 	if (r.length === 0) return n.map(() => []);
-	let { parents: i, ancestries: a, index: o } = await io({
+	let { parents: i, ancestries: a, index: o } = await co({
 		query: e,
 		asked: r
 	});
 	return n.map(function({ reference: e, parent: t, pairs: n }) {
 		let r = t.id ? i.get(t.id) : void 0;
 		if (!r) return [];
-		let s = ao({
+		let s = lo({
 			reference: e,
 			parent: r
 		}), c = [...a.get(r.id) ?? [], r];
 		return n.flatMap(function(e) {
-			let t = Qa({
+			let t = no({
 				pair: e,
 				record: s,
 				ancestry: c
 			});
 			if (!t) return [];
-			let n = to({
+			let n = ao({
 				address: t,
-				targetTags: eo({
+				targetTags: io({
 					pair: e,
 					record: s
 				}),
@@ -47152,10 +47151,10 @@ async function ro(e, t) {
 		});
 	});
 }
-async function io(e) {
-	let { query: t, asked: n } = e, r = [...new Map(n.map(({ parent: e }) => [e.id, e])).values()], i = await t.getRecords(r), a = new Map(i.flatMap((e) => e ? [[e.id, vi(e)]] : [])), o = [...new Set(n.flatMap(({ pairs: e }) => e.flatMap((e) => e.target)))], s = (await Promise.all(o.map(function(e) {
+async function co(e) {
+	let { query: t, asked: n } = e, r = [...new Map(n.map(({ parent: e }) => [e.id, e])).values()], i = await t.getRecords(r), a = new Map(i.flatMap((e) => e ? [[e.id, Si(e)]] : [])), o = [...new Set(n.flatMap(({ pairs: e }) => e.flatMap((e) => e.target)))], s = (await Promise.all(o.map(function(e) {
 		return t.getRecordsByTagName(e);
-	}))).flat().map(vi).filter((e) => H({
+	}))).flat().map(Si).filter((e) => H({
 		record: e,
 		name: "uuid",
 		defaults: "none"
@@ -47163,22 +47162,22 @@ async function io(e) {
 		order: "top-down",
 		stopAtTagName: "IED",
 		unwrap: []
-	}), u = new Map(c.map((e, t) => [e.id, (l[t] ?? []).map(vi)]));
+	}), u = new Map(c.map((e, t) => [e.id, (l[t] ?? []).map(Si)]));
 	return {
 		parents: a,
 		ancestries: u,
-		index: Ga({
+		index: Ya({
 			targets: s,
 			ancestries: u
 		})
 	};
 }
-function ao(e) {
+function lo(e) {
 	let { reference: t, parent: n } = e;
 	return {
 		id: "",
 		tagName: t.tagName,
-		namespace: Nt.default,
+		namespace: Pt.default,
 		attributes: Object.entries(t.attributes).map(([e, t]) => ({
 			name: e,
 			value: t
@@ -47191,19 +47190,19 @@ function ao(e) {
 		children: []
 	};
 }
-var oo = new Set([cn]), so = [...rn, "Private"];
-async function co(e, t) {
+var uo = new Set([ln]), fo = [...an, "Private"];
+async function po(e, t) {
 	let { ln: n } = t, { uuid: r } = await e.getAttributes(n);
 	if (!r) return [];
-	let i = await e.getRecordsByTagName("LNode"), a = await Aa(e, { lnodes: i }), o = await uo(e, { uuid: r }), s = [...i.filter(function(e) {
+	let i = await e.getRecordsByTagName("LNode"), a = await Pa(e, { lnodes: i }), o = await ho(e, { uuid: r }), s = [...i.filter(function(e) {
 		return a.get(e.id)?.ln.id === n.id;
 	}), ...o];
 	if (s.length === 0) return [];
-	let c = await e.findDescendantsOfEach(s, { collect: [...so] });
-	if (!c.some(lo)) return [];
-	let l = go({
+	let c = await e.findDescendantsOfEach(s, { collect: [...fo] });
+	if (!c.some(mo)) return [];
+	let l = bo({
 		query: e,
-		records: await fo({
+		records: await go({
 			query: e,
 			roots: s,
 			subtrees: c,
@@ -47213,7 +47212,7 @@ async function co(e, t) {
 	}), u = /* @__PURE__ */ new Map();
 	for (let e of c) for (let t of J.keys()) for (let r of e[t] ?? []) {
 		if (u.has(r.id)) continue;
-		let { mappedData: e } = await Oi(l, { node: {
+		let { mappedData: e } = await Mi(l, { node: {
 			tagName: r.tagName,
 			id: r.id
 		} });
@@ -47221,12 +47220,12 @@ async function co(e, t) {
 	}
 	return [...u.values()];
 }
-function lo(e) {
+function mo(e) {
 	return [...J.keys()].some(function(t) {
 		return (e[t]?.length ?? 0) > 0;
 	});
 }
-async function uo(e, t) {
+async function ho(e, t) {
 	let { uuid: n } = t, r = await e.findByAttributes({
 		tagName: "DOS",
 		attributes: { mappedLnUuid: n }
@@ -47236,24 +47235,24 @@ async function uo(e, t) {
 	});
 	return [...r, ...i];
 }
-async function fo(e) {
+async function go(e) {
 	let { query: t, roots: n, subtrees: r, ancestries: i } = e, a = r.flatMap(function(e) {
 		return Object.values(e).flat();
-	}), o = po([
+	}), o = _o([
 		...n,
 		...i.flat(),
 		...a
 	]), s = a.filter(function(e) {
-		return e !== void 0 && mo({
+		return e !== void 0 && vo({
 			records: o,
 			record: e
 		});
 	});
 	if (s.length === 0) return o;
 	let c = await t.findAncestorsOfEach(s, { unwrap: [] });
-	return po([...o.values(), ...c.flat()]);
+	return _o([...o.values(), ...c.flat()]);
 }
-function po(e) {
+function _o(e) {
 	let t = e.filter(function(e) {
 		return e !== void 0;
 	});
@@ -47261,7 +47260,7 @@ function po(e) {
 		return [e.id, e];
 	}));
 }
-function mo(e) {
+function vo(e) {
 	let { records: t } = e, n = e.record.parent;
 	for (let e = 0; n && e <= t.size; e++) {
 		let e = t.get(n.id);
@@ -47270,23 +47269,23 @@ function mo(e) {
 	}
 	return !1;
 }
-function ho(e) {
+function yo(e) {
 	let { records: t, tagNames: n } = e, r = e.record?.parent ? t.get(e.record.parent.id) : void 0;
 	for (let e = 0; r && e < t.size; e++) {
 		if (n.has(r.tagName)) return r;
 		r = r.parent ? t.get(r.parent.id) : void 0;
 	}
 }
-function go(e) {
+function bo(e) {
 	let { query: t, records: n, mappedLNodes: r } = e, i = /* @__PURE__ */ new Map(), a = /* @__PURE__ */ new Map();
 	return {
 		async readNode(e) {
 			let t = J.get(e.tagName), r = n.get(e.id);
 			if (!t || !r) return;
-			let i = U({ record: r }), a = ho({
+			let i = U({ record: r }), a = yo({
 				records: n,
 				record: r,
-				tagNames: an
+				tagNames: on
 			});
 			return {
 				name: i.name,
@@ -47300,35 +47299,35 @@ function go(e) {
 			};
 		},
 		async findLNodeLn(e) {
-			let t = ho({
+			let t = yo({
 				records: n,
 				record: n.get(e.id),
-				tagNames: oo
+				tagNames: uo
 			});
 			return t && r.get(t.id)?.ln;
 		},
 		findLnByUuid(e) {
-			let n = i.get(e) ?? Di(t, { uuid: e }).then(_o);
+			let n = i.get(e) ?? ji(t, { uuid: e }).then(xo);
 			return i.set(e, n), n;
 		},
 		findLnByPath(e) {
-			let n = a.get(e) ?? xi(t, { path: e }).then(_o);
+			let n = a.get(e) ?? Ti(t, { path: e }).then(xo);
 			return a.set(e, n), n;
 		}
 	};
 }
-function _o(e) {
+function xo(e) {
 	return e && {
 		tagName: e.ln.tagName,
 		id: e.ln.id
 	};
 }
-var X = new Map([...Object.entries(W).map(([e, t]) => [e, t.map(Do)]), ...Object.entries(G).map(([e, t]) => [e, t.map(Oo)])]), vo = new Map([...X].map(([e, t]) => [e, new Set(t.flatMap((e) => [e.uuid, ...e.names]))])), yo = Mo(), bo = new Set(["Text", "Private"]), xo = new Set(Object.keys(G).filter(Ao)), So = new Set([...pn, ...xo]), Co = new Set(Object.keys(G).filter((e) => !jo(e) && !Ao(e))), wo = new Set(Object.keys(G).filter((e) => !jo(e))), To = new Set(Object.entries(G).filter(([, e]) => e.some(Eo)).map(([e]) => e));
-function Eo(e) {
+var X = new Map([...Object.entries(W).map(([e, t]) => [e, t.map(jo)]), ...Object.entries(G).map(([e, t]) => [e, t.map(Mo)])]), So = new Map([...X].map(([e, t]) => [e, new Set(t.flatMap((e) => [e.uuid, ...e.names]))])), Co = Io(), wo = new Set(["Text", "Private"]), To = new Set(Object.keys(G).filter(Po)), Eo = new Set([...mn, ...To]), Do = new Set(Object.keys(G).filter((e) => !Fo(e) && !Po(e))), Oo = new Set(Object.keys(G).filter((e) => !Fo(e))), ko = new Set(Object.entries(G).filter(([, e]) => e.some(Ao)).map(([e]) => e));
+function Ao(e) {
 	let t = e.tuple.ied;
 	return typeof t == "object" && "text" in t;
 }
-function Do(e) {
+function jo(e) {
 	return {
 		uuid: e.attribute.uuid,
 		target: e.target,
@@ -47337,26 +47336,26 @@ function Do(e) {
 		followsOnly: !1
 	};
 }
-function Oo(e) {
+function Mo(e) {
 	return {
 		uuid: e.attribute.uuid,
 		target: e.target,
-		names: ko(e),
+		names: No(e),
 		form: "tuple",
 		followsOnly: e.followsOnly ?? !1
 	};
 }
-function ko(e) {
+function No(e) {
 	return Object.entries(e.tuple).flatMap(([e, t]) => e === "ied" ? typeof t == "object" && "attribute" in t ? [t.attribute] : [] : typeof t == "string" ? [t] : []);
 }
-function Ao(e) {
-	let t = St[e] ?? [];
-	return !jo(e) && t.every((e) => bo.has(e));
+function Po(e) {
+	let t = Ct[e] ?? [];
+	return !Fo(e) && t.every((e) => wo.has(e));
 }
-function jo(e) {
-	return "uuid" in (Dt.byTag[e] ?? {});
+function Fo(e) {
+	return "uuid" in (Ot.byTag[e] ?? {});
 }
-function Mo() {
+function Io() {
 	let e = /* @__PURE__ */ new Map();
 	for (let [t, n] of X) for (let r of n) for (let n of r.target) {
 		let i = e.get(n) ?? [];
@@ -47367,26 +47366,26 @@ function Mo() {
 	}
 	return e;
 }
-function No(e) {
-	return Qr.has(e);
+function Lo(e) {
+	return ni.has(e);
 }
-async function Po(e, t) {
+async function Ro(e, t) {
 	let { target: n, containerTagName: r } = t;
-	return Io(e, {
-		referrers: await Fo(e, { target: n }),
+	return Bo(e, {
+		referrers: await zo(e, { target: n }),
 		containerTagName: r
 	});
 }
-async function Fo(e, t) {
+async function zo(e, t) {
 	let n = await e.getRecord(t.target);
 	if (!n) return [];
-	if (No(n.tagName)) return Ro(e, n);
-	let r = await Lo(e, n);
+	if (Lo(n.tagName)) return Ho(e, n);
+	let r = await Vo(e, n);
 	if (n.tagName !== "LN" && n.tagName !== "LN0") return r;
-	let i = await co(e, { ln: n });
+	let i = await po(e, { ln: n });
 	return [...r, ...i];
 }
-async function Io(e, t) {
+async function Bo(e, t) {
 	let { referrers: n, containerTagName: r } = t;
 	if (!r || n.length === 0) return n.map(function(e) {
 		return {
@@ -47404,15 +47403,15 @@ async function Io(e, t) {
 		};
 	});
 }
-async function Lo(e, t) {
+async function Vo(e, t) {
 	let n = H({
 		record: t,
 		name: "uuid"
 	});
 	if (!n) return [];
-	let r = yo.get(t.tagName) ?? [], i = [];
+	let r = Co.get(t.tagName) ?? [], i = [];
 	for (let t of r) {
-		if (!pe(t.refTagName, V)) continue;
+		if (!Ee(t.refTagName, V)) continue;
 		let r = await e.findByAttributes({
 			tagName: t.refTagName,
 			attributes: { [t.uuidAttr]: n }
@@ -47421,27 +47420,27 @@ async function Lo(e, t) {
 	}
 	return i;
 }
-async function Ro(e, t) {
+async function Ho(e, t) {
 	let n = H({
 		record: t,
 		name: "id"
 	});
 	if (!n) return [];
-	let r = Zr.get(t.tagName) ?? [], i = [];
+	let r = ti.get(t.tagName) ?? [], i = [];
 	for (let t of r) {
-		if (!pe(t.refTagName, V)) continue;
+		if (!Ee(t.refTagName, V)) continue;
 		let r = await e.findByAttributes({
 			tagName: t.refTagName,
 			attributes: { [t.attribute]: n }
 		});
-		for (let e of r) zo({
+		for (let e of r) Uo({
 			ref: e,
 			referrer: t
 		}) && i.push(e);
 	}
 	return i;
 }
-function zo(e) {
+function Uo(e) {
 	let { ref: t, referrer: n } = e;
 	return n.when ? H({
 		record: t,
@@ -47449,7 +47448,7 @@ function zo(e) {
 		defaults: "none"
 	}) === n.when.equals : !0;
 }
-var Bo = {
+var Wo = {
 	Application: "application",
 	Function: "function",
 	SubFunction: "function",
@@ -47458,14 +47457,14 @@ var Bo = {
 	IED: "ied",
 	Header: "document"
 };
-async function Vo(e, t) {
+async function Go(e, t) {
 	let n = await e.any.getTree(t.element);
-	return n ? Uo(n) : [];
+	return n ? qo(n) : [];
 }
-function Ho(e) {
-	return Uo(e.tree).length > 0;
+function Ko(e) {
+	return qo(e.tree).length > 0;
 }
-function Uo(e) {
+function qo(e) {
 	let t = [];
 	for (let n of e.tree) {
 		if (n.tagName === "SclFileReference") {
@@ -47475,16 +47474,16 @@ function Uo(e) {
 			});
 			continue;
 		}
-		n.tagName in Bo || t.push(...Uo(n));
+		n.tagName in Wo || t.push(...qo(n));
 	}
 	return t;
 }
-async function Wo(e) {
+async function Jo(e) {
 	let t = await e.getRecordsByTagName("SclFileReference");
 	if (t.length === 0) return [];
 	let n = await e.findAncestorsOfEach(t), r = [];
 	for (let [e, i] of t.entries()) {
-		let t = Go(n[e] ?? []);
+		let t = Yo(n[e] ?? []);
 		if (!t) continue;
 		let { fileType: a, fileUuid: o, fileName: s, version: c, revision: l } = U({ record: i });
 		r.push({
@@ -47498,43 +47497,43 @@ async function Wo(e) {
 	}
 	return r;
 }
-function Go(e) {
+function Yo(e) {
 	for (let t of e) {
-		let e = Bo[t.tagName];
+		let e = Wo[t.tagName];
 		if (e) return {
 			kind: e,
-			ref: Ko(t.tagName, t.id)
+			ref: Xo(t.tagName, t.id)
 		};
 	}
 }
-function Ko(e, t) {
+function Xo(e, t) {
 	return {
 		tagName: e,
 		id: t
 	};
 }
-var qo = /* @__PURE__ */ bt({
-	buildElementPath: () => lr,
-	buildElementPaths: () => ur,
-	buildMappedLNodePath: () => fr,
-	buildReferencePath: () => la,
-	findOwnProvenance: () => Vo,
-	findRefsPointingTo: () => Po,
-	getProvenance: () => Wo,
-	readSpecNamings: () => pa,
-	resolveElementPath: () => ha,
-	resolveMappedData: () => Li,
-	resolveMappedLNode: () => Ni,
-	resolveMappedLNodes: () => Aa,
-	resolveReferencePath: () => Bi,
-	resolveReferencePaths: () => Vi,
-	resolveTuple: () => no,
-	resolveTuples: () => ro
+var Zo = /* @__PURE__ */ xt({
+	buildElementPath: () => pr,
+	buildElementPaths: () => mr,
+	buildMappedLNodePath: () => gr,
+	buildReferencePath: () => pa,
+	findOwnProvenance: () => Go,
+	findRefsPointingTo: () => Ro,
+	getProvenance: () => Jo,
+	readSpecNamings: () => _a,
+	resolveElementPath: () => ya,
+	resolveMappedData: () => Vi,
+	resolveMappedLNode: () => Li,
+	resolveMappedLNodes: () => Pa,
+	resolveReferencePath: () => Wi,
+	resolveReferencePaths: () => Gi,
+	resolveTuple: () => oo,
+	resolveTuples: () => so
 });
-async function Jo(e, t) {
+async function Qo(e, t) {
 	let { records: n, idRemap: r } = t;
 	if (r.size !== 0) for (let t of n) {
-		let n = Xr.get(t.tagName);
+		let n = ei.get(t.tagName);
 		if (!n) continue;
 		let i = await e.getRecord(t);
 		if (!i) continue;
@@ -47552,13 +47551,13 @@ async function Jo(e, t) {
 		Object.keys(a).length > 0 && await e.update(i, { attributes: a });
 	}
 }
-function Yo(e) {
+function $o(e) {
 	let { record: t, pairs: n, partsByUuid: r, ownIedName: i, retarget: a } = e, o = {
 		attributes: {},
 		value: void 0
 	}, s = t;
 	for (let e of n) {
-		if (!Xa({
+		if (!eo({
 			record: s,
 			pair: e
 		})) continue;
@@ -47569,7 +47568,7 @@ function Yo(e) {
 			fullObject: !0
 		})?.value, n = t && a ? a.get(t) : t;
 		if (!n) continue;
-		let c = r.get(n), l = c ? Zo({
+		let c = r.get(n), l = c ? ts({
 			record: s,
 			pair: e,
 			parts: c,
@@ -47584,14 +47583,14 @@ function Yo(e) {
 			},
 			value: l.value
 		};
-		Object.assign(o.attributes, u.attributes), o.value = u.value ?? o.value, s = Xo({
+		Object.assign(o.attributes, u.attributes), o.value = u.value ?? o.value, s = es({
 			record: s,
 			write: u
 		});
 	}
 	return Object.keys(o.attributes).length > 0 || o.value !== void 0 ? o : void 0;
 }
-function Xo(e) {
+function es(e) {
 	let { record: t, write: n } = e, r = [...t.attributes.filter((e) => !(e.name in n.attributes)), ...Object.entries(n.attributes).flatMap(([e, t]) => t === void 0 ? [] : [{
 		name: e,
 		value: t
@@ -47602,7 +47601,7 @@ function Xo(e) {
 		value: n.value ?? t.value
 	};
 }
-function Zo(e) {
+function ts(e) {
 	let { record: t, pair: n, parts: r, ownIedName: i } = e, a = {
 		attributes: {},
 		value: void 0
@@ -47616,12 +47615,12 @@ function Zo(e) {
 		})?.value;
 		!(e === "@" && i === r.ied) && e !== r.ied && (a.attributes[o.attribute] = r.ied);
 	} else "text" in o && t.value !== r.ied && (a.value = r.ied);
-	for (let e of Ra) {
-		let i = n.tuple[e], o = Qo({
+	for (let e of Ha) {
+		let i = n.tuple[e], o = ns({
 			parts: r,
 			role: e
 		});
-		!i || o === void 0 || $o({
+		!i || o === void 0 || rs({
 			record: t,
 			pair: n,
 			role: e
@@ -47629,19 +47628,19 @@ function Zo(e) {
 	}
 	return a;
 }
-function Qo(e) {
+function ns(e) {
 	let { parts: t, role: n } = e, r = t[n];
 	return r === void 0 && (n === "prefix" || n === "lnInst") ? "" : r;
 }
-function $o(e) {
-	let { record: t, pair: n, role: r } = e, i = Za({
+function rs(e) {
+	let { record: t, pair: n, role: r } = e, i = to({
 		record: t,
 		pair: n,
 		role: r
 	});
-	return i === void 0 ? r === "lnClass" && Pa(n.tuple) === "cb" ? La : "" : i;
+	return i === void 0 ? r === "lnClass" && Ra(n.tuple) === "cb" ? Va : "" : i;
 }
-async function es(e, t) {
+async function is(e, t) {
 	let { cloneMappings: n, redirectMappings: r = [] } = t;
 	if (n.length === 0) return;
 	let i = /* @__PURE__ */ new Map(), a = /* @__PURE__ */ new Map();
@@ -47690,7 +47689,7 @@ async function es(e, t) {
 			s[c.attribute.uuid] = l;
 			let u = a.get(l);
 			if (!u) continue;
-			let d = await la(e, {
+			let d = await pa(e, {
 				reference: {
 					tagName: t.tagName,
 					id: n.id
@@ -47709,13 +47708,13 @@ async function es(e, t) {
 		}
 		Object.keys(s).length > 0 && await e.update(n, { attributes: s });
 	}
-	await ts(e, {
+	await as(e, {
 		cloneMappings: n,
 		uuidMap: i,
 		uuidToRef: a
 	});
 }
-async function ts(e, t) {
+async function as(e, t) {
 	let { cloneMappings: n, uuidMap: r, uuidToRef: i } = t, a = [], o = /* @__PURE__ */ new Set();
 	for (let { target: t } of n) {
 		let n = G[t.tagName];
@@ -47734,15 +47733,15 @@ async function ts(e, t) {
 	}
 	let s = /* @__PURE__ */ new Map();
 	for (let t of o) {
-		let n = await ns(e, { ref: i.get(t) });
+		let n = await os(e, { ref: i.get(t) });
 		s.set(t, n);
 	}
 	for (let { record: t, pairs: n } of a) {
-		let i = Yo({
+		let i = $o({
 			record: t,
 			pairs: n,
 			partsByUuid: s,
-			ownIedName: await qa(e, {
+			ownIedName: await Za(e, {
 				record: t,
 				pairs: n
 			}),
@@ -47754,26 +47753,26 @@ async function ts(e, t) {
 		});
 	}
 }
-async function ns(e, t) {
+async function os(e, t) {
 	let n = t.ref;
 	if (!n) return;
 	let r = await e.getRecord(n);
 	if (!r) return;
 	let i = await e.findAncestors(n);
-	return Va({
+	return Ga({
 		record: L(r),
 		ancestry: [...i].reverse()
 	});
 }
-async function rs(e, t) {
-	for (let { wrapper: n } of await Vo(e, t)) await e.any.delete(n);
+async function ss(e, t) {
+	for (let { wrapper: n } of await Go(e, t)) await e.any.delete(n);
 }
-var is = {
+var cs = {
 	version: "2007",
 	revision: "C",
 	release: "5"
-}, as = { version: "2003" };
-function os(e) {
+}, ls = { version: "2003" };
+function us(e) {
 	let t = H({
 		record: e,
 		name: "version",
@@ -47791,24 +47790,24 @@ function os(e) {
 			name: "release",
 			defaults: "none"
 		}) || void 0
-	} : as;
+	} : ls;
 }
-function ss(e) {
-	return !cs(e);
+function ds(e) {
+	return !fs(e);
 }
-function cs(e) {
-	return ls({
+function fs(e) {
+	return ps({
 		edition: e,
-		other: is
+		other: cs
 	}) < 0;
 }
-function ls(e) {
+function ps(e) {
 	let { edition: t, other: n } = e, r = Number(t.version ?? 0) - Number(n.version ?? 0);
 	if (r !== 0) return r;
 	let i = (t.revision ?? "").localeCompare(n.revision ?? "");
 	return i === 0 ? Number(t.release ?? 0) - Number(n.release ?? 0) : i;
 }
-var us = {
+var ms = {
 	function: {
 		tag: "FunctionSclRef",
 		fileType: "FSD"
@@ -47817,7 +47816,7 @@ var us = {
 		tag: "ApplicationSclRef",
 		fileType: "ASD"
 	}
-}, ds = fe({
+}, hs = fe({
 	MAPPING_CHOICE_UNKNOWN: {
 		code: "SCL1001",
 		message: "The choice concerns an element the template does not bring"
@@ -47986,7 +47985,7 @@ var us = {
 		code: "SCL4005",
 		message: "The transaction writes inside an IED with the fix engineering right"
 	}
-}), fs = {
+}), gs = {
 	source: "scl",
 	codes: {
 		"unresolved-reference": {
@@ -48040,18 +48039,18 @@ var us = {
 			message: "A logical node had no specified naming: it was taken from the logical node it is bound to"
 		}
 	}
-}, ps = {
+}, _s = {
 	uuidTarget: "The element the uuid names",
 	pathTarget: "The element the path names"
 };
-async function ms(e, t) {
-	let { sourceQuery: n, target: r } = t, i = await hs({
+async function vs(e, t) {
+	let { sourceQuery: n, target: r } = t, i = await ys({
 		sourceQuery: n,
-		fileType: ys(r)
+		fileType: Cs(r)
 	}), { attributes: a } = i;
 	if (r.anchor === "ied") {
 		let t = await e.ensureChild(r.root, { tagName: "IEDSourceFiles" });
-		return (await e.getChildren(t, "SclFileReference")).some((e) => _s({
+		return (await e.getChildren(t, "SclFileReference")).some((e) => xs({
 			reference: e,
 			sourceFile: i
 		})) ? { changed: !1 } : (await e.addChild(t, {
@@ -48061,9 +48060,9 @@ async function ms(e, t) {
 	}
 	if (r.anchor === "document") {
 		let t = await e.getRecord({ tagName: "Header" });
-		t || l(ds.TARGET_HEADER_MISSING, { detail: "writeProvenance: document anchor requires a target Header" });
+		t || l(hs.TARGET_HEADER_MISSING, { detail: "writeProvenance: document anchor requires a target Header" });
 		let n = await e.ensureChild(t, { tagName: "SourceFiles" });
-		return (await e.getChildren(n, "SclFileReference")).some((e) => _s({
+		return (await e.getChildren(n, "SclFileReference")).some((e) => xs({
 			reference: e,
 			sourceFile: i
 		})) ? { changed: !1 } : (await e.addChild(n, {
@@ -48071,7 +48070,7 @@ async function ms(e, t) {
 			attributes: a
 		}), { changed: !0 });
 	}
-	let { tag: o } = us[r.anchor], [s, ...c] = (await Vo(e, { element: r.root })).filter(({ wrapper: e, reference: t }) => e.tagName === o && gs({
+	let { tag: o } = ms[r.anchor], [s, ...c] = (await Go(e, { element: r.root })).filter(({ wrapper: e, reference: t }) => e.tagName === o && bs({
 		reference: t,
 		sourceFile: i
 	}));
@@ -48082,12 +48081,12 @@ async function ms(e, t) {
 			attributes: a
 		}), { changed: !0 };
 	}
-	let u = !_s({
+	let u = !xs({
 		reference: s.reference,
 		sourceFile: i
 	});
 	if (u) {
-		let t = a.fileName || vs({
+		let t = a.fileName || Ss({
 			reference: s.reference,
 			name: "fileName"
 		}) || "";
@@ -48099,8 +48098,8 @@ async function ms(e, t) {
 	for (let { wrapper: t } of c) await e.any.delete(t);
 	return { changed: u || c.length > 0 };
 }
-async function hs(e) {
-	let { sourceQuery: t, fileType: n } = e, [r] = await t.getRecordsByTagName("Header"), i = r ? await t.getAttributes(r) : void 0, a = ss(os(await t.getRoot())), { name: o, extension: s } = await t.getDocumentInfo();
+async function ys(e) {
+	let { sourceQuery: t, fileType: n } = e, [r] = await t.getRecordsByTagName("Header"), i = r ? await t.getAttributes(r) : void 0, a = ds(us(await t.getRoot())), { name: o, extension: s } = await t.getDocumentInfo();
 	return {
 		attributes: {
 			fileType: n,
@@ -48112,40 +48111,40 @@ async function hs(e) {
 		nameWithoutExtension: o
 	};
 }
-function gs(e) {
+function bs(e) {
 	let { reference: t, sourceFile: n } = e, { attributes: r, nameWithoutExtension: i } = n;
-	if (vs({
+	if (Ss({
 		reference: t,
 		name: "fileType"
 	}) !== r.fileType) return !1;
-	if (r.fileUuid) return vs({
+	if (r.fileUuid) return Ss({
 		reference: t,
 		name: "fileUuid"
 	}) === r.fileUuid;
-	if (vs({
+	if (Ss({
 		reference: t,
 		name: "fileUuid"
 	})) return !1;
-	let a = vs({
+	let a = Ss({
 		reference: t,
 		name: "fileName"
 	});
 	return a === r.fileName || a === i;
 }
-function _s(e) {
+function xs(e) {
 	let { reference: t, sourceFile: n } = e, { attributes: r } = n;
-	return gs({
+	return bs({
 		reference: t,
 		sourceFile: n
-	}) && (vs({
+	}) && (Ss({
 		reference: t,
 		name: "version"
-	}) ?? "") === r.version && (vs({
+	}) ?? "") === r.version && (Ss({
 		reference: t,
 		name: "revision"
 	}) ?? "") === r.revision;
 }
-function vs(e) {
+function Ss(e) {
 	let { reference: t, name: n } = e;
 	return H({
 		record: t,
@@ -48154,28 +48153,28 @@ function vs(e) {
 		fullObject: !0
 	})?.value;
 }
-function ys(e) {
-	return e.anchor === "document" || e.anchor === "ied" ? e.fileType : us[e.anchor].fileType;
+function Cs(e) {
+	return e.anchor === "document" || e.anchor === "ied" ? e.fileType : ms[e.anchor].fileType;
 }
-function bs(e) {
+function ws(e) {
 	let { tagName: t, implementation: n, defaultData: r } = e;
-	if (r?.lnId === n.lnId && xs(r.dataPath, n.dataPath)) return { kind: "default" };
+	if (r?.lnId === n.lnId && Ts(r.dataPath, n.dataPath)) return { kind: "default" };
 	let i = n.dataPath.join(".");
-	return (Jr.get(t) ?? []).every((e) => e.test(i)) ? {
+	return (Qr.get(t) ?? []).every((e) => e.test(i)) ? {
 		kind: "deviation",
 		mappedName: i,
 		mappedLnUuid: n.lnUuid
 	} : { kind: "inexpressible" };
 }
-function xs(e, t) {
+function Ts(e, t) {
 	return e.length === t.length && e.every((e, n) => e === t[n]);
 }
-async function Ss(e, t) {
+async function Es(e, t) {
 	let { reference: n, implementation: r } = t, i = J.get(n.tagName);
 	if (!i) return { kind: "inexpressible" };
 	let a = r ? await e.getAttribute(r.ln, { name: "uuid" }) : void 0;
 	if (r && !a) return { kind: "inexpressible" };
-	let { defaultData: o } = await Pi(e, { reference: n }), s = r && a ? bs({
+	let { defaultData: o } = await Ri(e, { reference: n }), s = r && a ? ws({
 		tagName: n.tagName,
 		implementation: {
 			lnId: r.ln.id,
@@ -48197,31 +48196,31 @@ async function Ss(e, t) {
 	};
 	return await e.update(n, { attributes: c }), { kind: s.kind === "default" ? "default" : "stored" };
 }
-var Cs = {
-	query: qo,
-	transaction: /* @__PURE__ */ bt({
-		applyTypeIdRemap: () => Jo,
-		applyUuidRemap: () => es,
-		removeOwnProvenance: () => rs,
-		setMappedData: () => Ss,
-		writeProvenance: () => ms
+var Ds = {
+	query: Zo,
+	transaction: /* @__PURE__ */ xt({
+		applyTypeIdRemap: () => Qo,
+		applyUuidRemap: () => is,
+		removeOwnProvenance: () => ss,
+		setMappedData: () => Es,
+		writeProvenance: () => vs
 	})
-}, ws = new Map(Object.entries(W).flatMap(([e, t]) => {
+}, Os = new Map(Object.entries(W).flatMap(([e, t]) => {
 	if (J.has(e)) return [];
 	let n = t.filter((e) => e.resolution !== q.unsupported);
 	return n.length > 0 ? [[e, n]] : [];
 }));
-new Set(Object.entries(W).flatMap(([e, t]) => t.flatMap((t) => (Ot[e] ?? []).includes(t.attribute.path) ? [`${e}@${t.attribute.path}`] : []))), new Map([...ws].flatMap(([e, t]) => {
+new Set(Object.entries(W).flatMap(([e, t]) => t.flatMap((t) => (kt[e] ?? []).includes(t.attribute.path) ? [`${e}@${t.attribute.path}`] : []))), new Map([...Os].flatMap(([e, t]) => {
 	let n = t.filter((e) => e.resolution === q.behaviorDescription);
 	return n.length > 0 ? [[e, n]] : [];
 }));
-async function Ts(e, t) {
+async function ks(e, t) {
 	let { sought: n } = t, r = n.map(() => void 0), i = n.flatMap((e, t) => e.uuid ? [t] : []);
 	for (let t = 0; i.length > 0; t++) {
 		let a = /* @__PURE__ */ new Map();
 		for (let e of i) {
 			let r = n[e].targetTagNames[t];
-			pe(r, V) && a.set(r, (a.get(r) ?? /* @__PURE__ */ new Set()).add(n[e].uuid));
+			Ee(r, V) && a.set(r, (a.get(r) ?? /* @__PURE__ */ new Set()).add(n[e].uuid));
 		}
 		let o = await Promise.all([...a].map(function([t, n]) {
 			return e.findByAttributes({
@@ -48245,45 +48244,45 @@ async function Ts(e, t) {
 	}
 	return r;
 }
-function Es(e) {
+function As(e) {
 	let { record: t, caller: n } = e, { parent: r } = t;
 	return r ? R(r) : l("ASSERTION_FAILED", { detail: `${n}: the ${t.tagName} "${t.id}" has no parent` });
 }
-var Ds = /* @__PURE__ */ new Map();
-function Os(e) {
-	let t = Ds.get(e);
+var js = /* @__PURE__ */ new Map();
+function Ms(e) {
+	let t = js.get(e);
 	if (t) return t;
-	let n = kt[e]?.attributes?.identityFields ?? [], r = new Set(n);
-	return Ds.set(e, r), r;
+	let n = At[e]?.attributes?.identityFields ?? [], r = new Set(n);
+	return js.set(e, r), r;
 }
-function ks() {
-	let e = new Map(Object.entries(Fr)), t = St.DataTypeTemplates.filter((t) => As({
+function Ns() {
+	let e = new Map(Object.entries(zr)), t = Ct.DataTypeTemplates.filter((t) => Ps({
 		typeTag: t,
 		pairsByReferrer: e
-	}).length > 0), n = Fr.LNode[0].target, r = Is({
-		values: As({
+	}).length > 0), n = zr.LNode[0].target, r = Bs({
+		values: Ps({
 			typeTag: n,
 			pairsByReferrer: e
-		}).map((n) => js({
+		}).map((n) => Fs({
 			memberTag: n,
 			typeTags: t,
 			pairsByReferrer: e
 		}).target),
 		detail: "the members of the logical node type point at one type"
-	}), i = Ps({ tags: t }), a = Ps({ tags: t.flatMap((t) => As({
+	}), i = Rs({ tags: t }), a = Rs({ tags: t.flatMap((t) => Ps({
 		typeTag: t,
 		pairsByReferrer: e
-	})) }), o = new Map(t.map((n) => [n, Ms({
+	})) }), o = new Map(t.map((n) => [n, Is({
 		typeTag: n,
 		typeTags: t,
 		pairsByReferrer: e,
 		objectType: r,
 		idAttribute: i,
 		nameAttribute: a
-	})])), s = [...o.values()].flatMap((e) => [...e.members.values()]).filter((e) => !e.continuesObject), c = Is({
+	})])), s = [...o.values()].flatMap((e) => [...e.members.values()]).filter((e) => !e.continuesObject), c = Bs({
 		values: s.map((e) => e.nextType),
 		detail: "the members of the data attribute point at one type"
-	}), { equals: l } = Fs({ conditions: s.map((e) => e.when) });
+	}), { equals: l } = zs({ conditions: s.map((e) => e.when) });
 	return {
 		rootType: n,
 		objectType: r,
@@ -48292,11 +48291,11 @@ function ks() {
 		types: o
 	};
 }
-function As(e) {
+function Ps(e) {
 	let { typeTag: t, pairsByReferrer: n } = e;
-	return St[t].filter((e) => n.has(e));
+	return Ct[t].filter((e) => n.has(e));
 }
-function js(e) {
+function Fs(e) {
 	let { memberTag: t, typeTags: n, pairsByReferrer: r } = e, i = r.get(t)?.find((e) => n.includes(e.target));
 	return h(i, {
 		key: "ASSERTION_FAILED",
@@ -48304,14 +48303,14 @@ function js(e) {
 		meta: { memberTag: t }
 	}), i;
 }
-function Ms(e) {
+function Is(e) {
 	let { typeTag: t, typeTags: n, pairsByReferrer: r, objectType: i, idAttribute: a, nameAttribute: o } = e;
 	return {
 		idAttribute: a,
-		members: new Map(As({
+		members: new Map(Ps({
 			typeTag: t,
 			pairsByReferrer: r
-		}).map((e) => [e, Ns({
+		}).map((e) => [e, Ls({
 			memberTag: e,
 			typeTags: n,
 			pairsByReferrer: r,
@@ -48320,8 +48319,8 @@ function Ms(e) {
 		})]))
 	};
 }
-function Ns(e) {
-	let { memberTag: t, typeTags: n, pairsByReferrer: r, objectType: i, nameAttribute: a } = e, o = js({
+function Ls(e) {
+	let { memberTag: t, typeTags: n, pairsByReferrer: r, objectType: i, nameAttribute: a } = e, o = Fs({
 		memberTag: t,
 		typeTags: n,
 		pairsByReferrer: r
@@ -48334,40 +48333,40 @@ function Ns(e) {
 		continuesObject: o.target === i
 	};
 }
-function Ps(e) {
-	let { tags: t } = e, [n, ...r] = t.map(Os);
-	return Is({
+function Rs(e) {
+	let { tags: t } = e, [n, ...r] = t.map(Ms);
+	return Bs({
 		values: [...n ?? []].filter((e) => r.every((t) => t.has(e))),
 		detail: "the tags of the data model share one identity field"
 	});
 }
-function Fs(e) {
+function zs(e) {
 	let { conditions: t } = e, [n] = t;
 	return h(n && t.every((e) => e?.attribute === n.attribute && e.equals === n.equals), {
 		key: "ASSERTION_FAILED",
 		detail: "the members of the data attribute point at their type on one condition"
 	}), n;
 }
-function Is(e) {
+function Bs(e) {
 	let { values: t, detail: n } = e, [r, ...i] = new Set(t);
 	return h(r !== void 0 && i.length === 0, {
 		key: "ASSERTION_FAILED",
 		detail: n
 	}), r;
 }
-var Ls = Fr.LNode[0].attribute, Rs = { DataTypeTemplates: !0 }, zs = ks(), Bs = new Map([...zs.types].map(([e, t]) => [e, [...t.members.keys()]])), Vs = new Map([...Bs.values()].flat().map((e) => [e, Fr[e] ?? []])), Hs = Us();
-function Us() {
-	let e = zs.types.get(zs.rootType);
+var Vs = zr.LNode[0].attribute, Hs = { DataTypeTemplates: !0 }, Us = Ns(), Ws = new Map([...Us.types].map(([e, t]) => [e, [...t.members.keys()]])), Gs = new Map([...Ws.values()].flat().map((e) => [e, zr[e] ?? []])), Ks = qs();
+function qs() {
+	let e = Us.types.get(Us.rootType);
 	return h(e, {
 		key: "ASSERTION_FAILED",
 		detail: "the data model holds its root type"
 	}), e.idAttribute;
 }
-async function Ws(e) {
-	let { query: t, lnTypes: n } = e, r = /* @__PURE__ */ new Map(), i = /* @__PURE__ */ new Set(), a = /* @__PURE__ */ new Map(), o = /* @__PURE__ */ new Map(), s = new Map([[zs.rootType, new Set(n)]]);
+async function Js(e) {
+	let { query: t, lnTypes: n } = e, r = /* @__PURE__ */ new Map(), i = /* @__PURE__ */ new Set(), a = /* @__PURE__ */ new Map(), o = /* @__PURE__ */ new Map(), s = new Map([[Us.rootType, new Set(n)]]);
 	for (; s.size > 0;) {
 		for (let [e, t] of s) o.set(e, new Set([...o.get(e) ?? [], ...t]));
-		let e = await Gs({
+		let e = await Ys({
 			query: t,
 			pending: s
 		}), n = [];
@@ -48376,14 +48375,14 @@ async function Ws(e) {
 			r.set(t, e);
 			for (let [t, r] of a) e.set(t, r), r && !i.has(r.id) && n.push(r);
 		}
-		let c = await qs({
+		let c = await Zs({
 			query: t,
 			types: n
 		});
 		if (!c) break;
 		for (let e of c.parentIds) i.add(e);
 		for (let [e, t] of c.answered) a.set(e, t);
-		s = Js({
+		s = Qs({
 			members: c.answered.map(([, e]) => e),
 			asked: o
 		});
@@ -48394,28 +48393,28 @@ async function Ws(e) {
 		membersById: a
 	};
 }
-async function Gs(e) {
-	let { query: t, pending: n } = e, r = [...n], i = await Promise.all(r.map(([e, n]) => Ks({
+async function Ys(e) {
+	let { query: t, pending: n } = e, r = [...n], i = await Promise.all(r.map(([e, n]) => Xs({
 		query: t,
 		tagName: e,
 		ids: [...n]
 	})));
 	return new Map(r.map(([e], t) => [e, i[t] ?? /* @__PURE__ */ new Map()]));
 }
-async function Ks(e) {
+async function Xs(e) {
 	let { query: t, tagName: n, ids: r } = e, i = await t.findByAttributes({
 		tagName: n,
 		attributes: { id: [...r] }
 	}), a = Map.groupBy(i, (e) => H({
 		record: e,
-		name: Hs,
+		name: Ks,
 		defaults: "none"
 	})), o = r.filter((e) => (a.get(e)?.length ?? 0) <= 1);
 	return new Map(o.map((e) => [e, a.get(e)?.[0]]));
 }
-async function qs(e) {
+async function Zs(e) {
 	let { query: t, types: n } = e, r = n.flatMap((e) => {
-		let t = Bs.get(e.tagName) ?? [];
+		let t = Ws.get(e.tagName) ?? [];
 		return e.children.filter((e) => t.includes(e.tagName));
 	});
 	if (r.length === 0) return {
@@ -48428,9 +48427,9 @@ async function qs(e) {
 		answered: r.map((e, t) => [e.id, i[t]])
 	};
 }
-function Js(e) {
+function Qs(e) {
 	let { members: t, asked: n } = e, r = /* @__PURE__ */ new Map();
-	for (let e of t) if (e) for (let t of Vs.get(e.tagName) ?? []) {
+	for (let e of t) if (e) for (let t of Gs.get(e.tagName) ?? []) {
 		if (t.when && H({
 			record: e,
 			name: t.when.attribute
@@ -48445,7 +48444,7 @@ function Js(e) {
 	}
 	return r;
 }
-async function Ys(e, t) {
+async function $s(e, t) {
 	let { records: n, lnodeTypeIds: r = [] } = t, i = {
 		lnodeTypes: /* @__PURE__ */ new Map(),
 		doTypes: /* @__PURE__ */ new Map(),
@@ -48458,11 +48457,11 @@ async function Ys(e, t) {
 	}
 	let s = [...o, ...r.filter((e) => e !== "")];
 	for (let t of s) {
-		a ??= await Ws({
+		a ??= await Js({
 			query: e,
-			lnTypes: [...new Set([...Qs({ records: n }), ...r])].filter((e) => e !== "")
+			lnTypes: [...new Set([...nc({ records: n }), ...r])].filter((e) => e !== "")
 		});
-		let o = await $s({
+		let o = await rc({
 			query: e,
 			dataTypes: a,
 			tagName: "LNodeType",
@@ -48471,8 +48470,8 @@ async function Ys(e, t) {
 		if (h(o, {
 			key: "ELEMENT_NOT_FOUND",
 			detail: `LNodeType not found for lnType="${t}"`
-		}), !Zs(i.lnodeTypes, t, o)) continue;
-		let s = await ec({
+		}), !tc(i.lnodeTypes, t, o)) continue;
+		let s = await ic({
 			query: e,
 			dataTypes: a,
 			parent: o,
@@ -48485,13 +48484,13 @@ async function Ys(e, t) {
 				name: "type"
 			});
 			if (!n) continue;
-			let r = await $s({
+			let r = await rc({
 				query: e,
 				dataTypes: a,
 				tagName: "DOType",
 				id: n
 			});
-			r && Zs(i.doTypes, n, r) && await tc({
+			r && tc(i.doTypes, n, r) && await ac({
 				query: e,
 				dataTypes: a,
 				parent: r,
@@ -48499,9 +48498,9 @@ async function Ys(e, t) {
 			});
 		}
 	}
-	return Xs({ dataModelMap: i });
+	return ec({ dataModelMap: i });
 }
-function Xs(e) {
+function ec(e) {
 	let { dataModelMap: t } = e;
 	return {
 		lnodeTypes: Array.from(t.lnodeTypes.values()),
@@ -48510,17 +48509,17 @@ function Xs(e) {
 		enumTypes: Array.from(t.enumTypes.values())
 	};
 }
-function Zs(e, t, n) {
+function tc(e, t, n) {
 	return e.has(t) ? !1 : (e.set(t, n), !0);
 }
-function Qs(e) {
+function nc(e) {
 	let { records: t } = e, n = t.map((e) => H({
 		record: e,
 		name: "lnType"
 	}));
 	return [...new Set(n.filter((e) => e !== ""))];
 }
-async function $s(e) {
+async function rc(e) {
 	let { query: t, dataTypes: n, tagName: r, id: i } = e, a = n.typesByTag.get(r);
 	if (a?.has(i)) return a.get(i);
 	let [o] = await t.findByAttributes({
@@ -48529,17 +48528,17 @@ async function $s(e) {
 	});
 	return o;
 }
-async function ec(e) {
-	let { query: t, dataTypes: n, parent: r, tagName: i } = e, a = r.children.filter((e) => ge(e, i));
+async function ic(e) {
+	let { query: t, dataTypes: n, parent: r, tagName: i } = e, a = r.children.filter((e) => xe(e, i));
 	return n.membersOf.has(r.id) ? a.map((e) => n.membersById.get(e.id)) : await t.getRecords(a);
 }
-async function tc(e) {
-	let { query: t, dataTypes: n, parent: r, dataModelMap: i } = e, a = r.tagName === "DOType" ? await ec({
+async function ac(e) {
+	let { query: t, dataTypes: n, parent: r, dataModelMap: i } = e, a = r.tagName === "DOType" ? await ic({
 		query: t,
 		dataTypes: n,
 		parent: r,
 		tagName: "DA"
-	}) : await ec({
+	}) : await ic({
 		query: t,
 		dataTypes: n,
 		parent: r,
@@ -48556,21 +48555,21 @@ async function tc(e) {
 		});
 		if (a) {
 			if (r === "Enum") {
-				let e = await $s({
+				let e = await rc({
 					query: t,
 					dataTypes: n,
 					tagName: "EnumType",
 					id: a
 				});
-				e && Zs(i.enumTypes, a, e);
+				e && tc(i.enumTypes, a, e);
 			} else if (r === "Struct") {
-				let e = await $s({
+				let e = await rc({
 					query: t,
 					dataTypes: n,
 					tagName: "DAType",
 					id: a
 				});
-				e && Zs(i.daTypes, a, e) && await tc({
+				e && tc(i.daTypes, a, e) && await ac({
 					query: t,
 					dataTypes: n,
 					parent: e,
@@ -48580,7 +48579,7 @@ async function tc(e) {
 		}
 	}
 	if (r.tagName === "DOType") {
-		let e = await ec({
+		let e = await ic({
 			query: t,
 			dataTypes: n,
 			parent: r,
@@ -48596,13 +48595,13 @@ async function tc(e) {
 				name: "type"
 			});
 			if (!e) continue;
-			let a = await $s({
+			let a = await rc({
 				query: t,
 				dataTypes: n,
 				tagName: "DOType",
 				id: e
 			});
-			a && Zs(i.doTypes, e, a) && await tc({
+			a && tc(i.doTypes, e, a) && await ac({
 				query: t,
 				dataTypes: n,
 				parent: a,
@@ -48611,9 +48610,9 @@ async function tc(e) {
 		}
 	}
 }
-function nc(e) {
-	let t = ac({ iedName: e.iedName }), n = t ? ["iedName", "ldInst"] : ["iedName"], r = [];
-	for (let [t, i] of It) {
+function oc(e) {
+	let t = lc({ iedName: e.iedName }), n = t ? ["iedName", "ldInst"] : ["iedName"], r = [];
+	for (let [t, i] of Lt) {
 		let a = e[t];
 		!a || n.includes(t) || r.push({
 			name: i,
@@ -48625,116 +48624,116 @@ function nc(e) {
 		derived: t
 	};
 }
-function rc(e) {
-	let { lnodeAttributes: t, specificationIed: n } = e, r = nc(t);
+function sc(e) {
+	let { lnodeAttributes: t, specificationIed: n } = e, r = oc(t);
 	return n ? {
-		attributes: oc({
+		attributes: uc({
 			attributes: r.attributes,
 			specificationIed: n
 		}),
 		derived: !1
 	} : r;
 }
-function ic(e) {
-	let { lnodeAttributes: t, specifiedAttributes: n } = e, r = { iedName: Vt };
+function cc(e) {
+	let { lnodeAttributes: t, specifiedAttributes: n } = e, r = { iedName: Ht };
 	if (!n) return {
 		...r,
 		ldInst: void 0
 	};
-	for (let [e, i] of It) {
+	for (let [e, i] of Lt) {
 		if (e in r) continue;
 		let a = n[i] || void 0;
 		r[e] = e === "lnClass" ? a ?? t.lnClass : a;
 	}
 	return r;
 }
-function ac(e) {
+function lc(e) {
 	let { iedName: t } = e;
 	return !!t && t !== "None";
 }
-function oc(e) {
-	let { attributes: t, specificationIed: n } = e, r = t.filter((e) => e.name !== Lt && e.name !== Rt), i = [{
-		name: Lt,
+function uc(e) {
+	let { attributes: t, specificationIed: n } = e, r = t.filter((e) => e.name !== Rt && e.name !== zt), i = [{
+		name: Rt,
 		value: n.iedName
 	}];
 	return n.ldInst && i.push({
-		name: Rt,
+		name: zt,
 		value: n.ldInst
 	}), [...r, ...i];
 }
-function sc(e) {
-	let { lnodeAttributes: t, specifiedAttributes: n, specificationLogicalNode: r } = e, i = n?.[Lt], a = ac({ iedName: t.iedName }) && t.iedName === i;
+function dc(e) {
+	let { lnodeAttributes: t, specifiedAttributes: n, specificationLogicalNode: r } = e, i = n?.[Rt], a = lc({ iedName: t.iedName }) && t.iedName === i;
 	if (n && r && !a) {
 		let e = {};
-		for (let [t, r] of It) e[t] = n[r] || void 0;
+		for (let [t, r] of Lt) e[t] = n[r] || void 0;
 		return e.lnClass ??= t.lnClass, {
 			...e,
 			lnUuid: r.uuid
 		};
 	}
 	return {
-		...ic({
+		...cc({
 			lnodeAttributes: t,
 			specifiedAttributes: n
 		}),
 		lnUuid: void 0
 	};
 }
-async function cc(e, t) {
-	return ac({ iedName: await e.any.getAttribute(t, { name: "iedName" }) });
+async function fc(e, t) {
+	return lc({ iedName: await e.any.getAttribute(t, { name: "iedName" }) });
 }
-var lc = "uuid:", uc = "path:";
-function dc(e) {
+var pc = "uuid:", mc = "path:";
+function hc(e) {
 	let { lnodes: t, release: n } = e, r = new Set(t.map((e) => e.id)), i = new Set([...n.boundBy].flatMap(([e, t]) => t.some((e) => !r.has(e)) ? [e] : [])), a = /* @__PURE__ */ new Map();
 	for (let e of t) {
-		let t = mc(e), r = t ? n.logicalNodes.get(t) : void 0, o = r && t ? pc({
+		let t = vc(e), r = t ? n.logicalNodes.get(t) : void 0, o = r && t ? _c({
 			path: t,
 			uuid: r.uuid
-		}) : [], s = o.length > 0 && o.every((e) => !i.has(e)) ? r : void 0, c = sc({
+		}) : [], s = o.length > 0 && o.every((e) => !i.has(e)) ? r : void 0, c = dc({
 			...e,
 			specificationLogicalNode: s
 		});
-		if (s && ac({ iedName: c.iedName })) for (let e of o) i.add(e);
+		if (s && lc({ iedName: c.iedName })) for (let e of o) i.add(e);
 		a.set(e.id, c);
 	}
 	return a;
 }
-function fc(e) {
+function gc(e) {
 	let { lnodeAttributes: t } = e;
-	if (!ac({ iedName: t.iedName })) return;
-	if (t.lnUuid) return `${lc}${t.lnUuid}`;
-	let n = fr(t);
-	return n ? `${uc}${n}` : void 0;
+	if (!lc({ iedName: t.iedName })) return;
+	if (t.lnUuid) return `${pc}${t.lnUuid}`;
+	let n = gr(t);
+	return n ? `${mc}${n}` : void 0;
 }
-function pc(e) {
-	let { path: t, uuid: n } = e, r = `${uc}${t}`;
-	return n ? [r, `${lc}${n}`] : [r];
+function _c(e) {
+	let { path: t, uuid: n } = e, r = `${mc}${t}`;
+	return n ? [r, `${pc}${n}`] : [r];
 }
-function mc(e) {
+function vc(e) {
 	let { specifiedAttributes: t, lnodeAttributes: n } = e;
 	if (!t) return null;
-	let r = Object.fromEntries([...It].map(([e, n]) => [e, t[n] || void 0]));
-	return fr({
+	let r = Object.fromEntries([...Lt].map(([e, n]) => [e, t[n] || void 0]));
+	return gr({
 		...r,
 		lnClass: r.lnClass ?? n.lnClass
 	});
 }
-var hc = new Set(["ICD", "IID"]), gc = ".icd";
-async function _c(e) {
-	let t = await Cc(e), n = await yc(e, { inIcdFile: t }), r = await e.getRoot(), i = new Map(r.children.map((e, t) => [e.id, t]));
+var yc = new Set(["ICD", "IID"]), bc = ".icd";
+async function xc(e) {
+	let t = await Dc(e), n = await Cc(e, { inIcdFile: t }), r = await e.getRoot(), i = new Map(r.children.map((e, t) => [e.id, t]));
 	return [...n].sort((e, t) => (i.get(e.ied.id) ?? Infinity) - (i.get(t.ied.id) ?? Infinity)).map((e) => ({
 		...e,
-		basis: Sc({
+		basis: Ec({
 			kind: e.kind,
 			inIcdFile: t
 		})
 	}));
 }
-async function vc(e) {
-	return yc(e, { inIcdFile: await Cc(e) });
+async function Sc(e) {
+	return Cc(e, { inIcdFile: await Dc(e) });
 }
-async function yc(e, t) {
-	let { inIcdFile: n } = t, r = n ? /* @__PURE__ */ new Map() : await wc(e);
+async function Cc(e, t) {
+	let { inIcdFile: n } = t, r = n ? /* @__PURE__ */ new Map() : await Oc(e);
 	return (await e.getRecordsByTagName("IED")).map((e) => ({
 		ied: {
 			tagName: "IED",
@@ -48745,42 +48744,42 @@ async function yc(e, t) {
 			name: "name",
 			defaults: "none"
 		}) ?? "",
-		kind: xc({
+		kind: Tc({
 			inIcdFile: n,
 			fileTypes: r.get(e.id) ?? []
 		})
 	}));
 }
-async function bc(e, t) {
+async function wc(e, t) {
 	let n = await e.getRecord(t.ied);
 	if (!n) return;
-	let r = await Cc(e);
-	if (r) return xc({
+	let r = await Dc(e);
+	if (r) return Tc({
 		inIcdFile: r,
 		fileTypes: []
 	});
 	let i = (await e.getChildren(n, "IEDSourceFiles")).filter((e) => e.parent?.id === n.id), a = [];
 	for (let t of i) {
 		let n = (await e.getChildren(t, "SclFileReference")).filter((e) => e.parent?.id === t.id);
-		a.push(...n.flatMap((e) => Tc({ reference: e })));
+		a.push(...n.flatMap((e) => kc({ reference: e })));
 	}
-	return xc({
+	return Tc({
 		inIcdFile: r,
 		fileTypes: a
 	});
 }
-function xc(e) {
+function Tc(e) {
 	let { inIcdFile: t, fileTypes: n } = e;
-	return t || n.some((e) => hc.has(e)) ? "implemented" : "specification";
+	return t || n.some((e) => yc.has(e)) ? "implemented" : "specification";
 }
-function Sc(e) {
+function Ec(e) {
 	return e.kind === "specification" ? "no-provenance" : e.inIcdFile ? "icd-file" : "provenance";
 }
-async function Cc(e) {
+async function Dc(e) {
 	let { extension: t } = await e.getDocumentInfo();
-	return t.toLowerCase() === gc;
+	return t.toLowerCase() === bc;
 }
-async function wc(e) {
+async function Oc(e) {
 	let t = (await e.getRecordsByTagName("SclFileReference")).flatMap((e) => e.parent?.tagName === "IEDSourceFiles" ? [{
 		reference: e,
 		listId: e.parent.id
@@ -48794,11 +48793,11 @@ async function wc(e) {
 		let t = i.get(n);
 		if (t === void 0) continue;
 		let r = a.get(t) ?? [];
-		r.push(...Tc({ reference: e })), a.set(t, r);
+		r.push(...kc({ reference: e })), a.set(t, r);
 	}
 	return a;
 }
-function Tc(e) {
+function kc(e) {
 	let t = H({
 		record: e.reference,
 		name: "fileType",
@@ -48806,17 +48805,17 @@ function Tc(e) {
 	});
 	return t ? [t] : [];
 }
-async function Ec(e, t) {
-	let n = [...t.iedNames].filter((e) => ac({ iedName: e }));
+async function Ac(e, t) {
+	let n = [...t.iedNames].filter((e) => lc({ iedName: e }));
 	if (n.length === 0) return {
 		logicalNodes: /* @__PURE__ */ new Map(),
 		boundBy: /* @__PURE__ */ new Map()
 	};
-	let r = await vc(e), i = new Set(n), a = /* @__PURE__ */ new Map();
+	let r = await Sc(e), i = new Set(n), a = /* @__PURE__ */ new Map();
 	for (let { name: e } of r) a.set(e, (a.get(e) ?? 0) + 1);
-	let o = await ja(e, { ieds: r.filter((e) => e.kind === "specification" && i.has(e.name) && a.get(e.name) === 1).map((e) => e.ied) }), s = new Map([...o.byUuid].map(([e, t]) => [t.ln.id, e])), c = new Map([...o.byPath].map(([e, t]) => [e, { uuid: s.get(t.ln.id) }])), l = await e.getRecordsByTagName("LNode"), u = /* @__PURE__ */ new Map();
+	let o = await Fa(e, { ieds: r.filter((e) => e.kind === "specification" && i.has(e.name) && a.get(e.name) === 1).map((e) => e.ied) }), s = new Map([...o.byUuid].map(([e, t]) => [t.ln.id, e])), c = new Map([...o.byPath].map(([e, t]) => [e, { uuid: s.get(t.ln.id) }])), l = await e.getRecordsByTagName("LNode"), u = /* @__PURE__ */ new Map();
 	for (let e of l) {
-		let t = fc({ lnodeAttributes: U({
+		let t = gc({ lnodeAttributes: U({
 			record: e,
 			defaults: "none"
 		}) });
@@ -48827,26 +48826,26 @@ async function Ec(e, t) {
 		boundBy: u
 	};
 }
-var Dc = new Map(Object.entries(W).flatMap(([e, t]) => {
-	let n = t.filter(Oc);
+var jc = new Map(Object.entries(W).flatMap(([e, t]) => {
+	let n = t.filter(Mc);
 	return n.length > 0 ? [[e, n]] : [];
 }));
-new Set([...en, ...[...Dc.values()].flatMap((e) => e.flatMap((e) => e.target))]);
-function Oc(e) {
-	return e.resolution === q.iedAddress || e.target.every((e) => en.has(e));
+new Set([...tn, ...[...jc.values()].flatMap((e) => e.flatMap((e) => e.target))]);
+function Mc(e) {
+	return e.resolution === q.iedAddress || e.target.every((e) => tn.has(e));
 }
-function kc(e) {
+function Nc(e) {
 	return e.records.map((t) => ({
 		ref: R(t),
 		record: t,
 		ancestry: e.ancestryOf(t.id)
 	}));
 }
-function Ac(e) {
+function Pc(e) {
 	let t = /* @__PURE__ */ new Set(), n = [];
-	for (let r of kc(e)) {
+	for (let r of Nc(e)) {
 		let { record: e, ancestry: i } = r, a = i.at(-1);
-		a && !(t.has(a.id) && yi({
+		a && !(t.has(a.id) && Ci({
 			element: e,
 			above: a,
 			root: i[0]
@@ -48854,22 +48853,22 @@ function Ac(e) {
 	}
 	return n;
 }
-var jc = {
+var Fc = {
 	Inputs: { ExtRef: !0 },
 	Outputs: { ExtCtrl: !0 },
 	ReportControl: { RptEnabled: { ClientLN: !0 } }
-}, Mc = { IED: { AccessPoint: {
+}, Ic = { IED: { AccessPoint: {
 	Server: { LDevice: {
 		LN0: {
-			...jc,
+			...Fc,
 			GSEControl: { IEDName: !0 },
 			SampledValueControl: { IEDName: !0 }
 		},
-		LN: jc
+		LN: Fc
 	} },
-	LN: jc
-} } }, Nc = Ia.get("ln") ?? [], Pc = Ia.get("ap") ?? [], Fc = Ia.get("ld") ?? [], Ic = "scl::beforeCommit::unusedTypes", Lc = `${Ic}::resolve`, Rc = `${Ic}::referrers`;
-function zc(e, t) {
+	LN: Fc
+} } }, Lc = Ba.get("ln") ?? [], Rc = Ba.get("ap") ?? [], zc = Ba.get("ld") ?? [], Bc = "scl::beforeCommit::unusedTypes", Vc = `${Bc}::resolve`, Hc = `${Bc}::referrers`;
+function Uc(e, t) {
 	return {
 		status: "updated",
 		oldRecord: e,
@@ -48879,7 +48878,7 @@ function zc(e, t) {
 		}
 	};
 }
-function Bc(e) {
+function Wc(e) {
 	let { oldRecord: t, newRecord: n, names: r } = e;
 	return r.some((e) => H({
 		record: t,
@@ -48893,7 +48892,7 @@ function Bc(e) {
 		fullObject: !0
 	})?.value);
 }
-function Vc(e) {
+function Gc(e) {
 	let { oldRecord: t, newRecord: n } = e;
 	return [...new Set([...t.attributes, ...n.attributes].map((e) => e.name))].filter((e) => H({
 		record: t,
@@ -48907,7 +48906,7 @@ function Vc(e) {
 		fullObject: !0
 	})?.value);
 }
-function Hc(e, t, n) {
+function Kc(e, t, n) {
 	return e.some((e) => e.name === t) ? e.map((e) => e.name === t ? {
 		...e,
 		value: n
@@ -48916,25 +48915,25 @@ function Hc(e, t, n) {
 		value: n
 	}];
 }
-function Uc(e, t) {
+function qc(e, t) {
 	let n = e;
-	for (let { name: e, value: r } of t) n.find((t) => t.name === e)?.value !== r && (n = r === void 0 ? n.filter((t) => t.name !== e) : Hc(n, e, r));
+	for (let { name: e, value: r } of t) n.find((t) => t.name === e)?.value !== r && (n = r === void 0 ? n.filter((t) => t.name !== e) : Kc(n, e, r));
 	return n;
 }
-async function Wc(e, t) {
+async function Jc(e, t) {
 	let { record: n, mappedLNodes: r } = t, i = J.get(n.tagName);
 	if (!i) return null;
 	let a = {
 		tagName: n.tagName,
 		id: n.id
-	}, { mappedData: o, defaultData: s } = await Pi(e, {
+	}, { mappedData: o, defaultData: s } = await Ri(e, {
 		reference: a,
 		mappedLNodes: r
 	});
 	if (o?.origin !== "own") return null;
 	let c = await e.getAttribute(o.ln, { name: "uuid" });
 	if (!c) return null;
-	let l = bs({
+	let l = ws({
 		tagName: a.tagName,
 		implementation: {
 			lnId: o.ln.id,
@@ -48958,24 +48957,24 @@ async function Wc(e, t) {
 		fullObject: !0
 	})?.value === u[e])) return null;
 	let d = n.attributes.filter((e) => e.name !== i.path && e.name !== i.uuid);
-	for (let [e, t] of Object.entries(u)) d = Hc(d, e, t);
-	return zc(n, d);
+	for (let [e, t] of Object.entries(u)) d = Kc(d, e, t);
+	return Uc(n, d);
 }
-async function Gc(e, t) {
+async function Yc(e, t) {
 	let { tagName: n, lookups: r } = t, i = r.filter((e) => e.length > 0);
 	if (i.length <= 1) return i[0] ?? [];
 	let a = new Map(i.flat().map((e) => [e.id, e])), o = [...a.values()];
 	return o.every((e) => e.status === "unchanged") ? o.sort((e, t) => e.id < t.id ? -1 : +(e.id > t.id)) : (await e.getRecordsByTagName(n)).flatMap((e) => a.get(e.id) ?? []);
 }
-async function Kc(e, t) {
-	let { lnodes: n } = t, r = n.filter((e) => ji(e) !== void 0);
+async function Xc(e, t) {
+	let { lnodes: n } = t, r = n.filter((e) => Fi(e) !== void 0);
 	if (r.length === 0) return {
 		mappedLNodes: /* @__PURE__ */ new Map(),
 		implementerUuidOf: /* @__PURE__ */ new Map()
 	};
-	let i = await ja(e), a = new Map([...i.byUuid].map(([e, t]) => [t.ln.id, e])), o = /* @__PURE__ */ new Map(), s = /* @__PURE__ */ new Map();
+	let i = await Fa(e), a = new Map([...i.byUuid].map(([e, t]) => [t.ln.id, e])), o = /* @__PURE__ */ new Map(), s = /* @__PURE__ */ new Map();
 	for (let e of r) {
-		let t = Ma({
+		let t = Ia({
 			lnode: e,
 			index: i
 		});
@@ -48989,7 +48988,7 @@ async function Kc(e, t) {
 		implementerUuidOf: s
 	};
 }
-function qc(e) {
+function Zc(e) {
 	let t = J.get(e.tagName);
 	if (!t) return !1;
 	function n(t) {
@@ -49002,7 +49001,7 @@ function qc(e) {
 	}
 	return n(t.path) && !n(t.uuid);
 }
-function Jc(e) {
+function Qc(e) {
 	let { record: t, uuids: n } = e, r = J.get(t.tagName);
 	if (!r) return !1;
 	let i = H({
@@ -49013,11 +49012,11 @@ function Jc(e) {
 	})?.value;
 	return i !== void 0 && n.has(i);
 }
-async function Yc(e, t) {
+async function $c(e, t) {
 	let n = await e.getRecords([...t.lnodeIds].map((e) => ({
 		tagName: "LNode",
 		id: e
-	}))), r = [], i = [], a = n.flatMap((e) => e ? Xc({
+	}))), r = [], i = [], a = n.flatMap((e) => e ? el({
 		record: e,
 		level: 0
 	}).map((t) => ({
@@ -49034,7 +49033,7 @@ async function Yc(e, t) {
 				level: t,
 				lnodeId: s
 			}));
-			for (let n of Xc({
+			for (let n of el({
 				record: e,
 				level: t
 			})) o.push({
@@ -49045,7 +49044,7 @@ async function Yc(e, t) {
 	}
 	let o = new Map(r.map((e) => [e.record.id, e]));
 	return (await Promise.all([...J].map(async function([t, n]) {
-		return (await Gc(e, {
+		return (await Yc(e, {
 			tagName: t,
 			lookups: i.filter((e) => e.tagName === t && [n.path, n.uuid].some((t) => H({
 				record: e,
@@ -49056,67 +49055,67 @@ async function Yc(e, t) {
 		})).flatMap((e) => o.get(e.id) ?? []);
 	}))).flat();
 }
-function Xc(e) {
+function el(e) {
 	let { record: t, level: n } = e, r = J.has(t.tagName);
 	if (!r && n > 0 && t.tagName === "LNode" || !r && n >= 2) return [];
 	let i = !r && n + 1 < 2;
 	return t.children.filter((e) => J.has(e.tagName) || i);
 }
-function Zc(e) {
+function tl(e) {
 	let { dataById: t } = e, n = e.record;
 	for (let e = n.parent && t.get(n.parent.id); e; e = n.parent && t.get(n.parent.id)) n = e;
 	return n;
 }
-function Qc(e) {
+function nl(e) {
 	let { derived: t, sourcePath: n } = e;
 	return t.attributes.map((e) => ({
 		name: e.name,
-		value: el({
+		value: il({
 			attribute: e,
 			sourcePath: n
 		})
 	}));
 }
-function $c(e) {
-	let { tagName: t, follows: n } = e, r = Yr.get(t);
+function rl(e) {
+	let { tagName: t, follows: n } = e, r = $r.get(t);
 	return r?.follows === n ? r : void 0;
 }
-function el(e) {
+function il(e) {
 	let { attribute: t, sourcePath: n } = e;
 	if (t.from === "path") return n.path;
 	if (t.rootOnly && n.segments[0]?.ref.tagName !== t.from) return;
 	let r = n.segments.filter((e) => e.ref.tagName === t.from).map((e) => e.segment);
 	return r.length > 0 ? r.join("/") : void 0;
 }
-async function tl(e, t) {
-	let { reference: n, referenceRecord: r, target: i, referrerContext: a, functionBases: o } = t, s = Kr.get(n.tagName)?.find((e) => e.targetTagNames.includes(i.tagName));
+async function al(e, t) {
+	let { reference: n, referenceRecord: r, target: i, referrerContext: a, functionBases: o } = t, s = Xr.get(n.tagName)?.find((e) => e.targetTagNames.includes(i.tagName));
 	if (!s) return [];
-	let c = t.targetPath ?? await lr(e, i);
+	let c = t.targetPath ?? await pr(e, i);
 	if (!c) return [];
-	let l = await la(e, {
+	let l = await pa(e, {
 		reference: n,
 		referenceRecord: r,
 		target: i,
 		targetPath: c,
 		referrerContext: a,
 		functionBases: o
-	}), u = $c({
+	}), u = rl({
 		tagName: n.tagName,
 		follows: s.pathAttr
 	});
 	return [...l ? [{
 		name: s.pathAttr,
 		value: l
-	}] : [], ...u ? Qc({
+	}] : [], ...u ? nl({
 		derived: u,
 		sourcePath: c
 	}) : []];
 }
-async function nl(e, t) {
+async function ol(e, t) {
 	let n = await e.findDescendants(t.functionRef), r = [];
 	for (let e of Object.values(n)) for (let t of e) {
 		let e = W[t.tagName];
-		for (let n of e?.filter(Ar) ?? []) r.push({
+		for (let n of e?.filter(Pr) ?? []) r.push({
 			record: t,
 			pair: n
 		});
@@ -49124,11 +49123,11 @@ async function nl(e, t) {
 	if (r.length === 0) return [];
 	let i = t.written ?? await e.getRecord(t.functionRef);
 	if (!i) return [];
-	let a = await Ki(e, { functionRef: i }), o = [];
+	let a = await Xi(e, { functionRef: i }), o = [];
 	for (let { record: t, pair: n } of r) {
-		let r = await Zi(e, t, n);
+		let r = await ta(e, t, n);
 		if (!r) continue;
-		let i = await tl(e, {
+		let i = await al(e, {
 			reference: {
 				tagName: t.tagName,
 				id: t.id
@@ -49146,27 +49145,27 @@ async function nl(e, t) {
 	}
 	return o;
 }
-var rl = /* @__PURE__ */ new WeakMap(), il = "scl::followAncestry";
-async function al(e) {
-	let { query: t, ...n } = e, { elements: r, held: i } = await ol(t, n);
+var sl = /* @__PURE__ */ new WeakMap(), cl = "scl::followAncestry";
+async function ll(e) {
+	let { query: t, ...n } = e, { elements: r, held: i } = await ul(t, n);
 	if (r.length === 0) return [];
-	let a = await pl(t, { elements: r }), o = new Set(a.map((e) => e.target)), s = r.filter((e) => fl(e) || o.has(e));
-	return s.length === 0 ? [] : vl(t, {
+	let a = await _l(t, { elements: r }), o = new Set(a.map((e) => e.target)), s = r.filter((e) => gl(e) || o.has(e));
+	return s.length === 0 ? [] : Sl(t, {
 		elements: s,
 		referrers: a,
-		paths: await hl(t, {
+		paths: await yl(t, {
 			elements: s,
 			held: i
 		})
 	});
 }
-async function ol(e, t) {
-	let { roots: n, read: r } = t, i = n.filter((e) => e.below), a = n.filter((e) => !e.below), o = r ? cl({
+async function ul(e, t) {
+	let { roots: n, read: r } = t, i = n.filter((e) => e.below), a = n.filter((e) => !e.below), o = r ? fl({
 		read: r,
 		roots: i
 	}) : await Promise.all(i.map(function(t) {
-		return ka(e, { root: t.root });
-	})), s = a.length > 0 ? await e.getRecords(a.map((e) => e.root)) : [], c = i.flatMap((e, t) => ll({
+		return Na(e, { root: t.root });
+	})), s = a.length > 0 ? await e.getRecords(a.map((e) => e.root)) : [], c = i.flatMap((e, t) => pl({
 		followed: e,
 		subtree: o[t]
 	})), l = a.flatMap((e, t) => {
@@ -49180,11 +49179,11 @@ async function ol(e, t) {
 		}] : [];
 	}), u = new Map((r ? [r.document] : o).flatMap((e) => e.records.map((e) => [e.id, e])));
 	return {
-		elements: ul([...c, ...l]).filter(dl),
+		elements: ml([...c, ...l]).filter(hl),
 		held: u
 	};
 }
-function sl(e) {
+function dl(e) {
 	let { document: t } = e, n = /* @__PURE__ */ new Map();
 	for (let e of t.records) {
 		let r = e.parent?.id, i = t.ancestryOf(e.id).at(-1)?.id;
@@ -49196,7 +49195,7 @@ function sl(e) {
 	}
 	return n;
 }
-function cl(e) {
+function fl(e) {
 	let { document: t, childrenOf: n } = e.read, r = /* @__PURE__ */ new Map();
 	return t.records.forEach((e, t) => r.set(e.id, t)), e.roots.map(function(e) {
 		let i = t.records[r.get(e.root.id ?? "") ?? -1], a = i ? [i] : [], o = new Set(i ? [i.id] : []);
@@ -49207,7 +49206,7 @@ function cl(e) {
 		};
 	});
 }
-function ll(e) {
+function pl(e) {
 	let { followed: t, subtree: n } = e, r = /* @__PURE__ */ new Map();
 	for (let e of n.records) {
 		let t = e.parent?.id;
@@ -49226,7 +49225,7 @@ function ll(e) {
 		};
 	});
 }
-function ul(e) {
+function ml(e) {
 	let t = /* @__PURE__ */ new Map();
 	for (let n of e) {
 		let e = t.get(n.record.id);
@@ -49240,20 +49239,20 @@ function ul(e) {
 	}
 	return [...t.values()];
 }
-function dl(e) {
+function hl(e) {
 	let { record: t } = e;
-	return e.references && Wr.has(t.tagName) && !!H({
+	return e.references && Jr.has(t.tagName) && !!H({
 		record: t,
 		name: "uuid"
-	}) || fl(e);
+	}) || gl(e);
 }
-function fl(e) {
-	return e.ownPath && !!$c({
+function gl(e) {
+	return e.ownPath && !!rl({
 		tagName: e.record.tagName,
 		follows: "self"
 	});
 }
-async function pl(e, t) {
+async function _l(e, t) {
 	let n = /* @__PURE__ */ new Map();
 	for (let e of t.elements) {
 		if (!e.references) continue;
@@ -49261,12 +49260,12 @@ async function pl(e, t) {
 			record: e.record,
 			name: "uuid"
 		});
-		if (!t || !Wr.has(e.record.tagName)) continue;
+		if (!t || !Jr.has(e.record.tagName)) continue;
 		let r = n.get(t);
 		r ? r.push(e) : n.set(t, [e]);
 	}
 	if (n.size === 0) return [];
-	let r = ml({ targetsByUuid: n }), i = await Promise.all(r.map(function({ tagName: t, uuidAttribute: n, uuids: r }) {
+	let r = vl({ targetsByUuid: n }), i = await Promise.all(r.map(function({ tagName: t, uuidAttribute: n, uuids: r }) {
 		return e.findByAttributes({
 			tagName: t,
 			attributes: { [n]: r }
@@ -49286,12 +49285,12 @@ async function pl(e, t) {
 		}
 	}), [...a.values()];
 }
-function ml(e) {
+function vl(e) {
 	let t = /* @__PURE__ */ new Map();
 	for (let [n, r] of e.targetsByUuid) for (let e of r) {
 		let r = e.record.tagName;
-		for (let e of Wr.get(r) ?? []) {
-			if (!pe(e.refTagName, V)) continue;
+		for (let e of Jr.get(r) ?? []) {
+			if (!Ee(e.refTagName, V)) continue;
 			let i = `${e.refTagName} ${e.uuidAttr}`, a = t.get(i) ?? {
 				tagName: e.refTagName,
 				uuidAttribute: e.uuidAttr,
@@ -49306,41 +49305,41 @@ function ml(e) {
 		uuids: [...e.uuids]
 	}));
 }
-async function hl(e, t) {
-	let n = t.elements.filter((e) => $n(e.record) !== null), r = new Set(n), i = await gl(e, { elements: n }), a = await _l(e, { elements: n });
+async function yl(e, t) {
+	let n = t.elements.filter((e) => rr(e.record) !== null), r = new Set(n), i = await bl(e, { elements: n }), a = await xl(e, { elements: n });
 	function o(e) {
 		return e.ancestry ?? i.get(e.record.id) ?? [];
 	}
-	let s = await ar(e, {
+	let s = await lr(e, {
 		records: n.flatMap((e) => [...o(e), e.record]),
 		held: t.held
 	});
-	return new Map(t.elements.map((e) => [e.record.id, r.has(e) ? er({
+	return new Map(t.elements.map((e) => [e.record.id, r.has(e) ? ir({
 		record: e.record,
 		ancestry: o(e),
-		siblings: Wt.has(e.record.tagName) ? e.siblings ?? a.get(e.record.parent?.id ?? "") : void 0,
+		siblings: Gt.has(e.record.tagName) ? e.siblings ?? a.get(e.record.parent?.id ?? "") : void 0,
 		specNamings: s
 	}) : null]));
 }
-async function gl(e, t) {
+async function bl(e, t) {
 	let n = t.elements.filter((e) => e.ancestry === void 0);
 	if (n.length === 0) return /* @__PURE__ */ new Map();
 	let r = await e.findAncestorsOfEach(n.map((e) => e.record), { order: "top-down" });
 	return new Map(n.map((e, t) => [e.record.id, r[t].map((e) => L(e))]));
 }
-async function _l(e, t) {
+async function xl(e, t) {
 	let n = /* @__PURE__ */ new Map();
-	for (let { record: e, siblings: r } of t.elements) r || !Wt.has(e.tagName) || !e.parent || n.has(e.parent.id) || n.set(e.parent.id, e);
-	let r = [...n.values()], i = await rr({
+	for (let { record: e, siblings: r } of t.elements) r || !Gt.has(e.tagName) || !e.parent || n.has(e.parent.id) || n.set(e.parent.id, e);
+	let r = [...n.values()], i = await sr({
 		query: e,
 		records: r
 	});
 	return new Map(r.map((e, t) => [e.parent?.id ?? "", i[t]]));
 }
-async function vl(e, t) {
+async function Sl(e, t) {
 	let { elements: n, referrers: r, paths: i } = t, a = await Promise.all(r.map(function({ referrer: t, target: n }) {
 		let r = i.get(n.record.id);
-		return r ? tl(e, {
+		return r ? al(e, {
 			reference: {
 				tagName: t.tagName,
 				id: t.id
@@ -49353,41 +49352,41 @@ async function vl(e, t) {
 			targetPath: r
 		}) : [];
 	}));
-	return bl([...r.map((e, t) => ({
+	return wl([...r.map((e, t) => ({
 		record: L(e.referrer),
 		values: a[t]
-	})), ...n.flatMap((e) => yl({
+	})), ...n.flatMap((e) => Cl({
 		element: e,
 		paths: i
 	}))]);
 }
-function yl(e) {
+function Cl(e) {
 	let { element: t, paths: n } = e;
 	if (!t.ownPath) return [];
-	let r = $c({
+	let r = rl({
 		tagName: t.record.tagName,
 		follows: "self"
 	}), i = n.get(t.record.id);
 	return !r || !i ? [] : [{
 		record: t.record,
-		values: Qc({
+		values: nl({
 			derived: r,
 			sourcePath: i
 		})
 	}];
 }
-function bl(e) {
+function wl(e) {
 	let t = /* @__PURE__ */ new Map();
 	for (let { record: n, values: r } of e) {
-		let e = t.get(n.id), i = Uc(e?.attributes ?? n.attributes, r);
+		let e = t.get(n.id), i = qc(e?.attributes ?? n.attributes, r);
 		t.set(n.id, {
 			record: e?.record ?? n,
 			attributes: i
 		});
 	}
-	return [...t.values()].filter(({ record: e, attributes: t }) => t !== e.attributes).map(({ record: e, attributes: t }) => zc(e, t));
+	return [...t.values()].filter(({ record: e, attributes: t }) => t !== e.attributes).map(({ record: e, attributes: t }) => Uc(e, t));
 }
-async function xl(e, t) {
+async function Tl(e, t) {
 	let { records: n, lnodeIds: r, depth: i } = t, a = /* @__PURE__ */ new Map(), o = n.flatMap((e) => e.parent ? [{
 		startId: e.id,
 		parent: e.parent
@@ -49407,12 +49406,12 @@ async function xl(e, t) {
 	}
 	return a;
 }
-var Sl = new Map([...Kr].flatMap(([e, t]) => {
+var El = new Map([...Xr].flatMap(([e, t]) => {
 	let n = t.filter((e) => e.resolution === q.iedAddress);
 	return n.length > 0 ? [[e, n]] : [];
 }));
-async function Cl(e, t) {
-	let { record: n, pairs: r, lnode: i, targets: a } = t, o = { mappedLnPath: fr(U({
+async function Dl(e, t) {
+	let { record: n, pairs: r, lnode: i, targets: a } = t, o = { mappedLnPath: gr(U({
 		record: i,
 		defaults: "none"
 	})) }, s = {
@@ -49426,7 +49425,7 @@ async function Cl(e, t) {
 			defaults: "none",
 			fullObject: !0
 		})?.value, i = r ? a.get(r) : void 0;
-		!i || !t.targetTagNames.includes(i.tagName) || (c = await wl(e, {
+		!i || !t.targetTagNames.includes(i.tagName) || (c = await Ol(e, {
 			reference: s,
 			pair: t,
 			target: i,
@@ -49434,32 +49433,32 @@ async function Cl(e, t) {
 			attributes: c
 		}));
 	}
-	return c === n.attributes ? void 0 : zc(n, c);
+	return c === n.attributes ? void 0 : Uc(n, c);
 }
-async function wl(e, t) {
-	let { reference: n, pair: r, target: i, referrerContext: a, attributes: o } = t, s = await tl(e, {
+async function Ol(e, t) {
+	let { reference: n, pair: r, target: i, referrerContext: a, attributes: o } = t, s = await al(e, {
 		reference: n,
 		target: i,
 		referrerContext: a
 	});
-	return Uc(o, s.some((e) => e.name === r.pathAttr) ? s : [...s, {
+	return qc(o, s.some((e) => e.name === r.pathAttr) ? s : [...s, {
 		name: r.pathAttr,
 		value: void 0
 	}]);
 }
-async function Tl(e, t) {
+async function kl(e, t) {
 	let { lnodeIds: n } = t, r = [...n].map((e) => ({
 		tagName: "LNode",
 		id: e
-	})), i = [...Sl.keys()], a = await e.findDescendantsOfEach(r, { collect: i }), o = (await Promise.all([...Sl].map(async function([t, n]) {
-		return (await Gc(e, {
+	})), i = [...El.keys()], a = await e.findDescendantsOfEach(r, { collect: i }), o = (await Promise.all([...El].map(async function([t, n]) {
+		return (await Yc(e, {
 			tagName: t,
 			lookups: a.flatMap((e) => (e[t] ?? []).map((e) => [e]))
 		})).map((e) => ({
 			record: L(e),
 			pairs: n
 		}));
-	}))).flat(), s = await xl(e, {
+	}))).flat(), s = await Tl(e, {
 		records: o.map(({ record: e }) => e),
 		lnodeIds: n,
 		depth: 3
@@ -49473,7 +49472,7 @@ async function Tl(e, t) {
 		}] : [];
 	});
 }
-async function El(e, t) {
+async function Al(e, t) {
 	let { wanted: n } = t, r = [...new Set(n.map(({ uuid: e }) => e))], i = new Set(n.flatMap(({ pair: e }) => e.targetTagNames)), a = await Promise.all([...i].map(function(t) {
 		return e.any.findByAttributes({
 			tagName: t,
@@ -49494,38 +49493,87 @@ async function El(e, t) {
 	}
 	return o;
 }
-function Dl(e) {
+function jl(e) {
 	let { pendingOperations: t, id: n } = e;
 	return t.findLast((e) => e.newRecord?.id === n)?.newRecord;
 }
-async function Ol(e, t) {
+function Ml(e) {
+	let { wrapper: t, entries: n } = e;
+	if (n.length === 0) return [];
+	let r = new Set(n.map((e) => e.id)), i = L(t), a = {
+		...i,
+		children: i.children.filter((e) => !r.has(e.id))
+	};
+	return [...n.map((e) => ({
+		status: "deleted",
+		oldRecord: ge(L(e)),
+		newRecord: void 0
+	})), {
+		status: "updated",
+		oldRecord: ge(i),
+		newRecord: ge(a)
+	}];
+}
+function Nl(e) {
+	let { wrapperId: t, scdFile: n } = e;
+	return {
+		id: crypto.randomUUID(),
+		tagName: "MinRequestedSCDFile",
+		namespace: V.namespaces.default,
+		attributes: [
+			{
+				name: "fileType",
+				value: n.fileType
+			},
+			{
+				name: "fileUuid",
+				value: n.fileUuid
+			},
+			{
+				name: "version",
+				value: n.version
+			},
+			{
+				name: "revision",
+				value: n.revision
+			}
+		],
+		value: "",
+		parent: {
+			id: t,
+			tagName: "MinRequestedSCDFiles"
+		},
+		children: []
+	};
+}
+async function Pl(e, t) {
 	let { record: n } = t, r = n.tagName;
-	if (bn.has(r)) {
-		let t = await Pl(e, {
+	if (xn.has(r)) {
+		let t = await Bl(e, {
 			record: n,
 			tagName: "SubNetwork"
 		});
-		return t ? jl(e, { subNetworkId: t }) : [];
+		return t ? Ll(e, { subNetworkId: t }) : [];
 	}
-	if (yn.has(r)) {
+	if (bn.has(r)) {
 		if (r === "P" && (await e.findAncestors(n, { stopAtTagName: "ConnectedAP" })).some((e) => e.tagName === "PhysConn")) return [];
-		let t = await Ml(e, { record: n });
+		let t = await Rl(e, { record: n });
 		return t ? [t] : [];
 	}
-	if (vn.has(r)) {
-		let t = await kl(e, { record: n });
+	if (yn.has(r)) {
+		let t = await Fl(e, { record: n });
 		return t ? [t] : [];
 	}
 	return [];
 }
-async function kl(e, t) {
+async function Fl(e, t) {
 	let { record: n } = t, r = (await e.findAncestors(n, { stopAtTagName: "IED" })).find((e) => e.tagName === "IED");
 	return r ? {
 		tagName: "IED",
 		id: r.id
 	} : null;
 }
-async function Al(e, t) {
+async function Il(e, t) {
 	let { iedName: n } = t;
 	if (!n) return null;
 	let r = await e.findByAttributes({
@@ -49537,7 +49585,7 @@ async function Al(e, t) {
 		id: i.id
 	} : null;
 }
-async function jl(e, t) {
+async function Ll(e, t) {
 	let { subNetworkId: n } = t, r = await e.getChildren({
 		tagName: "SubNetwork",
 		id: n
@@ -49579,8 +49627,8 @@ async function jl(e, t) {
 		id: e
 	}));
 }
-async function Ml(e, t) {
-	let { record: n } = t, r = await Pl(e, {
+async function Rl(e, t) {
+	let { record: n } = t, r = await Bl(e, {
 		record: n,
 		tagName: "ConnectedAP"
 	});
@@ -49589,16 +49637,16 @@ async function Ml(e, t) {
 		tagName: "ConnectedAP",
 		id: r
 	});
-	return i ? Nl(e, { connectedAp: i }) : null;
+	return i ? zl(e, { connectedAp: i }) : null;
 }
-async function Nl(e, t) {
+async function zl(e, t) {
 	let { connectedAp: n } = t, r = H({
 		record: n,
 		name: "apUuid",
 		defaults: "none",
 		fullObject: !0
 	})?.value;
-	if (!r) return Al(e, { iedName: H({
+	if (!r) return Il(e, { iedName: H({
 		record: n,
 		name: "iedName"
 	}) });
@@ -49611,24 +49659,24 @@ async function Nl(e, t) {
 		id: i.parent.id
 	} : null;
 }
-async function Pl(e, t) {
+async function Bl(e, t) {
 	let { record: n, tagName: r } = t;
 	return n.tagName === r ? n.id : (await e.findAncestors(n, { stopAtTagName: r })).find((e) => e.tagName === r)?.id;
 }
-function Fl(e) {
+function Vl(e) {
 	let { operation: t } = e;
 	return t.status === "deleted" ? t.oldRecord : t.newRecord;
 }
-var Il = "name", Ll = "engRight", Rl = "intAddr", zl = "doName", Bl = "daName", Vl = "pServT", Hl = "serviceType";
-async function Ul(e) {
+var Hl = "name", Ul = "engRight", Wl = "intAddr", Gl = "doName", Kl = "daName", ql = "pServT", Jl = "serviceType";
+async function Yl(e) {
 	let t = await e.findByAttributes({
 		tagName: "IED",
-		attributes: { [Ll]: "fix" }
+		attributes: { [Ul]: "fix" }
 	});
 	return new Map(t.map(function(e) {
 		let t = H({
 			record: e,
-			name: Il,
+			name: Hl,
 			defaults: "none"
 		});
 		return [e.id, {
@@ -49638,7 +49686,7 @@ async function Ul(e) {
 		}];
 	}));
 }
-async function Wl(e, t) {
+async function Xl(e, t) {
 	let { records: n, fixedIeds: r, held: i = /* @__PURE__ */ new Map() } = t, a = /* @__PURE__ */ new Map();
 	if (r.size === 0 || n.length === 0) return a;
 	let o = n.map(function(e) {
@@ -49651,8 +49699,8 @@ async function Wl(e, t) {
 		i && a.set(e.id, i);
 	}), a;
 }
-new Set([...St.LN0, ...St.LN].filter((e) => "datSet" in Dt.byTag[e]));
-function Gl(e) {
+new Set([...Ct.LN0, ...Ct.LN].filter((e) => "datSet" in Ot.byTag[e]));
+function Zl(e) {
 	let { record: t, pairs: n, targetTagByUuid: r } = e, i = n.flatMap((e) => {
 		let n = H({
 			record: t,
@@ -49664,22 +49712,22 @@ function Gl(e) {
 	});
 	return [...new Set(i)];
 }
-function Kl(e) {
+function Ql(e) {
 	let { uuids: t, partsByUuid: n } = e;
 	return new Map(t.map((e) => [e, n.get(e)]));
 }
-function ql(e) {
-	let { record: t } = e, n = Yo(e);
-	if (n) return Jl({
+function $l(e) {
+	let { record: t } = e, n = $o(e);
+	if (n) return eu({
 		record: t,
 		write: n
 	});
 }
-function Jl(e) {
-	let { record: t, write: n } = e, r = Xo({
+function eu(e) {
+	let { record: t, write: n } = e, r = es({
 		record: t,
 		write: n
-	}), i = zc(t, r.attributes);
+	}), i = Uc(t, r.attributes);
 	return {
 		...i,
 		newRecord: {
@@ -49688,7 +49736,32 @@ function Jl(e) {
 		}
 	};
 }
-function Yl(e) {
+async function tu(e, t) {
+	let { ied: n, oldName: r, newName: i } = t;
+	return await wc(e, { ied: n }) === "specification" ? (await e.findByAttributes({
+		tagName: "LNodeSpecNaming",
+		attributes: { [Rt]: r }
+	})).flatMap((e) => {
+		let t = L(e);
+		return H({
+			record: t,
+			name: Rt,
+			defaults: "none",
+			fullObject: !0
+		})?.value === r ? [Uc(t, t.attributes.map((e) => e.name === Rt ? {
+			...e,
+			value: i
+		} : e))] : [];
+	}) : [];
+}
+async function nu(e, t) {
+	let { tagName: n, ied: r, oldName: i } = t;
+	return "attribute" in r ? e.findByAttributes({
+		tagName: n,
+		attributes: { [r.attribute]: i }
+	}) : e.getRecordsByTagName(n);
+}
+function ru(e) {
 	let { record: t, pairs: n, oldName: r, newName: i } = e;
 	if (n.some((e) => H({
 		record: t,
@@ -49697,7 +49770,7 @@ function Yl(e) {
 		fullObject: !0
 	}) !== void 0)) return;
 	let { ied: a } = n[0].tuple;
-	if (Ya({
+	if ($a({
 		role: a,
 		record: t,
 		ancestry: []
@@ -49709,51 +49782,59 @@ function Yl(e) {
 		value: i
 	};
 }
-var Xl = [
+function iu(e) {
+	return H({
+		record: e,
+		name: "name",
+		defaults: "none",
+		fullObject: !0
+	})?.value;
+}
+var au = [
 	"name",
 	"uuid",
 	"type"
 ];
-function Zl(e) {
+function ou(e) {
 	let t = U({
 		record: e.record,
 		defaults: "none"
 	}), n = {};
-	for (let e of Xl) {
+	for (let e of au) {
 		let r = t[e];
 		r && (n[e] = r);
 	}
 	return n;
 }
-var Ql = new Set([
+var su = new Set([
 	"",
 	"/",
 	"."
 ]);
-function $l(e) {
+function cu(e) {
 	let { renames: t, iedId: n } = e, r = e.value.trim(), i = t.filter(function({ from: e, withinIed: t }) {
-		return t !== void 0 && t !== n ? !1 : r.startsWith(e) && Ql.has(r.charAt(e.length));
+		return t !== void 0 && t !== n ? !1 : r.startsWith(e) && su.has(r.charAt(e.length));
 	});
 	if (i.length === 0) return;
 	let a = i.reduce((e, t) => t.from.length > e.from.length || t.from.length === e.from.length && t.withinIed !== void 0 && e.withinIed === void 0 ? t : e), o = a.to + r.slice(a.from.length);
 	return o === r ? void 0 : o;
 }
-function eu(e) {
+function lu(e) {
 	let { candidates: t, renames: n, types: r } = e;
 	return t.flatMap(function({ value: e, ancestry: t }) {
 		let [i] = t, a = t.at(-1);
 		if (i?.tagName !== "IED" || a?.tagName !== "DAI") return [];
-		let o = $l({
+		let o = cu({
 			value: e.value,
 			renames: n,
 			iedId: i.id
 		});
 		if (o === void 0) return [];
-		let s = tu({
+		let s = uu({
 			ancestry: t,
 			types: r
 		});
-		return s?.definition.bType !== "ObjRef" || !Hn({
+		return s?.definition.bType !== "ObjRef" || !Kn({
 			instance: a,
 			dataAttribute: s.record
 		}) ? [] : [{
@@ -49766,8 +49847,8 @@ function eu(e) {
 		}];
 	});
 }
-function tu(e) {
-	let { ancestry: t, types: n } = e, r = t.findIndex((e) => en.has(e.tagName));
+function uu(e) {
+	let { ancestry: t, types: n } = e, r = t.findIndex((e) => tn.has(e.tagName));
 	if (r < 0) return;
 	let i = { typeId: H({
 		record: t[r],
@@ -49786,84 +49867,95 @@ function tu(e) {
 		};
 	}, i).member;
 }
-async function nu(e, t) {
+async function du(e, t) {
+	let { communicationId: n } = t, r = await e.getChildren({
+		tagName: "Communication",
+		id: n
+	}, "SubNetwork"), i = [];
+	for (let t of r) {
+		let n = await Pl(e, { record: ge(L(t)) });
+		i.push(...n);
+	}
+	return i;
+}
+async function fu(e, t) {
 	let { record: n } = t;
-	if (n.children.some((e) => vn.has(e.tagName))) return !0;
+	if (n.children.some((e) => yn.has(e.tagName))) return !0;
 	for (let t of n.children) {
 		let n = await e.getRecord(t);
-		if (n && await nu(e, { record: we(L(n)) })) return !0;
+		if (n && await fu(e, { record: ge(L(n)) })) return !0;
 	}
 	return !1;
 }
-var ru = new Set([
+var pu = new Set([
 	"ReportControl",
 	"GSEControl",
 	"SampledValueControl"
 ]);
-function iu(e) {
-	return e.target.some((e) => ru.has(e));
+function mu(e) {
+	return e.target.some((e) => pu.has(e));
 }
-var au = [zl, Bl], ou = new Set([...X].flatMap(([e, t]) => t.some((e) => e.form === "tuple" && !e.followsOnly) && "uuid" in du(e) && au.some((t) => t in du(e)) ? [e] : [])), su = new Map([...ou].map((e) => [e, [...new Set([
-	...lu(e).flatMap(uu),
-	...au.filter((t) => t in du(e)),
-	..."serviceType" in du(e) ? [Hl] : []
-])]])), cu = new Map([...ou].flatMap((e) => {
-	let t = lu(e), n = new Set(t.filter((e) => !iu(e)).flatMap(uu)), r = [...new Set(t.filter(iu).flatMap(uu))].filter((e) => !n.has(e));
+var hu = [Gl, Kl], gu = new Set([...X].flatMap(([e, t]) => t.some((e) => e.form === "tuple" && !e.followsOnly) && "uuid" in xu(e) && hu.some((t) => t in xu(e)) ? [e] : [])), _u = new Map([...gu].map((e) => [e, [...new Set([
+	...yu(e).flatMap(bu),
+	...hu.filter((t) => t in xu(e)),
+	..."serviceType" in xu(e) ? [Jl] : []
+])]])), vu = new Map([...gu].flatMap((e) => {
+	let t = yu(e), n = new Set(t.filter((e) => !mu(e)).flatMap(bu)), r = [...new Set(t.filter(mu).flatMap(bu))].filter((e) => !n.has(e));
 	return r.length > 0 ? [[e, r]] : [];
 }));
-function lu(e) {
+function yu(e) {
 	return (X.get(e) ?? []).filter((e) => e.form === "tuple");
 }
-function uu(e) {
+function bu(e) {
 	return [e.uuid, ...e.names];
 }
-function du(e) {
-	return Dt.byTag[e] ?? {};
+function xu(e) {
+	return Ot.byTag[e] ?? {};
 }
-var fu = new Set([...xo, ...Co]), pu = hu({ wider: [on] }), mu = hu({ wider: [on, sn] });
-function hu(e) {
+var Su = new Set([...To, ...Do]), Cu = Tu({ wider: [sn] }), wu = Tu({ wider: [sn, cn] });
+function Tu(e) {
 	let { wider: t } = e;
-	return new Map([...fu].flatMap((e) => {
-		let n = (X.get(e) ?? []).filter((e) => e.form === "tuple"), r = n.filter((e) => e.target.includes(on)), i = n.filter((e) => !_u({
+	return new Map([...Su].flatMap((e) => {
+		let n = (X.get(e) ?? []).filter((e) => e.form === "tuple"), r = n.filter((e) => e.target.includes(sn)), i = n.filter((e) => !Du({
 			reference: e,
 			wider: t
 		}));
 		if (r.length === 0 || i.length === 0) return [];
-		let a = new Set(n.filter((e) => _u({
+		let a = new Set(n.filter((e) => Du({
 			reference: e,
 			wider: t
 		})).flatMap((e) => [e.uuid, ...e.names]));
 		return [[e, [...new Set(i.flatMap((e) => [e.uuid, ...e.names]))].filter((e) => !a.has(e))]];
 	}));
 }
-var gu = [...fu, ...ou];
-function _u(e) {
+var Eu = [...Su, ...gu];
+function Du(e) {
 	let { reference: t, wider: n } = e;
 	return t.target.some((e) => n.includes(e));
 }
-function vu(e) {
+function Ou(e) {
 	let { tagName: t, scope: n } = e;
-	return (n === "data" ? su : cu).get(t) ?? [];
+	return (n === "data" ? _u : vu).get(t) ?? [];
 }
-function yu(e) {
+function ku(e) {
 	let { record: t, scope: n } = e, r = H({
 		record: t,
-		name: Rl,
+		name: Wl,
 		defaults: "none"
 	});
 	return n === "data" && !r ? { effect: "deleted" } : {
 		effect: "cleared",
-		attributes: vu({
+		attributes: Ou({
 			tagName: t.tagName,
 			scope: n
 		})
 	};
 }
-function bu(e) {
+function Au(e) {
 	let { uuidTags: t } = e.subtree;
-	return gu.filter((e) => (X.get(e) ?? []).some((e) => e.target.some((e) => t.has(e))));
+	return Eu.filter((e) => (X.get(e) ?? []).some((e) => e.target.some((e) => t.has(e))));
 }
-function xu(e) {
+function ju(e) {
 	let { refRecord: t, subtree: n } = e, r = (X.get(t.tagName) ?? []).filter((e) => {
 		if (e.form !== "tuple" || e.followsOnly) return !1;
 		let r = H({
@@ -49874,22 +49966,22 @@ function xu(e) {
 		return !!r && n.byUuid.has(r);
 	});
 	if (r.length === 0) return;
-	let i = Su({
+	let i = Mu({
 		refRecord: t,
 		named: r,
 		subtree: n
 	});
-	if (fu.has(t.tagName)) return {
-		...Cu({
+	if (Su.has(t.tagName)) return {
+		...Nu({
 			refRecord: t,
 			named: r,
 			subtree: n
 		}),
 		...i
 	};
-	let a = yu({
+	let a = ku({
 		record: t,
-		scope: r.every(iu) ? "control-block" : "data"
+		scope: r.every(mu) ? "control-block" : "data"
 	});
 	return a.effect === "deleted" ? {
 		record: t,
@@ -49903,7 +49995,7 @@ function xu(e) {
 		...i
 	} : void 0;
 }
-function Su(e) {
+function Mu(e) {
 	let { refRecord: t, named: n, subtree: r } = e;
 	for (let e of n) {
 		let n = H({
@@ -49915,12 +50007,12 @@ function Su(e) {
 	}
 	return {};
 }
-function Cu(e) {
+function Nu(e) {
 	let { refRecord: t, named: n, subtree: r } = e, i = {
 		record: t,
 		effect: "deleted",
 		attributes: /* @__PURE__ */ new Set()
-	}, a = pu.get(t.tagName), o = mu.get(t.tagName);
+	}, a = Cu.get(t.tagName), o = wu.get(t.tagName);
 	if (!a || !o || r.iedNames.has(t.value.trim())) return i;
 	let s = new Set(n.flatMap((e) => {
 		let n = H({
@@ -49928,7 +50020,7 @@ function Cu(e) {
 			name: e.uuid,
 			defaults: "none"
 		}), i = r.byUuid.get(n);
-		return i ? wu({
+		return i ? Pu({
 			record: i,
 			subtree: r
 		}) : [];
@@ -49939,33 +50031,33 @@ function Cu(e) {
 		attributes: new Set(s.has("LDevice") ? a : o)
 	};
 }
-function wu(e) {
+function Pu(e) {
 	let { record: t, subtree: n } = e, r = t.parent ? n.byId.get(t.parent.id) : void 0;
-	return [t.tagName, ...r ? wu({
+	return [t.tagName, ...r ? Pu({
 		record: r,
 		subtree: n
 	}) : []];
 }
-var Tu = V.definition, Eu = new Set(Object.entries(Tu).filter(([, e]) => e.attributes.sequence.includes("datSet")).map(([e]) => e));
-function Du(e) {
+var Fu = V.definition, Iu = new Set(Object.entries(Fu).filter(([, e]) => e.attributes.sequence.includes("datSet")).map(([e]) => e)), Lu = 1e4;
+function Ru(e) {
 	let { value: t, step: n } = e, r = t !== void 0 && /^\d+$/.test(t) ? Number(t) : NaN;
 	return !Number.isInteger(r) || r < 0 || r > 4294967295 ? { refusal: "invalid" } : r > 4294967295 - n ? { refusal: "overflow" } : { next: String(r + n) };
 }
-function Ou(e) {
+function zu(e) {
 	let { dataSetName: t, blocks: n } = e;
 	return n.flatMap((e) => {
-		if (!ru.has(e.tagName) || H({
+		if (!pu.has(e.tagName) || H({
 			record: e,
 			name: "datSet",
 			defaults: "none"
 		}) !== t) return [];
-		let n = Du({
+		let n = Ru({
 			value: H({
 				record: e,
 				name: "confRev",
 				defaults: "none"
 			}),
-			step: 1
+			step: Lu
 		});
 		return "next" in n ? [{
 			block: e,
@@ -49973,12 +50065,12 @@ function Ou(e) {
 		}] : [];
 	});
 }
-function ku(e) {
-	let { dataSetName: t, blocks: n } = e, r = new Map(Ou({
+function Bu(e) {
+	let { dataSetName: t, blocks: n } = e, r = new Map(zu({
 		dataSetName: t,
 		blocks: n
 	}).map((e) => [e.block.id, e.confRev]));
-	return n.flatMap((e) => Eu.has(e.tagName) && H({
+	return n.flatMap((e) => Iu.has(e.tagName) && H({
 		record: e,
 		name: "datSet",
 		defaults: "none"
@@ -49987,8 +50079,8 @@ function ku(e) {
 		confRev: r.get(e.id)
 	}] : []);
 }
-async function Au(e, t) {
-	let { emptiesContainers: n, kept: r } = t, i = await Wu(e, {
+async function Vu(e, t) {
+	let { emptiesContainers: n, kept: r } = t, i = await td(e, {
 		records: t.roots,
 		stays: t.stays
 	}), a = /* @__PURE__ */ new Map();
@@ -50005,7 +50097,7 @@ async function Au(e, t) {
 		fixedKept: /* @__PURE__ */ new Map()
 	}, s = i;
 	for (; s.length > 0;) {
-		let t = await ju(e, {
+		let t = await Hu(e, {
 			subtree: s,
 			state: o,
 			emptiesContainers: n,
@@ -50025,25 +50117,25 @@ async function Au(e, t) {
 		fixedKept: [...f.values()].filter((e) => !c.has(e.record.id))
 	};
 }
-async function ju(e, t) {
-	let { subtree: n, emptiesContainers: r, kept: i } = t, a = await Iu(e, {
-		orphans: await Ju({
+async function Hu(e, t) {
+	let { subtree: n, emptiesContainers: r, kept: i } = t, a = await qu(e, {
+		orphans: await ad({
 			subtree: n,
 			query: e
 		}),
 		gone: t.state.gone
-	}), o = Mu({
+	}), o = Uu({
 		state: t.state,
 		kept: a.kept
 	});
-	return await Pu(e, await Nu(e, {
+	return await Gu(e, await Wu(e, {
 		orphans: a.writable,
 		state: o,
 		emptiesContainers: r,
 		kept: i
 	}));
 }
-function Mu(e) {
+function Uu(e) {
 	let t = new Map(e.state.fixedKept);
 	for (let n of e.kept) t.get(n.record.id)?.effect !== "deleted" && t.set(n.record.id, n);
 	return {
@@ -50051,10 +50143,10 @@ function Mu(e) {
 		fixedKept: t
 	};
 }
-async function Nu(e, t) {
+async function Wu(e, t) {
 	let { state: n, emptiesContainers: r, kept: i } = t, a = new Set(n.gone), o = new Map(n.causeById), s = new Map(n.deleted), c = new Map(n.cleared);
 	function l(e, t) {
-		let n = Fu({
+		let n = Ku({
 			causeById: o,
 			id: e,
 			causeId: t
@@ -50066,14 +50158,14 @@ async function Nu(e, t) {
 		let { id: t } = n.record;
 		if (a.has(t)) continue;
 		if (l(t, n.cause), n.effect === "cleared") {
-			Ku({
+			rd({
 				cleared: c,
 				orphaned: n
 			});
 			continue;
 		}
 		if (a.add(t), s.set(t, n.record), u.push(n.record), !r) continue;
-		let f = await Lu(e, {
+		let f = await Ju(e, {
 			record: n.record,
 			gone: a,
 			kept: i
@@ -50093,20 +50185,20 @@ async function Nu(e, t) {
 		containers: d
 	};
 }
-async function Pu(e, t) {
+async function Gu(e, t) {
 	let { state: n, references: r, containers: i } = t, a = new Set(n.gone), o = new Map(n.within), s = new Map(n.causeById);
 	function c(e, t) {
-		let n = Fu({
+		let n = Ku({
 			causeById: s,
 			id: e,
 			causeId: t
 		});
 		n && s.set(e, n);
 	}
-	let l = await Wu(e, { records: r });
-	for (let e of Gu(l)) a.add(e.id), o.set(e.id, e);
+	let l = await td(e, { records: r });
+	for (let e of nd(l)) a.add(e.id), o.set(e.id, e);
 	for (let e of l) e.parent && c(e.id, s.get(e.parent.id));
-	let u = (await Wu(e, { records: [...i] })).filter((e) => !a.has(e.id) && !n.deleted.has(e.id));
+	let u = (await td(e, { records: [...i] })).filter((e) => !a.has(e.id) && !n.deleted.has(e.id));
 	for (let e of u) a.add(e.id), o.set(e.id, e), e.parent && c(e.id, s.get(e.parent.id));
 	return {
 		state: {
@@ -50122,17 +50214,17 @@ async function Pu(e, t) {
 		]
 	};
 }
-function Fu(e) {
+function Ku(e) {
 	let { causeById: t, id: n, causeId: r } = e;
 	if (!(!r || t.has(n))) return t.get(r) ?? r;
 }
-async function Iu(e, t) {
+async function qu(e, t) {
 	let n = t.orphans.filter((e) => !t.gone.has(e.record.id));
 	if (n.length === 0) return {
 		writable: [],
 		kept: []
 	};
-	let r = await Ul(e), i = await Wl(e, {
+	let r = await Yl(e), i = await Xl(e, {
 		records: n.map((e) => e.record),
 		fixedIeds: r
 	}), a = {
@@ -50148,11 +50240,11 @@ async function Iu(e, t) {
 	}
 	return a;
 }
-async function Lu(e, t) {
+async function Ju(e, t) {
 	let { gone: n, kept: r } = t, i = [], a = t.record.parent;
-	for (; a && On.has(a.tagName) && !n.has(a.id) && !r?.has(a.id);) {
+	for (; a && Mn.has(a.tagName) && !n.has(a.id) && !r?.has(a.id);) {
 		let t = await e.getRecord(a);
-		if (!t || !Fn({
+		if (!t || !zn({
 			record: t,
 			gone: n
 		})) break;
@@ -50160,11 +50252,11 @@ async function Lu(e, t) {
 	}
 	return i;
 }
-async function Ru(e, t) {
+async function Yu(e, t) {
 	let { cascade: n, deletedRoots: r, pending: i, raised: a, deletedElsewhere: o = [] } = t, s = [];
 	for (let e of n.cleared) {
 		let t = i?.get(e.record.id) ?? L(e.record);
-		s.push(Qu({
+		s.push(ld({
 			record: t,
 			attributes: e.attributes
 		}));
@@ -50175,24 +50267,24 @@ async function Ru(e, t) {
 		oldRecord: L(e),
 		newRecord: void 0
 	});
-	let l = await qu(e, {
+	let l = await id(e, {
 		deleted: c,
 		gone: n.gone,
 		pending: i
 	}), u = new Map(i);
 	for (let e of l) e.status === "updated" && u.set(e.newRecord.id, e.newRecord);
-	let d = await Bu(e, {
+	let d = await Zu(e, {
 		deleted: [...o, ...c],
 		gone: n.gone,
 		pending: u,
 		raised: a
 	});
-	return s.push(...zu({
+	return s.push(...Xu({
 		first: l,
 		last: d
 	})), s;
 }
-function zu(e) {
+function Xu(e) {
 	let { first: t, last: n } = e, r = new Map(n.flatMap((e) => e.status === "updated" ? [[e.newRecord.id, e]] : []));
 	return [...t.map((e) => {
 		let t = e.status === "updated" ? r.get(e.newRecord.id) : void 0;
@@ -50203,48 +50295,48 @@ function zu(e) {
 		});
 	}), ...r.values()];
 }
-async function Bu(e, t) {
-	let { deleted: n, gone: r, pending: i, raised: a = /* @__PURE__ */ new Set() } = t, o = await Hu(e, {
+async function Zu(e, t) {
+	let { deleted: n, gone: r, pending: i, raised: a = /* @__PURE__ */ new Set() } = t, o = await $u(e, {
 		refs: n.flatMap((e) => e.tagName === "FCDA" && e.parent && !r.has(e.parent.id) ? [e.parent] : []),
 		pending: i
-	}), s = n.filter((e) => e.tagName === "DataSet" && e.parent && !r.has(e.parent.id)), c = await Hu(e, {
-		refs: (await Hu(e, {
+	}), s = n.filter((e) => e.tagName === "DataSet" && e.parent && !r.has(e.parent.id)), c = await $u(e, {
+		refs: (await $u(e, {
 			refs: [...o, ...s].flatMap((e) => e.parent && !r.has(e.parent.id) ? [e.parent] : []),
 			pending: i
-		})).flatMap((e) => e.children.filter((e) => Eu.has(e.tagName) && !r.has(e.id))),
+		})).flatMap((e) => e.children.filter((e) => Iu.has(e.tagName) && !r.has(e.id))),
 		pending: i
 	});
 	function l(e) {
 		return c.filter((t) => t.parent?.id === e.parent?.id);
 	}
-	let u = o.flatMap((e) => Ou({
+	let u = o.flatMap((e) => zu({
 		dataSetName: H({
 			record: e,
 			name: "name",
 			defaults: "none"
 		}),
 		blocks: l(e)
-	}).filter(({ block: e }) => !a.has(e.id)).map(({ block: e, confRev: t }) => Vu({
+	}).filter(({ block: e }) => !a.has(e.id)).map(({ block: e, confRev: t }) => Qu({
 		block: e,
 		confRev: t,
 		datSetRemoved: !1
-	}))), d = s.flatMap((e) => ku({
+	}))), d = s.flatMap((e) => Bu({
 		dataSetName: H({
 			record: e,
 			name: "name",
 			defaults: "none"
 		}),
 		blocks: l(e)
-	}).map(({ block: e, confRev: t }) => Vu({
+	}).map(({ block: e, confRev: t }) => Qu({
 		block: e,
 		confRev: a.has(e.id) ? void 0 : t,
 		datSetRemoved: !0
 	})));
 	return [...u, ...d];
 }
-function Vu(e) {
+function Qu(e) {
 	let { block: t, confRev: n, datSetRemoved: r } = e, i = t;
-	return zc(i, Uc(i.attributes, [...n === void 0 ? [] : [{
+	return Uc(i, qc(i.attributes, [...n === void 0 ? [] : [{
 		name: "confRev",
 		value: n
 	}], ...r ? [{
@@ -50252,18 +50344,18 @@ function Vu(e) {
 		value: void 0
 	}] : []]));
 }
-async function Hu(e, t) {
+async function $u(e, t) {
 	let { pending: n } = t, r = [...new Map(t.refs.flatMap((e) => e.id ? [[e.id, e]] : [])).values()], i = r.filter((e) => !n?.has(e.id ?? "")), a = i.length > 0 ? await e.getRecords(i) : [];
 	return [...r.flatMap((e) => {
 		let t = n?.get(e.id ?? "");
 		return t ? [t] : [];
 	}), ...a.flatMap((e) => e ? [L(e)] : [])];
 }
-async function Uu(e, t) {
-	let n = await Wu(e, { records: t.records });
+async function ed(e, t) {
+	let n = await td(e, { records: t.records });
 	return new Set(n.map((e) => e.id));
 }
-async function Wu(e, t) {
+async function td(e, t) {
 	let n = new Set(t.stays), r = [], i = [];
 	for (let e of t.records) n.has(e.id) || (n.add(e.id), i.push(e));
 	for (; i.length > 0;) {
@@ -50275,18 +50367,18 @@ async function Wu(e, t) {
 	}
 	return r;
 }
-function Gu(e) {
+function nd(e) {
 	let t = new Set(e.map((e) => e.id));
 	return e.filter((e) => e.parent !== null && t.has(e.parent.id));
 }
-function Ku(e) {
+function rd(e) {
 	let { cleared: t, orphaned: n } = e, r = t.get(n.record.id), i = new Set([...r?.attributes ?? [], ...n.attributes]);
 	t.set(n.record.id, {
 		...n,
 		attributes: i
 	});
 }
-async function qu(e, t) {
+async function id(e, t) {
 	let { deleted: n, gone: r, pending: i } = t, a = /* @__PURE__ */ new Map();
 	for (let e of n) {
 		let { parent: t } = e;
@@ -50308,7 +50400,7 @@ async function qu(e, t) {
 	}
 	return l;
 }
-async function Ju(e) {
+async function ad(e) {
 	let { subtree: t, query: n } = e, r = /* @__PURE__ */ new Set(), i = /* @__PURE__ */ new Set(), a = /* @__PURE__ */ new Map(), o = /* @__PURE__ */ new Set();
 	for (let e of t) {
 		r.add(e.id);
@@ -50330,29 +50422,29 @@ async function Ju(e) {
 		iedNames: o,
 		uuidTags: new Set([...a.values()].map((e) => e.tagName))
 	}, c = [];
-	for (let { refTagName: e, refRecords: t } of await Yu(n, { subtreeUuids: i })) {
+	for (let { refTagName: e, refRecords: t } of await od(n, { subtreeUuids: i })) {
 		let n = W[e];
 		for (let i of t) {
 			if (r.has(i.id)) continue;
-			let { attributes: t, cause: o } = Zu({
+			let { attributes: t, cause: o } = cd({
 				refPairs: n,
 				refRecord: i,
 				byUuid: a
 			});
 			t.size !== 0 && c.push({
 				record: i,
-				effect: Xu({ tagName: e }),
+				effect: sd({ tagName: e }),
 				attributes: t,
 				...o ? { cause: o } : {}
 			});
 		}
 	}
-	let l = await Promise.all(bu({ subtree: s }).map(function(e) {
+	let l = await Promise.all(Au({ subtree: s }).map(function(e) {
 		return n.getRecordsByTagName(e);
 	}));
 	for (let e of l.flat()) {
 		if (r.has(e.id)) continue;
-		let t = xu({
+		let t = ju({
 			refRecord: e,
 			subtree: s
 		});
@@ -50360,8 +50452,8 @@ async function Ju(e) {
 	}
 	return c;
 }
-async function Yu(e, t) {
-	let n = [...t.subtreeUuids], r = fn.flatMap((e) => W[e].map((t) => ({
+async function od(e, t) {
+	let n = [...t.subtreeUuids], r = pn.flatMap((e) => W[e].map((t) => ({
 		refTagName: e,
 		uuidAttribute: t.attribute.uuid
 	}))), i = await Promise.all(r.map(function({ refTagName: t, uuidAttribute: r }) {
@@ -50370,20 +50462,20 @@ async function Yu(e, t) {
 			attributes: { [r]: n }
 		});
 	}));
-	return Promise.all(fn.map(async function(t) {
+	return Promise.all(pn.map(async function(t) {
 		return {
 			refTagName: t,
-			refRecords: await Gc(e, {
+			refRecords: await Yc(e, {
 				tagName: t,
 				lookups: i.filter((e, n) => r[n].refTagName === t)
 			})
 		};
 	}));
 }
-function Xu(e) {
-	return dn.has(e.tagName) ? "cleared" : "deleted";
+function sd(e) {
+	return fn.has(e.tagName) ? "cleared" : "deleted";
 }
-function Zu(e) {
+function cd(e) {
 	let { refPairs: t, refRecord: n, byUuid: r } = e, i = /* @__PURE__ */ new Set(), a;
 	for (let e of t) {
 		let t = H({
@@ -50401,7 +50493,7 @@ function Zu(e) {
 		cause: a
 	};
 }
-function Qu(e) {
+function ld(e) {
 	let { record: t, attributes: n } = e, r = t.attributes.filter((e) => !n.has(e.name));
 	return {
 		status: "updated",
@@ -50412,19 +50504,19 @@ function Qu(e) {
 		})
 	};
 }
-function $u(e) {
-	let { roots: t, cascade: n } = e, r = new Set(t.map((e) => e.id)), i = e.read ?? nd({
+function ud(e) {
+	let { roots: t, cascade: n } = e, r = new Set(t.map((e) => e.id)), i = e.read ?? pd({
 		roots: t,
 		cascade: n
 	}), a = new Set([...n.deleted, ...n.within].map((e) => e.id)), o = [];
-	for (let e of n.deleted) r.has(e.id) || rd({
+	for (let e of n.deleted) r.has(e.id) || md({
 		record: e,
 		rootIds: r,
 		read: i
 	}) || e.parent && a.has(e.parent.id) || o.push({
 		record: e,
 		effect: "deleted",
-		rootId: id({
+		rootId: hd({
 			id: e.id,
 			cascade: n,
 			rootIds: r,
@@ -50437,7 +50529,7 @@ function $u(e) {
 		o.push({
 			record: t,
 			effect: "cleared",
-			rootId: id({
+			rootId: hd({
 				id: t.id,
 				cascade: n,
 				rootIds: r,
@@ -50446,7 +50538,7 @@ function $u(e) {
 			holds: []
 		});
 	}
-	let s = ed({
+	let s = dd({
 		topIds: new Set(o.flatMap((e) => e.effect === "deleted" ? [e.record.id] : [])),
 		records: [...n.deleted, ...n.within],
 		rootIds: r,
@@ -50457,15 +50549,15 @@ function $u(e) {
 		holds: s.get(e.record.id) ?? []
 	}));
 }
-function ed(e) {
+function dd(e) {
 	let { topIds: t, records: n, rootIds: r, read: i } = e, a = /* @__PURE__ */ new Map();
 	for (let e of n) {
-		if (t.has(e.id) || r.has(e.id) || rd({
+		if (t.has(e.id) || r.has(e.id) || md({
 			record: e,
 			rootIds: r,
 			read: i
 		})) continue;
-		let n = rd({
+		let n = md({
 			record: e,
 			rootIds: t,
 			read: i
@@ -50476,14 +50568,14 @@ function ed(e) {
 	}
 	return a;
 }
-function td(e) {
-	let { roots: t, cascade: n } = e, r = new Set(t.map((e) => e.id)), i = e.read ?? nd({
+function fd(e) {
+	let { roots: t, cascade: n } = e, r = new Set(t.map((e) => e.id)), i = e.read ?? pd({
 		roots: t,
 		cascade: n
 	}), a = /* @__PURE__ */ new Map();
 	for (let e of [...n.deleted, ...n.within]) {
 		if (r.has(e.id)) continue;
-		let t = rd({
+		let t = md({
 			record: e,
 			rootIds: r,
 			read: i
@@ -50494,7 +50586,7 @@ function td(e) {
 	}
 	return a;
 }
-function nd(e) {
+function pd(e) {
 	let { roots: t, cascade: n } = e;
 	return new Map([
 		...t,
@@ -50502,43 +50594,43 @@ function nd(e) {
 		...n.within
 	].map((e) => [e.id, e]));
 }
-function rd(e) {
+function md(e) {
 	let { rootIds: t, read: n } = e, r = e.record.parent;
 	for (; r;) {
 		if (t.has(r.id)) return r.id;
 		r = n.get(r.id)?.parent ?? null;
 	}
 }
-function id(e) {
+function hd(e) {
 	let { id: t, cascade: n, rootIds: r, read: i } = e, a = n.causeById.get(t);
 	if (!a) return;
 	if (r.has(a)) return a;
 	let o = i.get(a);
-	return o ? rd({
+	return o ? md({
 		record: o,
 		rootIds: r,
 		read: i
 	}) : void 0;
 }
-async function ad(e) {
-	let { query: t, names: n, pending: r } = e, i = new Set(e.gone), a = e.reads ?? od(t), o = [], s = ud(n);
+async function gd(e) {
+	let { query: t, names: n, pending: r } = e, i = new Set(e.gone), a = e.reads ?? _d(t), o = [], s = xd(n);
 	for (; s.size > 0;) {
-		let e = await dd({
+		let e = await Sd({
 			reads: a,
 			judged: s,
 			goneIds: i,
 			pending: r
 		});
 		if (e.length === 0) break;
-		let n = gd({
+		let n = Dd({
 			roots: e,
-			subtree: await Wu(t, { records: e })
+			subtree: await td(t, { records: e })
 		}), c = /* @__PURE__ */ new Map();
 		for (let e of n) {
 			o.push(e);
 			for (let t of e.records) {
 				i.add(t.id);
-				for (let [e, n] of sd(t)) cd({
+				for (let [e, n] of vd(t)) yd({
 					names: c,
 					targets: n,
 					name: e
@@ -50552,16 +50644,16 @@ async function ad(e) {
 		gone: i
 	};
 }
-function od(e) {
+function _d(e) {
 	return {
 		query: e,
 		byTag: /* @__PURE__ */ new Map()
 	};
 }
-function sd(e) {
-	let t = /* @__PURE__ */ new Map(), n = e ? Xr.get(e.tagName) : void 0;
+function vd(e) {
+	let t = /* @__PURE__ */ new Map(), n = e ? ei.get(e.tagName) : void 0;
 	if (!e || !n) return t;
-	let r = Fr[e.tagName];
+	let r = zr[e.tagName];
 	for (let i of n) {
 		let n = H({
 			record: e,
@@ -50575,58 +50667,58 @@ function sd(e) {
 	}
 	return t;
 }
-function cd(e) {
+function yd(e) {
 	let { names: t, targets: n, name: r } = e;
 	for (let e of n) {
 		let n = t.get(e) ?? /* @__PURE__ */ new Set();
 		n.add(r), t.set(e, n);
 	}
 }
-function ld(e) {
+function bd(e) {
 	let t = /* @__PURE__ */ new Map();
 	for (let [n, r] of e) for (let e of r) t.set(e, [...t.get(e) ?? [], n]);
 	return t;
 }
-function ud(e) {
+function xd(e) {
 	let t = /* @__PURE__ */ new Map();
-	for (let [n, r] of e) cd({
+	for (let [n, r] of e) yd({
 		names: t,
 		targets: new Set(r),
 		name: n
 	});
 	return t;
 }
-async function dd(e) {
+async function Sd(e) {
 	let { reads: t, judged: n, goneIds: r, pending: i } = e, { perf: a } = t.query;
-	a.start(Lc);
+	a.start(Vc);
 	let o;
 	try {
-		o = await fd({
+		o = await Cd({
 			reads: t,
 			judged: n,
 			goneIds: r
 		});
 	} finally {
-		a.stop(Lc);
+		a.stop(Vc);
 	}
 	if (o.length === 0) return [];
-	a.start(Rc);
+	a.start(Hc);
 	let s;
 	try {
-		s = await pd({
+		s = await wd({
 			reads: t,
 			candidates: o,
 			goneIds: r,
 			pending: i
 		});
 	} finally {
-		a.stop(Rc);
+		a.stop(Hc);
 	}
 	return o.filter(({ record: e, typeId: t }) => !s.get(e.tagName)?.has(t)).map(({ record: e }) => e);
 }
-async function fd(e) {
+async function Cd(e) {
 	let { reads: t, judged: n, goneIds: r } = e, i = [];
-	for (let [e, a] of n) for (let n of await hd({
+	for (let [e, a] of n) for (let n of await Ed({
 		reads: t,
 		tagName: e
 	})) {
@@ -50643,20 +50735,20 @@ async function fd(e) {
 	}
 	return i;
 }
-async function pd(e) {
+async function wd(e) {
 	let { reads: t, candidates: n, goneIds: r, pending: i } = e, a = /* @__PURE__ */ new Map();
-	for (let { record: e, typeId: t } of n) cd({
+	for (let { record: e, typeId: t } of n) yd({
 		names: a,
 		targets: new Set([e.tagName]),
 		name: t
 	});
 	let o = /* @__PURE__ */ new Map();
-	for (let [e, n] of a) for (let a of Zr.get(e) ?? []) {
-		let s = await hd({
+	for (let [e, n] of a) for (let a of ti.get(e) ?? []) {
+		let s = await Ed({
 			reads: t,
 			tagName: a.refTagName
 		});
-		for (let t of md({
+		for (let t of Td({
 			read: s,
 			tagName: a.refTagName,
 			pending: i
@@ -50667,7 +50759,7 @@ async function pd(e) {
 				name: a.attribute,
 				defaults: "none"
 			});
-			i && n.has(i) && cd({
+			i && n.has(i) && yd({
 				names: o,
 				targets: new Set([e]),
 				name: i
@@ -50676,19 +50768,19 @@ async function pd(e) {
 	}
 	return o;
 }
-function md(e) {
+function Td(e) {
 	let { read: t, tagName: n, pending: r } = e;
 	if (!r || r.size === 0) return [...t];
 	let i = new Set(t.map((e) => e.id)), a = t.map((e) => r.get(e.id) ?? e), o = [...r.values()].filter((e) => e.tagName === n && !i.has(e.id));
 	return [...a, ...o];
 }
-function hd(e) {
+function Ed(e) {
 	let { reads: t, tagName: n } = e, r = t.byTag.get(n);
 	if (r) return r;
 	let i = t.query.getRecordsByTagName(n);
 	return t.byTag.set(n, i), i;
 }
-function gd(e) {
+function Dd(e) {
 	let { roots: t, subtree: n } = e, r = /* @__PURE__ */ new Map(), i = /* @__PURE__ */ new Map();
 	for (let e of t) r.set(e.id, {
 		root: e,
@@ -50703,26 +50795,742 @@ function gd(e) {
 	}
 	return [...r.values()];
 }
-new Set(St.DataTypeTemplates);
-var _d = new Set([
+new Set(Ct.DataTypeTemplates), me({ name: "commitPrune" });
+function Od(e) {
+	let { refusal: t } = e;
+	return l(hs[t.key], {
+		meta: t.meta,
+		detail: t.detail
+	});
+}
+function kd(e) {
+	return e.targetByAttribute !== void 0 && e.tuple.controlBlock !== void 0;
+}
+function Ad(e) {
+	let { pairs: t, kind: n } = e;
+	return t.find((e) => Ra(e.tuple) === n);
+}
+var jd = Ba.get("cb") ?? [], Md = Nd();
+function Nd() {
+	let e = Ad({
+		pairs: G.ExtRef,
+		kind: "cb"
+	});
+	return h(e && kd(e), {
+		key: "ASSERTION_FAILED",
+		detail: "an ExtRef names the control block publishing its signal"
+	}), e;
+}
+var Pd = "eng-right-fix", Fd = "buffered", Id = "indexed", Ld = "ReportControl", Rd = "ClientLN", zd = new Set(["true", "1"]), Bd = new Set(["false", "0"]);
+function Vd(e) {
+	let { extRef: t, iedSection: n } = e, { ancestry: r } = t, i = Ud({
+		ancestry: r,
+		tagNames: Rc
+	}), a = Ud({
+		ancestry: r,
+		tagNames: zc
+	}), o = Ud({
+		ancestry: r,
+		tagNames: Lc
+	});
+	return {
+		ied: Xa({ ancestry: r }),
+		logicalDevice: a && Wd({
+			record: a,
+			ancestry: r
+		}),
+		logicalNode: o && Wd({
+			record: o,
+			ancestry: r
+		}),
+		accessPointUuids: n.accessPointUuidsByIed.get(t.ied.id) ?? /* @__PURE__ */ new Set(),
+		uuids: {
+			ld: a && n.uuidById.get(a.id),
+			ln: o && n.uuidById.get(o.id)
+		},
+		accessPointLogicalNode: i && o && !a ? Hd({
+			accessPoint: i,
+			logicalNode: o,
+			ancestry: r
+		}) : void 0
+	};
+}
+function Hd(e) {
+	let { accessPoint: t, logicalNode: n, ancestry: r } = e, i = Ga({
+		record: t,
+		ancestry: r.slice(0, r.indexOf(t))
+	}), a = Ga({
+		record: n,
+		ancestry: r.slice(0, r.indexOf(n))
+	});
+	if (a?.lnClass) return {
+		accessPoint: i?.accessPoint,
+		logicalNode: tr({
+			prefix: a.prefix,
+			lnClass: a.lnClass,
+			inst: a.lnInst
+		})
+	};
+}
+function Ud(e) {
+	return e.ancestry.findLast((t) => e.tagNames.includes(t.tagName));
+}
+function Wd(e) {
+	let { record: t, ancestry: n } = e;
+	return Ua({
+		record: t,
+		ancestry: n.slice(0, n.indexOf(t))
+	});
+}
+var Gd = new Set(jd.flatMap((e) => Tt[e]).filter((e) => e in G)), Kd = [
+	"ln",
+	"ld",
+	"ap"
+];
+Kd[Kd.length - 1];
+var qd = Jd();
+function Jd() {
+	let e = Ad({
+		pairs: G.IEDName,
+		kind: "ap"
+	});
+	return h(e?.tuple.accessPoint, {
+		key: "ASSERTION_FAILED",
+		detail: "an IEDName names the access point it registers"
+	}), e.tuple.accessPoint;
+}
+async function Yd(e) {
+	let { context: t, registration: n, subscriber: r } = e, { record: i } = n, a = G[i.tagName] ?? [], o = [];
+	for (let e of a) {
+		let a = Ra(e.tuple), s = Kd.find((e) => e === a);
+		s && eo({
+			record: i,
+			pair: e
+		}) && await Xd({
+			context: t,
+			pair: e,
+			names: s,
+			registration: n,
+			subscriber: r
+		}) && o.push(s);
+	}
+	return Kd.find((e) => o.includes(e));
+}
+async function Xd(e) {
+	let { context: t, pair: n, names: r, registration: i, subscriber: a } = e, { record: o, ancestry: s } = i, c = H({
+		record: o,
+		name: n.attribute.uuid,
+		defaults: "none"
+	});
+	return c ? a === void 0 || Zd({
+		uuid: c,
+		names: r,
+		subscriber: a
+	}) : r === "ap" ? $d({
+		value: $a({
+			role: n.tuple.ied,
+			record: o,
+			ancestry: s
+		}),
+		expected: a?.ied,
+		subscriber: a
+	}) : r === "ld" ? $d({
+		value: no({
+			pair: n,
+			record: o,
+			ancestry: s
+		}),
+		expected: a?.logicalDevice,
+		subscriber: a
+	}) : a?.accessPointLogicalNode ? Qd({
+		context: t,
+		pair: n,
+		registration: i,
+		subscriber: a
+	}) : $d({
+		value: no({
+			pair: n,
+			record: o,
+			ancestry: s
+		}),
+		expected: a?.logicalNode,
+		subscriber: a
+	});
+}
+function Zd(e) {
+	let { uuid: t, names: n, subscriber: r } = e;
+	return n === "ap" ? r.accessPointUuids.has(t) : t === r.uuids[n];
+}
+async function Qd(e) {
+	let { pair: t, registration: n, subscriber: r } = e, { record: i, ancestry: a } = n, { accessPointLogicalNode: o } = r, s = to({
+		record: i,
+		pair: t,
+		role: "lnClass"
+	});
+	return !o || !s ? !1 : $a({
+		role: t.tuple.ied,
+		record: i,
+		ancestry: a
+	}) === r.ied && H({
+		record: i,
+		name: qd,
+		defaults: "none"
+	}) === o.accessPoint && tr({
+		prefix: to({
+			record: i,
+			pair: t,
+			role: "prefix"
+		}),
+		lnClass: s,
+		inst: to({
+			record: i,
+			pair: t,
+			role: "lnInst"
+		})
+	}) === o.logicalNode;
+}
+function $d(e) {
+	let { value: t, expected: n, subscriber: r } = e;
+	return t !== void 0 && (r === void 0 || t === n);
+}
+async function ef(e) {
+	let { extRef: t, context: n } = e;
+	return tf({
+		extRef: t,
+		iedSection: await n.iedSection()
+	});
+}
+function tf(e) {
+	let { extRef: t, iedSection: n } = e, { record: r, ancestry: i } = t, { controlBlocksByUuid: a, controlBlocksByAddress: o } = n, s = H({
+		record: r,
+		name: Md.attribute.uuid,
+		defaults: "none"
+	});
+	if (s) return a.get(s);
+	let c = no({
+		pair: Md,
+		record: r,
+		ancestry: i
+	});
+	if (!c) return;
+	let l = io({
+		pair: Md,
+		record: r
+	}).flatMap((e) => {
+		let t = o.get(La({
+			address: c,
+			tagName: e
+		}));
+		return t ? [t] : [];
+	});
+	return l.length === 1 ? l[0] : void 0;
+}
+function nf(e) {
+	let { bookkeeping: t, supervision: n, ancestry: r } = e;
+	return t.supervisions.some(({ val: e }) => e.id === n.val.id) ? t : rf({ ancestry: r }) ? t.kept.some(({ element: e }) => e.id === n.val.id) ? t : {
+		...t,
+		kept: [...t.kept, {
+			element: n.val,
+			why: Pd
+		}]
+	} : {
+		...t,
+		supervisions: [...t.supervisions, n]
+	};
+}
+function rf(e) {
+	let t = e.ancestry.find((e) => e.tagName === "IED");
+	return t !== void 0 && H({
+		record: t,
+		name: "engRight"
+	}) === "fix";
+}
+async function af(e) {
+	let { context: t, ending: n } = e, r = /* @__PURE__ */ new Map();
+	for (let e of n) {
+		let n = await ef({
+			extRef: e,
+			context: t
+		});
+		if (!n) continue;
+		let i = `${n.record.id}\u0000${e.ied.id}`, a = r.get(i) ?? {
+			controlBlock: n,
+			subscriber: e.ied,
+			extRefs: []
+		};
+		a.extRefs.push(e), r.set(i, a);
+	}
+	return [...r.values()];
+}
+function of(e) {
+	return e.record.tagName !== Ld;
+}
+function sf(e) {
+	return e.iedSection.logicalNodes.filter((t) => t.ied.id === e.ied.id).map((e) => ({
+		...e,
+		ancestry: [...e.ancestry, e.record]
+	}));
+}
+async function cf(e) {
+	let { context: t, registrations: n, subscribers: r } = e;
+	for (let e of r) if (!await lf({
+		context: t,
+		registrations: n,
+		subscriber: e
+	})) return !0;
+	return !1;
+}
+async function lf(e) {
+	let { context: t, registrations: n, subscriber: r } = e;
+	for (let e of n) {
+		let n = df(e);
+		if (!(n !== void 0 && n !== r.ied) && await Yd({
+			context: t,
+			registration: e,
+			subscriber: r
+		}) !== void 0) return !0;
+	}
+	return !1;
+}
+async function uf(e) {
+	let { context: t, controlBlock: n, subscribers: r } = e, i = [];
+	for (let e of n.registrations) {
+		let n = df(e), a = n === void 0 ? r : r.filter((e) => e.ied === n);
+		for (let n of a) if (await Yd({
+			context: t,
+			registration: e,
+			subscriber: n
+		}) !== void 0) {
+			i.push(e);
+			break;
+		}
+	}
+	return i;
+}
+function df(e) {
+	let { record: t, ancestry: n } = e, r = G[t.tagName] ?? [], [i] = r;
+	if (i) return r.some((e) => !!H({
+		record: t,
+		name: e.attribute.uuid,
+		defaults: "none"
+	})) ? void 0 : $a({
+		role: i.tuple.ied,
+		record: t,
+		ancestry: n
+	});
+}
+function ff(e) {
+	let { controlBlock: t, removing: n } = e, r = t.registrations.filter((e) => n.has(e.record.id)), i = t.registrations.filter((e) => e.record.tagName === Rd), a = zd.has(H({
+		record: t.record,
+		name: Fd
+	})), o = !Bd.has(H({
+		record: t.record,
+		name: Id
+	})), s = i.findLastIndex((e) => !n.has(e.record.id)), c = {
+		registrations: [],
+		kept: []
+	};
+	for (let e of r) {
+		let t = e.record.tagName === Rd;
+		t && a ? c.kept.push({
+			element: e.ref,
+			why: "buffered-preconfigured"
+		}) : t && o && i.indexOf(e) < s ? c.kept.push({
+			element: e.ref,
+			why: "indexed-position"
+		}) : c.registrations.push({
+			element: e.ref,
+			effect: "deleted"
+		});
+	}
+	return c;
+}
+var pf = new Set([
+	"uuid",
+	"templateUuid",
+	"originUuid"
+]), mf = ["rename", "free"], hf = /* @__PURE__ */ new Set();
+function gf(e, t) {
+	return pf.has(t) ? "identity" : So.get(e)?.has(t) || vf(e).has(t) ? "reference" : t === "name" ? "rename" : qt.has(t) || Ms(e).has(t) ? "identity" : "free";
+}
+function _f(e) {
+	return mf.includes(e);
+}
+function vf(e) {
+	let t = ei.get(e);
+	return t ? new Set(t) : hf;
+}
+function yf(e) {
+	return (X.get(e.tagName) ?? []).flatMap((t) => {
+		let n = e.attributes.find((e) => e.name === t.uuid)?.value;
+		return n ? [{
+			uuid: n,
+			target: t.target,
+			form: t.form,
+			followsOnly: t.followsOnly
+		}] : [];
+	});
+}
+function bf(e) {
+	return yf(e).filter((e) => !e.followsOnly);
+}
+async function xf(e, t) {
+	let n = new Set(t.named.map((e) => e.uuid)), r = [...new Set(t.named.flatMap((e) => e.target))];
+	if (n.size === 0) return /* @__PURE__ */ new Map();
+	let i = await Promise.all(r.map((t) => e.any.getRecordsByTagName(t))), a = /* @__PURE__ */ new Map();
+	for (let e of i.flat()) {
+		let t = H({
+			record: e,
+			name: "uuid",
+			defaults: "none"
+		});
+		t && n.has(t) && a.set(t, [...a.get(t) ?? [], e]);
+	}
+	return a;
+}
+async function Sf(e, t) {
+	let n = t.children.flatMap((e) => yf({
+		tagName: t.childTag,
+		attributes: e.attributes
+	}).filter((e) => e.form === "tuple"));
+	if (n.length === 0) return;
+	let r = await xf(e, { named: n });
+	return new Set(r.keys());
+}
+async function Cf(e, t) {
+	let { parentRef: n, childTag: r } = t, i = wf({
+		parentDefinition: await e.getDefinition(n),
+		childTag: r
+	});
+	if (i.length === 0) return {
+		constraints: i,
+		children: []
+	};
+	let a = (await e.any.getTree(n))?.tree ?? [], o = await Sf(e, {
+		childTag: r,
+		children: a
+	});
+	return {
+		constraints: i,
+		children: a,
+		...o ? { liveTargetUuids: o } : {}
+	};
+}
+function wf(e) {
+	let { parentDefinition: t, childTag: n } = e;
+	return (t?.constraints ?? []).filter((e) => (e.kind === "unique" || e.kind === "key") && kf(e).length > 0 && Ef({
+		constraint: e,
+		tag: n
+	}));
+}
+function Tf(e) {
+	let { scope: t, candidate: n, excludeId: r } = e;
+	for (let e of t.constraints) {
+		let i = kf(e);
+		if (!(i.length === 0 || i.some((e) => n[e] === void 0))) {
+			for (let a of Df({
+				constraint: e,
+				children: t.children
+			})) if (a.id !== r && i.every((e) => H({
+				record: a,
+				name: e,
+				defaults: "none",
+				fullObject: !0
+			})?.value === n[e])) return {
+				constraint: e.name,
+				fields: i,
+				offendingId: a.id
+			};
+		}
+	}
+	return null;
+}
+function Ef(e) {
+	let { constraint: t, tag: n } = e;
+	return Of(t).some((e) => e.steps[0]?.name === void 0 || e.steps[0]?.name === n);
+}
+function Df(e) {
+	let { constraint: t, children: n } = e;
+	return n.filter((e) => Of(t).some((t) => {
+		let [n] = t.steps, r = n?.name === void 0 || n.name === e.tagName, i = n?.namespace === void 0 || n.namespace === e.namespace.uri;
+		return r && i;
+	}));
+}
+function Of(e) {
+	return e.selector.filter((e) => e.steps.length === 1 && !e.deep);
+}
+function kf(e) {
+	let t = e.fields.map((e) => {
+		let t = e.map((e) => e.steps.length === 0 && e.attribute?.namespace === "" ? e.attribute.name : void 0), [n] = t;
+		return n !== void 0 && t.every((e) => e === n) ? n : void 0;
+	});
+	return t.every((e) => e !== void 0) ? t : [];
+}
+var Af = 1e3;
+function jf(e) {
+	let { scope: t, parentRef: n, childTag: r, candidate: i, attr: a, excludeId: o } = e, s = i[a] ?? "";
+	if (!Tf({
+		scope: t,
+		candidate: i,
+		excludeId: o
+	})) return s;
+	let { stem: c, next: u } = Mf(s);
+	for (let e = u; e < u + Af; e++) {
+		let n = `${c}_${e}`;
+		if (!Tf({
+			scope: t,
+			candidate: {
+				...i,
+				[a]: n
+			},
+			excludeId: o
+		})) return n;
+	}
+	l("UNIQUE_CONSTRAINT_VIOLATION", {
+		detail: `could not resolve a unique ${a} for <${r}> under <${n.tagName}> after ${Af} attempts`,
+		ref: n,
+		meta: {
+			attr: a,
+			childTag: r,
+			value: s
+		}
+	});
+}
+function Mf(e) {
+	let t = /^(.+)_(\d+)$/.exec(e);
+	return t ? {
+		stem: t[1],
+		next: Number(t[2]) + 1
+	} : {
+		stem: e,
+		next: 1
+	};
+}
+async function Nf(e, t) {
+	let { ref: n, overrides: r } = t, i = t.parentRef ?? await Pf(e, { ref: n });
+	if (!i) return { status: "ok" };
+	let a = await e.getAttributes(n);
+	if (r) for (let [t, i] of Object.entries(r)) {
+		let r = gf(n.tagName, t);
+		(r === "rename" || r === "free") && a[t] !== i && (await e.update(n, { attributes: { [t]: i } }), a = {
+			...a,
+			[t]: i
+		});
+	}
+	let o = await Cf(e, {
+		parentRef: i,
+		childTag: n.tagName
+	}), s = Tf({
+		scope: o,
+		candidate: a,
+		excludeId: n.id
+	});
+	if (!s) return { status: "ok" };
+	let c = s.fields.find((e) => {
+		let t = gf(n.tagName, e);
+		return t === "rename" || t === "free";
+	});
+	if (!c) return {
+		status: "unresolvable",
+		violation: s
+	};
+	let l = a[c] ?? "", u = jf({
+		scope: o,
+		parentRef: i,
+		childTag: n.tagName,
+		candidate: a,
+		attr: c,
+		excludeId: n.id
+	});
+	return u !== l && await e.update(n, { attributes: { [c]: u } }), {
+		status: "resolved",
+		attr: c,
+		from: l,
+		to: u
+	};
+}
+async function Pf(e, t) {
+	let n = (await e.getRecord(t.ref))?.parent;
+	for (; n && In(n.tagName);) {
+		let t = await e.getRecord(n);
+		if (!t) return;
+		if (!Ln({ record: t })) break;
+		n = t.parent;
+	}
+	return n ? R(n) : void 0;
+}
+function Ff(e) {
+	let { scope: t, tagName: n, candidate: r } = e, i = (X.get(n) ?? []).filter((e) => e.form === "tuple");
+	return t.constraints.map(function(e) {
+		let n = kf(e), a = i.find((e) => n.every((t) => e.names.includes(t))), o = a ? r[a.uuid] : void 0;
+		if (!a || !o) return {
+			constraints: [e],
+			children: t.children
+		};
+		let s = t.liveTargetUuids ?? /* @__PURE__ */ new Set(), c = t.children.filter(function(e) {
+			let t = If({
+				record: e,
+				name: a.uuid
+			});
+			return !t || t === o || !s.has(t);
+		});
+		return {
+			constraints: [e],
+			children: c
+		};
+	});
+}
+function If(e) {
+	let { record: t, name: n } = e;
+	return H({
+		record: t,
+		name: n,
+		defaults: "none",
+		fullObject: !0
+	})?.value;
+}
+function Lf(e) {
+	let { scope: t, tagName: n, candidate: r, excludeId: i } = e;
+	for (let e of Ff({
+		scope: t,
+		tagName: n,
+		candidate: r
+	})) {
+		let t = Rf({
+			scope: e,
+			tagName: n,
+			candidate: r,
+			excludeId: i
+		});
+		if (t) return t;
+	}
+}
+function Rf(e) {
+	let { scope: t, tagName: n, candidate: r, excludeId: i } = e, a = Tf({
+		scope: t,
+		candidate: r,
+		excludeId: i
+	});
+	if (!a || a.fields.some((e) => _f(gf(n, e)))) return;
+	let o = t.children.find((e) => e.id === a.offendingId);
+	if (o) return {
+		constraint: a.constraint,
+		fields: a.fields,
+		collidesWith: {
+			tagName: o.tagName,
+			id: o.id
+		}
+	};
+}
+async function zf(e, t) {
+	let { ref: n } = t, r = t.parentRef ?? await Pf(e, { ref: n });
+	if (!r) return;
+	let i = await e.getAttributes(n);
+	return Lf({
+		scope: await Cf(e, {
+			parentRef: r,
+			childTag: n.tagName
+		}),
+		tagName: n.tagName,
+		candidate: i,
+		excludeId: n.id
+	});
+}
+async function Bf(e, t) {
+	let n = await zf(e, t);
+	n && Vf({
+		element: t.ref,
+		collision: n
+	});
+}
+function Vf(e) {
+	let { element: t, collision: n } = e, { constraint: r, fields: i, collidesWith: a } = n;
+	return l(hs.IDENTITY_COLLISION, {
+		meta: {
+			constraint: r,
+			fields: i,
+			element: {
+				tagName: t.tagName,
+				id: t.id
+			},
+			collidesWith: {
+				tagName: a.tagName,
+				id: a.id
+			}
+		},
+		detail: `<${t.tagName}> "${t.id}" shares with <${a.tagName}> "${a.id}" every field of ${r} (${i.join(", ")}): none can be changed`
+	});
+}
+async function Hf(e, t) {
+	let n = await Nf(e, t);
+	return n.status === "unresolvable" && await Bf(e, {
+		ref: t.ref,
+		parentRef: t.parentRef
+	}), n;
+}
+async function Uf(e, t) {
+	let { parentRef: n, renames: r } = t, i = /* @__PURE__ */ new Map(), a = new Map(r.map(({ child: e, name: t }) => [e.id, t])), o = [];
+	for (let { child: t } of r) {
+		let r = i.get(t.tagName) ?? await Cf(e, {
+			parentRef: n,
+			childTag: t.tagName
+		}), s = Wf({
+			scope: r,
+			names: a
+		}), c = {
+			...U({ record: t }),
+			name: a.get(t.id)
+		}, l = jf({
+			scope: s,
+			parentRef: n,
+			childTag: t.tagName,
+			candidate: c,
+			attr: "name",
+			excludeId: t.id
+		});
+		a.set(t.id, l), i.set(t.tagName, r), o.push(l);
+	}
+	return o;
+}
+function Wf(e) {
+	let { scope: t, names: n } = e;
+	return {
+		...t,
+		children: t.children.map((e) => Gf({
+			child: e,
+			names: n
+		}))
+	};
+}
+function Gf(e) {
+	let { child: t, names: n } = e, r = n.get(t.id);
+	return r === void 0 ? t : {
+		...t,
+		attributes: t.attributes.map((e) => e.name === "name" ? {
+			...e,
+			value: r
+		} : e)
+	};
+}
+var Kf = new Set([
 	"AccessPoint",
 	"Server",
 	"LDevice",
 	"LN",
 	"LN0"
 ]);
-function vd(e) {
-	return e.pairs.filter((e) => yd({ pair: e }));
+function qf(e) {
+	return e.pairs.filter((e) => Jf({ pair: e }));
 }
-function yd(e) {
+function Jf(e) {
 	return !e.pair.followsOnly;
 }
-async function bd(e) {
+async function Yf(e) {
 	let { operations: t, query: n } = e, r = /* @__PURE__ */ new Map();
 	for (let e of t) {
 		if (e.status !== "created") continue;
 		let { tagName: t, id: n } = e.newRecord;
-		Fa.has(t) && r.set(n, {
+		za.has(t) && r.set(n, {
 			tagName: t,
 			id: n
 		});
@@ -50741,10 +51549,10 @@ async function bd(e) {
 	}
 	return i;
 }
-async function xd(e) {
+async function Xf(e) {
 	let { targetsByUuid: t, query: n } = e, r = Object.entries(G).flatMap(([e, n]) => {
-		let r = vd({ pairs: n }), i = r.flatMap((e) => {
-			let n = Sd({
+		let r = qf({ pairs: n }), i = r.flatMap((e) => {
+			let n = Zf({
 				targetsByUuid: t,
 				kinds: e.target
 			});
@@ -50762,7 +51570,7 @@ async function xd(e) {
 	return Promise.all(r.map(async function({ tagName: e, pairs: t, searches: r }) {
 		return {
 			pairs: t,
-			records: (await Gc(n, {
+			records: (await Yc(n, {
 				tagName: e,
 				lookups: await Promise.all(r.map(function({ uuidAttribute: t, uuids: r }) {
 					return n.findByAttributes({
@@ -50774,14 +51582,14 @@ async function xd(e) {
 		};
 	}));
 }
-function Sd(e) {
+function Zf(e) {
 	let { targetsByUuid: t, kinds: n } = e;
 	return [...t].flatMap(([e, t]) => n.includes(t.tagName) ? [e] : []);
 }
-function Cd(e) {
+function Qf(e) {
 	let { groups: t, targetsByUuid: n } = e, r = new Map([...n].map(([e, t]) => [e, t.tagName]));
 	return t.flatMap(({ pairs: e, records: t }) => t.flatMap((t) => {
-		let n = Gl({
+		let n = Zl({
 			record: t,
 			pairs: e,
 			targetTagByUuid: r
@@ -50793,20 +51601,20 @@ function Cd(e) {
 		}] : [];
 	}));
 }
-function wd(e) {
+function $f(e) {
 	let { naming: t, targetsByUuid: n } = e;
 	return [...new Set(t.flatMap((e) => e.uuids))].flatMap((e) => {
 		let t = n.get(e);
 		return t ? [[e, t]] : [];
 	});
 }
-function Td(e) {
-	return e.naming.flatMap(({ record: e, pairs: t }) => Ja({
+function ep(e) {
+	return e.naming.flatMap(({ record: e, pairs: t }) => Qa({
 		record: e,
 		pairs: t
 	}) ? [e] : []);
 }
-async function Ed(e) {
+async function tp(e) {
 	let { records: t, query: n } = e, r = new Map(e.held), i = new Map(t.map((e) => [e.id, []])), a = t.map((e) => ({
 		startId: e.id,
 		record: e
@@ -50827,35 +51635,35 @@ async function Ed(e) {
 	}
 	return i;
 }
-function Dd(e) {
-	let { naming: t, targetsByUuid: n, ancestriesById: r } = e, i = new Map(wd({
+function np(e) {
+	let { naming: t, targetsByUuid: n, ancestriesById: r } = e, i = new Map($f({
 		naming: t,
 		targetsByUuid: n
-	}).map(([e, t]) => [e, Va({
+	}).map(([e, t]) => [e, Ga({
 		record: t,
 		ancestry: r.get(t.id) ?? []
 	})]));
 	return t.flatMap(({ record: e, pairs: t, uuids: n }) => {
-		let a = r.get(e.id), o = ql({
+		let a = r.get(e.id), o = $l({
 			record: e,
 			pairs: t,
-			partsByUuid: Kl({
+			partsByUuid: Ql({
 				uuids: n,
 				partsByUuid: i
 			}),
-			ownIedName: a ? Ka({ ancestry: a }) : void 0
+			ownIedName: a ? Xa({ ancestry: a }) : void 0
 		});
 		return o ? [o] : [];
 	});
 }
-function Od(e) {
+function rp(e) {
 	let { kinds: t } = e, n = new Map(t.flatMap(({ iedId: e, name: t, kind: n }) => n === "specification" ? [[e, t]] : [])), r = new Set(t.flatMap(({ name: e, kind: t }) => t === "implemented" ? [e] : []));
 	return {
 		nameById: n,
 		specifiedNames: new Set([...n.values()].filter((e) => !r.has(e)))
 	};
 }
-function kd(e) {
+function ip(e) {
 	let { lnodeAttributes: t, boundLogicalNode: n, index: r } = e;
 	if (n) {
 		let { iedId: e, ldInst: t, native: i } = n, a = e === void 0 ? void 0 : r.nameById.get(e);
@@ -50865,13 +51673,13 @@ function kd(e) {
 		} : void 0;
 	}
 	let { iedName: i, ldInst: a } = t;
-	if (!(!i || !ac({ iedName: i }) || !r.specifiedNames.has(i))) return {
+	if (!(!i || !lc({ iedName: i }) || !r.specifiedNames.has(i))) return {
 		iedName: i,
 		ldInst: a
 	};
 }
-function Ad(e) {
-	let { lnodeAttributes: t, boundLogicalNode: n } = e, r = kd(e);
+function ap(e) {
+	let { lnodeAttributes: t, boundLogicalNode: n } = e, r = ip(e);
 	return !r || !n ? {
 		specificationIed: r,
 		namingAttributes: t
@@ -50885,7 +51693,7 @@ function Ad(e) {
 		}
 	};
 }
-function jd(e) {
+function op(e) {
 	let { record: t, ancestry: n } = e, r = n.findIndex((e) => e.tagName === "IED"), i = r === -1 ? n : n.slice(r), a = r === -1 ? void 0 : n[r], o = i.findLast((e) => e.tagName === "LDevice"), { prefix: s, lnClass: c, inst: l } = U({
 		record: t,
 		defaults: "none"
@@ -50901,27 +51709,27 @@ function jd(e) {
 			record: o,
 			defaults: "none"
 		}).inst,
-		native: Ei({
+		native: Ai({
 			record: t,
 			ancestry: i.filter(function(e) {
-				return !Nn({ record: e });
+				return !Ln({ record: e });
 			})
 		})
 	};
 }
-function Md(e) {
+function sp(e) {
 	let { uuid: t } = U({
 		record: e.record,
 		defaults: "none"
 	});
 	return t ? [t] : [];
 }
-function Nd(e) {
+function cp(e) {
 	let t = /* @__PURE__ */ new Map();
 	for (let n of e.operations) n.status !== "updated" || t.has(n.oldRecord.id) || t.set(n.oldRecord.id, n.oldRecord);
 	return t;
 }
-function Pd(e) {
+function lp(e) {
 	let t = /* @__PURE__ */ new Map();
 	for (let n of e.operations) {
 		let e = n.status === "deleted" ? n.oldRecord : n.newRecord;
@@ -50929,7 +51737,7 @@ function Pd(e) {
 	}
 	return t;
 }
-function Fd(e) {
+function up(e) {
 	let { moved: t, document: n, read: r, childrenOf: i } = e;
 	function a(e) {
 		return r.has(e) ? n.ancestryOf(e).length : 0;
@@ -50947,97 +51755,97 @@ function Fd(e) {
 	}
 	return s;
 }
-function Id(e) {
+function dp(e) {
 	let { places: t, id: n } = e, { document: r, read: i, written: a } = t, o = i.get(n) ?? a.get(n);
 	if (!o) return [];
 	let s = r.ancestryOf(n);
-	return s.length > 0 || !o.parent ? [...s, o] : [...Id({
+	return s.length > 0 || !o.parent ? [...s, o] : [...dp({
 		places: t,
 		id: o.parent.id
 	}), o];
 }
-function Ld(e) {
+function fp(e) {
 	return e.places.movedBy.has(e.id);
 }
-function Rd(e) {
+function pp(e) {
 	return {
 		tagName: e.tagName,
 		id: e.id
 	};
 }
-var zd = new Set([
+var mp = new Set([
 	q.ancestorName,
 	q.scopedName,
 	q.behaviorDescription
-]), Bd = Vd();
-function Vd() {
+]), hp = gp();
+function gp() {
 	let e = /* @__PURE__ */ new Map();
-	for (let [t, n] of ws) for (let r of n) {
-		if (!zd.has(r.resolution)) continue;
+	for (let [t, n] of Os) for (let r of n) {
+		if (!mp.has(r.resolution)) continue;
 		let n = e.get(t);
 		n ? n.push(r) : e.set(t, [r]);
 	}
 	return e;
 }
-var Hd = Ud();
-function Ud() {
+var _p = vp();
+function vp() {
 	let e = /* @__PURE__ */ new Set();
-	for (let t of Bd.values()) for (let n of t) for (let t of n.target) e.add(t);
+	for (let t of hp.values()) for (let n of t) for (let t of n.target) e.add(t);
 	return e;
 }
-var Wd = "uuid";
-function Gd() {
-	let e = Ct, t = new Set(en), n = !0;
+var yp = "uuid";
+function bp() {
+	let e = wt, t = new Set(tn), n = !0;
 	for (; n;) {
 		n = !1;
 		for (let [r, i] of Object.entries(e)) t.has(r) || i.length === 0 || i.every((e) => t.has(e) || e === r) && (t.add(r), n = !0);
 	}
 	return t;
 }
-var Kd = G, qd = Jd();
-function Jd() {
-	let e = Gd();
-	for (let t of Object.values(Kd)) for (let n of t) for (let t of n.target) e.add(t);
+var xp = G, Sp = Cp();
+function Cp() {
+	let e = bp();
+	for (let t of Object.values(xp)) for (let n of t) for (let t of n.target) e.add(t);
 	return e;
 }
-var Yd = Xd();
-function Xd() {
+var wp = Tp();
+function Tp() {
 	let e = /* @__PURE__ */ new Map();
-	for (let [t, n] of Object.entries(Kd)) for (let r of n) {
+	for (let [t, n] of Object.entries(xp)) for (let r of n) {
 		let { ied: n } = r.tuple;
 		"parentAttribute" in n ? e.set(t, "parent") : "ancestor" in n && !e.has(t) && e.set(t, "ied");
 	}
 	return e;
 }
-var Zd = Qd();
-function Qd() {
+var Ep = Dp();
+function Dp() {
 	let e = /* @__PURE__ */ new Set();
-	for (let t of Object.values(Kd)) for (let n of t) {
+	for (let t of Object.values(xp)) for (let n of t) {
 		let t = Object.keys(n.tuple);
 		if (!(t.includes("controlBlock") || t.includes("accessPoint")) && !(!t.includes("lnClass") && !t.includes("lDevice"))) for (let t of n.target) e.add(t);
 	}
 	return e;
 }
-var $d = ef();
-function ef() {
+var Op = kp();
+function kp() {
 	let e = /* @__PURE__ */ new Map();
-	for (let [t, n] of Object.entries(Kd)) for (let r of n) if (!(!("parentAttribute" in r.tuple.ied) || !("controlBlock" in r.tuple))) for (let n of r.target) e.set(n, [...e.get(n) ?? [], t]);
+	for (let [t, n] of Object.entries(xp)) for (let r of n) if (!(!("parentAttribute" in r.tuple.ied) || !("controlBlock" in r.tuple))) for (let n of r.target) e.set(n, [...e.get(n) ?? [], t]);
 	return e;
 }
-var tf = "inst", nf = rf();
-function rf() {
-	let [e] = Kd.ConnectedAP ?? [], { ied: t, accessPoint: n } = e?.tuple ?? {};
+var Ap = "inst", jp = Mp();
+function Mp() {
+	let [e] = xp.ConnectedAP ?? [], { ied: t, accessPoint: n } = e?.tuple ?? {};
 	return !e || !t || !("attribute" in t) || !n ? l("ASSERTION_FAILED", { detail: "the tuple registry names no connected access point by IED and access point" }) : {
 		uuid: e.attribute.uuid,
 		ied: t.attribute,
 		accessPoint: n
 	};
 }
-var af = of();
-function of() {
+var Np = Pp();
+function Pp() {
 	let e = /* @__PURE__ */ new Map();
-	for (let t of $d.values()) for (let n of t) {
-		let [t] = Kd[n] ?? [], { lDevice: r, controlBlock: i } = t?.tuple ?? {};
+	for (let t of Op.values()) for (let n of t) {
+		let [t] = xp[n] ?? [], { lDevice: r, controlBlock: i } = t?.tuple ?? {};
 		t && r && i && e.set(n, {
 			uuid: t.attribute.uuid,
 			lDevice: r,
@@ -51046,49 +51854,49 @@ function of() {
 	}
 	return e;
 }
-var sf = "ldInst";
-function cf(e) {
+var Fp = "ldInst";
+function Ip(e) {
 	let { places: t, move: n } = e;
-	if (!Zd.has(n.ref.tagName)) return !1;
-	let r = gf({
+	if (!Ep.has(n.ref.tagName)) return !1;
+	let r = Wp({
 		places: t,
 		id: n.from.id
 	});
-	return r !== void 0 && r === gf({
+	return r !== void 0 && r === Wp({
 		places: t,
 		id: n.to.id
 	});
 }
-function lf(e) {
-	let [t] = uf(e).filter((e) => e.connection === void 0);
+function Lp(e) {
+	let [t] = Rp(e).filter((e) => e.connection === void 0);
 	return t ? {
 		address: t.address,
 		subNetwork: t.subNetwork
 	} : void 0;
 }
-function uf(e) {
+function Rp(e) {
 	let { places: t, move: n } = e;
-	if (n.ref.tagName !== "LDevice" || !cf(e)) return [];
-	let r = _f({
+	if (n.ref.tagName !== "LDevice" || !Ip(e)) return [];
+	let r = Gp({
 		places: t,
 		id: n.from.id
-	}), i = _f({
+	}), i = Gp({
 		places: t,
 		id: n.to.id
 	});
 	if (!r || !i || r.id === i.id) return [];
-	let a = ff(e);
+	let a = Bp(e);
 	if (a.length === 0) return [];
-	let o = gf({
+	let o = Wp({
 		places: t,
 		id: n.to.id
-	}), s = o ? t.read.get(o) : void 0, c = t.read.get(n.ref.id), l = c ? hf({
+	}), s = o ? t.read.get(o) : void 0, c = t.read.get(n.ref.id), l = c ? Up({
 		places: t,
 		record: c,
-		name: tf
+		name: Ap
 	}) : void 0, u = [];
 	for (let e of t.document.records) {
-		if (!df({
+		if (!zp({
 			places: t,
 			connection: e,
 			accessPoint: r,
@@ -51096,13 +51904,13 @@ function uf(e) {
 		})) continue;
 		let n = e.parent ? t.read.get(e.parent.id) : void 0;
 		if (!n) continue;
-		let o = (t.childrenOf.get(n.id) ?? []).find((e) => df({
+		let o = (t.childrenOf.get(n.id) ?? []).find((e) => zp({
 			places: t,
 			connection: e,
 			accessPoint: i,
 			ied: s
 		}));
-		for (let r of t.childrenOf.get(e.id) ?? []) pf({
+		for (let r of t.childrenOf.get(e.id) ?? []) Vp({
 			places: t,
 			address: r,
 			sent: a,
@@ -51116,44 +51924,44 @@ function uf(e) {
 	}
 	return u;
 }
-function df(e) {
+function zp(e) {
 	let { places: t, connection: n, accessPoint: r, ied: i } = e;
 	if (n.tagName !== "ConnectedAP") return !1;
 	let a = H({
 		record: n,
-		name: nf.uuid,
+		name: jp.uuid,
 		defaults: "none"
 	});
 	if (a) return a === H({
 		record: r,
-		name: Wd,
+		name: yp,
 		defaults: "none"
 	});
-	let o = i ? hf({
+	let o = i ? Up({
 		places: t,
 		record: i,
-		name: Il
+		name: Hl
 	}) : void 0;
 	return H({
 		record: n,
-		name: nf.ied,
+		name: jp.ied,
 		defaults: "none"
 	}) === o && H({
 		record: n,
-		name: nf.accessPoint,
+		name: jp.accessPoint,
 		defaults: "none"
-	}) === hf({
+	}) === Up({
 		places: t,
 		record: r,
 		name: "name"
 	});
 }
-function ff(e) {
+function Bp(e) {
 	let { places: t, move: n } = e;
-	return t.document.records.filter((e) => $d.has(e.tagName) && t.movedBy.get(e.id) === n);
+	return t.document.records.filter((e) => Op.has(e.tagName) && t.movedBy.get(e.id) === n);
 }
-function pf(e) {
-	let { places: t, address: n, sent: r, ldInst: i } = e, a = af.get(n.tagName);
+function Vp(e) {
+	let { places: t, address: n, sent: r, ldInst: i } = e, a = Np.get(n.tagName);
 	if (!a) return !1;
 	let o = H({
 		record: n,
@@ -51169,19 +51977,19 @@ function pf(e) {
 		defaults: "none"
 	});
 	return r.some(function(e) {
-		return ($d.get(e.tagName) ?? []).includes(n.tagName) ? o ? o === H({
+		return (Op.get(e.tagName) ?? []).includes(n.tagName) ? o ? o === H({
 			record: e,
-			name: Wd,
+			name: yp,
 			defaults: "none"
-		}) : c === i && s === hf({
+		}) : c === i && s === Up({
 			places: t,
 			record: e,
 			name: "name"
 		}) : !1;
 	});
 }
-function mf(e) {
-	let { children: t, child: n } = e, r = St.ConnectedAP ?? [], i = r.indexOf(n.tagName), a = {
+function Hp(e) {
+	let { children: t, child: n } = e, r = Ct.ConnectedAP ?? [], i = r.indexOf(n.tagName), a = {
 		tagName: n.tagName,
 		id: n.id
 	}, o = t.findIndex((e) => r.indexOf(e.tagName) > i);
@@ -51191,7 +51999,7 @@ function mf(e) {
 		...t.slice(o)
 	];
 }
-function hf(e) {
+function Up(e) {
 	let { places: t, record: n, name: r } = e;
 	return H({
 		record: t.before.get(n.id) ?? n,
@@ -51199,46 +52007,39 @@ function hf(e) {
 		defaults: "none"
 	});
 }
-function gf(e) {
-	return yf({
+function Wp(e) {
+	return qp({
 		...e,
 		tagName: "IED"
 	})?.id;
 }
-function _f(e) {
-	return yf({
-		...e,
-		tagName: on
-	});
-}
-function vf(e) {
-	return yf({
+function Gp(e) {
+	return qp({
 		...e,
 		tagName: sn
 	});
 }
-function yf(e) {
+function Kp(e) {
+	return qp({
+		...e,
+		tagName: cn
+	});
+}
+function qp(e) {
 	let { places: t, id: n, tagName: r } = e;
-	return Id({
+	return dp({
 		places: t,
 		id: n
 	}).findLast((e) => e.tagName === r);
 }
-function bf(e) {
-	let { refusal: t } = e;
-	return l(ds[t.key], {
-		meta: t.meta,
-		detail: t.detail
-	});
-}
-var xf = new Map((Wr.get("ConnectivityNode") ?? []).map((e) => [e.refTagName, e])), Sf = nn;
-function Cf(e) {
+var Jp = new Map((Jr.get("ConnectivityNode") ?? []).map((e) => [e.refTagName, e])), Yp = rn;
+function Xp(e) {
 	let { targets: t, path: n } = e;
 	return t.includes("ConnectivityNode") && n.split("/").at(-1) === "grounded";
 }
-function wf(e) {
-	let { record: t, nodesByUuid: n } = e, r = xf.get(t.tagName);
-	if (!r || Cf({
+function Zp(e) {
+	let { record: t, nodesByUuid: n } = e, r = Jp.get(t.tagName);
+	if (!r || Xp({
 		targets: ["ConnectivityNode"],
 		path: H({
 			record: t,
@@ -51253,38 +52054,38 @@ function wf(e) {
 	});
 	return i ? n.get(i) : void 0;
 }
-function Tf(e) {
+function Qp(e) {
 	let { terminal: t, node: n } = e;
 	return !t || !n ? !0 : t.tagName === "Substation" ? n.id === t.id : t.tagName === "Line" ? n.id === t.id || n.tagName === "Substation" : !0;
 }
-function Ef(e) {
-	return Id(e).findLast((e) => Sf.has(e.tagName));
+function $p(e) {
+	return dp(e).findLast((e) => Yp.has(e.tagName));
 }
-function Df(e) {
+function em(e) {
 	let { places: t } = e;
-	for (let n of [...Id(e)].reverse()) {
-		if (Sf.has(n.tagName)) return n;
+	for (let n of [...dp(e)].reverse()) {
+		if (Yp.has(n.tagName)) return n;
 		let e = t.moved.get(n.id);
-		if (e) return Df({
+		if (e) return em({
 			places: t,
 			id: e.from.id
 		});
 	}
 }
-var Of = "Private", kf = "type";
-async function Af(e, t) {
+var tm = "Private", nm = "type";
+async function rm(e, t) {
 	let n = /* @__PURE__ */ new Map();
-	for (let e of t.groups) for (let t of e.parent.children) Mn(t.tagName) && n.set(t.id, t);
+	for (let e of t.groups) for (let t of e.parent.children) In(t.tagName) && n.set(t.id, t);
 	let r = /* @__PURE__ */ new Map();
 	if (n.size === 0) return r;
-	for (let i of await e.any.getRecords([...n.values()])) i && Nn({ record: i }) && r.set(i.id, t.pending.get(i.id) ?? L(i));
+	for (let i of await e.any.getRecords([...n.values()])) i && Ln({ record: i }) && r.set(i.id, t.pending.get(i.id) ?? L(i));
 	return r;
 }
-function jf(e) {
+function im(e) {
 	let { places: t, roots: n, pending: r } = e, i = /* @__PURE__ */ new Map();
 	for (let e of n) {
 		let n = r.get(e.id) ?? t.read.get(e.id), a = n?.parent?.id, o = a ? r.get(a) ?? t.read.get(a) ?? t.written.get(a) : void 0;
-		if (!n || !o || Nn({ record: o }) || n.namespace.uri === o.namespace.uri || Id({
+		if (!n || !o || Ln({ record: o }) || n.namespace.uri === o.namespace.uri || dp({
 			places: t,
 			id: o.id
 		}).some((e) => e.namespace.uri === n.namespace.uri)) continue;
@@ -51300,7 +52101,7 @@ function jf(e) {
 	}
 	return [...i.values()];
 }
-function Mf(e) {
+function am(e) {
 	let { group: t, parent: n, privates: r } = e, i = [];
 	for (let e of t.children) i.push({
 		id: e.id,
@@ -51323,10 +52124,10 @@ function Mf(e) {
 		children: [...a.children, ...i]
 	} : {
 		id: crypto.randomUUID(),
-		tagName: Of,
+		tagName: tm,
 		namespace: V.namespaces.default,
 		attributes: [{
-			name: kf,
+			name: nm,
 			value: t.prefix
 		}],
 		value: "",
@@ -51341,7 +52142,7 @@ function Mf(e) {
 	for (let e of n.children) s.has(e.id) || c.push(e);
 	a || c.push({
 		id: o.id,
-		tagName: Of
+		tagName: tm
 	});
 	let l = a ? [{
 		oldRecord: a,
@@ -51353,7 +52154,7 @@ function Mf(e) {
 			...e,
 			parent: {
 				id: o.id,
-				tagName: Of
+				tagName: tm
 			}
 		}
 	});
@@ -51368,35 +52169,35 @@ function Mf(e) {
 		writes: l
 	};
 }
-var Nf = "BehaviorDescription";
-function Pf(e) {
+var om = "BehaviorDescription";
+function sm(e) {
 	let { pair: t, referrerAncestry: n, target: r, targetAncestry: i } = e;
 	if (t.resolution === q.ancestorName) {
-		let e = i.findLast(Ff);
+		let e = i.findLast(cm);
 		return e !== void 0 && n.some((t) => t.id === e.id);
 	}
 	if (t.resolution === q.scopedName) {
-		let e = pr(t), r = n.findLast((t) => t.tagName === e), a = i.findLast((t) => t.tagName === e);
+		let e = _r(t), r = n.findLast((t) => t.tagName === e), a = i.findLast((t) => t.tagName === e);
 		return r !== void 0 && r.id === a?.id;
 	}
 	if (t.resolution === q.behaviorDescription) {
-		let e = If({ referrerAncestry: n });
+		let e = lm({ referrerAncestry: n });
 		return e !== void 0 && (r.id === e.id || i.some((t) => t.id === e.id));
 	}
 	return !0;
 }
-function Ff(e) {
-	return $n(e) !== null;
+function cm(e) {
+	return rr(e) !== null;
 }
-function If(e) {
-	let { referrerAncestry: t } = e, n = t.findLastIndex((e) => e.tagName === Nf);
-	if (n !== -1) return t.slice(0, n).findLast(Ff);
+function lm(e) {
+	let { referrerAncestry: t } = e, n = t.findLastIndex((e) => e.tagName === om);
+	if (n !== -1) return t.slice(0, n).findLast(cm);
 }
-function Lf(e) {
+function um(e) {
 	let { move: t, detail: n } = e;
 	return {
 		key: "MOVE_NOT_FOLLOWED",
-		code: ds.MOVE_NOT_FOLLOWED.code,
+		code: hs.MOVE_NOT_FOLLOWED.code,
 		meta: {
 			moved: t.ref,
 			parent: t.to
@@ -51404,32 +52205,32 @@ function Lf(e) {
 		detail: n
 	};
 }
-function Rf(e) {
+function dm(e) {
 	let { places: t, record: n } = e;
-	if (qd.has(n.tagName)) return !0;
-	let r = Yd.get(n.tagName);
+	if (Sp.has(n.tagName)) return !0;
+	let r = wp.get(n.tagName);
 	if (!r) return !1;
 	let i = r === "parent" ? n.parent?.id : t.document.ancestryOf(n.id).findLast((e) => e.tagName === "IED")?.id;
-	return i === void 0 || !Ld({
+	return i === void 0 || !fp({
 		places: t,
 		id: i
 	});
 }
-function zf(e) {
+function fm(e) {
 	let { places: t, record: n, targetsByUuid: r } = e, i = /* @__PURE__ */ new Set();
-	for (let e of Bd.get(n.tagName) ?? []) {
+	for (let e of hp.get(n.tagName) ?? []) {
 		let a = H({
 			record: n,
 			name: e.attribute.uuid,
 			defaults: "none"
 		}), o = (a ? r.get(a) ?? [] : []).find((t) => e.target.includes(t.tagName));
-		if (o && !(!Ld({
+		if (o && !(!fp({
 			places: t,
 			id: n.id
-		}) && !Ld({
+		}) && !fp({
 			places: t,
 			id: o.id
-		})) && !Pf({
+		})) && !sm({
 			pair: e,
 			referrerAncestry: t.document.ancestryOf(n.id),
 			target: o,
@@ -51442,11 +52243,11 @@ function zf(e) {
 	}
 	return i;
 }
-function Bf(e) {
+function pm(e) {
 	let { outOfReach: t, terminals: n, cascade: r, roots: i } = e, a = /* @__PURE__ */ new Map();
 	for (let e of t.deleted) a.set(e.id, "out-of-reach");
 	for (let e of n) a.set(e.id, "terminal-across-containers");
-	let o = td({
+	let o = fd({
 		roots: i,
 		cascade: r
 	}), s = [];
@@ -51457,7 +52258,7 @@ function Bf(e) {
 				tagName: t.tagName,
 				id: t.id
 			},
-			identity: Zl({ record: t }),
+			identity: ou({ record: t }),
 			effect: n,
 			reason: r,
 			holds: i
@@ -51481,7 +52282,7 @@ function Bf(e) {
 		reason: "out-of-reach"
 	});
 	let u = new Set(s.map((e) => e.element.id));
-	for (let { record: e, effect: t, rootId: n, holds: o } of $u({
+	for (let { record: e, effect: t, rootId: n, holds: o } of ud({
 		roots: i,
 		cascade: r
 	})) {
@@ -51500,8 +52301,8 @@ function Bf(e) {
 	}
 	return s;
 }
-function Vf(e) {
-	let { held: t, oldRecord: n, newRecord: r } = e, i = Vc({
+function mm(e) {
+	let { held: t, oldRecord: n, newRecord: r } = e, i = Gc({
 		oldRecord: n,
 		newRecord: r
 	}), a = [];
@@ -51517,21 +52318,21 @@ function Vf(e) {
 	return {
 		...t,
 		parent: n.parent?.id === r.parent?.id ? t.parent : r.parent,
-		children: Hf({
+		children: hm({
 			left: n.children,
 			right: r.children
 		}) ? t.children : r.children,
-		attributes: Uc(t.attributes, a)
+		attributes: qc(t.attributes, a)
 	};
 }
-function Hf(e) {
+function hm(e) {
 	let { left: t, right: n } = e;
 	return t.length === n.length && t.every((e, t) => e.id === n[t]?.id);
 }
-function Uf(e) {
+function gm(e) {
 	return e.status === "deleted" ? e.oldRecord.id : e.newRecord.id;
 }
-var Wf = new Map([
+var _m = new Map([
 	["IED", ["name"]],
 	["LDevice", ["inst", "ldName"]],
 	["LN", [
@@ -51543,17 +52344,17 @@ var Wf = new Map([
 	["SampledValueControl", ["name"]],
 	["ReportControl", ["name"]],
 	["LogControl", ["name"]]
-]), Gf = {
+]), vm = {
 	value: "Val",
 	attribute: "DAI",
 	object: "DOI",
 	subInstance: "SDI"
-}, Kf = {
+}, ym = {
 	type: "EnumType",
 	value: "EnumVal"
 };
-async function qf(e) {
-	let t = await ka(e, { select: Rs }), n = t.records.flatMap(function(e) {
+async function bm(e) {
+	let t = await Na(e, { select: Hs }), n = t.records.flatMap(function(e) {
 		let n = t.ancestryOf(e.id).at(-1);
 		return n ? [{
 			record: e,
@@ -51561,14 +52362,14 @@ async function qf(e) {
 		}] : [];
 	});
 	return {
-		membersById: Yf(n.flatMap((e) => Jf(Qf(e)))),
-		enumerationsById: Xf(n.flatMap((e) => Jf(Zf(e))))
+		membersById: Sm(n.flatMap((e) => xm(Tm(e)))),
+		enumerationsById: Cm(n.flatMap((e) => xm(wm(e))))
 	};
 }
-function Jf(e) {
+function xm(e) {
 	return e === void 0 ? [] : [e];
 }
-function Yf(e) {
+function Sm(e) {
 	let t = /* @__PURE__ */ new Map();
 	for (let { typeId: n, name: r, member: i } of e) {
 		let e = t.get(n) ?? /* @__PURE__ */ new Map();
@@ -51576,7 +52377,7 @@ function Yf(e) {
 	}
 	return t;
 }
-function Xf(e) {
+function Cm(e) {
 	let t = /* @__PURE__ */ new Map();
 	for (let { enumerationId: n, value: r } of e) {
 		let e = t.get(n) ?? /* @__PURE__ */ new Set();
@@ -51584,9 +52385,9 @@ function Xf(e) {
 	}
 	return t;
 }
-function Zf(e) {
+function wm(e) {
 	let { record: t, parent: n } = e;
-	if (t.tagName !== Kf.value || n.tagName !== Kf.type) return;
+	if (t.tagName !== ym.value || n.tagName !== ym.type) return;
 	let r = H({
 		record: n,
 		name: "id",
@@ -51597,8 +52398,8 @@ function Zf(e) {
 		value: t.value.trim()
 	} : void 0;
 }
-function Qf(e) {
-	let { record: t, parent: n } = e, r = zs.types.get(n.tagName), i = r?.members.get(t.tagName);
+function Tm(e) {
+	let { record: t, parent: n } = e, r = Us.types.get(n.tagName), i = r?.members.get(t.tagName);
 	if (!r || !i) return;
 	let a = H({
 		record: n,
@@ -51627,11 +52428,11 @@ function Qf(e) {
 			continuesObject: i.continuesObject,
 			...s ? { type: s } : {},
 			...c ? { fc: c } : {},
-			definition: $f({ record: t })
+			definition: Em({ record: t })
 		}
 	};
 }
-function $f(e) {
+function Em(e) {
 	let { record: t } = e, n = H({
 		record: t,
 		name: "valKind",
@@ -51651,7 +52452,7 @@ function $f(e) {
 		...i ? { type: i } : {}
 	};
 }
-var ep = {
+var Dm = {
 	GSEControl: {
 		lnClass: "LGOS",
 		dataObject: "GoCBRef"
@@ -51660,11 +52461,11 @@ var ep = {
 		lnClass: "LSVS",
 		dataObject: "SvCBRef"
 	}
-}, tp = "setSrcRef", np = "#UID", rp = Object.values(ep);
-function ip(e) {
+}, Om = "setSrcRef", km = "#UID", Am = Object.values(Dm);
+function jm(e) {
 	return e.seen.get(e.record.id)?.first ?? e.record;
 }
-function ap(e) {
+function Mm(e) {
 	let { before: t, after: n, iedId: r, shared: i } = e, a = i ? { withinIed: r } : {};
 	return [
 		{
@@ -51684,68 +52485,68 @@ function ap(e) {
 		}
 	].filter((e) => e.from !== e.to);
 }
-function op(e) {
+function Nm(e) {
 	let { record: t, ancestry: n } = e;
 	if (t.tagName === "LDevice") {
-		let e = lp({
+		let e = Im({
 			record: t,
 			name: "inst"
-		}), r = lp({
+		}), r = Im({
 			record: t,
 			name: "ldName"
 		});
 		return {
-			byIed: `${cp({ record: n[0] })}${e}`,
+			byIed: `${Fm({ record: n[0] })}${e}`,
 			...r ? { byLdName: r } : {},
 			relative: `@${e}`
 		};
 	}
 	let r = n.at(-1);
 	if (!r || r.tagName === "IED") return;
-	let i = op({
+	let i = Nm({
 		record: r,
 		ancestry: n.slice(0, -1)
 	});
 	if (!i) return;
-	let a = en.has(t.tagName) ? `/${sp({ record: t })}` : `.${cp({ record: t })}`;
+	let a = tn.has(t.tagName) ? `/${Pm({ record: t })}` : `.${Fm({ record: t })}`;
 	return {
 		byIed: `${i.byIed}${a}`,
 		...i.byLdName ? { byLdName: `${i.byLdName}${a}` } : {},
 		relative: `${i.relative}${a}`
 	};
 }
-function sp(e) {
+function Pm(e) {
 	let { record: t } = e;
-	return Zn({
-		prefix: lp({
+	return tr({
+		prefix: Im({
 			record: t,
 			name: "prefix"
 		}),
-		lnClass: lp({
+		lnClass: Im({
 			record: t,
 			name: "lnClass"
 		}),
-		inst: lp({
+		inst: Im({
 			record: t,
 			name: "inst"
 		})
 	});
 }
-function cp(e) {
+function Fm(e) {
 	let { record: t } = e;
-	return t ? lp({
+	return t ? Im({
 		record: t,
 		name: "name"
 	}) : "";
 }
-function lp(e) {
+function Im(e) {
 	return H({
 		record: e.record,
 		name: e.name,
 		defaults: "none"
 	}) ?? "";
 }
-function up(e) {
+function Lm(e) {
 	let { pair: t, change: n } = e, { before: r, after: i } = n, a = H({
 		record: i,
 		name: t.attribute.uuid,
@@ -51754,25 +52555,25 @@ function up(e) {
 		record: r,
 		name: t.attribute.uuid,
 		defaults: "none"
-	}) : void 0, s = !r || dp({
+	}) : void 0, s = !r || Rm({
 		pair: t,
 		before: r,
 		after: i
 	});
 	return a ? r && a !== o ? "follow-uuid" : r && s ? "confirm" : void 0 : s ? "fill" : void 0;
 }
-function dp(e) {
+function Rm(e) {
 	let { pair: t, before: n, after: r } = e;
-	return "text" in t.tuple.ied && n.value.trim() !== r.value.trim() ? !0 : Bc({
+	return "text" in t.tuple.ied && n.value.trim() !== r.value.trim() ? !0 : Wc({
 		oldRecord: n,
 		newRecord: r,
-		names: fp({
+		names: zm({
 			pair: t,
 			tagName: r.tagName
 		})
 	});
 }
-function fp(e) {
+function zm(e) {
 	let { pair: t, tagName: n } = e;
 	return [
 		...(X.get(n) ?? []).find((e) => e.uuid === t.attribute.uuid)?.names ?? [],
@@ -51781,31 +52582,31 @@ function fp(e) {
 		...t.onlyWithout ?? []
 	];
 }
-function pp(e) {
-	let t = Tt;
-	return [...Fa.keys()].filter((n) => n === e || (t[n] ?? []).includes(e));
+function Bm(e) {
+	let t = Et;
+	return [...za.keys()].filter((n) => n === e || (t[n] ?? []).includes(e));
 }
-function mp(e) {
+function Vm(e) {
 	let { pair: t, touched: n } = e;
 	return t.target.some((e) => n.tags.has(e));
 }
-function hp(e) {
-	return Ct[e] ?? [];
+function Hm(e) {
+	return wt[e] ?? [];
 }
-function gp(e) {
-	return vp(e).flatMap((e) => "parentAttribute" in e.tuple.ied ? [e.tuple.ied.parentAttribute] : []);
+function Um(e) {
+	return Gm(e).flatMap((e) => "parentAttribute" in e.tuple.ied ? [e.tuple.ied.parentAttribute] : []);
 }
-async function _p(e) {
+async function Wm(e) {
 	let { query: t, tags: n } = e;
 	return (await Promise.all(n.map(function(e) {
 		return t.getRecordsByTagName(e);
 	}))).flat().map((e) => L(e));
 }
-function vp(e) {
-	return vd({ pairs: G[e] ?? [] });
+function Gm(e) {
+	return qf({ pairs: G[e] ?? [] });
 }
-function yp(e) {
-	let { targets: t, specNamings: n } = e, r = Sp(t), i = {
+function Km(e) {
+	let { targets: t, specNamings: n } = e, r = Ym(t), i = {
 		byPath: /* @__PURE__ */ new Map(),
 		legacyKeys: /* @__PURE__ */ new Set(),
 		shared: /* @__PURE__ */ new Set(),
@@ -51816,7 +52617,7 @@ function yp(e) {
 		underOwnNaming: []
 	};
 	function o(e) {
-		let { record: t, ancestry: o, uuid: s } = e, c = r.get(t.parent?.id ?? ""), l = er({
+		let { record: t, ancestry: o, uuid: s } = e, c = r.get(t.parent?.id ?? ""), l = ir({
 			record: t,
 			ancestry: o,
 			siblings: c,
@@ -51833,12 +52634,12 @@ function yp(e) {
 			path: l,
 			lnType: H({
 				record: t,
-				name: Ls,
+				name: Vs,
 				defaults: "none",
 				fullObject: !0
 			})?.value
 		});
-		let d = Cp({
+		let d = Xm({
 			record: t,
 			ancestry: o,
 			siblings: c,
@@ -51848,14 +52649,14 @@ function yp(e) {
 		for (let e of d.underOwnNaming) a.underOwnNaming.push([e, s]);
 	}
 	function s(e) {
-		for (let [t, r] of xp({
+		for (let [t, r] of Jm({
 			target: e,
 			specNamings: n
 		})) !i.byPath.has(t) && !i.shared.has(t) && i.byPath.set(t, r);
 	}
 	function c() {
 		let e = /* @__PURE__ */ new Set();
-		for (let t of [a.underStandardParent, a.underOwnNaming]) bp({
+		for (let t of [a.underStandardParent, a.underOwnNaming]) qm({
 			index: i,
 			paths: t,
 			ambiguous: e
@@ -51882,7 +52683,7 @@ function yp(e) {
 		build: u
 	};
 }
-function bp(e) {
+function qm(e) {
 	let { index: t, paths: n, ambiguous: r } = e, i = /* @__PURE__ */ new Map();
 	for (let [e, t] of n) i.set(e, (i.get(e) ?? /* @__PURE__ */ new Set()).add(t));
 	for (let [e, n] of i) {
@@ -51895,40 +52696,40 @@ function bp(e) {
 		t.byPath.set(e, i), t.legacyKeys.add(e);
 	}
 }
-function xp(e) {
-	let { target: t, specNamings: n } = e, { record: r, ancestry: i, uuid: a } = t, o = Gr.get(r.tagName), s = H({
+function Jm(e) {
+	let { target: t, specNamings: n } = e, { record: r, ancestry: i, uuid: a } = t, o = Yr.get(r.tagName), s = H({
 		record: r,
 		name: "name",
 		defaults: "none"
 	}), c = i.findLastIndex((e) => e.tagName === o);
 	if (!o || !s || c === -1) return [];
-	let l = er({
+	let l = ir({
 		record: i[c],
 		ancestry: i.slice(0, c),
 		specNamings: n
 	});
-	return l ? [[mr({
+	return l ? [[vr({
 		scopePath: l.path,
 		name: s
 	}), a]] : [];
 }
-function Sp(e) {
+function Ym(e) {
 	let t = /* @__PURE__ */ new Map();
 	for (let { record: n } of e) {
-		if (Ut[n.tagName]?.type !== "signal") continue;
+		if (Wt[n.tagName]?.type !== "signal") continue;
 		let e = n.parent?.id ?? "", r = t.get(e);
 		r ? r.push(n) : t.set(e, [n]);
 	}
 	return new Map([...t].map(([e, t]) => [e, Object.freeze(t)]));
 }
-function Cp(e) {
-	let { record: t, ancestry: n, siblings: r, standardPath: i } = e, a = er({
+function Xm(e) {
+	let { record: t, ancestry: n, siblings: r, standardPath: i } = e, a = ir({
 		record: t,
 		ancestry: n,
 		siblings: r
-	}), o = /* @__PURE__ */ new Set(), s = new Set(a ? [a.path] : []), c = [Tp(t), Kn(t)].filter((e) => !!e);
+	}), o = /* @__PURE__ */ new Set(), s = new Set(a ? [a.path] : []), c = [Qm(t), Xn(t)].filter((e) => !!e);
 	if (c.length > 0 && a) {
-		let e = wp(i, a.segments.at(-1)?.segment), t = tr(a.segments.slice(0, -1));
+		let e = Zm(i, a.segments.at(-1)?.segment), t = ar(a.segments.slice(0, -1));
 		for (let n of c) e && o.add(`${e}.${n}`), t && s.add(`${t}.${n}`);
 	}
 	for (let e of [o, s]) e.delete(i);
@@ -51937,11 +52738,11 @@ function Cp(e) {
 		underOwnNaming: [...s]
 	};
 }
-function wp(e, t) {
+function Zm(e, t) {
 	if (!(!t || !e.endsWith(t))) return e.slice(0, e.length - t.length - 1) || void 0;
 }
-function Tp(e) {
-	let t = Ut[e.tagName];
+function Qm(e) {
+	let t = Wt[e.tagName];
 	if (t?.type !== "signal") return;
 	let n = H({
 		record: e,
@@ -51960,7 +52761,7 @@ function Tp(e) {
 	}) : void 0;
 	return `${n}${r && r !== "1" ? `(${r})` : ""}${i ? `.${i}` : ""}`;
 }
-function Ep(e) {
+function $m(e) {
 	let { context: t } = e;
 	function n(e) {
 		t?.report(e);
@@ -51996,7 +52797,7 @@ function Ep(e) {
 				step: i,
 				done: c,
 				total: o
-			}), l = c, await Dp(), r(), u = performance.now());
+			}), l = c, await eh(), r(), u = performance.now());
 		}
 		c > 0 && l !== c && n({
 			step: i,
@@ -52009,7 +52810,7 @@ function Ep(e) {
 		each: a
 	};
 }
-function Dp() {
+function eh() {
 	return new Promise(function(e) {
 		let t = new MessageChannel();
 		t.port1.addEventListener("message", function() {
@@ -52017,41 +52818,41 @@ function Dp() {
 		}), t.port1.start(), t.port2.postMessage(null);
 	});
 }
-var Op = new Set([
+var th = new Set([
 	q.behaviorDescription,
 	q.iedAddress,
 	q.ancestorName,
 	q.scopedName
 ]);
-function kp() {
-	let e = new Map([...zs.types.keys()].map((e) => [e, /* @__PURE__ */ new Map()]));
+function nh() {
+	let e = new Map([...Us.types.keys()].map((e) => [e, /* @__PURE__ */ new Map()]));
 	function t(t) {
-		let { record: n, ancestry: r } = t, i = zs.types.get(n.tagName);
+		let { record: n, ancestry: r } = t, i = Us.types.get(n.tagName);
 		if (i) {
 			let t = H({
 				record: n,
 				name: i.idAttribute,
 				defaults: "none"
 			});
-			t && Ap({
+			t && rh({
 				membersByType: e,
 				typeTag: n.tagName,
 				id: t
 			});
 			return;
 		}
-		let a = r.at(-1), o = a ? zs.types.get(a.tagName) : void 0, s = o?.members.get(n.tagName);
+		let a = r.at(-1), o = a ? Us.types.get(a.tagName) : void 0, s = o?.members.get(n.tagName);
 		if (!a || !o || !s) return;
 		let c = H({
 			record: a,
 			name: o.idAttribute,
 			defaults: "none"
-		}), l = Pp({
+		}), l = sh({
 			record: n,
 			modelMember: s
 		});
 		if (!c || !l) return;
-		let u = Ap({
+		let u = rh({
 			membersByType: e,
 			typeTag: a.tagName,
 			id: c
@@ -52060,17 +52861,17 @@ function kp() {
 	}
 	function n() {
 		return {
-			lnodeTypesById: Mp({
+			lnodeTypesById: ah({
 				membersByType: e,
-				typeTag: zs.rootType
+				typeTag: Us.rootType
 			}),
-			doTypesById: Np({
+			doTypesById: oh({
 				membersByType: e,
-				typeTag: zs.objectType
+				typeTag: Us.objectType
 			}),
-			daTypesById: Mp({
+			daTypesById: ah({
 				membersByType: e,
-				typeTag: zs.attributeType
+				typeTag: Us.attributeType
 			})
 		};
 	}
@@ -52079,8 +52880,8 @@ function kp() {
 		build: n
 	};
 }
-function Ap(e) {
-	let { membersByType: t, typeTag: n, id: r } = e, i = jp({
+function rh(e) {
+	let { membersByType: t, typeTag: n, id: r } = e, i = ih({
 		membersByType: t,
 		typeTag: n
 	}), a = i.get(r);
@@ -52091,7 +52892,7 @@ function Ap(e) {
 	};
 	return i.set(r, o), o;
 }
-function jp(e) {
+function ih(e) {
 	let { membersByType: t, typeTag: n } = e, r = t.get(n);
 	return h(r, {
 		key: "ASSERTION_FAILED",
@@ -52099,15 +52900,15 @@ function jp(e) {
 		meta: { typeTag: n }
 	}), r;
 }
-function Mp(e) {
-	let { membersByType: t, typeTag: n } = e, r = jp({
+function ah(e) {
+	let { membersByType: t, typeTag: n } = e, r = ih({
 		membersByType: t,
 		typeTag: n
 	});
 	return new Map([...r].map(([e, t]) => [e, [...t.objectMembers, ...t.attributeMembers]]));
 }
-function Np(e) {
-	let { membersByType: t, typeTag: n } = e, r = jp({
+function oh(e) {
+	let { membersByType: t, typeTag: n } = e, r = ih({
 		membersByType: t,
 		typeTag: n
 	});
@@ -52116,7 +52917,7 @@ function Np(e) {
 		attributes: [...t.attributeMembers]
 	}]));
 }
-function Pp(e) {
+function sh(e) {
 	let { record: t, modelMember: n } = e, r = H({
 		record: t,
 		name: n.nameAttribute,
@@ -52138,10 +52939,10 @@ function Pp(e) {
 		...a ? { bType: a } : {}
 	};
 }
-function Fp(e) {
+function ch(e) {
 	let { qualifier: t, lnType: n, types: r, dataObjectOnly: i } = e, [a, ...o] = t.split("."), s = r.lnodeTypesById.get(n)?.find((e) => e.name === a);
 	if (!s) return;
-	let c = Ip({
+	let c = lh({
 		doNames: [a],
 		dataObject: s,
 		segments: o,
@@ -52149,11 +52950,11 @@ function Fp(e) {
 	});
 	return i && c?.daName !== void 0 ? void 0 : c;
 }
-function Ip(e) {
+function lh(e) {
 	let { doNames: t, dataObject: n, segments: r, types: i } = e, a = t.join("."), [o, ...s] = r;
 	if (o === void 0) return { doName: a };
 	let c = n.type ? i.doTypesById.get(n.type) : void 0, l = c?.subObjects.find((e) => e.name === o);
-	if (l) return Ip({
+	if (l) return lh({
 		doNames: [...t, o],
 		dataObject: l,
 		segments: s,
@@ -52161,7 +52962,7 @@ function Ip(e) {
 	});
 	let u = c?.attributes.find((e) => e.name === o);
 	if (!u) return;
-	let d = Lp({
+	let d = uh({
 		names: [o],
 		attribute: u,
 		segments: s,
@@ -52172,59 +52973,59 @@ function Ip(e) {
 		daName: d
 	};
 }
-function Lp(e) {
+function uh(e) {
 	let { names: t, attribute: n, segments: r, types: i } = e, [a, ...o] = r;
 	if (a === void 0) return t.join(".");
-	if (n.bType !== zs.attributeTypeCondition.equals || !n.type) return;
+	if (n.bType !== Us.attributeTypeCondition.equals || !n.type) return;
 	let s = i.daTypesById.get(n.type)?.find((e) => e.name === a);
-	if (s) return Lp({
+	if (s) return uh({
 		names: [...t, a],
 		attribute: s,
 		segments: o,
 		types: i
 	});
 }
-function Rp(e) {
-	return Ce(fs, "unresolved-reference", e);
+function dh(e) {
+	return Ce(gs, "unresolved-reference", e);
 }
-function zp(e) {
-	return Ce(fs, "ambiguous-reference", e);
+function fh(e) {
+	return Ce(gs, "ambiguous-reference", e);
 }
-function Bp(e) {
-	return Ce(fs, "unsupported-xpath-reference", e);
+function ph(e) {
+	return Ce(gs, "unsupported-xpath-reference", e);
 }
-function Vp(e) {
-	return Ce(fs, "unwritten-reference-path", e);
+function mh(e) {
+	return Ce(gs, "unwritten-reference-path", e);
 }
-function Hp(e) {
-	return Ce(fs, "redundant-lnode-uuid", e);
+function hh(e) {
+	return Ce(gs, "redundant-lnode-uuid", e);
 }
-function Up(e) {
-	return Ce(fs, "incoherent-reference", e);
+function gh(e) {
+	return Ce(gs, "incoherent-reference", e);
 }
-function Wp(e) {
+function _h(e) {
 	let { uuidTarget: t, pathTarget: n } = e;
 	return [...t ? [{
 		ref: t,
-		message: ps.uuidTarget
+		message: _s.uuidTarget
 	}] : [], ...n ? [{
 		ref: n,
-		message: ps.pathTarget
+		message: _s.pathTarget
 	}] : []];
 }
-function Gp(e) {
-	return Ce(fs, "data-path-not-split", e);
+function vh(e) {
+	return Ce(gs, "data-path-not-split", e);
 }
-function Kp(e) {
-	return Ce(fs, "exclusive-reference-groups", e);
+function yh(e) {
+	return Ce(gs, "exclusive-reference-groups", e);
 }
-function qp(e) {
-	return Ce(fs, "incoherent-path-names", e);
+function bh(e) {
+	return Ce(gs, "incoherent-path-names", e);
 }
-function Jp(e) {
-	return Ce(fs, "derived-specification-naming", e);
+function xh(e) {
+	return Ce(gs, "derived-specification-naming", e);
 }
-function Yp() {
+function Sh() {
 	let e = /* @__PURE__ */ new Map(), t = /* @__PURE__ */ new Map(), n = /* @__PURE__ */ new Map();
 	function r(r) {
 		let { record: i, ancestry: a } = r, { tagName: o } = i;
@@ -52252,24 +53053,24 @@ function Yp() {
 			defaults: "none"
 		});
 		if (!s || n.get(s)?.native) return;
-		let c = jd({
+		let c = op({
 			record: i,
 			ancestry: a
 		});
 		(c.native || !n.has(s)) && n.set(s, c);
 	}
 	function i() {
-		let r = Od({ kinds: [...e].map(([e, n]) => ({
+		let r = rp({ kinds: [...e].map(([e, n]) => ({
 			iedId: e,
 			name: n,
-			kind: xc({
+			kind: Tc({
 				inIcdFile: !1,
 				fileTypes: t.get(e) ?? []
 			})
 		})) });
 		return function({ lnode: e }) {
-			let t = ji(e);
-			return Ad({
+			let t = Fi(e);
+			return ap({
 				lnodeAttributes: U({
 					record: e,
 					defaults: "none"
@@ -52284,8 +53085,8 @@ function Yp() {
 		resolver: i
 	};
 }
-function Xp() {
-	let e = /* @__PURE__ */ new Map(), t = /* @__PURE__ */ new Map(), n = /* @__PURE__ */ new Map(), r = Yp();
+function Ch() {
+	let e = /* @__PURE__ */ new Map(), t = /* @__PURE__ */ new Map(), n = /* @__PURE__ */ new Map(), r = Sh();
 	function i(i) {
 		let { record: a, ancestry: o } = i;
 		if (r.collect({
@@ -52301,7 +53102,7 @@ function Xp() {
 				n.has(s.id) || n.set(s.id, a);
 				return;
 			}
-			Nn({ record: a }) && a.parent?.id === s.id && H({
+			Ln({ record: a }) && a.parent?.id === s.id && H({
 				record: a,
 				name: "type",
 				defaults: "none"
@@ -52312,10 +53113,10 @@ function Xp() {
 		let i = [], a = [], o = [], s = r.resolver();
 		for (let r of e.values()) {
 			if (n.has(r.id)) continue;
-			let { specificationIed: e, namingAttributes: c } = s({ lnode: r }), { attributes: l, derived: u } = rc({
+			let { specificationIed: e, namingAttributes: c } = s({ lnode: r }), { attributes: l, derived: u } = sc({
 				lnodeAttributes: c,
 				specificationIed: e
-			}), d = t.get(r.id), f = d ?? Zp(r), p = {
+			}), d = t.get(r.id), f = d ?? wh(r), p = {
 				id: crypto.randomUUID(),
 				tagName: "LNodeSpecNaming",
 				namespace: V.namespaces.v2019C1,
@@ -52329,14 +53130,14 @@ function Xp() {
 			};
 			i.push(p), n.set(r.id, p), d ? a.push({
 				recordId: d.id,
-				children: [Qp(p)]
+				children: [Th(p)]
 			}) : (i.push({
 				...f,
-				children: [Qp(p)]
+				children: [Th(p)]
 			}), a.push({
 				recordId: r.id,
-				children: [Qp(f)]
-			})), u && o.push(Jp({
+				children: [Th(f)]
+			})), u && o.push(xh({
 				ref: {
 					tagName: r.tagName,
 					id: r.id
@@ -52367,7 +53168,7 @@ function Xp() {
 		resolve: a
 	};
 }
-function Zp(e) {
+function wh(e) {
 	return {
 		id: crypto.randomUUID(),
 		tagName: "Private",
@@ -52384,13 +53185,13 @@ function Zp(e) {
 		children: []
 	};
 }
-function Qp(e) {
+function Th(e) {
 	return {
 		id: e.id,
 		tagName: e.tagName
 	};
 }
-function $p() {
+function Eh() {
 	let e = /* @__PURE__ */ new Map(), t = /* @__PURE__ */ new Map(), n = /* @__PURE__ */ new Map();
 	function r(r) {
 		let { record: i, ancestry: a } = r, o = U({
@@ -52423,7 +53224,7 @@ function $p() {
 			ix: o.ix,
 			mappedName: o[s.path],
 			mappedLnUuid: o[s.uuid],
-			parent: a.findLast((e) => an.has(e.tagName))?.id,
+			parent: a.findLast((e) => on.has(e.tagName))?.id,
 			lnodeId: a.findLast((e) => e.tagName === "LNode")?.id
 		});
 	}
@@ -52444,7 +53245,7 @@ function $p() {
 				let r = e.get(n)?.lnodeId, i = r ? t.get(r) : void 0;
 				if (!i) return;
 				if (i.lnUuid) return o(i.lnUuid);
-				let a = fr(i);
+				let a = gr(i);
 				return a ? s(a) : void 0;
 			},
 			async findLnByUuid(e) {
@@ -52464,9 +53265,9 @@ function $p() {
 			});
 		}
 		async function f(e) {
-			let { attributeNames: t } = e, [r, i] = e.entry, { mappedData: a, defaultData: o } = await Oi(c, { node: r });
+			let { attributeNames: t } = e, [r, i] = e.entry, { mappedData: a, defaultData: o } = await Mi(c, { node: r });
 			if (a?.origin !== "own") {
-				u.push(em({
+				u.push(Dh({
 					recordId: r,
 					node: i,
 					attributeNames: t
@@ -52474,8 +53275,8 @@ function $p() {
 				return;
 			}
 			if (i.mappedName?.includes("/") && i.mappedLnUuid) {
-				let e = s(gr(i.mappedName).path);
-				e && e !== i.mappedLnUuid && u.push(tm({
+				let e = s(br(i.mappedName).path);
+				e && e !== i.mappedLnUuid && u.push(Oh({
 					recordId: r,
 					tagName: i.tagName,
 					attributeNames: t,
@@ -52485,7 +53286,7 @@ function $p() {
 					pathTarget: n.get(e)
 				}));
 			}
-			let d = bs({
+			let d = ws({
 				tagName: i.tagName,
 				implementation: {
 					lnId: a.ln,
@@ -52532,9 +53333,9 @@ function $p() {
 		resolve: i
 	};
 }
-function em(e) {
+function Dh(e) {
 	let { recordId: t, node: n, attributeNames: r } = e;
-	return Rp({
+	return dh({
 		ref: {
 			tagName: n.tagName,
 			id: t,
@@ -52547,9 +53348,9 @@ function em(e) {
 		}
 	});
 }
-function tm(e) {
+function Oh(e) {
 	let { recordId: t, tagName: n, attributeNames: r, pathValue: i, uuidValue: a, uuidTarget: o, pathTarget: s } = e;
-	return Up({
+	return gh({
 		ref: {
 			tagName: n,
 			id: t,
@@ -52560,13 +53361,13 @@ function tm(e) {
 			pathValue: i,
 			uuidValue: a
 		},
-		related: Wp({
+		related: _h({
 			uuidTarget: o,
 			pathTarget: s
 		})
 	});
 }
-function nm() {
+function kh() {
 	let e = /* @__PURE__ */ new Map(), t = /* @__PURE__ */ new Map(), n = [];
 	function r(e) {
 		let { record: t, ancestry: r } = e, a = H({
@@ -52583,16 +53384,16 @@ function nm() {
 				record: t,
 				name: e.attribute.uuid,
 				defaults: "none"
-			}), i = Qa({
+			}), i = no({
 				pair: e,
 				record: t,
 				ancestry: r
-			}) ?? (n && !yd({ pair: e }) ? "" : void 0);
+			}) ?? (n && !Jf({ pair: e }) ? "" : void 0);
 			return i === void 0 ? [] : [{
 				pair: e,
 				address: i,
 				uuid: n || void 0,
-				targetTags: eo({
+				targetTags: io({
 					pair: e,
 					record: t
 				})
@@ -52605,13 +53406,13 @@ function nm() {
 		});
 	}
 	function i(n) {
-		let { record: r, ancestry: i, uuid: a } = n, o = Va({
+		let { record: r, ancestry: i, uuid: a } = n, o = Ga({
 			record: r,
 			ancestry: i
-		}), s = o ? Ba({ parts: o }) : void 0;
+		}), s = o ? Wa({ parts: o }) : void 0;
 		if (!o || !s) return;
 		let c = !i.some((e) => e.tagName === "Private");
-		!c && t.get(a)?.native || (e.set(Na({
+		!c && t.get(a)?.native || (e.set(La({
 			address: s,
 			tagName: r.tagName
 		}), a), t.set(a, {
@@ -52625,7 +53426,7 @@ function nm() {
 	function a() {
 		let r = [], i = [];
 		for (let a of n) {
-			let n = rm({
+			let n = Ah({
 				referrer: a,
 				targetsByAddress: e,
 				targetsByUuid: t
@@ -52646,14 +53447,14 @@ function nm() {
 		resolve: a
 	};
 }
-function rm(e) {
-	let { referrer: t, targetsByAddress: n, targetsByUuid: r } = e, { record: i, ancestry: a } = t, o = im({
+function Ah(e) {
+	let { referrer: t, targetsByAddress: n, targetsByUuid: r } = e, { record: i, ancestry: a } = t, o = jh({
 		referrer: t,
 		targetsByAddress: n
 	}), s = {
 		attributes: o,
 		value: void 0
-	}, c = Xo({
+	}, c = es({
 		record: i,
 		write: s
 	}), l = t.pairs.flatMap((e) => {
@@ -52662,14 +53463,14 @@ function rm(e) {
 			collected: e,
 			uuid: t,
 			target: n,
-			reading: am({
+			reading: Mh({
 				collected: e,
 				target: n,
 				record: i,
 				ancestry: a
 			})
 		}];
-	}), u = l.flatMap(({ collected: e, uuid: t, target: a, reading: o }) => o === "follows" ? [] : [sm({
+	}), u = l.flatMap(({ collected: e, uuid: t, target: a, reading: o }) => o === "follows" ? [] : [Ph({
 		record: i,
 		collected: e,
 		uuid: t,
@@ -52678,36 +53479,36 @@ function rm(e) {
 		targetsByUuid: r
 	})]);
 	if (!l.some(({ reading: e }) => e === "disagrees")) return {
-		update: om({
+		update: Nh({
 			record: i,
 			write: s
 		}),
 		diagnostics: u
 	};
-	let d = l.filter(({ reading: e }) => e !== "cannot-follow"), f = Yo({
+	let d = l.filter(({ reading: e }) => e !== "cannot-follow"), f = $o({
 		record: c,
 		pairs: d.map(({ collected: e }) => e.pair),
 		partsByUuid: new Map(d.map(({ uuid: e, target: t }) => [e, t.parts])),
-		ownIedName: Ka({ ancestry: a })
-	}), p = f ? Xo({
+		ownIedName: Xa({ ancestry: a })
+	}), p = f ? es({
 		record: c,
 		write: f
 	}) : c, m = t.pairs.every((e) => {
 		let t = d.find((t) => t.collected === e)?.target;
-		return Qa({
+		return no({
 			pair: e.pair,
 			record: p,
 			ancestry: a
 		}) === (t ? t.address : e.address);
 	});
 	return !f || !m ? {
-		update: om({
+		update: Nh({
 			record: i,
 			write: s
 		}),
 		diagnostics: u
 	} : {
-		update: om({
+		update: Nh({
 			record: i,
 			write: {
 				attributes: {
@@ -52720,11 +53521,11 @@ function rm(e) {
 		diagnostics: u
 	};
 }
-function im(e) {
+function jh(e) {
 	let { referrer: t, targetsByAddress: n } = e, r = {};
 	for (let { pair: e, address: i, uuid: a, targetTags: o } of t.pairs) {
-		if (a || !yd({ pair: e })) continue;
-		let t = to({
+		if (a || !Jf({ pair: e })) continue;
+		let t = ao({
 			address: i,
 			targetTags: o,
 			targetsByAddress: n
@@ -52733,17 +53534,17 @@ function im(e) {
 	}
 	return r;
 }
-function am(e) {
+function Mh(e) {
 	let { collected: t, target: n, record: r, ancestry: i } = e, { pair: a, address: o, targetTags: s } = t;
-	if (!s.includes(n.tagName) || !yd({ pair: a }) && !n.native) return "cannot-follow";
+	if (!s.includes(n.tagName) || !Jf({ pair: a }) && !n.native) return "cannot-follow";
 	let { ied: c } = a.tuple;
-	return !("attribute" in c || "text" in c) && n.parts.ied !== Ya({
+	return !("attribute" in c || "text" in c) && n.parts.ied !== $a({
 		role: c,
 		record: r,
 		ancestry: i
 	}) ? "cannot-follow" : n.address === o ? "follows" : "disagrees";
 }
-function om(e) {
+function Nh(e) {
 	let { record: t, write: n } = e, r = Object.entries(n.attributes);
 	if (r.length === 0 && n.value === void 0) return;
 	let i = r.flatMap(([e, t]) => t === void 0 ? [e] : []);
@@ -52757,26 +53558,26 @@ function om(e) {
 		...n.value === void 0 ? {} : { value: n.value }
 	};
 }
-function sm(e) {
+function Ph(e) {
 	let { record: t, collected: n, uuid: r, target: i, targetsByAddress: a, targetsByUuid: o } = e, { pair: s, address: c } = n, l = n.targetTags.flatMap((e) => {
-		let t = a.get(Na({
+		let t = a.get(La({
 			address: c,
 			tagName: e
 		}));
 		return t ? [t] : [];
 	}), u = l.length === 1 ? o.get(l[0]) : void 0;
-	return Up({
+	return gh({
 		ref: {
 			tagName: t.tagName,
 			id: t.id,
-			attribute: cm({ pair: s }).join(" ")
+			attribute: Fh({ pair: s }).join(" ")
 		},
 		meta: {
 			uuidAttribute: s.attribute.uuid,
 			pathValue: c.slice(c.indexOf(":") + 1),
 			uuidValue: r
 		},
-		related: Wp({
+		related: _h({
 			uuidTarget: {
 				tagName: i.tagName,
 				id: i.recordId
@@ -52788,21 +53589,21 @@ function sm(e) {
 		})
 	});
 }
-function cm(e) {
-	let { pair: t } = e, { ied: n } = t.tuple, r = Ra.flatMap((e) => {
+function Fh(e) {
+	let { pair: t } = e, { ied: n } = t.tuple, r = Ha.flatMap((e) => {
 		let n = t.tuple[e];
 		return n ? [n] : [];
 	});
 	return "attribute" in n ? [n.attribute, ...r] : r;
 }
-function lm(e) {
+function Ih(e) {
 	let { pair: t, targetPath: n, behaviorContext: r } = e;
-	return t.resolution === q.behaviorDescription ? r ? kr({
+	return t.resolution === q.behaviorDescription ? r ? Nr({
 		context: r,
 		segments: n.segments
 	}) === null ? "out-of-scope" : "data-missing" : "out-of-scope" : "wrong-target";
 }
-function um(e) {
+function Lh(e) {
 	let { pair: t } = e;
 	return [
 		t.attribute.path,
@@ -52810,11 +53611,11 @@ function um(e) {
 		...t.companions.map((e) => e.name)
 	];
 }
-function dm(e) {
+function Rh(e) {
 	let { record: t, pairs: n } = e;
-	if (!un.has(t.tagName)) return;
+	if (!dn.has(t.tagName)) return;
 	let r = n.map(function(e) {
-		return um({ pair: e }).filter((e) => H({
+		return Lh({ pair: e }).filter((e) => H({
 			record: t,
 			name: e,
 			defaults: "none"
@@ -52822,13 +53623,13 @@ function dm(e) {
 	}).filter((e) => e.length > 0);
 	return r.length > 1 ? r.flat() : void 0;
 }
-function fm(e) {
-	let { record: t } = e, n = ws.get(t.tagName) ?? [];
-	if (!dm({
+function zh(e) {
+	let { record: t } = e, n = Os.get(t.tagName) ?? [];
+	if (!Rh({
 		record: t,
 		pairs: n
 	})) return;
-	let r = n.find((e) => Or(e).doAttribute !== void 0);
+	let r = n.find((e) => Mr(e).doAttribute !== void 0);
 	if (!r) return;
 	function i(e) {
 		return e.filter((e) => H({
@@ -52837,7 +53638,7 @@ function fm(e) {
 			defaults: "none"
 		}));
 	}
-	let a = i(um({ pair: r })), o = H({
+	let a = i(Lh({ pair: r })), o = H({
 		record: t,
 		name: r.attribute.uuid,
 		defaults: "none"
@@ -52848,8 +53649,8 @@ function fm(e) {
 		name: r.attribute.path,
 		defaults: "none"
 	});
-	if (s && gr(s).qualifier) return;
-	let c = n.filter((e) => e !== r && i(um({ pair: e })).length > 0), [l] = c, u = l ? H({
+	if (s && br(s).qualifier) return;
+	let c = n.filter((e) => e !== r && i(Lh({ pair: e })).length > 0), [l] = c, u = l ? H({
 		record: t,
 		name: l.attribute.uuid,
 		defaults: "none"
@@ -52863,14 +53664,14 @@ function fm(e) {
 		...s ? { dataName: s } : {}
 	};
 }
-function pm(e) {
+function Bh(e) {
 	let { dataName: t, lnodeSegments: n } = e, r = t.split("/");
 	if (r.length > n.length) return !1;
 	let i = n.slice(n.length - r.length);
 	return r.every((e, t) => e === i[t]);
 }
-function mm(e) {
-	let t = [], n = [], r = [], i = [], a = [], o = [], s = $p(), c = Xp(), l = nm(), u = kp();
+function Vh(e) {
+	let t = [], n = [], r = [], i = [], a = [], o = [], s = Eh(), c = Ch(), l = kh(), u = nh();
 	function d(e) {
 		let { record: n, ancestry: r } = e, { tagName: i } = n;
 		s.collect({
@@ -52890,25 +53691,25 @@ function mm(e) {
 			record: n,
 			name: "uuid"
 		});
-		if (d && mn.has(i) && t.push({
+		if (d && hn.has(i) && t.push({
 			record: n,
 			ancestry: [...r],
 			uuid: d
-		}), $c({
+		}), rl({
 			tagName: i,
 			follows: "self"
 		}) && o.push({
 			record: n,
 			ancestry: [...r]
-		}), !pn.has(i) || J.has(i)) return;
-		let p = W[i], m = dm({
+		}), !mn.has(i) || J.has(i)) return;
+		let p = W[i], m = Rh({
 			record: n,
 			pairs: p
 		});
 		m && a.push({
 			record: n,
 			attributes: m,
-			stray: fm({ record: n })
+			stray: zh({ record: n })
 		});
 		for (let e of p) f({
 			record: n,
@@ -52926,7 +53727,7 @@ function mm(e) {
 			name: s.attribute.uuid,
 			defaults: "none",
 			fullObject: !0
-		})?.value, u = Op.has(s.resolution) || Ar(s) ? [...o] : void 0;
+		})?.value, u = th.has(s.resolution) || Pr(s) ? [...o] : void 0;
 		if (!c) {
 			l && s.resolution !== q.unsupported && r.push({
 				recordId: a.id,
@@ -52934,12 +53735,12 @@ function mm(e) {
 				pair: s,
 				uuidValue: l,
 				referenceAttributes: a.attributes,
-				ancestry: s.resolution === q.behaviorDescription || s.resolution === q.iedAddress || Ar(s) ? u : void 0
+				ancestry: s.resolution === q.behaviorDescription || s.resolution === q.iedAddress || Pr(s) ? u : void 0
 			});
 			return;
 		}
 		if (s.resolution === q.unsupported) {
-			l || i.push(Bp({
+			l || i.push(ph({
 				ref: {
 					tagName: a.tagName,
 					id: a.id,
@@ -52960,15 +53761,15 @@ function mm(e) {
 			referenceAttributes: a.attributes,
 			ancestry: u,
 			uuidValue: l,
-			alwaysStandardize: s.resolution === q.behaviorDescription && s.target.every((e) => Wt.has(e)) || s.resolution === q.ancestorName || Ar(s) || e.standardize?.has(a.id) === !0
+			alwaysStandardize: s.resolution === q.behaviorDescription && s.target.every((e) => Gt.has(e)) || s.resolution === q.ancestorName || Pr(s) || e.standardize?.has(a.id) === !0
 		});
 	}
 	async function p(e) {
-		let d = Ep({ context: e }), f = [], p = [...i], m = await d.run({
+		let d = $m({ context: e }), f = [], p = [...i], m = await d.run({
 			step: "spec-naming",
 			total: c.count(),
 			run: c.resolve
-		}), h = m.namings, g = yp({
+		}), h = m.namings, g = Km({
 			targets: t,
 			specNamings: h
 		});
@@ -52978,7 +53779,7 @@ function mm(e) {
 			total: g.total,
 			visit: g.build
 		});
-		let { index: _ } = g, v = _m({
+		let { index: _ } = g, v = Wh({
 			heldBoth: a,
 			index: _,
 			targets: t,
@@ -52996,7 +53797,7 @@ function mm(e) {
 			items: v,
 			total: v.length,
 			visit: function(e) {
-				b(vm({
+				b(Gh({
 					fill: e,
 					index: _,
 					specNamings: h
@@ -53007,7 +53808,7 @@ function mm(e) {
 			items: n,
 			total: n.length,
 			visit: function(e) {
-				b(xm({
+				b(Jh({
 					pending: e,
 					index: _,
 					specNamings: h,
@@ -53019,7 +53820,7 @@ function mm(e) {
 			items: o,
 			total: o.length,
 			visit: function(e) {
-				b(bm({
+				b(qh({
 					element: e,
 					specNamings: h
 				}));
@@ -53029,16 +53830,16 @@ function mm(e) {
 			pathIndex: _.byPath,
 			progress: d
 		});
-		hm({
+		Hh({
 			into: f,
 			items: x.updates
-		}), hm({
+		}), Hh({
 			into: p,
 			items: x.diagnostics
-		}), hm({
+		}), Hh({
 			into: f,
 			items: m.updates
-		}), hm({
+		}), Hh({
 			into: p,
 			items: m.diagnostics
 		});
@@ -53047,10 +53848,10 @@ function mm(e) {
 			total: l.count(),
 			run: l.resolve
 		});
-		return hm({
+		return Hh({
 			into: f,
 			items: S.updates
-		}), hm({
+		}), Hh({
 			into: p,
 			items: S.diagnostics
 		}), {
@@ -53064,26 +53865,26 @@ function mm(e) {
 		afterImport: p
 	};
 }
-function hm(e) {
+function Hh(e) {
 	let { into: t, items: n } = e;
 	for (let e of n) t.push(e);
 }
-function gm(e) {
+function Uh(e) {
 	let { fills: t, unwritten: n } = e;
 	return t.filter((e) => !n.get(e.recordId)?.includes(e.pair.attribute.uuid));
 }
-function _m(e) {
+function Wh(e) {
 	let { heldBoth: t, index: n, targets: r, pendingPathFills: i, diagnostics: a } = e, o = /* @__PURE__ */ new Map();
 	if (t.length === 0) return [...i];
 	let s = new Map(r.map(({ record: e, uuid: t }) => [e.id, t]));
-	return hm({
+	return Hh({
 		into: a,
 		items: t.map(function({ record: e, attributes: t, stray: r }) {
-			let i = r ? n.targetsByUuid.get(r.targetUuid) : void 0, a = (i && (r?.kept.target)?.includes(i.tagName) ? i : void 0)?.path.segments ?? [], c = a.findLastIndex((e) => e.ref.tagName === "LNode"), l = a[c], u = a.slice(0, c + 1).map(({ segment: e }) => e), d = !r?.dataName || pm({
+			let i = r ? n.targetsByUuid.get(r.targetUuid) : void 0, a = (i && (r?.kept.target)?.includes(i.tagName) ? i : void 0)?.path.segments ?? [], c = a.findLastIndex((e) => e.ref.tagName === "LNode"), l = a[c], u = a.slice(0, c + 1).map(({ segment: e }) => e), d = !r?.dataName || Bh({
 				dataName: r.dataName,
 				lnodeSegments: u
 			});
-			return r && l && d && s.get(l.ref.id ?? "") === r.lnodeUuid ? (o.set(e.id, r.removed), Hp({
+			return r && l && d && s.get(l.ref.id ?? "") === r.lnodeUuid ? (o.set(e.id, r.removed), hh({
 				ref: {
 					tagName: e.tagName,
 					id: e.id
@@ -53092,7 +53893,7 @@ function _m(e) {
 					lnodeUuid: r.lnodeUuid,
 					kept: r.kept.attribute.uuid
 				}
-			})) : Kp({
+			})) : yh({
 				ref: {
 					tagName: e.tagName,
 					id: e.id
@@ -53100,12 +53901,12 @@ function _m(e) {
 				meta: { attributes: t }
 			});
 		})
-	}), gm({
+	}), Uh({
 		fills: i,
 		unwritten: o
 	});
 }
-function vm(e) {
+function Gh(e) {
 	let { fill: t, index: n, specNamings: r } = e, i = n.targetsByUuid.get(t.uuidValue), a = {
 		recordId: t.recordId,
 		elementTag: t.elementTag,
@@ -53114,52 +53915,52 @@ function vm(e) {
 	};
 	if (!i) {
 		let e = n.unnamedUuids.has(a.uuidValue) ? "wrong-target" : "uuid-unresolved";
-		return { diagnostics: [ym({
+		return { diagnostics: [Kh({
 			...a,
 			reason: e
 		})] };
 	}
-	if (!t.pair.target.includes(i.tagName)) return { diagnostics: [ym({
+	if (!t.pair.target.includes(i.tagName)) return { diagnostics: [Kh({
 		...a,
 		reason: "wrong-target"
 	})] };
-	let o = t.ancestry ? Fm({
+	let o = t.ancestry ? cg({
 		ancestry: t.ancestry,
 		specNamings: r
-	}) : void 0, s = ti({
+	}) : void 0, s = ai({
 		pair: t.pair,
 		referenceAttributes: t.referenceAttributes,
 		targetPath: i.path,
 		behaviorContext: o,
-		referrerContext: Im({
+		referrerContext: lg({
 			pair: t.pair,
 			ancestry: t.ancestry
 		}),
-		functionBase: Rm({
+		functionBase: dg({
 			pair: t.pair,
 			ancestry: t.ancestry,
 			index: n
 		})
 	});
 	if (!s) {
-		let e = lm({
+		let e = Ih({
 			pair: t.pair,
 			targetPath: i.path,
 			behaviorContext: o
 		});
-		return { diagnostics: [ym({
+		return { diagnostics: [Kh({
 			...a,
 			reason: e
 		})] };
 	}
-	let c = jm({
+	let c = ig({
 		tagName: t.elementTag,
 		pair: t.pair,
 		targetPath: i.path,
 		referenceAttributes: t.referenceAttributes
 	});
 	return {
-		update: Am({
+		update: rg({
 			recordId: t.recordId,
 			attributes: [{
 				name: t.pair.attribute.path,
@@ -53167,16 +53968,16 @@ function vm(e) {
 			}, ...c.attributes],
 			removeAttributes: c.removeAttributes
 		}),
-		diagnostics: Nm({
+		diagnostics: og({
 			recordId: t.recordId,
 			elementTag: t.elementTag,
 			changes: c
 		})
 	};
 }
-function ym(e) {
+function Kh(e) {
 	let { recordId: t, elementTag: n, pair: r, uuidValue: i, reason: a, pathValue: o } = e;
-	return Vp({
+	return mh({
 		ref: {
 			tagName: n,
 			id: t,
@@ -53190,50 +53991,50 @@ function ym(e) {
 		}
 	});
 }
-function bm(e) {
-	let { element: t, specNamings: n } = e, { record: r, ancestry: i } = t, a = $c({
+function qh(e) {
+	let { element: t, specNamings: n } = e, { record: r, ancestry: i } = t, a = rl({
 		tagName: r.tagName,
 		follows: "self"
-	}), o = er({
+	}), o = ir({
 		record: r,
 		ancestry: i,
 		specNamings: n
 	});
 	if (!a || !o) return { diagnostics: [] };
-	let s = Mm({
-		values: Qc({
+	let s = ag({
+		values: nl({
 			derived: a,
 			sourcePath: o
 		}),
 		current: r.attributes
 	});
 	return {
-		update: Am({
+		update: rg({
 			recordId: r.id,
 			...s
 		}),
-		diagnostics: Nm({
+		diagnostics: og({
 			recordId: r.id,
 			elementTag: r.tagName,
 			changes: s
 		})
 	};
 }
-function xm(e) {
-	let { pending: t, index: n, specNamings: r, dataTypes: i } = e, a = Ar(t.pair), o = a ? Lm({
+function Jh(e) {
+	let { pending: t, index: n, specNamings: r, dataTypes: i } = e, a = Pr(t.pair), o = a ? ug({
 		ancestry: t.ancestry,
 		index: n
-	}) : void 0, s = _r({
+	}) : void 0, s = xr({
 		resolution: t.pair.resolution,
 		pathAttribute: t.pair.attribute.path,
 		pathValue: t.pathValue,
 		ancestry: t.ancestry,
 		specNamings: r,
 		functionBase: o?.path,
-		formerFunctionBase: o ? Mr(o) ?? void 0 : void 0,
-		nameScope: pr(t.pair)
+		formerFunctionBase: o ? Ir(o) ?? void 0 : void 0,
+		nameScope: _r(t.pair)
 	});
-	if (!s && t.uuidValue && t.pair.resolution === q.scopedName) return Tm({
+	if (!s && t.uuidValue && t.pair.resolution === q.scopedName) return Qh({
 		pending: t,
 		uuid: t.uuidValue,
 		index: n,
@@ -53245,7 +54046,7 @@ function xm(e) {
 	});
 	if (!s) return { diagnostics: [] };
 	let c = [s.lookupKey, ...s.fallbackLookupKeys ?? []], l = c.find((e) => n.byPath.has(e) || n.shared.has(e)), u = l !== void 0 && n.shared.has(l) ? l : void 0, d = u === void 0 ? l : void 0, f = d ? n.byPath.get(d) : void 0, p = d !== void 0 && (n.legacyKeys.has(d) || (a || t.pair.resolution === q.scopedName) && d !== s.lookupKey);
-	if (t.uuidValue) return Tm({
+	if (t.uuidValue) return Qh({
 		pending: t,
 		uuid: t.uuidValue,
 		index: n,
@@ -53255,27 +54056,27 @@ function xm(e) {
 		qualifier: s.qualifier,
 		dataTypes: i
 	});
-	if (u !== void 0 || !f || !d) return { diagnostics: Sm({
+	if (u !== void 0 || !f || !d) return { diagnostics: Yh({
 		pending: t,
 		sharedKey: u,
 		triedKeys: c
 	}) };
-	let m = n.targetsByUuid.get(f)?.lnType, h = Cm({
+	let m = n.targetsByUuid.get(f)?.lnType, h = Xh({
 		pending: t,
 		qualifier: s.qualifier,
 		lnType: m,
 		dataTypes: i
 	});
-	if (h === void 0) return { diagnostics: [Em({
+	if (h === void 0) return { diagnostics: [$h({
 		pending: t,
 		qualifier: s.qualifier,
 		lnType: m
 	})] };
-	let g = t.alwaysStandardize || p, _ = Dm({
+	let g = t.alwaysStandardize || p, _ = eg({
 		pending: t,
 		attributes: h
 	});
-	return km({
+	return ng({
 		pending: t,
 		index: n,
 		uuid: f,
@@ -53284,7 +54085,7 @@ function xm(e) {
 				name: t.pair.attribute.uuid,
 				value: f
 			},
-			...g ? Pm({
+			...g ? sg({
 				pending: _,
 				index: n,
 				uuid: f,
@@ -53294,9 +54095,9 @@ function xm(e) {
 		]
 	});
 }
-function Sm(e) {
-	let { pending: t, sharedKey: n, triedKeys: r } = e, i = wm(t), a = t.pair.attribute.uuid;
-	if (n !== void 0) return [zp({
+function Yh(e) {
+	let { pending: t, sharedKey: n, triedKeys: r } = e, i = Zh(t), a = t.pair.attribute.uuid;
+	if (n !== void 0) return [fh({
 		ref: i,
 		meta: {
 			uuidAttribute: a,
@@ -53305,10 +54106,10 @@ function Sm(e) {
 		}
 	})];
 	let o = t.pair.target;
-	return Cf({
+	return Xp({
 		targets: o,
 		path: t.pathValue
-	}) ? [] : [Rp({
+	}) ? [] : [dh({
 		ref: i,
 		meta: {
 			uuidAttribute: a,
@@ -53317,14 +54118,14 @@ function Sm(e) {
 		}
 	})];
 }
-function Cm(e) {
-	let { pending: t, qualifier: n, lnType: r, dataTypes: i } = e, { doAttribute: a, daAttribute: o, doRequired: s } = Or(t.pair);
+function Xh(e) {
+	let { pending: t, qualifier: n, lnType: r, dataTypes: i } = e, { doAttribute: a, daAttribute: o, doRequired: s } = Mr(t.pair);
 	if (!a) return [];
 	function c(e) {
 		return t.referenceAttributes.find((t) => t.name === e)?.value || void 0;
 	}
 	if (c(a)) return [];
-	let l = c(o), u = n && r ? Fp({
+	let l = c(o), u = n && r ? ch({
 		qualifier: n,
 		lnType: r,
 		types: i,
@@ -53338,34 +54139,34 @@ function Cm(e) {
 		value: u.daName
 	}] : []];
 }
-function wm(e) {
+function Zh(e) {
 	return {
 		tagName: e.elementTag,
 		id: e.recordId,
 		attribute: e.pair.attribute.path
 	};
 }
-function Tm(e) {
+function Qh(e) {
 	let { pending: t, uuid: n, index: r, specNamings: i, pathUuid: a, formerForm: o, qualifier: s, dataTypes: c } = e;
 	if (a === n) {
-		let e = r.targetsByUuid.get(n)?.lnType, a = Cm({
+		let e = r.targetsByUuid.get(n)?.lnType, a = Xh({
 			pending: t,
 			qualifier: s,
 			lnType: e,
 			dataTypes: c
 		});
-		if (a === void 0) return { diagnostics: [Em({
+		if (a === void 0) return { diagnostics: [$h({
 			pending: t,
 			qualifier: s,
 			lnType: e
 		})] };
 		let l = t.alwaysStandardize && t.pair.resolution !== q.lnode;
-		return km({
+		return ng({
 			pending: t,
 			index: r,
 			uuid: n,
-			attributes: [...o || l ? Pm({
-				pending: Dm({
+			attributes: [...o || l ? sg({
+				pending: eg({
 					pending: t,
 					attributes: a
 				}),
@@ -53384,37 +54185,37 @@ function Tm(e) {
 	};
 	if (!l) {
 		let e = r.unnamedUuids.has(u.uuidValue) ? "wrong-target" : "uuid-unresolved";
-		return { diagnostics: [ym({
+		return { diagnostics: [Kh({
 			...u,
 			reason: e
 		})] };
 	}
-	if (!t.pair.target.includes(l.tagName)) return { diagnostics: [ym({
+	if (!t.pair.target.includes(l.tagName)) return { diagnostics: [Kh({
 		...u,
 		reason: "wrong-target"
 	})] };
-	let d = Pm({
-		pending: Om({ pending: t }),
+	let d = sg({
+		pending: tg({ pending: t }),
 		index: r,
 		uuid: n,
 		specNamings: i
 	});
 	if (d === null) {
-		let e = lm({
+		let e = Ih({
 			pair: t.pair,
 			targetPath: l.path,
-			behaviorContext: t.ancestry ? Fm({
+			behaviorContext: t.ancestry ? cg({
 				ancestry: t.ancestry,
 				specNamings: i
 			}) : void 0
 		});
-		return { diagnostics: [ym({
+		return { diagnostics: [Kh({
 			...u,
 			reason: e
 		})] };
 	}
 	if (d.length === 0) return { diagnostics: [] };
-	let f = km({
+	let f = ng({
 		pending: t,
 		index: r,
 		uuid: n,
@@ -53422,14 +54223,14 @@ function Tm(e) {
 	}), p = a ? r.targetsByUuid.get(a) : void 0;
 	return {
 		update: f.update,
-		diagnostics: [Up({
-			ref: wm(t),
+		diagnostics: [gh({
+			ref: Zh(t),
 			meta: {
 				uuidAttribute: t.pair.attribute.uuid,
 				pathValue: t.pathValue,
 				uuidValue: n
 			},
-			related: Wp({
+			related: _h({
 				uuidTarget: {
 					tagName: l.tagName,
 					id: l.recordId
@@ -53442,43 +54243,43 @@ function Tm(e) {
 		})]
 	};
 }
-function Em(e) {
+function $h(e) {
 	let { pending: t, qualifier: n, lnType: r } = e;
-	return Gp({
-		ref: wm(t),
+	return vh({
+		ref: Zh(t),
 		meta: {
 			pathValue: t.pathValue,
 			...n && !r ? { untyped: !0 } : {}
 		}
 	});
 }
-function Dm(e) {
+function eg(e) {
 	let { pending: t, attributes: n } = e;
 	return {
 		...t,
 		referenceAttributes: [...t.referenceAttributes.filter((e) => !n.some((t) => t.name === e.name)), ...n]
 	};
 }
-function Om(e) {
+function tg(e) {
 	let { pending: t } = e;
 	return {
 		...t,
 		referenceAttributes: t.referenceAttributes.filter((e) => e.name !== t.pair.attribute.path)
 	};
 }
-function km(e) {
-	let { pending: t, index: n, uuid: r } = e, i = n.targetsByUuid.get(r), a = i ? jm({
+function ng(e) {
+	let { pending: t, index: n, uuid: r } = e, i = n.targetsByUuid.get(r), a = i ? ig({
 		tagName: t.elementTag,
 		pair: t.pair,
 		targetPath: i.path,
 		referenceAttributes: t.referenceAttributes
-	}) : void 0, o = a ? Nm({
+	}) : void 0, o = a ? og({
 		recordId: t.recordId,
 		elementTag: t.elementTag,
 		changes: a
 	}) : [];
 	return {
-		update: Am({
+		update: rg({
 			recordId: t.recordId,
 			attributes: [...e.attributes, ...a?.attributes ?? []],
 			removeAttributes: a?.removeAttributes ?? []
@@ -53486,7 +54287,7 @@ function km(e) {
 		diagnostics: o
 	};
 }
-function Am(e) {
+function rg(e) {
 	let { recordId: t, attributes: n, removeAttributes: r } = e;
 	if (!(n.length === 0 && r.length === 0)) return {
 		recordId: t,
@@ -53494,13 +54295,13 @@ function Am(e) {
 		...r.length > 0 ? { removeAttributes: r } : {}
 	};
 }
-function jm(e) {
-	let { tagName: t, pair: n, targetPath: r, referenceAttributes: i } = e, a = $c({
+function ig(e) {
+	let { tagName: t, pair: n, targetPath: r, referenceAttributes: i } = e, a = rl({
 		tagName: t,
 		follows: n.attribute.path
 	});
-	return a ? Mm({
-		values: Qc({
+	return a ? ag({
+		values: nl({
 			derived: a,
 			sourcePath: r
 		}),
@@ -53511,7 +54312,7 @@ function jm(e) {
 		incoherent: []
 	};
 }
-function Mm(e) {
+function ag(e) {
 	let { values: t, current: n } = e, r = {
 		attributes: [],
 		removeAttributes: [],
@@ -53530,9 +54331,9 @@ function Mm(e) {
 	}
 	return r;
 }
-function Nm(e) {
+function og(e) {
 	let { recordId: t, elementTag: n, changes: r } = e;
-	return r.incoherent.length === 0 ? [] : [qp({
+	return r.incoherent.length === 0 ? [] : [bh({
 		ref: {
 			tagName: n,
 			id: t
@@ -53540,22 +54341,22 @@ function Nm(e) {
 		meta: { attributes: r.incoherent }
 	})];
 }
-function Pm(e) {
+function sg(e) {
 	let { pending: t, index: n, uuid: r, specNamings: i } = e, a = n.targetsByUuid.get(r);
 	if (!a) return null;
-	let o = ti({
+	let o = ai({
 		pair: t.pair,
 		referenceAttributes: t.referenceAttributes,
 		targetPath: a.path,
-		behaviorContext: t.ancestry ? Fm({
+		behaviorContext: t.ancestry ? cg({
 			ancestry: t.ancestry,
 			specNamings: i
 		}) : void 0,
-		referrerContext: Im({
+		referrerContext: lg({
 			pair: t.pair,
 			ancestry: t.ancestry
 		}),
-		functionBase: Rm({
+		functionBase: dg({
 			pair: t.pair,
 			ancestry: t.ancestry,
 			index: n
@@ -53566,24 +54367,24 @@ function Pm(e) {
 		value: o
 	}] : null;
 }
-function Fm(e) {
+function cg(e) {
 	let { ancestry: t, specNamings: n } = e, r = t.findLastIndex((e) => e.tagName === "BehaviorDescription");
-	if (r !== -1) return er({
+	if (r !== -1) return ir({
 		record: t[r],
 		ancestry: t.slice(0, r),
 		specNamings: n
 	})?.segments.slice(0, -1);
 }
-function Im(e) {
+function lg(e) {
 	let { pair: t, ancestry: n } = e;
 	if (t.resolution !== q.iedAddress) return;
 	let r = n?.findLast((e) => e.tagName === "LNode");
-	return r ? { mappedLnPath: fr(U({
+	return r ? { mappedLnPath: gr(U({
 		record: r,
 		defaults: "none"
 	})) } : void 0;
 }
-function Lm(e) {
+function ug(e) {
 	let { ancestry: t, index: n } = e, r = t?.findLast((e) => e.tagName === "FunctionRef");
 	if (!r) return;
 	let [i] = W.FunctionRef, a = i.target;
@@ -53604,14 +54405,14 @@ function Lm(e) {
 	});
 	return o(l ? n.byPath.get(l) : void 0);
 }
-function Rm(e) {
+function dg(e) {
 	let { pair: t, ancestry: n, index: r } = e;
-	if (Ar(t)) return Lm({
+	if (Pr(t)) return ug({
 		ancestry: n,
 		index: r
 	})?.segments;
 }
-function zm(e) {
+function fg(e) {
 	let { record: t, pair: n } = e, r = H({
 		record: t,
 		name: n.attribute.path,
@@ -53621,12 +54422,12 @@ function zm(e) {
 		record: t,
 		name: n.attribute.uuid,
 		defaults: "none"
-	}) === "" && !Cf({
+	}) === "" && !Xp({
 		targets: n.target,
 		path: r
 	});
 }
-function Bm(e) {
+function pg(e) {
 	let { record: t } = e;
 	if (t.tagName !== "LNode") return !1;
 	let n = H({
@@ -53636,17 +54437,17 @@ function Bm(e) {
 	});
 	return n !== "" && n !== "None";
 }
-function Vm(e) {
-	let { record: t } = e.candidate, n = new Set(Hm(e));
+function mg(e) {
+	let { record: t } = e.candidate, n = new Set(hg(e));
 	return n.size === 0 ? t : {
 		...t,
 		attributes: t.attributes.filter((e) => !n.has(e.name))
 	};
 }
-function Hm(e) {
+function hg(e) {
 	let { record: t, pairs: n, holdsUuid: r } = e.candidate;
 	return r ? n.flatMap((e) => {
-		let n = e.companions.map((e) => e.name), r = Um({
+		let n = e.companions.map((e) => e.name), r = gg({
 			record: t,
 			pair: e
 		}), i = n.map((e) => H({
@@ -53657,28 +54458,28 @@ function Hm(e) {
 		return r && r !== i ? [e.attribute.uuid, ...n] : [e.attribute.uuid];
 	}) : [];
 }
-function Um(e) {
+function gg(e) {
 	let { record: t, pair: n } = e, r = H({
 		record: t,
 		name: n.attribute.path,
 		defaults: "none"
 	});
-	return r && ea({
+	return r && ia({
 		pair: n,
 		pathAttribute: n.attribute.path,
 		pathValue: r
 	}) || void 0;
 }
-function Wm(e) {
+function _g(e) {
 	let { record: t, pair: n, diagnostics: r } = e, i = r.find((e) => e.ref?.attribute === n.attribute.path), a = H({
 		record: t,
 		name: n.attribute.path,
 		defaults: "none"
-	}), o = i?.code === "ambiguous-reference", s = i?.code === "data-path-not-split" ? i : void 0, c = s ? Um({
+	}), o = i?.code === "ambiguous-reference", s = i?.code === "data-path-not-split" ? i : void 0, c = s ? gg({
 		record: t,
 		pair: n
 	}) : void 0, u = s?.meta.untyped === !0;
-	return l(ds.REFERENCE_NAMES_UNRESOLVED, {
+	return l(hs.REFERENCE_NAMES_UNRESOLVED, {
 		meta: {
 			reference: {
 				tagName: t.tagName,
@@ -53690,18 +54491,18 @@ function Wm(e) {
 			...c ? { dataPath: c } : {},
 			...u ? { untyped: u } : {}
 		},
-		detail: `the path of ${t.tagName} "${t.id}" names ${Gm({
+		detail: `the path of ${t.tagName} "${t.id}" names ${vg({
 			several: o,
 			dataPath: c,
 			untyped: u
 		})} (${a}); its ${n.attribute.uuid} is kept: point the path at one element, or remove it to unbind`
 	});
 }
-function Gm(e) {
+function vg(e) {
 	let { several: t, dataPath: n, untyped: r } = e;
 	return t ? "several elements" : n ? r ? `an element of no type to split its data ${n} by` : `an element whose type holds no ${n}` : "no element";
 }
-function Km(e) {
+function yg(e) {
 	let { operation: t, deleted: n } = e;
 	if (t.status === "created") return [];
 	let r = t.oldRecord, i = r.parent, a = {
@@ -53731,7 +54532,7 @@ function Km(e) {
 	}] : [];
 	return [...l, ...u];
 }
-function qm(e) {
+function bg(e) {
 	let { root: t, staged: n } = e;
 	if (t.tagName !== "DataSet" || !t.parent) return [];
 	let r = H({
@@ -53742,7 +54543,7 @@ function qm(e) {
 	for (let e of n) {
 		if (e.status !== "updated") continue;
 		let { oldRecord: n, newRecord: a } = e;
-		if (!Eu.has(n.tagName) || n.parent?.id !== t.parent.id || H({
+		if (!Iu.has(n.tagName) || n.parent?.id !== t.parent.id || H({
 			record: n,
 			name: "datSet",
 			defaults: "none"
@@ -53750,7 +54551,7 @@ function qm(e) {
 		let o = {
 			tagName: n.tagName,
 			id: n.id
-		}, s = Zl({ record: n }), c = [];
+		}, s = ou({ record: n }), c = [];
 		H({
 			record: a,
 			name: "datSet",
@@ -53778,14 +54579,14 @@ function qm(e) {
 	}
 	return i;
 }
-function Jm(e) {
+function xg(e) {
 	let t = /* @__PURE__ */ new Set();
 	return e.effects.filter(function(e) {
 		let n = `${e.element.id}|${e.effect}`;
 		return t.has(n) ? !1 : (t.add(n), !0);
 	});
 }
-function Ym(e) {
+function Sg(e) {
 	switch (e.status) {
 		case "deleted": {
 			let { parent: t } = e.oldRecord;
@@ -53796,7 +54597,7 @@ function Ym(e) {
 		}
 		case "created": {
 			let { tagName: t, id: n } = e.newRecord;
-			return Nn({ record: e.newRecord }) ? {
+			return Ln({ record: e.newRecord }) ? {
 				tagName: t,
 				id: n
 			} : void 0;
@@ -53804,21 +54605,21 @@ function Ym(e) {
 		case "updated": return;
 	}
 }
-var Xm = G.LNode[0], Zm = {
-	lnUuid: Xm.attribute.uuid,
-	iedName: "attribute" in Xm.tuple.ied ? Xm.tuple.ied.attribute : void 0,
-	ldInst: Xm.tuple.lDevice,
-	prefix: Xm.tuple.prefix,
-	lnClass: Xm.tuple.lnClass,
-	lnInst: Xm.tuple.lnInst
+var Cg = G.LNode[0], wg = {
+	lnUuid: Cg.attribute.uuid,
+	iedName: "attribute" in Cg.tuple.ied ? Cg.tuple.ied.attribute : void 0,
+	ldInst: Cg.tuple.lDevice,
+	prefix: Cg.tuple.prefix,
+	lnClass: Cg.tuple.lnClass,
+	lnInst: Cg.tuple.lnInst
 };
-async function Qm(e, t) {
+async function Tg(e, t) {
 	let { records: n } = t;
 	if (n.length === 0) return {
 		uuids: /* @__PURE__ */ new Set(),
 		addresses: /* @__PURE__ */ new Set()
 	};
-	let r = await Ed({
+	let r = await tp({
 		records: n,
 		query: e,
 		held: t.held
@@ -53831,7 +54632,7 @@ async function Qm(e, t) {
 		})?.value;
 		return t ? [t] : [];
 	}), a = n.flatMap((e) => {
-		let t = za({
+		let t = Ua({
 			record: e,
 			ancestry: r.get(e.id) ?? []
 		});
@@ -53842,14 +54643,14 @@ async function Qm(e, t) {
 		addresses: new Set(a)
 	};
 }
-function $m(e) {
+function Eg(e) {
 	let { lnode: t, deleted: n } = e, r = H({
 		record: t,
 		name: "iedName",
 		defaults: "none",
 		fullObject: !0
 	})?.value;
-	if (!ac({ iedName: r })) return !1;
+	if (!lc({ iedName: r })) return !1;
 	let i = H({
 		record: t,
 		name: "lnUuid",
@@ -53857,41 +54658,41 @@ function $m(e) {
 		fullObject: !0
 	})?.value;
 	if (i) return n.uuids.has(i);
-	let a = Qa({
-		pair: Xm,
+	let a = no({
+		pair: Cg,
 		record: t,
 		ancestry: []
 	});
 	return a !== void 0 && n.addresses.has(a);
 }
-var eh = new Map([...X].map(([e, t]) => [e, new Map(t.map((e) => {
+var Dg = new Map([...X].map(([e, t]) => [e, new Map(t.map((e) => {
 	let n = new Set(t.filter((t) => t.uuid !== e.uuid).flatMap((e) => e.names)), r = e.names.filter((e) => !n.has(e));
 	return [e.uuid, r.length > 0 ? r : e.names];
-}))])), th = new Map([...eh].map(([e, t]) => {
-	let n = new Set(Ot[e] ?? []);
+}))])), Og = new Map([...Dg].map(([e, t]) => {
+	let n = new Set(kt[e] ?? []);
 	return [e, new Map([...t].map(([e, t]) => [e, t.filter((e) => n.has(e))]))];
 }));
-function nh(e) {
+function kg(e) {
 	let { record: t, pair: n } = e;
-	return (th.get(t.tagName)?.get(n.attribute.uuid) ?? []).some((e) => !H({
+	return (Og.get(t.tagName)?.get(n.attribute.uuid) ?? []).some((e) => !H({
 		record: t,
 		name: e,
 		defaults: "none"
 	}));
 }
-function rh(e) {
+function Ag(e) {
 	let { record: t, pair: n, address: r, targetTags: i, resolved: a, index: o } = e;
 	if (a) return a;
-	if ((eh.get(t.tagName)?.get(n.attribute.uuid) ?? []).every((e) => !H({
+	if ((Dg.get(t.tagName)?.get(n.attribute.uuid) ?? []).every((e) => !H({
 		record: t,
 		name: e,
 		defaults: "none"
 	}))) return;
-	let s = r ? i.map((e) => Na({
+	let s = r ? i.map((e) => La({
 		address: r,
 		tagName: e
 	})) : [], c = s.filter((e) => o.byAddress.has(e) || o.shared.has(e)).length > 1 || s.some((e) => o.shared.has(e));
-	return l(ds.REFERENCE_NAMES_UNRESOLVED, {
+	return l(hs.REFERENCE_NAMES_UNRESOLVED, {
 		meta: {
 			reference: {
 				tagName: t.tagName,
@@ -53904,29 +54705,29 @@ function rh(e) {
 		detail: `the names of ${t.tagName} "${t.id}" name ${c ? "several elements" : "no element"} (${r ?? "no whole address"}); its ${n.attribute.uuid} is kept: point the names at one element, or remove them all to unbind it`
 	});
 }
-function ih(e) {
+function jg(e) {
 	let { work: t, pair: n, uuid: r, index: i, touched: a, namedBefore: o } = e;
 	if (t.fillsFrom === "any") return !0;
 	let s = i.byUuid.get(r)?.lineage, c = t.fillsFrom === "created" ? a.created : a.roots;
 	return s === void 0 || ![...c].some((e) => s.has(e)) ? !1 : t.fillsFrom === "created" || o.get(t.record.id)?.get(n.attribute.uuid) !== r;
 }
-function ah(e) {
-	let { record: t, uuids: n, following: r, partsByUuid: i, ancestry: a } = e, o = Xo({
+function Mg(e) {
+	let { record: t, uuids: n, following: r, partsByUuid: i, ancestry: a } = e, o = es({
 		record: t,
 		write: {
 			attributes: n,
 			value: void 0
 		}
-	}), s = r.length > 0 ? Yo({
+	}), s = r.length > 0 ? $o({
 		record: o,
 		pairs: r,
 		partsByUuid: i,
-		ownIedName: Ka({ ancestry: a })
+		ownIedName: Xa({ ancestry: a })
 	}) : void 0, c = {
 		...n,
 		...s?.attributes
 	};
-	if (!(Object.keys(c).length === 0 && s?.value === void 0)) return Jl({
+	if (!(Object.keys(c).length === 0 && s?.value === void 0)) return eu({
 		record: t,
 		write: {
 			attributes: c,
@@ -53934,26 +54735,26 @@ function ah(e) {
 		}
 	});
 }
-function oh(e) {
+function Ng(e) {
 	let { change: t, names: n } = e;
-	return t.before ? Bc({
+	return t.before ? Wc({
 		oldRecord: t.before,
 		newRecord: t.after,
 		names: [...n]
 	}) : !1;
 }
-function sh(e) {
+function Pg(e) {
 	let { targetPath: t, behaviorContext: n } = e;
-	return t != null && n !== void 0 && kr({
+	return t != null && n !== void 0 && Nr({
 		context: n,
 		segments: t.segments
 	}) !== null;
 }
-function ch(e) {
+function Fg(e) {
 	let { record: t, uuidAttribute: n, reason: r } = e;
 	return {
 		key: "REFERENCE_INCOHERENT",
-		code: ds.REFERENCE_INCOHERENT.code,
+		code: hs.REFERENCE_INCOHERENT.code,
 		meta: {
 			reference: {
 				tagName: t.tagName,
@@ -53965,1103 +54766,78 @@ function ch(e) {
 		detail: `the ${t.tagName} "${t.id}" (${n}): ${r}`
 	};
 }
-function lh(e) {
-	return e.targetByAttribute !== void 0 && e.tuple.controlBlock !== void 0;
+async function Ig(e) {
+	let { context: t } = e, n = await t.iedSection(), { extRefs: r } = n, i = /* @__PURE__ */ new Map();
+	for (let e of r) {
+		let t = tf({
+			extRef: e,
+			iedSection: n
+		});
+		if (!t) continue;
+		let r = i.get(t.record.id) ?? [];
+		r.push(e), i.set(t.record.id, r);
+	}
+	return i;
 }
-function uh(e) {
-	let { pairs: t, kind: n } = e;
-	return t.find((e) => Pa(e.tuple) === n);
+async function Lg(e) {
+	return Rg({ collected: await Na(e, { select: Ic }) });
 }
-var dh = Ia.get("cb") ?? [], fh = ph();
-function ph() {
-	let e = uh({
-		pairs: G.ExtRef,
-		kind: "cb"
-	});
-	return h(e && lh(e), {
-		key: "ASSERTION_FAILED",
-		detail: "an ExtRef names the control block publishing its signal"
-	}), e;
-}
-var mh = new Set(dh.flatMap((e) => wt[e]).filter((e) => e in G)), hh = [
-	"ln",
-	"ld",
-	"ap"
-];
-hh[hh.length - 1], gh();
-function gh() {
-	let e = uh({
-		pairs: G.IEDName,
-		kind: "ap"
-	});
-	return h(e?.tuple.accessPoint, {
-		key: "ASSERTION_FAILED",
-		detail: "an IEDName names the access point it registers"
-	}), e.tuple.accessPoint;
-}
-async function _h(e) {
-	let { extRef: t, context: n } = e, { record: r, ancestry: i } = t, { controlBlocksByUuid: a, controlBlocksByAddress: o } = await n.iedSection(), s = await n.query.any.getAttribute(r, { name: fh.attribute.uuid });
-	if (s) return a.get(s);
-	let c = Qa({
-		pair: fh,
-		record: r,
-		ancestry: i
-	});
-	if (!c) return;
-	let l = eo({
-		pair: fh,
-		record: r
-	}).flatMap((e) => {
-		let t = o.get(Na({
-			address: c,
-			tagName: e
-		}));
-		return t ? [t] : [];
-	});
-	return l.length === 1 ? l[0] : void 0;
-}
-var vh = new Set([
-	"uuid",
-	"templateUuid",
-	"originUuid"
-]), yh = ["rename", "free"], bh = /* @__PURE__ */ new Set();
-function xh(e, t) {
-	return vh.has(t) ? "identity" : vo.get(e)?.has(t) || Ch(e).has(t) ? "reference" : t === "name" ? "rename" : Kt.has(t) || Os(e).has(t) ? "identity" : "free";
-}
-function Sh(e) {
-	return yh.includes(e);
-}
-function Ch(e) {
-	let t = Xr.get(e);
-	return t ? new Set(t) : bh;
-}
-function wh(e) {
-	return (X.get(e.tagName) ?? []).flatMap((t) => {
-		let n = e.attributes.find((e) => e.name === t.uuid)?.value;
-		return n ? [{
-			uuid: n,
-			target: t.target,
-			form: t.form,
-			followsOnly: t.followsOnly
-		}] : [];
-	});
-}
-function Th(e) {
-	return wh(e).filter((e) => !e.followsOnly);
-}
-async function Eh(e, t) {
-	let n = new Set(t.named.map((e) => e.uuid)), r = [...new Set(t.named.flatMap((e) => e.target))];
-	if (n.size === 0) return /* @__PURE__ */ new Map();
-	let i = await Promise.all(r.map((t) => e.any.getRecordsByTagName(t))), a = /* @__PURE__ */ new Map();
-	for (let e of i.flat()) {
-		let t = H({
-			record: e,
+function Rg(e) {
+	let { collected: t } = e, n = [], r = [], i = /* @__PURE__ */ new Map(), a = /* @__PURE__ */ new Map(), o = /* @__PURE__ */ new Map(), s = /* @__PURE__ */ new Map(), c = /* @__PURE__ */ new Map(), l = /* @__PURE__ */ new Map(), u = /* @__PURE__ */ new Map(), d = /* @__PURE__ */ new Map(), f = /* @__PURE__ */ new Map(), p = /* @__PURE__ */ new Map(), m = /* @__PURE__ */ new Map(), h = /* @__PURE__ */ new Map(), g = /* @__PURE__ */ new Map(), _ = /* @__PURE__ */ new Map();
+	for (let e of Pc(t)) {
+		let t = Hg(e);
+		if (!t) continue;
+		let { tagName: v } = t.record, y = H({
+			record: t.record,
 			name: "uuid",
 			defaults: "none"
 		});
-		t && n.has(t) && a.set(t, [...a.get(t) ?? [], e]);
-	}
-	return a;
-}
-async function Dh(e, t) {
-	let n = t.children.flatMap((e) => wh({
-		tagName: t.childTag,
-		attributes: e.attributes
-	}).filter((e) => e.form === "tuple"));
-	if (n.length === 0) return;
-	let r = await Eh(e, { named: n });
-	return new Set(r.keys());
-}
-async function Oh(e, t) {
-	let { parentRef: n, childTag: r } = t, i = kh({
-		parentDefinition: await e.getDefinition(n),
-		childTag: r
-	});
-	if (i.length === 0) return {
-		constraints: i,
-		children: []
-	};
-	let a = (await e.any.getTree(n))?.tree ?? [], o = await Dh(e, {
-		childTag: r,
-		children: a
-	});
-	return {
-		constraints: i,
-		children: a,
-		...o ? { liveTargetUuids: o } : {}
-	};
-}
-function kh(e) {
-	let { parentDefinition: t, childTag: n } = e;
-	return (t?.constraints ?? []).filter((e) => (e.kind === "unique" || e.kind === "key") && Ph(e).length > 0 && jh({
-		constraint: e,
-		tag: n
-	}));
-}
-function Ah(e) {
-	let { scope: t, candidate: n, excludeId: r } = e;
-	for (let e of t.constraints) {
-		let i = Ph(e);
-		if (!(i.length === 0 || i.some((e) => n[e] === void 0))) {
-			for (let a of Mh({
-				constraint: e,
-				children: t.children
-			})) if (a.id !== r && i.every((e) => H({
-				record: a,
-				name: e,
-				defaults: "none",
-				fullObject: !0
-			})?.value === n[e])) return {
-				constraint: e.name,
-				fields: i,
-				offendingId: a.id
-			};
-		}
-	}
-	return null;
-}
-function jh(e) {
-	let { constraint: t, tag: n } = e;
-	return Nh(t).some((e) => e.steps[0]?.name === void 0 || e.steps[0]?.name === n);
-}
-function Mh(e) {
-	let { constraint: t, children: n } = e;
-	return n.filter((e) => Nh(t).some((t) => {
-		let [n] = t.steps, r = n?.name === void 0 || n.name === e.tagName, i = n?.namespace === void 0 || n.namespace === e.namespace.uri;
-		return r && i;
-	}));
-}
-function Nh(e) {
-	return e.selector.filter((e) => e.steps.length === 1 && !e.deep);
-}
-function Ph(e) {
-	let t = e.fields.map((e) => {
-		let t = e.map((e) => e.steps.length === 0 && e.attribute?.namespace === "" ? e.attribute.name : void 0), [n] = t;
-		return n !== void 0 && t.every((e) => e === n) ? n : void 0;
-	});
-	return t.every((e) => e !== void 0) ? t : [];
-}
-var Fh = 1e3;
-function Ih(e) {
-	let { scope: t, parentRef: n, childTag: r, candidate: i, attr: a, excludeId: o } = e, s = i[a] ?? "";
-	if (!Ah({
-		scope: t,
-		candidate: i,
-		excludeId: o
-	})) return s;
-	let { stem: c, next: u } = Lh(s);
-	for (let e = u; e < u + Fh; e++) {
-		let n = `${c}_${e}`;
-		if (!Ah({
-			scope: t,
-			candidate: {
-				...i,
-				[a]: n
-			},
-			excludeId: o
-		})) return n;
-	}
-	l("UNIQUE_CONSTRAINT_VIOLATION", {
-		detail: `could not resolve a unique ${a} for <${r}> under <${n.tagName}> after ${Fh} attempts`,
-		ref: n,
-		meta: {
-			attr: a,
-			childTag: r,
-			value: s
-		}
-	});
-}
-function Lh(e) {
-	let t = /^(.+)_(\d+)$/.exec(e);
-	return t ? {
-		stem: t[1],
-		next: Number(t[2]) + 1
-	} : {
-		stem: e,
-		next: 1
-	};
-}
-async function Rh(e, t) {
-	let { ref: n, overrides: r } = t, i = t.parentRef ?? await zh(e, { ref: n });
-	if (!i) return { status: "ok" };
-	let a = await e.getAttributes(n);
-	if (r) for (let [t, i] of Object.entries(r)) {
-		let r = xh(n.tagName, t);
-		(r === "rename" || r === "free") && a[t] !== i && (await e.update(n, { attributes: { [t]: i } }), a = {
-			...a,
-			[t]: i
-		});
-	}
-	let o = await Oh(e, {
-		parentRef: i,
-		childTag: n.tagName
-	}), s = Ah({
-		scope: o,
-		candidate: a,
-		excludeId: n.id
-	});
-	if (!s) return { status: "ok" };
-	let c = s.fields.find((e) => {
-		let t = xh(n.tagName, e);
-		return t === "rename" || t === "free";
-	});
-	if (!c) return {
-		status: "unresolvable",
-		violation: s
-	};
-	let l = a[c] ?? "", u = Ih({
-		scope: o,
-		parentRef: i,
-		childTag: n.tagName,
-		candidate: a,
-		attr: c,
-		excludeId: n.id
-	});
-	return u !== l && await e.update(n, { attributes: { [c]: u } }), {
-		status: "resolved",
-		attr: c,
-		from: l,
-		to: u
-	};
-}
-async function zh(e, t) {
-	let n = (await e.getRecord(t.ref))?.parent;
-	for (; n && Mn(n.tagName);) {
-		let t = await e.getRecord(n);
-		if (!t) return;
-		if (!Nn({ record: t })) break;
-		n = t.parent;
-	}
-	return n ? R(n) : void 0;
-}
-function Bh(e) {
-	let { scope: t, tagName: n, candidate: r } = e, i = (X.get(n) ?? []).filter((e) => e.form === "tuple");
-	return t.constraints.map(function(e) {
-		let n = Ph(e), a = i.find((e) => n.every((t) => e.names.includes(t))), o = a ? r[a.uuid] : void 0;
-		if (!a || !o) return {
-			constraints: [e],
-			children: t.children
-		};
-		let s = t.liveTargetUuids ?? /* @__PURE__ */ new Set(), c = t.children.filter(function(e) {
-			let t = Vh({
-				record: e,
-				name: a.uuid
-			});
-			return !t || t === o || !s.has(t);
-		});
-		return {
-			constraints: [e],
-			children: c
-		};
-	});
-}
-function Vh(e) {
-	let { record: t, name: n } = e;
-	return H({
-		record: t,
-		name: n,
-		defaults: "none",
-		fullObject: !0
-	})?.value;
-}
-function Hh(e) {
-	let { scope: t, tagName: n, candidate: r, excludeId: i } = e;
-	for (let e of Bh({
-		scope: t,
-		tagName: n,
-		candidate: r
-	})) {
-		let t = Uh({
-			scope: e,
-			tagName: n,
-			candidate: r,
-			excludeId: i
-		});
-		if (t) return t;
-	}
-}
-function Uh(e) {
-	let { scope: t, tagName: n, candidate: r, excludeId: i } = e, a = Ah({
-		scope: t,
-		candidate: r,
-		excludeId: i
-	});
-	if (!a || a.fields.some((e) => Sh(xh(n, e)))) return;
-	let o = t.children.find((e) => e.id === a.offendingId);
-	if (o) return {
-		constraint: a.constraint,
-		fields: a.fields,
-		collidesWith: {
-			tagName: o.tagName,
-			id: o.id
-		}
-	};
-}
-async function Wh(e, t) {
-	let { ref: n } = t, r = t.parentRef ?? await zh(e, { ref: n });
-	if (!r) return;
-	let i = await e.getAttributes(n);
-	return Hh({
-		scope: await Oh(e, {
-			parentRef: r,
-			childTag: n.tagName
-		}),
-		tagName: n.tagName,
-		candidate: i,
-		excludeId: n.id
-	});
-}
-async function Gh(e, t) {
-	let n = await Wh(e, t);
-	n && Kh({
-		element: t.ref,
-		collision: n
-	});
-}
-function Kh(e) {
-	let { element: t, collision: n } = e, { constraint: r, fields: i, collidesWith: a } = n;
-	return l(ds.IDENTITY_COLLISION, {
-		meta: {
-			constraint: r,
-			fields: i,
-			element: {
-				tagName: t.tagName,
-				id: t.id
-			},
-			collidesWith: {
-				tagName: a.tagName,
-				id: a.id
-			}
-		},
-		detail: `<${t.tagName}> "${t.id}" shares with <${a.tagName}> "${a.id}" every field of ${r} (${i.join(", ")}): none can be changed`
-	});
-}
-async function qh(e, t) {
-	let n = await Rh(e, t);
-	return n.status === "unresolvable" && await Gh(e, {
-		ref: t.ref,
-		parentRef: t.parentRef
-	}), n;
-}
-async function Jh(e, t) {
-	let { parentRef: n, renames: r } = t, i = /* @__PURE__ */ new Map(), a = new Map(r.map(({ child: e, name: t }) => [e.id, t])), o = [];
-	for (let { child: t } of r) {
-		let r = i.get(t.tagName) ?? await Oh(e, {
-			parentRef: n,
-			childTag: t.tagName
-		}), s = Yh({
-			scope: r,
-			names: a
-		}), c = {
-			...U({ record: t }),
-			name: a.get(t.id)
-		}, l = Ih({
-			scope: s,
-			parentRef: n,
-			childTag: t.tagName,
-			candidate: c,
-			attr: "name",
-			excludeId: t.id
-		});
-		a.set(t.id, l), i.set(t.tagName, r), o.push(l);
-	}
-	return o;
-}
-function Yh(e) {
-	let { scope: t, names: n } = e;
-	return {
-		...t,
-		children: t.children.map((e) => Xh({
-			child: e,
-			names: n
-		}))
-	};
-}
-function Xh(e) {
-	let { child: t, names: n } = e, r = n.get(t.id);
-	return r === void 0 ? t : {
-		...t,
-		attributes: t.attributes.map((e) => e.name === "name" ? {
-			...e,
-			value: r
-		} : e)
-	};
-}
-new Set([
-	Gf.object,
-	Gf.subInstance,
-	Gf.attribute
-]);
-var Zh = [
-	"EnumType",
-	"DAType",
-	"DOType",
-	"LNodeType"
-], Qh = ["id", "uuid"], $h = /* @__PURE__ */ new Set(), eg = "scl::elementSignature::resolveReferences";
-async function tg(e, t) {
-	let n = {
-		query: e,
-		resolveReferences: t.resolveReferences ?? !1,
-		ignore: new Set(t.ignoreAttributes ?? Qh),
-		signatureCache: t.signatureCache ?? /* @__PURE__ */ new Map(),
-		referenceCache: t.referenceCache ?? /* @__PURE__ */ new Map(),
-		seen: /* @__PURE__ */ new Set()
-	};
-	return rg(t.ref, n);
-}
-function ng(e, t) {
-	return kt[e]?.attributes?.details?.[t]?.default;
-}
-async function rg(e, t) {
-	let n = `${e.tagName}:${e.id}`, r = t.signatureCache.get(n);
-	if (r !== void 0) return r;
-	if (t.seen.has(n)) return `@cycle:${e.tagName}`;
-	t.seen.add(n);
-	let i = await t.query.getTree(e);
-	i && t.resolveReferences && await ug({
-		tree: i,
-		context: t
-	});
-	let a = i ? await ig(i, t) : "";
-	return t.seen.delete(n), t.signatureCache.set(n, a), a;
-}
-async function ig(e, t) {
-	let n = t.resolveReferences ? lg(e.tagName) : $h, r = [];
-	for (let i of U({
-		record: e,
-		defaults: "none",
-		fullObject: !0
-	})) {
-		if (t.ignore.has(i.name) || n.has(i.name) || i.value === ng(e.tagName, i.name)) continue;
-		let a = i.value;
-		if (t.resolveReferences) {
-			let n = await ag(e, i.name, i.value, t);
-			n !== null && (a = `@sig:${n}`);
-		}
-		r.push(`${JSON.stringify(i.name)}:${JSON.stringify(a)}`);
-	}
-	r.sort();
-	let i = [];
-	for (let n of e.tree ?? []) {
-		let e = await ig(n, t);
-		i.push(e);
-	}
-	i.sort();
-	let a = e.value?.trim(), o = a ? `,value:${JSON.stringify(a)}` : "";
-	return `{tag:${JSON.stringify(e.tagName)},attrs:[${r.join(",")}]${o},children:[${i.join(",")}]}`;
-}
-async function ag(e, t, n, r) {
-	let i = og(e, t);
-	if (i) {
-		let e = hg({
-			cache: r.referenceCache,
-			key: _g({
-				target: i.target,
-				attribute: "id",
-				value: n
-			})
-		});
-		return e ? rg(e, r) : `@missing:${n}`;
-	}
-	let a = cg(e.tagName, t);
-	if (a) {
-		let e = gg({
-			cache: r.referenceCache,
-			targets: a.target,
-			uuid: n
-		});
-		return e ? rg(e, r) : `@missing:${n}`;
-	}
-	return null;
-}
-function og(e, t) {
-	return Fr[e.tagName]?.find((n) => n.attribute === t && sg(e, n));
-}
-function sg(e, t) {
-	return t.when ? H({
-		record: e,
-		name: t.when.attribute,
-		defaults: "none"
-	}) === t.when.equals : !0;
-}
-function cg(e, t) {
-	return W[e]?.find((e) => e.attribute.uuid === t);
-}
-function lg(e) {
-	let t = W[e];
-	return t ? new Set(t.map((e) => e.attribute.path)) : $h;
-}
-async function ug(e) {
-	let { tree: t, context: n } = e, r = dg({
-		tree: t,
-		ignore: n.ignore
-	});
-	if (!(r.ids.size === 0 && r.uuids.size === 0)) {
-		n.query.perf.start(eg);
-		try {
-			for (let [e, t] of r.ids) await pg({
-				context: n,
-				target: e,
-				attribute: "id",
-				values: [...t]
-			});
-			await fg({
-				context: n,
-				uuids: r.uuids
-			});
-		} finally {
-			n.query.perf.stop(eg);
-		}
-	}
-}
-function dg(e) {
-	let { tree: t, ignore: n } = e, r = {
-		ids: /* @__PURE__ */ new Map(),
-		uuids: /* @__PURE__ */ new Map()
-	}, i = [t];
-	for (; i.length > 0;) {
-		let e = i.pop();
-		for (let t of U({
-			record: e,
-			defaults: "none",
-			fullObject: !0
-		})) {
-			if (n.has(t.name) || t.value === ng(e.tagName, t.name)) continue;
-			let i = og(e, t.name);
-			if (i) {
-				let e = r.ids.get(i.target) ?? /* @__PURE__ */ new Set();
-				r.ids.set(i.target, e.add(t.value));
-				continue;
-			}
-			let a = cg(e.tagName, t.name);
-			if (a) {
-				let e = `${a.target.join(",")}\u0000${t.value}`;
-				r.uuids.set(e, {
-					uuid: t.value,
-					targets: a.target
-				});
-			}
-		}
-		i.push(...e.tree ?? []);
-	}
-	return r;
-}
-async function fg(e) {
-	let { context: t, uuids: n } = e, r = 0;
-	for (let { targets: e } of n.values()) r = Math.max(r, e.length);
-	for (let e = 0; e < r; e++) {
-		let r = /* @__PURE__ */ new Map();
-		for (let { uuid: i, targets: a } of n.values()) {
-			let n = a[e];
-			if (!n) continue;
-			let o = a.slice(0, e);
-			if (mg({
-				cache: t.referenceCache,
-				targets: o,
-				uuid: i
-			})) continue;
-			let s = r.get(n) ?? [];
-			s.push(i), r.set(n, s);
-		}
-		for (let [e, n] of r) await pg({
-			context: t,
-			target: e,
-			attribute: "uuid",
-			values: n
-		});
-	}
-}
-async function pg(e) {
-	let { context: t, target: n, attribute: r } = e, i = t.referenceCache, a = e.values.filter((e) => !i.has(_g({
-		target: n,
-		attribute: r,
-		value: e
-	})));
-	if (a.length === 0) return;
-	let o = { [r]: a }, s = await t.query.findByAttributes({
-		tagName: n,
-		attributes: o
-	});
-	for (let e of a) i.set(_g({
-		target: n,
-		attribute: r,
-		value: e
-	}), null);
-	for (let e of s) {
-		let t = _g({
-			target: n,
-			attribute: r,
-			value: H({
-				record: e,
-				name: r
-			})
-		});
-		i.get(t) === null && i.set(t, {
-			tagName: n,
-			id: e.id
-		});
-	}
-}
-function mg(e) {
-	for (let t of e.targets) {
-		let n = e.cache.get(_g({
-			target: t,
-			attribute: "uuid",
-			value: e.uuid
-		}));
-		if (n) return n;
-	}
-	return null;
-}
-function hg(e) {
-	let t = e.cache.get(e.key);
-	return t === void 0 ? l("ASSERTION_FAILED", { detail: `elementSignature: a reference folded before it was looked up (${e.key.replaceAll("\0", " ")})` }) : t;
-}
-function gg(e) {
-	for (let t of e.targets) {
-		let n = hg({
-			cache: e.cache,
-			key: _g({
-				target: t,
-				attribute: "uuid",
-				value: e.uuid
-			})
-		});
-		if (n) return n;
-	}
-	return null;
-}
-function _g(e) {
-	let { target: t, attribute: n, value: r } = e;
-	return `${t}\u0000${n}\u0000${r}`;
-}
-async function vg(e, t) {
-	let { sourceQuery: n, records: r, lnodeTypeIds: i = [], cloneMappings: a = [], followers: o = [], forkPrefix: s = "", keepNameTypesFrom: c = "target" } = t;
-	e.perf.start("scl::importTypes");
-	let l = await bg(n, { resolved: await Ys(n, {
-		records: [...r, ...o.map((e) => e.source)],
-		lnodeTypeIds: i
-	}) }), u;
-	return await e.progress.runInPlan({
-		plan: {
-			steps: l.length,
-			label: "Indexing existing types…"
-		},
-		run: async function() {
-			e.perf.start("scl::importTypes::preExistingIndex");
-			let t = await Sg(e);
-			e.perf.stop("scl::importTypes::preExistingIndex");
-			let r = /* @__PURE__ */ new Map(), i = /* @__PURE__ */ new Map(), d = [], f = [], p = [], m = {
-				reused: 0,
-				preserved: 0,
-				forked: 0,
-				reclaimed: 0
-			}, h = /* @__PURE__ */ new Map();
-			e.perf.start("scl::importTypes::sourceLoop");
-			let g = await Tg({
-				sourceQuery: n,
-				sourceTypes: l,
-				signatureCache: h
-			}), _ = await Eg(e, {
-				signed: g,
-				preExisting: t
-			});
-			for (let { source: a, sourceId: l, signature: h } of g) {
-				if (e.progress.nextStep(l ? `Importing ${l}` : void 0), !l || h === void 0) continue;
-				let g = t.get(h);
-				if (g !== void 0) {
-					let n = c === "source" ? await Cg(e, {
-						tagName: a.tagName,
-						currentId: g,
-						desiredId: l
-					}) : g;
-					n !== g && _.renamed({
-						tagName: a.tagName,
-						from: g,
-						to: n
-					}), i.set(l, n), n !== g && t.set(h, n), o.length > 0 && n === Ng({
-						forkPrefix: s,
-						sourceId: l,
-						signature: h
-					}) && p.push({
-						tagName: a.tagName,
-						sourceId: l,
-						forkId: n
-					}), m.reused++;
-					continue;
-				}
-				let v = await n.getTree(a);
-				if (!v) continue;
-				let y = await _.find({
-					tagName: a.tagName,
-					id: l
-				}), b = l, x = v;
-				y ? (b = await Pg(e, a.tagName, Ng({
-					forkPrefix: s,
-					sourceId: l,
-					signature: h
-				})), x = wg(v, b), m.forked++) : m.preserved++, u ??= await yg(e);
-				let S = await e.deepClone(u, x);
-				if (i.set(l, b), S?.record) {
-					let e = Og(S.record.tagName, S.record.id);
-					d.push(e), r.set(S.record.id, S.mappings.map(function(e) {
-						return e.target;
-					})), _.cloned({
-						tagName: a.tagName,
-						id: b,
-						ref: e
-					}), y && f.push({
-						oldId: l,
-						oldRef: y,
-						forkRef: Og(S.record.tagName, S.record.id),
-						forkedId: b
-					});
-				}
-			}
-			e.perf.stop("scl::importTypes::sourceLoop"), e.perf.start("scl::importTypes::remap");
-			let v = a.map((e) => e.target);
-			for (let t of d) e.progress.nextStep("Repointing references…"), v.push(...r.get(t.id ?? "") ?? []);
-			await Jo(e, {
-				records: v,
-				idRemap: i
-			});
-			let y = await jg(e, {
-				followers: o,
-				idRemap: i
-			});
-			return e.perf.stop("scl::importTypes::remap"), (f.length > 0 || y.size > 0) && (e.progress.nextStep("Reclaiming ids…"), e.perf.start("scl::importTypes::reclaim"), await kg(e, {
-				collisions: f,
-				leftTypes: y,
-				idRemap: i,
-				referrerRecords: [...v, ...o.map((e) => e.target)],
-				cloneRecords: r,
-				stats: m
-			}), e.perf.stop("scl::importTypes::reclaim")), await Mg(e, {
-				reusedForks: p,
-				idRemap: i,
-				stats: m
-			}), e.perf.stop("scl::importTypes"), {
-				idRemap: i,
-				stats: m
-			};
-		}
-	});
-}
-async function yg(e) {
-	let t = await e.getRoot();
-	return e.ensureChild(t, {
-		tagName: "DataTypeTemplates",
-		attributes: {}
-	});
-}
-async function bg(e, t) {
-	let { resolved: n } = t, r = [
-		n.enumTypes,
-		n.daTypes,
-		n.doTypes,
-		n.lnodeTypes
-	], i = await xg(e, { types: r.flat() });
-	return r.flatMap(function(e) {
-		return [...e].sort((e, t) => (i.get(e.id) ?? 0) - (i.get(t.id) ?? 0));
-	});
-}
-async function xg(e, t) {
-	let n = /* @__PURE__ */ new Map();
-	for (let e of t.types) e.parent && n.set(e.parent.id, e.parent);
-	let r = await e.getRecords([...n.values()]), i = /* @__PURE__ */ new Map();
-	for (let e of r) e?.children.forEach((e, t) => i.set(e.id, t));
-	return i;
-}
-async function Sg(e) {
-	let t = /* @__PURE__ */ new Map(), n = /* @__PURE__ */ new Map(), r = /* @__PURE__ */ new Map();
-	for (let i of Zh) {
-		let a = await e.getRecordsByTagName(i);
-		for (let o of a) {
-			let a = H({
-				record: o,
-				name: "id"
-			});
-			if (!a) continue;
-			let s = await tg(e, {
-				ref: {
-					tagName: i,
-					id: o.id
-				},
-				resolveReferences: !0,
-				signatureCache: n,
-				referenceCache: r
-			});
-			t.has(s) || t.set(s, a);
-		}
-	}
-	return t;
-}
-async function Cg(e, t) {
-	let { tagName: n, currentId: r, desiredId: i } = t;
-	if (r === i) return r;
-	let [a] = await e.findByAttributes({
-		tagName: n,
-		attributes: { id: r }
-	});
-	if (!a) return r;
-	let [o] = await e.findByAttributes({
-		tagName: n,
-		attributes: { id: i }
-	});
-	if (o && o.id !== a.id) return r;
-	let s = Og(a.tagName, a.id), c = await Po(e, { target: s });
-	return await e.update(s, { attributes: { id: i } }), await Jo(e, {
-		records: c.map((e) => Og(e.ref.tagName, e.ref.id)),
-		idRemap: new Map([[r, i]])
-	}), i;
-}
-function wg(e, t) {
-	let n = structuredClone(e), r = n.attributes, i = r.find((e) => e.name === "id");
-	return i ? i.value = t : r.push({
-		name: "id",
-		value: t
-	}), n;
-}
-async function Tg(e) {
-	let { sourceQuery: t } = e, n = [], r = /* @__PURE__ */ new Map();
-	for (let i of e.sourceTypes) {
-		let a = await t.getAttribute(i, { name: "id" }), o = a ? await tg(t, {
-			ref: {
-				tagName: i.tagName,
-				id: i.id
-			},
-			resolveReferences: !0,
-			signatureCache: e.signatureCache,
-			referenceCache: r
-		}) : void 0;
-		n.push({
-			source: i,
-			sourceId: a,
-			signature: o
-		});
-	}
-	return n;
-}
-async function Eg(e, t) {
-	let n = /* @__PURE__ */ new Map();
-	for (let { source: e, sourceId: r, signature: i } of t.signed) !r || i === void 0 || t.preExisting.has(i) || n.set(e.tagName, new Set([...n.get(e.tagName) ?? [], r]));
-	let r = /* @__PURE__ */ new Map();
-	for (let [t, i] of n) {
-		let n = await e.findByAttributes({
-			tagName: t,
-			attributes: { id: [...i] }
-		});
-		r.set(t, Dg({
-			ids: i,
-			matches: n
-		}));
-	}
-	function i(e) {
-		let t = r.get(e.tagName) ?? /* @__PURE__ */ new Map();
-		t.set(e.id, e.ref), r.set(e.tagName, t);
-	}
-	return {
-		async find({ tagName: t, id: n }) {
-			let i = r.get(t);
-			if (i?.has(n)) return i.get(n);
-			let [a] = await e.findByAttributes({
-				tagName: t,
-				attributes: { id: n }
-			});
-			return a && Og(a.tagName, a.id);
-		},
-		cloned({ tagName: e, id: t, ref: n }) {
-			i({
-				tagName: e,
-				id: t,
-				ref: n
-			});
-		},
-		renamed({ tagName: e, from: t, to: n }) {
-			let i = r.get(e), a = i?.get(t);
-			if (i && a) {
-				i.set(t, void 0), i.has(n) && i.get(n) === void 0 ? i.set(n, a) : i.delete(n);
-				return;
-			}
-			i?.delete(t), i?.delete(n);
-		}
-	};
-}
-function Dg(e) {
-	let t = Map.groupBy(e.matches, function(e) {
-		return H({
-			record: e,
-			name: "id"
-		});
-	}), n = /* @__PURE__ */ new Map();
-	for (let r of e.ids) {
-		let e = t.get(r) ?? [];
-		if (e.length > 1) continue;
-		let [i] = e;
-		n.set(r, i && Og(i.tagName, i.id));
-	}
-	return n;
-}
-function Og(e, t) {
-	return {
-		tagName: e,
-		id: t
-	};
-}
-async function kg(e, t) {
-	let { collisions: n, leftTypes: r, idRemap: i, referrerRecords: a, cloneRecords: o, stats: s } = t, c = await Ag(e, {
-		collisions: n,
-		leftTypes: r
-	}), l = /* @__PURE__ */ new Map(), u = [];
-	for (let t of n) if (c.has(t.oldId)) {
-		await e.update(t.forkRef, { attributes: { id: t.oldId } }), l.set(t.forkedId, t.oldId), u.push(t.forkRef), s.reclaimed++;
-		for (let [e, n] of i) n === t.forkedId && i.set(e, t.oldId);
-	}
-	if (l.size === 0) return;
-	let d = [...a];
-	for (let e of u) d.push(...o.get(e.id ?? "") ?? []);
-	await Jo(e, {
-		records: d,
-		idRemap: l
-	});
-}
-async function Ag(e, t) {
-	let { collisions: n, leftTypes: r } = t, i = new Map(r);
-	for (let e of n) {
-		let t = i.get(e.oldId) ?? [];
-		i.set(e.oldId, [...t, e.oldRef.tagName]);
-	}
-	let { trees: a } = await ad({
-		query: e,
-		names: i,
-		gone: /* @__PURE__ */ new Set()
-	}), o = new Set(a.map((e) => e.root.id));
-	for (let { root: t } of a) await e.delete(Og(t.tagName, t.id));
-	return new Set(n.filter(({ oldRef: e }) => e.id !== void 0 && o.has(e.id)).map((e) => e.oldId));
-}
-async function jg(e, t) {
-	let { followers: n, idRemap: r } = t, i = /* @__PURE__ */ new Map();
-	await e.getRecords(n.map(function(e) {
-		return e.target;
-	}));
-	for (let { source: t, target: a } of n) {
-		let n = await e.getRecord(a);
-		if (!n) continue;
-		let o = {}, s = Fr[a.tagName];
-		for (let e of s) {
-			let a = H({
-				record: t,
-				name: e.attribute,
-				defaults: "none"
-			}), s = a ? r.get(a) : void 0;
-			if (a && !s) continue;
-			let c = H({
-				record: n,
-				name: e.attribute,
-				defaults: "none"
-			}) || void 0;
-			s !== c && (o[e.attribute] = s, c && i.set(c, [...i.get(c) ?? [], e.target]));
-		}
-		Object.keys(o).length > 0 && await e.update(n, { attributes: o });
-	}
-	return i;
-}
-async function Mg(e, t) {
-	let { reusedForks: n, idRemap: r, stats: i } = t;
-	for (let { tagName: t, sourceId: a, forkId: o } of n) {
-		let n = await Cg(e, {
-			tagName: t,
-			currentId: o,
-			desiredId: a
-		});
-		if (n !== o) {
-			i.reclaimed++;
-			for (let [e, t] of r) t === o && r.set(e, n);
-		}
-	}
-}
-function Ng(e) {
-	let { forkPrefix: t, sourceId: n, signature: r } = e;
-	return `${t}${n}_${Fg(r)}`;
-}
-async function Pg(e, t, n) {
-	let r = n, i = 2;
-	for (; (await e.findByAttributes({
-		tagName: t,
-		attributes: { id: r }
-	})).length > 0;) r = `${n}_${i}`, i += 1;
-	return r;
-}
-function Fg(e) {
-	let t = 2166136261;
-	for (let n = 0; n < e.length; n++) t ^= e.charCodeAt(n), t = Math.imul(t, 16777619);
-	return (t >>> 0).toString(16).padStart(8, "0");
-}
-async function Ig(e) {
-	let { context: t } = e, { extRefs: n } = await t.iedSection(), r = /* @__PURE__ */ new Map();
-	for (let e of n) {
-		let n = await _h({
-			extRef: e,
-			context: t
-		});
-		if (!n) continue;
-		let i = r.get(n.record.id) ?? [];
-		i.push(e), r.set(n.record.id, i);
-	}
-	return r;
-}
-async function Lg(e) {
-	let t = await ka(e, { select: Mc }), n = [], r = [], i = /* @__PURE__ */ new Map(), a = /* @__PURE__ */ new Map(), o = /* @__PURE__ */ new Map(), s = /* @__PURE__ */ new Map(), c = /* @__PURE__ */ new Map(), l = /* @__PURE__ */ new Map(), u = /* @__PURE__ */ new Map(), d = /* @__PURE__ */ new Map(), f = /* @__PURE__ */ new Map(), p = /* @__PURE__ */ new Map(), m = /* @__PURE__ */ new Map(), h = /* @__PURE__ */ new Map(), g = /* @__PURE__ */ new Map(), _ = /* @__PURE__ */ new Map();
-	for (let v of Ac(t)) {
-		let t = Bg(v);
-		if (!t) continue;
-		let { tagName: y } = t.record, b = await e.any.getAttribute(t.record, { name: "uuid" });
-		if (y === "IED") {
-			let e = $n(t.record)?.segment;
+		if (v === "IED") {
+			let e = rr(t.record)?.segment;
 			e && l.set(e, t.ied);
 		}
-		if (b && (Pc.includes(y) || Fc.includes(y)) && o.set(t.record.id, b), b && Pc.includes(y)) {
+		if (y && (Rc.includes(v) || zc.includes(v)) && o.set(t.record.id, y), y && Rc.includes(v)) {
 			let e = a.get(t.ied.id) ?? /* @__PURE__ */ new Set();
-			a.set(t.ied.id, e.add(b));
+			a.set(t.ied.id, e.add(y));
 		}
-		if ((y === "ExtRef" || y === "ExtCtrl") && i.set(t.record.id, t), y === "ExtRef" && (n.push(t), Rg({
+		if ((v === "ExtRef" || v === "ExtCtrl") && i.set(t.record.id, t), v === "ExtRef" && (n.push(t), Bg({
 			node: t,
-			uuid: b,
+			uuid: y,
 			byUuid: u,
 			byPath: d
-		})), y === "ExtCtrl" && Rg({
+		})), v === "ExtCtrl" && Bg({
 			node: t,
-			uuid: b,
+			uuid: y,
 			byUuid: f,
 			byPath: p
-		}), Nc.includes(y)) {
+		}), Lc.includes(v)) {
 			let e = t;
 			r.push(e);
-			let n = za({
+			let n = Ua({
 				record: t.record,
 				ancestry: t.ancestry
 			});
-			n && c.set(n, e), b && (s.set(b, e), o.set(t.record.id, b));
+			n && c.set(n, e), y && (s.set(y, e), o.set(t.record.id, y));
 		}
-		if (dh.includes(y)) {
+		if (jd.includes(v)) {
 			let e = [];
 			_.set(t.record.id, e);
 			let n = {
 				...t,
 				registrations: e
 			};
-			m.set(t.record.id, n), b && h.set(b, n);
-			let r = za({
+			m.set(t.record.id, n), y && h.set(y, n);
+			let r = Ua({
 				record: t.record,
 				ancestry: t.ancestry
 			});
-			r && g.set(Na({
+			r && g.set(La({
 				address: r,
-				tagName: y
+				tagName: v
 			}), n);
 		}
-		if (mh.has(y)) {
-			let e = t.ancestry.findLast((e) => dh.includes(e.tagName));
+		if (Gd.has(v)) {
+			let e = t.ancestry.findLast((e) => jd.includes(e.tagName));
 			_.get(e?.id ?? "")?.push(t);
 		}
 	}
@@ -55083,23 +54859,56 @@ async function Lg(e) {
 		controlBlocksByAddress: g
 	};
 }
-function Rg(e) {
+function zg(e) {
+	let t = new Map(e.records.map((e) => [e.id, e])), n = /* @__PURE__ */ new Set(), r = [], i = /* @__PURE__ */ new Map();
+	function a(e) {
+		let { record: o, ancestry: s } = e;
+		if (n.has(o.id)) return;
+		n.add(o.id), r.push(o), i.set(o.id, s);
+		let c = [...s, o];
+		for (let e of o.children) {
+			let n = t.get(e.id);
+			n && a({
+				record: n,
+				ancestry: c
+			});
+		}
+	}
+	for (let n of e.records) (!n.parent || !t.has(n.parent.id)) && a({
+		record: n,
+		ancestry: []
+	});
+	for (let n of e.records) {
+		let e = n.parent ? t.get(n.parent.id) : void 0, r = e ? i.get(e.id) : void 0;
+		a({
+			record: n,
+			ancestry: e && r ? [...r, e] : []
+		});
+	}
+	return {
+		records: r,
+		ancestryOf(e) {
+			return i.get(e) ?? [];
+		}
+	};
+}
+function Bg(e) {
 	let { node: t, uuid: n, byUuid: r, byPath: i } = e, a = t;
 	n && r.set(n, a);
-	let o = zg(t);
+	let o = Vg(t);
 	o && i.set(o, [...i.get(o) ?? [], a]);
 }
-function zg(e) {
-	let t = er({
+function Vg(e) {
+	let t = ir({
 		record: e.record,
 		ancestry: e.ancestry
 	});
 	return t?.segments.at(-1)?.ref.id === e.record.id ? t.path : void 0;
 }
-function Bg(e) {
+function Hg(e) {
 	let { record: t, ancestry: n } = e, r = [...n, t], i = r.find((e) => e.tagName === "IED");
 	if (!i) return;
-	let a = r.findLast((e) => Fc.includes(e.tagName)), o = r.findLast((e) => Nc.includes(e.tagName));
+	let a = r.findLast((e) => zc.includes(e.tagName)), o = r.findLast((e) => Lc.includes(e.tagName));
 	return {
 		...e,
 		ied: {
@@ -55116,22 +54925,22 @@ function Bg(e) {
 		}
 	};
 }
-var Vg = {
+var Ug = {
 	Substation: !0,
 	Line: !0,
 	Process: !0,
 	FunctionTemplate: !0
-}, Hg = {
-	SourceRef: Ug(W.SourceRef),
-	ControlRef: Ug(W.ControlRef)
+}, Wg = {
+	SourceRef: Gg(W.SourceRef),
+	ControlRef: Gg(W.ControlRef)
 };
-function Ug(e) {
+function Gg(e) {
 	let t = e.find((e) => e.resolution === q.lnode), n = e.find((e) => e.resolution === q.iedAddress);
 	h(t && n, {
 		key: "ASSERTION_FAILED",
 		detail: "a signal names a logical node and the element implementing it"
 	});
-	let { doAttribute: r, daAttribute: i } = Or(t);
+	let { doAttribute: r, daAttribute: i } = Mr(t);
 	return {
 		specification: {
 			uuid: t.attribute.uuid,
@@ -55151,21 +54960,25 @@ function Ug(e) {
 		}))
 	};
 }
-var Wg = new Set(Object.values(Hg).flatMap((e) => e.further.flatMap((e) => e.targets)));
-async function Gg(e) {
-	let t = await ka(e, { select: Vg }), n = /* @__PURE__ */ new Map(), r = /* @__PURE__ */ new Map(), i = /* @__PURE__ */ new Map(), a = /* @__PURE__ */ new Map(), o = /* @__PURE__ */ new Map(), s = Ac(t);
-	for (let t of s) {
-		let { record: s, ancestry: c } = t, l = c.findLast((e) => e.tagName === "LNode");
-		if (Wg.has(s.tagName)) {
-			let t = await e.any.getAttribute(s, { name: "uuid" });
-			t && o.set(s.tagName, (o.get(s.tagName) ?? /* @__PURE__ */ new Set()).add(t));
+var Kg = new Set(Object.values(Wg).flatMap((e) => e.further.flatMap((e) => e.targets)));
+async function qg(e) {
+	let t = await Na(e, { select: Ug }), n = /* @__PURE__ */ new Map(), r = /* @__PURE__ */ new Map(), i = /* @__PURE__ */ new Map(), a = /* @__PURE__ */ new Map(), o = /* @__PURE__ */ new Map(), s = Pc(t);
+	for (let e of s) {
+		let { record: t, ancestry: s } = e, c = s.findLast((e) => e.tagName === "LNode");
+		if (Kg.has(t.tagName)) {
+			let e = H({
+				record: t,
+				name: "uuid",
+				defaults: "none"
+			});
+			e && o.set(t.tagName, (o.get(t.tagName) ?? /* @__PURE__ */ new Set()).add(e));
 		}
-		s.tagName === "LNode" && n.set(s.id, t), s.tagName === "LNodeSpecNaming" && l && r.set(l.id, s);
-		let u = l && n.get(l.id);
-		Wt.has(s.tagName) && u && (i.set(s.id, u), a.set(s.id, t));
+		t.tagName === "LNode" && n.set(t.id, e), t.tagName === "LNodeSpecNaming" && c && r.set(c.id, t);
+		let l = c && n.get(c.id);
+		Gt.has(t.tagName) && l && (i.set(t.id, l), a.set(t.id, e));
 	}
 	return {
-		...await Kg(e, {
+		...Jg({
 			lnodes: n,
 			specNamings: r
 		}),
@@ -55176,60 +54989,97 @@ async function Gg(e) {
 		holderOfSignal: i
 	};
 }
-async function Kg(e, t) {
-	let { lnodes: n, specNamings: r } = t, i = /* @__PURE__ */ new Map(), a = /* @__PURE__ */ new Map();
-	for (let t of n.values()) {
-		let n = await e.any.getAttribute(t.record, { name: "uuid" });
-		n && i.set(n, t);
-		let o = er({
-			record: t.record,
-			ancestry: t.ancestry,
-			specNamings: r
+function Jg(e) {
+	let { lnodes: t, specNamings: n } = e, r = /* @__PURE__ */ new Map(), i = /* @__PURE__ */ new Map();
+	for (let e of t.values()) {
+		let t = H({
+			record: e.record,
+			name: "uuid",
+			defaults: "none"
 		});
-		o && a.set(o.path, t);
+		t && r.set(t, e);
+		let a = ir({
+			record: e.record,
+			ancestry: e.ancestry,
+			specNamings: n
+		});
+		a && i.set(a.path, e);
 	}
 	return {
-		lnodeByUuid: i,
-		lnodeByPath: a
+		lnodeByUuid: r,
+		lnodeByPath: i
 	};
 }
-var qg = { DataTypeTemplates: Object.fromEntries([...zs.types].map(([e, t]) => [e, Object.fromEntries([...t.members.keys()].map((e) => [e, {}]))])) };
-async function Jg(e) {
-	let t = await ka(e, { select: qg }), n = kp();
+var Yg = { DataTypeTemplates: Object.fromEntries([...Us.types].map(([e, t]) => [e, Object.fromEntries([...t.members.keys()].map((e) => [e, {}]))])) };
+async function Xg(e) {
+	let t = await Na(e, { select: Yg }), n = nh();
 	for (let e of t.records) n.add({
 		record: e,
 		ancestry: t.ancestryOf(e.id)
 	});
 	return n.build();
 }
-async function Yg(e) {
+var Zg = [
+	"ConfDataSet",
+	...Object.values({
+		GSEControl: "GSESettings",
+		SampledValueControl: "SMVSettings",
+		ReportControl: "ReportSettings"
+	}),
+	"ConfReportControl",
+	"SMVsc"
+], Qg = new Set(Zg), $g = G.FCDA[0];
+Ha.filter((e) => $g.tuple[e] !== void 0);
+var e_ = Object.fromEntries(Zg.map((e) => [e, !0])), t_ = { IED: {
+	Services: e_,
+	AccessPoint: {
+		Services: e_,
+		Server: { LDevice: {
+			LN0: { DataSet: { FCDA: !0 } },
+			LN: { DataSet: { FCDA: !0 } }
+		} }
+	}
+} };
+async function n_(e) {
+	let t = await Na(e, { select: t_ }), n = [], r = [], i = [];
+	for (let e of Pc(t)) {
+		let t = Hg(e);
+		t && (t.record.tagName === "DataSet" && n.push(t), t.record.tagName === "FCDA" && r.push(t), Qg.has(t.record.tagName) && i.push(t));
+	}
+	return {
+		dataSets: n,
+		fcdas: r,
+		services: i
+	};
+}
+async function r_(e) {
 	let { context: t } = e, { query: n } = t, { logicalNodes: r } = await t.iedSection(), i = r.flatMap((e) => {
-		let t = $g(e);
+		let t = s_(e);
 		return t ? [{
 			node: e,
 			kind: t
 		}] : [];
 	}), a = /* @__PURE__ */ new Map();
-	if (i.length === 0) return Xg({ byValue: a });
-	let o = await e_({
+	if (i.length === 0) return i_({ byValue: a });
+	let o = await c_({
 		query: n,
 		parents: i.map(({ node: e, kind: t }) => ({
 			record: e.record,
 			name: t.dataObject
 		})),
 		tagName: "DOI"
-	}), s = await e_({
+	}), s = await c_({
 		query: n,
 		parents: o.map(({ child: e }) => ({
 			record: e,
-			name: tp
+			name: Om
 		})),
 		tagName: "DAI"
 	}), c = s.length > 0 ? await n.any.getChildrenOfEach(s.map(({ child: e }) => e), { tagName: "Val" }) : [], l = 0;
 	for (let e = 0; e < s.length; e++) {
 		let t = s[e], n = o[t.parent], { node: r, kind: u } = i[n.parent];
 		for (let i of c[e] ?? []) {
-			let e = n_({
+			let e = u_({
 				iedId: r.ied.id,
 				lnClass: u.lnClass,
 				value: i.value ?? ""
@@ -55257,26 +55107,26 @@ async function Yg(e) {
 			}), l++;
 		}
 	}
-	return Xg({ byValue: a });
+	return i_({ byValue: a });
 }
-function Xg(e) {
+function i_(e) {
 	let { byValue: t } = e, n = /* @__PURE__ */ new Map();
 	return { supervisionOf({ controlBlock: e, subscriber: r }) {
 		let i = JSON.stringify([e.record.id, r.id]);
-		return n.has(i) || n.set(i, Zg({
+		return n.has(i) || n.set(i, a_({
 			byValue: t,
 			controlBlock: e,
 			subscriber: r
 		})), n.get(i);
 	} };
 }
-function Zg(e) {
-	let { byValue: t, controlBlock: n, subscriber: r } = e, i = ep[n.record.tagName];
-	if (i) return Qg({
+function a_(e) {
+	let { byValue: t, controlBlock: n, subscriber: r } = e, i = Dm[n.record.tagName];
+	if (i) return o_({
 		controlBlock: n,
 		subscriber: r
 	}).flatMap((e) => {
-		let n = t.get(n_({
+		let n = t.get(u_({
 			iedId: r.id,
 			lnClass: i.lnClass,
 			value: e
@@ -55284,49 +55134,49 @@ function Zg(e) {
 		return n ? [n] : [];
 	}).sort((e, t) => e.position - t.position)[0]?.supervision;
 }
-function Qg(e) {
-	let { controlBlock: t, subscriber: n } = e, { record: r, ancestry: i } = t, a = t_({
+function o_(e) {
+	let { controlBlock: t, subscriber: n } = e, { record: r, ancestry: i } = t, a = l_({
 		record: r,
 		name: "name"
-	}), o = t_({
+	}), o = l_({
 		record: r,
 		name: "uuid"
-	}), s = i.find((e) => e.tagName === "IED"), c = i.findLast((e) => e.tagName === "LDevice"), l = i.findLast((e) => e.tagName === "LN0"), u = o ? [`${np}${o}`] : [];
+	}), s = i.find((e) => e.tagName === "IED"), c = i.findLast((e) => e.tagName === "LDevice"), l = i.findLast((e) => e.tagName === "LN0"), u = o ? [`${km}${o}`] : [];
 	if (!a || !c || !l || !s) return u;
-	let d = t_({
+	let d = l_({
 		record: s,
 		name: "name"
-	}) ?? "", f = t_({
+	}) ?? "", f = l_({
 		record: c,
 		name: "inst"
-	}) ?? "", p = t_({
+	}) ?? "", p = l_({
 		record: c,
 		name: "ldName"
-	}), m = t_({
+	}), m = l_({
 		record: c,
 		name: "uuid"
-	}), h = t_({
+	}), h = l_({
 		record: l,
 		name: "uuid"
-	}), g = `/${t_({
+	}), g = `/${l_({
 		record: l,
 		name: "lnClass"
 	}) ?? ""}.${a}`;
-	return p && u.push(`${p}${g}`), u.push(`${d}${f}${g}`), t.ied.id === n.id && u.push(`@${f}${g}`), m && u.push(`${np}${m}${g}`), h && u.push(`${np}${h}.${a}`), u;
+	return p && u.push(`${p}${g}`), u.push(`${d}${f}${g}`), t.ied.id === n.id && u.push(`@${f}${g}`), m && u.push(`${km}${m}${g}`), h && u.push(`${km}${h}.${a}`), u;
 }
-function $g(e) {
+function s_(e) {
 	if (e.record.tagName !== "LN") return;
-	let t = t_({
+	let t = l_({
 		record: e.record,
 		name: "lnClass"
 	});
-	return rp.find((e) => e.lnClass === t);
+	return Am.find((e) => e.lnClass === t);
 }
-async function e_(e) {
+async function c_(e) {
 	let { query: t, parents: n, tagName: r } = e;
 	if (n.length === 0) return [];
 	let i = await t.any.getChildrenOfEach(n.map(({ record: e }) => e), { tagName: r });
-	return n.flatMap(({ name: e }, t) => (i[t] ?? []).filter((t) => t_({
+	return n.flatMap(({ name: e }, t) => (i[t] ?? []).filter((t) => l_({
 		record: t,
 		name: "name"
 	}) === e).map((e) => ({
@@ -55334,13 +55184,13 @@ async function e_(e) {
 		child: e
 	})));
 }
-function t_(e) {
+function l_(e) {
 	return H({
 		...e,
 		defaults: "none"
 	}) || void 0;
 }
-function n_(e) {
+function u_(e) {
 	let { iedId: t, lnClass: n, value: r } = e;
 	return JSON.stringify([
 		t,
@@ -55348,23 +55198,23 @@ function n_(e) {
 		r
 	]);
 }
-function r_(e, t = {}) {
+function d_(e, t = {}) {
 	let { lnodes: n } = t, r, i;
 	return {
 		async iedKindOf(t) {
-			return n ? (r ??= i_(e), (await r).get(t.id)) : bc(e, { ied: t });
+			return n ? (r ??= f_(e), (await r).get(t.id)) : wc(e, { ied: t });
 		},
 		async mappedLNodeOf(t) {
-			return n ? (i ??= Aa(e, { lnodes: n }), (await i).get(t.id)) : a_(e, { lnode: t });
+			return n ? (i ??= Pa(e, { lnodes: n }), (await i).get(t.id)) : p_(e, { lnode: t });
 		}
 	};
 }
-async function i_(e) {
-	let t = await vc(e);
+async function f_(e) {
+	let t = await Sc(e);
 	return new Map(t.map(({ ied: e, kind: t }) => [e.id, t]));
 }
-async function a_(e, t) {
-	let n = await Mi(e, t);
+async function p_(e, t) {
+	let n = await Ii(e, t);
 	return n && {
 		ln: {
 			tagName: n.ln.tagName,
@@ -55373,58 +55223,69 @@ async function a_(e, t) {
 		ied: n.ied
 	};
 }
-function o_(e) {
-	let t, n, r, i, a, o, s = {
-		...r_(e),
+function m_(e, t = {}) {
+	let n, r, i, a, o, s, c, l = {
+		...d_(e),
 		query: e,
 		processSection() {
-			return t ??= Gg(e), t;
+			return n ??= qg(e), n;
 		},
 		iedSection() {
-			return n ??= Lg(e), n;
+			return r ??= t.iedSection ? Promise.resolve(t.iedSection) : Lg(e), r;
+		},
+		unusedDataSection() {
+			return c ??= n_(e), c;
 		},
 		extRefsByControlBlock() {
-			return r ??= Ig({ context: s }), r;
+			return i ??= Ig({ context: l }), i;
 		},
 		dataTypes() {
-			return i ??= Jg(e), i;
+			return a ??= Xg(e), a;
 		},
 		mappedProcessLNodes() {
-			return a ??= s_(s), a;
+			return o ??= h_(l), o;
 		},
 		supervisionIndex() {
-			return o ??= Yg({ context: s }), o;
+			return s ??= r_({ context: l }), s;
 		}
 	};
-	return s;
+	return l;
 }
-async function s_(e) {
+async function h_(e) {
 	let { lnodes: t } = await e.processSection(), n = [...t.values()].map((e) => e.ref);
-	return Aa(e.query, { lnodes: n });
+	return Pa(e.query, { lnodes: n });
 }
-function c_(e) {
+function g_(e) {
+	return e?.record.tagName === "ExtRef";
+}
+new Set([
+	vm.object,
+	vm.subInstance,
+	vm.attribute
+]);
+function __(e) {
 	let { ied: t, lDevice: n, lnClass: r } = e.tuple;
 	return "attribute" in t && n !== void 0 && r !== void 0;
 }
-var l_ = d_(G.ExtRef), u_ = d_(G.ExtCtrl);
-function d_(e) {
-	let t = uh({
+var v_ = b_(G.ExtRef), y_ = b_(G.ExtCtrl);
+function b_(e) {
+	let t = Ad({
 		pairs: e,
 		kind: "ln"
 	});
-	return h(t && c_(t), {
+	return h(t && __(t), {
 		key: "ASSERTION_FAILED",
 		detail: "an ExtRef and an ExtCtrl name the logical node of their signal"
 	}), t;
 }
-var f_ = m_({
-	pair: l_,
-	dataAttributes: [zl, Bl]
-}), p_ = m_({
-	pair: u_,
-	dataAttributes: [zl]
+var x_ = C_({
+	pair: v_,
+	dataAttributes: [Gl, Kl]
+}), S_ = C_({
+	pair: y_,
+	dataAttributes: [Gl]
 });
-function m_(e) {
+function C_(e) {
 	let { pair: t, dataAttributes: n } = e, { tuple: r } = t;
 	return {
 		uuid: t.attribute.uuid,
@@ -55433,89 +55294,694 @@ function m_(e) {
 			r.lDevice,
 			r.lnClass
 		],
-		data: zl,
+		data: Gl,
 		written: [
 			t.attribute.uuid,
-			...v_(t),
+			...D_(t),
 			...n
 		]
 	};
 }
-var h_ = {
-	names: [fh.attribute.uuid, fh.tuple.controlBlock],
-	serviceAttribute: fh.targetByAttribute.attribute,
-	servicesWithControlBlock: new Set(Object.keys(fh.targetByAttribute.tags))
-}, g_ = {
-	required: [Rl, "pDO"],
+var w_ = {
+	names: [Md.attribute.uuid, Md.tuple.controlBlock],
+	serviceAttribute: Md.targetByAttribute.attribute,
+	servicesWithControlBlock: new Set(Object.keys(Md.targetByAttribute.tags))
+}, T_ = {
+	required: [Wl, "pDO"],
 	forbidden: [
-		...f_.written,
-		h_.serviceAttribute,
-		fh.attribute.uuid,
-		...v_(fh)
+		...x_.written,
+		w_.serviceAttribute,
+		Md.attribute.uuid,
+		...D_(Md)
 	],
 	allowedWhenExpected: [{
-		attribute: h_.serviceAttribute,
-		expected: Vl
+		attribute: w_.serviceAttribute,
+		expected: ql
 	}]
-}, __ = {
-	required: [Rl],
-	forbidden: p_.written
+}, E_ = {
+	required: [Wl],
+	forbidden: S_.written
 };
-function v_(e) {
+function D_(e) {
 	let { ied: t } = e.tuple;
-	return [..."attribute" in t ? [t.attribute] : [], ...Ra.flatMap((t) => e.tuple[t] ?? [])];
+	return [..."attribute" in t ? [t.attribute] : [], ...Ha.flatMap((t) => e.tuple[t] ?? [])];
 }
-function y_(e) {
+function O_(e) {
 	let { shape: t, attributes: n } = e;
-	return t.required.every((e) => !!n[e]) && !t.forbidden.some((e) => !!n[e] && !b_({
+	return t.required.every((e) => !!n[e]) && !t.forbidden.some((e) => !!n[e] && !k_({
 		shape: t,
 		attributes: n,
 		name: e
 	}));
 }
-function b_(e) {
+function k_(e) {
 	let { shape: t, attributes: n, name: r } = e, i = t.allowedWhenExpected?.find(({ attribute: e }) => e === r);
 	return i !== void 0 && n[r] === n[i.expected];
 }
-function x_(e) {
+function A_(e) {
 	let { signal: t, attributes: n } = e;
 	return (!!n[t.uuid] || t.names.every((e) => n[e])) && !!n[t.data];
 }
-function S_(e) {
+function j_(e) {
 	let { attributes: t } = e;
-	return y_({
-		shape: __,
+	return O_({
+		shape: E_,
 		attributes: t
-	}) ? "later-binding" : x_({
-		signal: p_,
+	}) ? "later-binding" : A_({
+		signal: S_,
 		attributes: t
 	}) && t.intAddr ? "bound" : void 0;
 }
-function C_(e) {
+function M_(e) {
 	let { attributes: t } = e;
-	if (y_({
-		shape: g_,
+	if (O_({
+		shape: T_,
 		attributes: t
 	})) return "later-binding";
-	if (!x_({
-		signal: f_,
+	if (!A_({
+		signal: x_,
 		attributes: t
 	})) return;
-	let n = !!t[Rl];
-	return w_(t) ? n ? "bound" : "subscribed" : n || T_(t) ? void 0 : "expected";
+	let n = !!t[Wl];
+	return N_(t) ? n ? "bound" : "subscribed" : n || P_(t) ? void 0 : "expected";
 }
-function w_(e) {
-	let { serviceAttribute: t, servicesWithControlBlock: n } = h_, r = e[t];
-	return r ? T_(e) || !n.has(r) : !1;
+function N_(e) {
+	let { serviceAttribute: t, servicesWithControlBlock: n } = w_, r = e[t];
+	return r ? P_(e) || !n.has(r) : !1;
 }
-function T_(e) {
-	return h_.names.some((t) => e[t]);
+function P_(e) {
+	return w_.names.some((t) => e[t]);
 }
-function E_(e) {
+function F_(e) {
 	let { pairs: t, resolution: n, attributes: r } = e;
 	return t.filter((e) => e.resolution === n).some((e) => !!(r[e.pathAttr] || r[e.uuidAttr]));
 }
-var D_ = new Map([
+var I_ = [
+	"EnumType",
+	"DAType",
+	"DOType",
+	"LNodeType"
+], L_ = ["id", "uuid"], R_ = /* @__PURE__ */ new Set(), z_ = "scl::elementSignature::resolveReferences";
+async function B_(e, t) {
+	let n = {
+		query: e,
+		resolveReferences: t.resolveReferences ?? !1,
+		ignore: new Set(t.ignoreAttributes ?? L_),
+		signatureCache: t.signatureCache ?? /* @__PURE__ */ new Map(),
+		referenceCache: t.referenceCache ?? /* @__PURE__ */ new Map(),
+		seen: /* @__PURE__ */ new Set()
+	};
+	return H_(t.ref, n);
+}
+function V_(e, t) {
+	return At[e]?.attributes?.details?.[t]?.default;
+}
+async function H_(e, t) {
+	let n = `${e.tagName}:${e.id}`, r = t.signatureCache.get(n);
+	if (r !== void 0) return r;
+	if (t.seen.has(n)) return `@cycle:${e.tagName}`;
+	t.seen.add(n);
+	let i = await t.query.getTree(e);
+	i && t.resolveReferences && await Y_({
+		tree: i,
+		context: t
+	});
+	let a = i ? await U_(i, t) : "";
+	return t.seen.delete(n), t.signatureCache.set(n, a), a;
+}
+async function U_(e, t) {
+	let n = t.resolveReferences ? J_(e.tagName) : R_, r = [];
+	for (let i of U({
+		record: e,
+		defaults: "none",
+		fullObject: !0
+	})) {
+		if (t.ignore.has(i.name) || n.has(i.name) || i.value === V_(e.tagName, i.name)) continue;
+		let a = i.value;
+		if (t.resolveReferences) {
+			let n = await W_(e, i.name, i.value, t);
+			n !== null && (a = `@sig:${n}`);
+		}
+		r.push(`${JSON.stringify(i.name)}:${JSON.stringify(a)}`);
+	}
+	r.sort();
+	let i = [];
+	for (let n of e.tree ?? []) {
+		let e = await U_(n, t);
+		i.push(e);
+	}
+	i.sort();
+	let a = e.value?.trim(), o = a ? `,value:${JSON.stringify(a)}` : "";
+	return `{tag:${JSON.stringify(e.tagName)},attrs:[${r.join(",")}]${o},children:[${i.join(",")}]}`;
+}
+async function W_(e, t, n, r) {
+	let i = G_(e, t);
+	if (i) {
+		let e = ev({
+			cache: r.referenceCache,
+			key: nv({
+				target: i.target,
+				attribute: "id",
+				value: n
+			})
+		});
+		return e ? H_(e, r) : `@missing:${n}`;
+	}
+	let a = q_(e.tagName, t);
+	if (a) {
+		let e = tv({
+			cache: r.referenceCache,
+			targets: a.target,
+			uuid: n
+		});
+		return e ? H_(e, r) : `@missing:${n}`;
+	}
+	return null;
+}
+function G_(e, t) {
+	return zr[e.tagName]?.find((n) => n.attribute === t && K_(e, n));
+}
+function K_(e, t) {
+	return t.when ? H({
+		record: e,
+		name: t.when.attribute,
+		defaults: "none"
+	}) === t.when.equals : !0;
+}
+function q_(e, t) {
+	return W[e]?.find((e) => e.attribute.uuid === t);
+}
+function J_(e) {
+	let t = W[e];
+	return t ? new Set(t.map((e) => e.attribute.path)) : R_;
+}
+async function Y_(e) {
+	let { tree: t, context: n } = e, r = X_({
+		tree: t,
+		ignore: n.ignore
+	});
+	if (!(r.ids.size === 0 && r.uuids.size === 0)) {
+		n.query.perf.start(z_);
+		try {
+			for (let [e, t] of r.ids) await Q_({
+				context: n,
+				target: e,
+				attribute: "id",
+				values: [...t]
+			});
+			await Z_({
+				context: n,
+				uuids: r.uuids
+			});
+		} finally {
+			n.query.perf.stop(z_);
+		}
+	}
+}
+function X_(e) {
+	let { tree: t, ignore: n } = e, r = {
+		ids: /* @__PURE__ */ new Map(),
+		uuids: /* @__PURE__ */ new Map()
+	}, i = [t];
+	for (; i.length > 0;) {
+		let e = i.pop();
+		for (let t of U({
+			record: e,
+			defaults: "none",
+			fullObject: !0
+		})) {
+			if (n.has(t.name) || t.value === V_(e.tagName, t.name)) continue;
+			let i = G_(e, t.name);
+			if (i) {
+				let e = r.ids.get(i.target) ?? /* @__PURE__ */ new Set();
+				r.ids.set(i.target, e.add(t.value));
+				continue;
+			}
+			let a = q_(e.tagName, t.name);
+			if (a) {
+				let e = `${a.target.join(",")}\u0000${t.value}`;
+				r.uuids.set(e, {
+					uuid: t.value,
+					targets: a.target
+				});
+			}
+		}
+		i.push(...e.tree ?? []);
+	}
+	return r;
+}
+async function Z_(e) {
+	let { context: t, uuids: n } = e, r = 0;
+	for (let { targets: e } of n.values()) r = Math.max(r, e.length);
+	for (let e = 0; e < r; e++) {
+		let r = /* @__PURE__ */ new Map();
+		for (let { uuid: i, targets: a } of n.values()) {
+			let n = a[e];
+			if (!n) continue;
+			let o = a.slice(0, e);
+			if ($_({
+				cache: t.referenceCache,
+				targets: o,
+				uuid: i
+			})) continue;
+			let s = r.get(n) ?? [];
+			s.push(i), r.set(n, s);
+		}
+		for (let [e, n] of r) await Q_({
+			context: t,
+			target: e,
+			attribute: "uuid",
+			values: n
+		});
+	}
+}
+async function Q_(e) {
+	let { context: t, target: n, attribute: r } = e, i = t.referenceCache, a = e.values.filter((e) => !i.has(nv({
+		target: n,
+		attribute: r,
+		value: e
+	})));
+	if (a.length === 0) return;
+	let o = { [r]: a }, s = await t.query.findByAttributes({
+		tagName: n,
+		attributes: o
+	});
+	for (let e of a) i.set(nv({
+		target: n,
+		attribute: r,
+		value: e
+	}), null);
+	for (let e of s) {
+		let t = nv({
+			target: n,
+			attribute: r,
+			value: H({
+				record: e,
+				name: r
+			})
+		});
+		i.get(t) === null && i.set(t, {
+			tagName: n,
+			id: e.id
+		});
+	}
+}
+function $_(e) {
+	for (let t of e.targets) {
+		let n = e.cache.get(nv({
+			target: t,
+			attribute: "uuid",
+			value: e.uuid
+		}));
+		if (n) return n;
+	}
+	return null;
+}
+function ev(e) {
+	let t = e.cache.get(e.key);
+	return t === void 0 ? l("ASSERTION_FAILED", { detail: `elementSignature: a reference folded before it was looked up (${e.key.replaceAll("\0", " ")})` }) : t;
+}
+function tv(e) {
+	for (let t of e.targets) {
+		let n = ev({
+			cache: e.cache,
+			key: nv({
+				target: t,
+				attribute: "uuid",
+				value: e.uuid
+			})
+		});
+		if (n) return n;
+	}
+	return null;
+}
+function nv(e) {
+	let { target: t, attribute: n, value: r } = e;
+	return `${t}\u0000${n}\u0000${r}`;
+}
+async function rv(e, t) {
+	let { sourceQuery: n, records: r, lnodeTypeIds: i = [], cloneMappings: a = [], followers: o = [], forkPrefix: s = "", keepNameTypesFrom: c = "target" } = t;
+	e.perf.start("scl::importTypes");
+	let l = await av(n, { resolved: await $s(n, {
+		records: [...r, ...o.map((e) => e.source)],
+		lnodeTypeIds: i
+	}) }), u;
+	return await e.progress.runInPlan({
+		plan: {
+			steps: l.length,
+			label: "Indexing existing types…"
+		},
+		run: async function() {
+			e.perf.start("scl::importTypes::preExistingIndex");
+			let t = await sv(e);
+			e.perf.stop("scl::importTypes::preExistingIndex");
+			let r = /* @__PURE__ */ new Map(), i = /* @__PURE__ */ new Map(), d = [], f = [], p = [], m = {
+				reused: 0,
+				preserved: 0,
+				forked: 0,
+				reclaimed: 0
+			}, h = /* @__PURE__ */ new Map();
+			e.perf.start("scl::importTypes::sourceLoop");
+			let g = await uv({
+				sourceQuery: n,
+				sourceTypes: l,
+				signatureCache: h
+			}), _ = await dv(e, {
+				signed: g,
+				preExisting: t
+			});
+			for (let { source: a, sourceId: l, signature: h } of g) {
+				if (e.progress.nextStep(l ? `Importing ${l}` : void 0), !l || h === void 0) continue;
+				let g = t.get(h);
+				if (g !== void 0) {
+					let n = c === "source" ? await cv(e, {
+						tagName: a.tagName,
+						currentId: g,
+						desiredId: l
+					}) : g;
+					n !== g && _.renamed({
+						tagName: a.tagName,
+						from: g,
+						to: n
+					}), i.set(l, n), n !== g && t.set(h, n), o.length > 0 && n === vv({
+						forkPrefix: s,
+						sourceId: l,
+						signature: h
+					}) && p.push({
+						tagName: a.tagName,
+						sourceId: l,
+						forkId: n
+					}), m.reused++;
+					continue;
+				}
+				let v = await n.getTree(a);
+				if (!v) continue;
+				let y = await _.find({
+					tagName: a.tagName,
+					id: l
+				}), b = l, x = v;
+				y ? (b = await yv(e, a.tagName, vv({
+					forkPrefix: s,
+					sourceId: l,
+					signature: h
+				})), x = lv(v, b), m.forked++) : m.preserved++, u ??= await iv(e);
+				let S = await e.deepClone(u, x);
+				if (i.set(l, b), S?.record) {
+					let e = pv(S.record.tagName, S.record.id);
+					d.push(e), r.set(S.record.id, S.mappings.map(function(e) {
+						return e.target;
+					})), _.cloned({
+						tagName: a.tagName,
+						id: b,
+						ref: e
+					}), y && f.push({
+						oldId: l,
+						oldRef: y,
+						forkRef: pv(S.record.tagName, S.record.id),
+						forkedId: b
+					});
+				}
+			}
+			e.perf.stop("scl::importTypes::sourceLoop"), e.perf.start("scl::importTypes::remap");
+			let v = a.map((e) => e.target);
+			for (let t of d) e.progress.nextStep("Repointing references…"), v.push(...r.get(t.id ?? "") ?? []);
+			await Qo(e, {
+				records: v,
+				idRemap: i
+			});
+			let y = await gv(e, {
+				followers: o,
+				idRemap: i
+			});
+			return e.perf.stop("scl::importTypes::remap"), (f.length > 0 || y.size > 0) && (e.progress.nextStep("Reclaiming ids…"), e.perf.start("scl::importTypes::reclaim"), await mv(e, {
+				collisions: f,
+				leftTypes: y,
+				idRemap: i,
+				referrerRecords: [...v, ...o.map((e) => e.target)],
+				cloneRecords: r,
+				stats: m
+			}), e.perf.stop("scl::importTypes::reclaim")), await _v(e, {
+				reusedForks: p,
+				idRemap: i,
+				stats: m
+			}), e.perf.stop("scl::importTypes"), {
+				idRemap: i,
+				stats: m
+			};
+		}
+	});
+}
+async function iv(e) {
+	let t = await e.getRoot();
+	return e.ensureChild(t, {
+		tagName: "DataTypeTemplates",
+		attributes: {}
+	});
+}
+async function av(e, t) {
+	let { resolved: n } = t, r = [
+		n.enumTypes,
+		n.daTypes,
+		n.doTypes,
+		n.lnodeTypes
+	], i = await ov(e, { types: r.flat() });
+	return r.flatMap(function(e) {
+		return [...e].sort((e, t) => (i.get(e.id) ?? 0) - (i.get(t.id) ?? 0));
+	});
+}
+async function ov(e, t) {
+	let n = /* @__PURE__ */ new Map();
+	for (let e of t.types) e.parent && n.set(e.parent.id, e.parent);
+	let r = await e.getRecords([...n.values()]), i = /* @__PURE__ */ new Map();
+	for (let e of r) e?.children.forEach((e, t) => i.set(e.id, t));
+	return i;
+}
+async function sv(e) {
+	let t = /* @__PURE__ */ new Map(), n = /* @__PURE__ */ new Map(), r = /* @__PURE__ */ new Map();
+	for (let i of I_) {
+		let a = await e.getRecordsByTagName(i);
+		for (let o of a) {
+			let a = H({
+				record: o,
+				name: "id"
+			});
+			if (!a) continue;
+			let s = await B_(e, {
+				ref: {
+					tagName: i,
+					id: o.id
+				},
+				resolveReferences: !0,
+				signatureCache: n,
+				referenceCache: r
+			});
+			t.has(s) || t.set(s, a);
+		}
+	}
+	return t;
+}
+async function cv(e, t) {
+	let { tagName: n, currentId: r, desiredId: i } = t;
+	if (r === i) return r;
+	let [a] = await e.findByAttributes({
+		tagName: n,
+		attributes: { id: r }
+	});
+	if (!a) return r;
+	let [o] = await e.findByAttributes({
+		tagName: n,
+		attributes: { id: i }
+	});
+	if (o && o.id !== a.id) return r;
+	let s = pv(a.tagName, a.id), c = await Ro(e, { target: s });
+	return await e.update(s, { attributes: { id: i } }), await Qo(e, {
+		records: c.map((e) => pv(e.ref.tagName, e.ref.id)),
+		idRemap: new Map([[r, i]])
+	}), i;
+}
+function lv(e, t) {
+	let n = structuredClone(e), r = n.attributes, i = r.find((e) => e.name === "id");
+	return i ? i.value = t : r.push({
+		name: "id",
+		value: t
+	}), n;
+}
+async function uv(e) {
+	let { sourceQuery: t } = e, n = [], r = /* @__PURE__ */ new Map();
+	for (let i of e.sourceTypes) {
+		let a = await t.getAttribute(i, { name: "id" }), o = a ? await B_(t, {
+			ref: {
+				tagName: i.tagName,
+				id: i.id
+			},
+			resolveReferences: !0,
+			signatureCache: e.signatureCache,
+			referenceCache: r
+		}) : void 0;
+		n.push({
+			source: i,
+			sourceId: a,
+			signature: o
+		});
+	}
+	return n;
+}
+async function dv(e, t) {
+	let n = /* @__PURE__ */ new Map();
+	for (let { source: e, sourceId: r, signature: i } of t.signed) !r || i === void 0 || t.preExisting.has(i) || n.set(e.tagName, new Set([...n.get(e.tagName) ?? [], r]));
+	let r = /* @__PURE__ */ new Map();
+	for (let [t, i] of n) {
+		let n = await e.findByAttributes({
+			tagName: t,
+			attributes: { id: [...i] }
+		});
+		r.set(t, fv({
+			ids: i,
+			matches: n
+		}));
+	}
+	function i(e) {
+		let t = r.get(e.tagName) ?? /* @__PURE__ */ new Map();
+		t.set(e.id, e.ref), r.set(e.tagName, t);
+	}
+	return {
+		async find({ tagName: t, id: n }) {
+			let i = r.get(t);
+			if (i?.has(n)) return i.get(n);
+			let [a] = await e.findByAttributes({
+				tagName: t,
+				attributes: { id: n }
+			});
+			return a && pv(a.tagName, a.id);
+		},
+		cloned({ tagName: e, id: t, ref: n }) {
+			i({
+				tagName: e,
+				id: t,
+				ref: n
+			});
+		},
+		renamed({ tagName: e, from: t, to: n }) {
+			let i = r.get(e), a = i?.get(t);
+			if (i && a) {
+				i.set(t, void 0), i.has(n) && i.get(n) === void 0 ? i.set(n, a) : i.delete(n);
+				return;
+			}
+			i?.delete(t), i?.delete(n);
+		}
+	};
+}
+function fv(e) {
+	let t = Map.groupBy(e.matches, function(e) {
+		return H({
+			record: e,
+			name: "id"
+		});
+	}), n = /* @__PURE__ */ new Map();
+	for (let r of e.ids) {
+		let e = t.get(r) ?? [];
+		if (e.length > 1) continue;
+		let [i] = e;
+		n.set(r, i && pv(i.tagName, i.id));
+	}
+	return n;
+}
+function pv(e, t) {
+	return {
+		tagName: e,
+		id: t
+	};
+}
+async function mv(e, t) {
+	let { collisions: n, leftTypes: r, idRemap: i, referrerRecords: a, cloneRecords: o, stats: s } = t, c = await hv(e, {
+		collisions: n,
+		leftTypes: r
+	}), l = /* @__PURE__ */ new Map(), u = [];
+	for (let t of n) if (c.has(t.oldId)) {
+		await e.update(t.forkRef, { attributes: { id: t.oldId } }), l.set(t.forkedId, t.oldId), u.push(t.forkRef), s.reclaimed++;
+		for (let [e, n] of i) n === t.forkedId && i.set(e, t.oldId);
+	}
+	if (l.size === 0) return;
+	let d = [...a];
+	for (let e of u) d.push(...o.get(e.id ?? "") ?? []);
+	await Qo(e, {
+		records: d,
+		idRemap: l
+	});
+}
+async function hv(e, t) {
+	let { collisions: n, leftTypes: r } = t, i = new Map(r);
+	for (let e of n) {
+		let t = i.get(e.oldId) ?? [];
+		i.set(e.oldId, [...t, e.oldRef.tagName]);
+	}
+	let { trees: a } = await gd({
+		query: e,
+		names: i,
+		gone: /* @__PURE__ */ new Set()
+	}), o = new Set(a.map((e) => e.root.id));
+	for (let { root: t } of a) await e.delete(pv(t.tagName, t.id));
+	return new Set(n.filter(({ oldRef: e }) => e.id !== void 0 && o.has(e.id)).map((e) => e.oldId));
+}
+async function gv(e, t) {
+	let { followers: n, idRemap: r } = t, i = /* @__PURE__ */ new Map();
+	await e.getRecords(n.map(function(e) {
+		return e.target;
+	}));
+	for (let { source: t, target: a } of n) {
+		let n = await e.getRecord(a);
+		if (!n) continue;
+		let o = {}, s = zr[a.tagName];
+		for (let e of s) {
+			let a = H({
+				record: t,
+				name: e.attribute,
+				defaults: "none"
+			}), s = a ? r.get(a) : void 0;
+			if (a && !s) continue;
+			let c = H({
+				record: n,
+				name: e.attribute,
+				defaults: "none"
+			}) || void 0;
+			s !== c && (o[e.attribute] = s, c && i.set(c, [...i.get(c) ?? [], e.target]));
+		}
+		Object.keys(o).length > 0 && await e.update(n, { attributes: o });
+	}
+	return i;
+}
+async function _v(e, t) {
+	let { reusedForks: n, idRemap: r, stats: i } = t;
+	for (let { tagName: t, sourceId: a, forkId: o } of n) {
+		let n = await cv(e, {
+			tagName: t,
+			currentId: o,
+			desiredId: a
+		});
+		if (n !== o) {
+			i.reclaimed++;
+			for (let [e, t] of r) t === o && r.set(e, n);
+		}
+	}
+}
+function vv(e) {
+	let { forkPrefix: t, sourceId: n, signature: r } = e;
+	return `${t}${n}_${bv(r)}`;
+}
+async function yv(e, t, n) {
+	let r = n, i = 2;
+	for (; (await e.findByAttributes({
+		tagName: t,
+		attributes: { id: r }
+	})).length > 0;) r = `${n}_${i}`, i += 1;
+	return r;
+}
+function bv(e) {
+	let t = 2166136261;
+	for (let n = 0; n < e.length; n++) t ^= e.charCodeAt(n), t = Math.imul(t, 16777619);
+	return (t >>> 0).toString(16).padStart(8, "0");
+}
+var xv = new Map([
 	["Val", ["sGroup"]],
 	["SclFileReference", [
 		"fileType",
@@ -55524,11 +55990,11 @@ var D_ = new Map([
 	]],
 	["DOS", ["name"]]
 ]);
-function O_(e) {
-	let t = Os(e);
-	return t.size > 0 ? [...t] : D_.get(e) ?? [];
+function Sv(e) {
+	let t = Ms(e);
+	return t.size > 0 ? [...t] : xv.get(e) ?? [];
 }
-async function k_(e, t) {
+async function Cv(e, t) {
 	let { tagName: n } = t;
 	if ((await e.any.getDefinition(t))?.attributes.details.uuid !== void 0) {
 		let { uuid: n } = await e.any.getAttributes(t);
@@ -55537,7 +56003,7 @@ async function k_(e, t) {
 			uuid: n || void 0
 		};
 	}
-	let r = O_(n);
+	let r = Sv(n);
 	if (r.length > 0) {
 		let n = await e.any.getAttributes(t), i = {};
 		for (let e of r) i[e] = n[e] ?? "";
@@ -55548,7 +56014,7 @@ async function k_(e, t) {
 	}
 	return { kind: "positional" };
 }
-function A_(e, t) {
+function wv(e, t) {
 	if (e.kind === "uuid" && t.kind === "uuid") return e.uuid !== void 0 && e.uuid === t.uuid;
 	if (e.kind === "fields" && t.kind === "fields") {
 		let n = Object.keys(e.fields);
@@ -55556,26 +56022,26 @@ function A_(e, t) {
 	}
 	return !1;
 }
-function j_(e) {
+function Tv(e) {
 	let { attributes: t, name: n } = e;
 	return t.find((e) => e.name === n)?.value;
 }
-async function M_(e, t) {
+async function Ev(e, t) {
 	switch (t.mode) {
 		case "keep": return;
-		case "stamp-template": return N_(e, { cloneMappings: t.cloneMappings });
-		case "strip": return P_(e, {
+		case "stamp-template": return Dv(e, { cloneMappings: t.cloneMappings });
+		case "strip": return Ov(e, {
 			cloneMappings: t.cloneMappings,
 			unlinked: t.unlinked
 		});
 		default: l("ASSERTION_FAILED", { detail: `writeIdentity: unhandled identity mode ${String(t)}` });
 	}
 }
-async function N_(e, t) {
+async function Dv(e, t) {
 	for (let n of t.cloneMappings) {
 		let t = await e.getRecord(n.target);
 		if (!t) continue;
-		let { attributes: i } = n.source, a = { templateUuid: j_({
+		let { attributes: i } = n.source, a = { templateUuid: Tv({
 			attributes: i,
 			name: "uuid"
 		}) };
@@ -55583,30 +56049,30 @@ async function N_(e, t) {
 			dialecteConfig: V,
 			record: t,
 			attributeName: "originUuid"
-		}).isDefined && (a.originUuid = j_({
+		}).isDefined && (a.originUuid = Tv({
 			attributes: i,
 			name: "originUuid"
-		}) ?? j_({
+		}) ?? Tv({
 			attributes: i,
 			name: "templateUuid"
-		})), await I_(e, {
+		})), await Av(e, {
 			target: t,
 			lineage: a
 		});
 	}
 }
-async function P_(e, t) {
+async function Ov(e, t) {
 	let { cloneMappings: n, unlinked: r } = t;
 	for (let t of n) {
 		if (!r.has(t.source.id ?? "")) continue;
 		let n = await e.getRecord(t.target);
-		n && await I_(e, {
+		n && await Av(e, {
 			target: n,
 			lineage: {}
 		});
 	}
 }
-function F_(e) {
+function kv(e) {
 	let { record: t, name: n = "templateUuid" } = e;
 	return H({
 		record: t,
@@ -55615,21 +56081,21 @@ function F_(e) {
 		fullObject: !0
 	})?.value;
 }
-async function I_(e, t) {
+async function Av(e, t) {
 	let { target: n, lineage: r } = t, i = {}, a = !1;
 	for (let e of ["templateUuid", "originUuid"]) {
 		let t = r[e];
-		F_({
+		kv({
 			record: n,
 			name: e
 		}) !== t && (i[e] = t, a = !0);
 	}
 	a && await e.update(n, { attributes: i });
 }
-async function L_(e, t) {
+async function jv(e, t) {
 	let { cloneMappings: n } = t;
 	for (let t of n) {
-		let n = j_({
+		let n = Tv({
 			attributes: t.source.attributes,
 			name: "uuid"
 		});
@@ -55641,41 +56107,41 @@ async function L_(e, t) {
 		!i || i === n || await e.update(t.target, { attributes: { uuid: n } });
 	}
 }
-var R_ = {
-	SourceRef: z_,
-	ControlRef: z_,
-	LNode: H_,
-	ExtRef: B_,
-	ExtCtrl: V_
+var Mv = {
+	SourceRef: Nv,
+	ControlRef: Nv,
+	LNode: Iv,
+	ExtRef: Pv,
+	ExtCtrl: Fv
 };
-async function z_(e) {
-	let { record: t, attributes: n } = e, r = Kr.get(t.tagName) ?? [];
+async function Nv(e) {
+	let { record: t, attributes: n } = e, r = Xr.get(t.tagName) ?? [];
 	return {
-		binding: E_({
+		binding: F_({
 			pairs: r,
 			resolution: q.lnode,
 			attributes: n
 		}) ? "connected" : "open",
-		implemented: E_({
+		implemented: F_({
 			pairs: r,
 			resolution: q.iedAddress,
 			attributes: n
 		})
 	};
 }
-async function B_(e) {
-	return C_({ attributes: e.attributes });
+async function Pv(e) {
+	return M_({ attributes: e.attributes });
 }
-async function V_(e) {
-	return S_({ attributes: e.attributes });
+async function Fv(e) {
+	return j_({ attributes: e.attributes });
 }
-async function H_(e) {
+async function Iv(e) {
 	return {
-		locked: await cc(e.query, e.record),
-		mapping: await U_(e)
+		locked: await fc(e.query, e.record),
+		mapping: await Lv(e)
 	};
 }
-async function U_(e) {
+async function Lv(e) {
 	let { record: t, attributes: n, context: r } = e;
 	if (!n.iedName || n.iedName === "None") return "unmapped";
 	let i = await r.mappedLNodeOf(t);
@@ -55683,7 +56149,7 @@ async function U_(e) {
 	let a = await r.iedKindOf(i.ied);
 	return a === "implemented" ? "real-ied" : a === "specification" ? "specification-ied" : "unmapped";
 }
-var W_ = {
+var Rv = {
 	LNode: {
 		compact: [
 			"prefix",
@@ -55776,17 +56242,17 @@ var W_ = {
 		full: "{ldInst}/{prefix}{lnClass}{lnInst}.{doName}.{daName}[{fc}][{ix}]"
 	}
 };
-async function G_(e) {
+async function zv(e) {
 	let { query: t, records: n, options: r, context: i } = e, [a, o, s] = await Promise.all([
-		q_({
+		Vv({
 			query: t,
 			records: n
 		}),
-		J_({
+		Hv({
 			query: t,
 			records: n
 		}),
-		r.withLabels ? Y_({
+		r.withLabels ? Uv({
 			query: t,
 			records: n
 		}) : void 0
@@ -55797,7 +56263,7 @@ async function G_(e) {
 			c.push({ title: "" });
 			continue;
 		}
-		let u = X_({ record: l }), d = a[e], f = await K_({
+		let u = Wv({ record: l }), d = a[e], f = await Bv({
 			query: t,
 			record: l,
 			attributes: u,
@@ -55815,15 +56281,15 @@ async function G_(e) {
 	}
 	return c;
 }
-async function K_(e) {
-	let { query: t, record: n, attributes: r, reads: i, options: a, context: o } = e, s = n.tagName, c = W_[s], l = Q_({
+async function Bv(e) {
+	let { query: t, record: n, attributes: r, reads: i, options: a, context: o } = e, s = n.tagName, c = Rv[s], l = Kv({
 		tag: s,
 		spec: c,
 		mode: a.mode ?? "compact",
 		attributes: r,
 		specAttributes: i.specAttributes,
 		value: n.value
-	}), u = a.withState ? await Z_({
+	}), u = a.withState ? await Gv({
 		query: t,
 		record: n,
 		attributes: r,
@@ -55835,28 +56301,28 @@ async function K_(e) {
 		...i.labels ? { labels: i.labels } : {}
 	};
 }
-async function q_(e) {
+async function Vv(e) {
 	let { query: t, records: n } = e, r = [], i = [];
 	for (let e = 0; e < n.length; e++) {
 		let t = n[e];
-		!t || !Wt.has(t.tagName) || (r.push(e), i.push(L(t)));
+		!t || !Gt.has(t.tagName) || (r.push(e), i.push(L(t)));
 	}
 	let a = [];
 	if (i.length === 0) return a;
-	let o = await rr({
+	let o = await sr({
 		query: t,
 		records: i
 	});
-	for (let e = 0; e < i.length; e++) a[r[e]] = oi({
+	for (let e = 0; e < i.length; e++) a[r[e]] = ui({
 		record: i[e],
 		siblings: o[e]
 	});
 	return a;
 }
-async function J_(e) {
+async function Hv(e) {
 	let { query: t, records: n } = e, r = /* @__PURE__ */ new Map();
 	for (let e = 0; e < n.length; e++) {
-		let t = n[e], i = t && W_[t.tagName]?.attributesFrom;
+		let t = n[e], i = t && Rv[t.tagName]?.attributesFrom;
 		if (!i) continue;
 		let a = r.get(i) ?? [];
 		a.push(e), r.set(i, a);
@@ -55866,12 +56332,12 @@ async function J_(e) {
 		let r = a.map((e) => n[e]), o = await t.any.getChildrenOfEach(r, { tagName: e });
 		for (let e = 0; e < a.length; e++) {
 			let [t] = o[e];
-			i[a[e]] = t ? X_({ record: t }) : {};
+			i[a[e]] = t ? Wv({ record: t }) : {};
 		}
 	}
 	return i;
 }
-async function Y_(e) {
+async function Uv(e) {
 	let { query: t, records: n } = e, r = n.flatMap((e) => e ? [e] : []), i = r.length > 0 ? await t.any.getChildrenOfEach(r, { tagName: "Labels" }) : [], a = [];
 	for (let e of i) a.push(...e);
 	let o = a.length > 0 ? await t.any.getChildrenOfEach(a, { tagName: "Label" }) : [], s = new Map(a.map(function(e, t) {
@@ -55884,53 +56350,53 @@ async function Y_(e) {
 		}
 		let t = [];
 		for (let e of i[c]) for (let n of s.get(e.id) ?? []) {
-			let e = X_({ record: n }), r = (e.lang ?? "").toLowerCase(), i = (n.value ?? "").trim();
+			let e = Wv({ record: n }), r = (e.lang ?? "").toLowerCase(), i = (n.value ?? "").trim();
 			r && i && t.push({
 				lang: r,
 				id: e.id ?? "",
 				text: i
 			});
 		}
-		l.push($_(t)), c++;
+		l.push(qv(t)), c++;
 	}
 	return l;
 }
-function X_(e) {
-	return _e({
+function Wv(e) {
+	return we({
 		record: e.record,
 		dialecteConfig: V
 	});
 }
-async function Z_(e) {
-	let t = R_[e.record.tagName];
+async function Gv(e) {
+	let t = Mv[e.record.tagName];
 	return t ? t({
 		...e,
 		record: e.record
 	}) : void 0;
 }
-function Q_(e) {
+function Kv(e) {
 	let { tag: t, spec: n, mode: r, attributes: i, specAttributes: a, value: o } = e;
 	if (n) {
-		let e = ev(n, a, r);
+		let e = Jv(n, a, r);
 		if (e) return e;
 	}
 	let s = (o ?? "").trim();
 	if (s) return s;
-	let c = (kt[t]?.attributes?.identityFields ?? []).filter((e) => !vh.has(e)), l = c.find((e) => e === "name" || e === "id") ?? c[0];
+	let c = (At[t]?.attributes?.identityFields ?? []).filter((e) => !pf.has(e)), l = c.find((e) => e === "name" || e === "id") ?? c[0];
 	return l && i[l] ? i[l] : i.name || t;
 }
-function $_(e) {
+function qv(e) {
 	let t = {};
 	for (let { lang: n, id: r, text: i } of e) (t[n] ??= {})[r] = i;
 	return t;
 }
-function ev(e, t, n) {
+function Jv(e, t, n) {
 	let r = n === "full" && e.full !== void 0, i = r ? e.full : e.compact, a = r ? e.fullSeparator ?? e.separator ?? "" : e.separator ?? "";
-	if (typeof i == "string") return nv(i, t);
-	if (tv(i)) {
+	if (typeof i == "string") return Xv(i, t);
+	if (Yv(i)) {
 		for (let e of i) {
 			if (e.whenPresent && !t[e.whenPresent]) continue;
-			let n = nv(e.template, t);
+			let n = Xv(e.template, t);
 			if (n) return n;
 		}
 		return "";
@@ -55938,14 +56404,14 @@ function ev(e, t, n) {
 	let o = i.map((e) => t[e]).filter(Boolean);
 	return o.length > 0 ? o.join(a) : "";
 }
-function tv(e) {
+function Yv(e) {
 	return typeof e[0] == "object";
 }
-function nv(e, t) {
+function Xv(e, t) {
 	return e.replace(/\{([a-zA-Z_][a-zA-Z0-9_]*)\}/g, (e, n) => t[n] ?? "").replace(/\[\]/g, "").replace(/\(\)/g, "").split("/").map((e) => e.split(".").filter((e) => e !== "").join(".")).filter((e) => e !== "").join("/");
 }
-async function rv(e, t, n = {}) {
-	let r = await e.getRecord(t), i = r_(e), [a] = await G_({
+async function Zv(e, t, n = {}) {
+	let r = await e.getRecord(t), i = d_(e), [a] = await zv({
 		query: e,
 		records: [r],
 		options: n,
@@ -55953,18 +56419,18 @@ async function rv(e, t, n = {}) {
 	});
 	return a;
 }
-function iv(e) {
+function Qv(e) {
 	let t = /* @__PURE__ */ new Map();
 	for (let n of e) n.source.id && t.set(n.source.id, n.target);
 	return t;
 }
-function av(e) {
+function $v(e) {
 	let { reportInstance: t, added: n } = e;
-	sv({
+	ty({
 		node: t.tree,
 		added: n
 	});
-	for (let e of t.groups) for (let t of e.companions) sv({
+	for (let e of t.groups) for (let t of e.companions) ty({
 		node: t,
 		added: n
 	});
@@ -55973,12 +56439,12 @@ function av(e) {
 		t && (e.appliedRef = t);
 	}
 }
-function ov(e) {
+function ey(e) {
 	let { node: t } = e;
 	delete t.appliedRef;
-	for (let e of t.children) ov({ node: e });
+	for (let e of t.children) ey({ node: e });
 }
-function sv(e) {
+function ty(e) {
 	let { node: t, added: n } = e;
 	if (t.change !== "removed") {
 		if (t.instanceRef) t.appliedRef = t.instanceRef;
@@ -55987,20 +56453,20 @@ function sv(e) {
 			e && (t.appliedRef = e);
 		}
 	}
-	for (let e of t.children) sv({
+	for (let e of t.children) ty({
 		node: e,
 		added: n
 	});
 }
-async function cv(e, t) {
+async function ny(e, t) {
 	let { targetQuery: n, parentRef: r, added: i } = t, a = /* @__PURE__ */ new Map();
 	for (let { node: t, source: o } of i) {
 		let i = a.get(t.tagName);
-		if (i || (i = await Oh(n, {
+		if (i || (i = await Cf(n, {
 			parentRef: r,
 			childTag: t.tagName
 		}), a.set(t.tagName, i)), i.constraints.length === 0) continue;
-		let s = await e.any.getAttributes(o), c = Hh({
+		let s = await e.any.getAttributes(o), c = Lf({
 			scope: i,
 			tagName: t.tagName,
 			candidate: s
@@ -56008,105 +56474,105 @@ async function cv(e, t) {
 		c && (t.identityCollision = c);
 	}
 }
-function lv(e) {
+function ry(e) {
 	let t = [];
 	for (let n of e) n.identityCollision && t.push({
 		node: n,
 		collision: n.identityCollision
-	}), t.push(...lv(n.children));
+	}), t.push(...ry(n.children));
 	return t;
 }
-function uv(e, t) {
+function iy(e, t) {
 	return e?.instances.find((e) => e.rootRef?.id === t)?.groups ?? [];
 }
-function dv(e, t) {
+function ay(e, t) {
 	return e?.instances.find((e) => e.rootRef?.id === t);
 }
-function fv(e, t) {
+function oy(e, t) {
 	let n = e?.instances.filter((e) => !e.rootRef) ?? [], r = n.filter((e) => e.placedFor && e.placedFor.id === t.placedFor?.id);
 	return r.length > 0 ? r : n.filter((e) => !e.placedFor);
 }
-function pv(e, t) {
-	return fv(e, t).find((e) => e.tree.sourceRef?.id === t.sourceRootId);
+function sy(e, t) {
+	return oy(e, t).find((e) => e.tree.sourceRef?.id === t.sourceRootId);
 }
-function mv(e, t) {
-	let n = fv(e, t).filter((e) => e.placedFor);
+function cy(e, t) {
+	let n = oy(e, t).filter((e) => e.placedFor);
 	return n.length > 0 ? n.flatMap((e) => e.groups) : e ? e.instances.flatMap((e) => e.groups) : [];
 }
-function hv(e) {
+function ly(e) {
 	return e === void 0 ? "accept" : typeof e == "string" ? e : e.action;
 }
-function gv(e) {
+function uy(e) {
 	return typeof e == "object" ? e.values : void 0;
 }
-function _v(e) {
+function dy(e) {
 	let t = e.decisions.get(e.group.id);
-	return t === void 0 ? e.group.suggestedAction : hv(t);
+	return t === void 0 ? e.group.suggestedAction : ly(t);
 }
-function vv(e) {
-	return _v(e) !== "skip";
+function fy(e) {
+	return dy(e) !== "skip";
 }
-function yv(e) {
+function py(e) {
 	let { groups: t, decisions: n } = e;
 	if (!n) return !0;
 	let r = t.filter((e) => e.change !== "target-only");
-	return r.length === 0 || r.some((e) => vv({
+	return r.length === 0 || r.some((e) => fy({
 		group: e,
 		decisions: n
 	}));
 }
-function bv(e) {
+function my(e) {
 	let { groups: t, decisions: n } = e, r = /* @__PURE__ */ new Map();
 	for (let e of t) {
 		let t = n.get(e.id);
-		if (_v({
+		if (dy({
 			group: e,
 			decisions: n
 		}) === "skip") continue;
-		let i = gv(t), a = e.primary.sourceRef?.id;
+		let i = uy(t), a = e.primary.sourceRef?.id;
 		i && a && r.set(a, i);
 	}
 	return r;
 }
-function xv(e) {
+function hy(e) {
 	let { node: t, changed: n } = e, r = t.instanceRef?.id;
 	if (r && t.attributeChanges) {
 		let e = n.get(r) ?? /* @__PURE__ */ new Set();
 		for (let { name: n } of t.attributeChanges) e.add(n);
 		n.set(r, e);
 	}
-	for (let e of t.children) xv({
+	for (let e of t.children) hy({
 		node: e,
 		changed: n
 	});
 }
-function Sv(e) {
-	let t = e.groups.filter(wv), { decisions: n } = e;
-	return Ev({
-		groups: t.filter((e) => vv({
+function gy(e) {
+	let t = e.groups.filter(vy), { decisions: n } = e;
+	return by({
+		groups: t.filter((e) => fy({
 			group: e,
 			decisions: n
 		})),
-		primaries: new Set(t.map((e) => Tv(e.primary)))
+		primaries: new Set(t.map((e) => yy(e.primary)))
 	});
 }
-function Cv(e) {
-	let t = e.groups.filter(wv), { decisions: n } = e;
-	return Ev({
-		groups: t.filter((e) => !vv({
+function _y(e) {
+	let t = e.groups.filter(vy), { decisions: n } = e;
+	return by({
+		groups: t.filter((e) => !fy({
 			group: e,
 			decisions: n
 		})),
-		primaries: new Set(t.map((e) => Tv(e.primary)))
+		primaries: new Set(t.map((e) => yy(e.primary)))
 	});
 }
-function wv(e) {
+function vy(e) {
 	return e.kind !== "references";
 }
-function Tv(e) {
+function yy(e) {
 	return `${e.change}|${e.tagName}|${e.sourceRef?.id ?? ""}|${e.instanceRef?.id ?? ""}`;
 }
-function Ev(e) {
+function by(e) {
 	let { groups: t, primaries: n } = e, r = {
 		sourceIds: /* @__PURE__ */ new Set(),
 		instanceIds: /* @__PURE__ */ new Set(),
@@ -56114,7 +56580,7 @@ function Ev(e) {
 	};
 	for (let e of t) {
 		let t = e.change === "target-only";
-		for (let i of [e.primary, ...e.companions]) Dv({
+		for (let i of [e.primary, ...e.companions]) xy({
 			node: i,
 			ids: r,
 			ownOnly: t,
@@ -56123,25 +56589,25 @@ function Ev(e) {
 	}
 	return r;
 }
-function Dv(e) {
+function xy(e) {
 	let { node: t, ids: n, ownOnly: r, primaries: i } = e;
-	Ov({
+	Sy({
 		node: t,
 		ids: n
 	});
-	for (let n of t.children) !r && n.change === "target-only" || i.has(Tv(n)) || Dv({
+	for (let n of t.children) !r && n.change === "target-only" || i.has(yy(n)) || xy({
 		...e,
 		node: n
 	});
 }
-function Ov(e) {
+function Sy(e) {
 	let { node: t, ids: n } = e;
 	t.change !== "unchanged" && (t.change === "removed" || t.change === "target-only" ? t.instanceRef?.id && n.instanceIds.add(t.instanceRef.id) : t.sourceRef?.id && (n.sourceIds.add(t.sourceRef.id), t.typeChanges && n.typeChangeIds.add(t.sourceRef.id)));
 }
-function kv(e) {
+function Cy(e) {
 	let { sourceRef: t, resolved: n } = e;
 	h(!n.undecided, {
-		key: ds.MAPPING_UNDECIDED,
+		key: hs.MAPPING_UNDECIDED,
 		meta: {
 			sourceId: t.id,
 			tagName: t.tagName,
@@ -56150,11 +56616,11 @@ function kv(e) {
 		detail: `where the <${t.tagName}> "${t.id}" of the template lands is not decided: several elements of the project qualify, choose one or have a new one created`
 	});
 }
-function Av(e) {
+function wy(e) {
 	let { satelliteRefs: t, resolvedMappings: n } = e;
 	for (let e of t) {
 		let t = e.id, r = t ? n.get(t) : void 0;
-		!t || !r || kv({
+		!t || !r || Cy({
 			sourceRef: {
 				...e,
 				id: t
@@ -56163,7 +56629,7 @@ function Av(e) {
 		});
 	}
 }
-async function jv(e, t) {
+async function Ty(e, t) {
 	let n = await e.getRecord(t);
 	h(n, {
 		key: "ELEMENT_NOT_FOUND",
@@ -56172,32 +56638,32 @@ async function jv(e, t) {
 	let r = [n, ...await e.findAncestors(t, { stopAtTagName: "Substation" })], i = r.find((e) => e.tagName === "Substation"), a = r.find((e) => e.tagName === "VoltageLevel"), o = r.find((e) => e.tagName === "Bay"), s = {};
 	return i && (s.Substation = i), a && (s.VoltageLevel = a), o && (s.Bay = o), s;
 }
-var Mv = {
+var Ey = {
 	FunctionTemplate: "Function",
 	SubFunctionTemplate: "SubFunction"
-}, Nv = Object.fromEntries(Object.entries(Mv).map(([e, t]) => [t, e]));
-function Pv(e) {
-	return Mv[e] ?? e;
+}, Dy = Object.fromEntries(Object.entries(Ey).map(([e, t]) => [t, e]));
+function Oy(e) {
+	return Ey[e] ?? e;
 }
-function Fv(e) {
-	return e.tagName in Mv || e.tree.some(Fv);
+function ky(e) {
+	return e.tagName in Ey || e.tree.some(ky);
 }
-function Iv(e) {
-	return Nv[e] ?? e;
+function Ay(e) {
+	return Dy[e] ?? e;
 }
-function Lv(e) {
-	return zv({
+function jy(e) {
+	return Ny({
 		...e,
-		tagOf: Pv
+		tagOf: Oy
 	});
 }
-function Rv(e) {
-	return zv({
+function My(e) {
+	return Ny({
 		...e,
-		tagOf: Iv
+		tagOf: Ay
 	});
 }
-function zv(e) {
+function Ny(e) {
 	let { tree: t, parentTagName: n, tagOf: r } = e, i = r(t.tagName), a = te({
 		dialecteConfig: V,
 		record: {
@@ -56213,41 +56679,41 @@ function zv(e) {
 		...t,
 		tagName: i,
 		namespace: a,
-		tree: t.tree.map((e) => zv({
+		tree: t.tree.map((e) => Ny({
 			tree: e,
 			parentTagName: i,
 			tagOf: r
 		}))
 	};
 }
-async function Bv(e, t) {
+async function Py(e, t) {
 	let { sourceQuery: n, ref: r, targetParent: i, omit: a, retagRoot: o, strip: s, asTemplate: c } = t, l = await n.getTree(r, {
 		omit: a,
 		unwrap: []
 	});
 	if (!l) return;
-	let u = t.leaveOutOf ? t.leaveOutOf(l) : t.leaveOut, d = u && u.size > 0 ? Hv({
+	let u = t.leaveOutOf ? t.leaveOutOf(l) : t.leaveOut, d = u && u.size > 0 ? Iy({
 		tree: l,
 		leaveOut: u
-	}) : l, f = Fv(d) ? Lv({
+	}) : l, f = ky(d) ? jy({
 		tree: d,
 		parentTagName: i.tagName
 	}) : d, p = o && f.tagName === o.from ? {
 		...f,
 		tagName: o.to
-	} : f, m = c ? Rv({
+	} : f, m = c ? My({
 		tree: p,
 		parentTagName: i.tagName
 	}) : p, h = m;
-	return s && (h = s.scope === "tree" ? ve(m, s.attributes) : {
+	return s && (h = s.scope === "tree" ? _e(m, s.attributes) : {
 		...m,
 		attributes: m.attributes.filter((e) => !s.attributes.includes(e.name))
-	}), t.attributes?.size && (h = Vv({
+	}), t.attributes?.size && (h = Fy({
 		tree: h,
 		written: t.attributes
 	})), await e.deepClone(i, h);
 }
-function Vv(e) {
+function Fy(e) {
 	let { tree: t, written: n } = e, r = n.get(t.id), i = r ? [...t.attributes.map((e) => Object.hasOwn(r, e.name) ? {
 		...e,
 		value: r[e.name]
@@ -56258,29 +56724,29 @@ function Vv(e) {
 	return {
 		...t,
 		attributes: i,
-		tree: t.tree.map((e) => Vv({
+		tree: t.tree.map((e) => Fy({
 			tree: e,
 			written: n
 		}))
 	};
 }
-function Hv(e) {
+function Iy(e) {
 	let { tree: t, leaveOut: n } = e;
 	return {
 		...t,
-		tree: t.tree.filter((e) => !n.has(e.id)).map((e) => Hv({
+		tree: t.tree.filter((e) => !n.has(e.id)).map((e) => Iy({
 			tree: e,
 			leaveOut: n
 		}))
 	};
 }
-async function Uv(e, t) {
+async function Ly(e, t) {
 	let { sourceQuery: n, source: r, target: i, omit: a, strip: o, leaveOut: s } = t, c = await n.any.getRecord(r);
 	if (!c) return [];
 	let l = [];
 	for (let t of c.children) {
 		if (s?.has(t.id)) continue;
-		let r = await Bv(e, {
+		let r = await Py(e, {
 			sourceQuery: n,
 			ref: {
 				tagName: t.tagName,
@@ -56295,14 +56761,14 @@ async function Uv(e, t) {
 	}
 	return l;
 }
-async function Wv(e, t) {
-	let { sourceQuery: n, ref: r, targetParent: i, withTypes: a = !0, omit: o, strip: s = !1, retagRoot: c, leaveOut: u, asTemplate: d, attributes: f } = t, p = await Gv(e, {
+async function Ry(e, t) {
+	let { sourceQuery: n, ref: r, targetParent: i, withTypes: a = !0, omit: o, strip: s = !1, retagRoot: c, leaveOut: u, asTemplate: d, attributes: f } = t, p = await zy(e, {
 		sourceQuery: n,
 		ref: r,
 		targetParent: i
 	}), m, h;
 	if (p) {
-		h = await Uv(e, {
+		h = await Ly(e, {
 			sourceQuery: n,
 			source: r,
 			target: p,
@@ -56316,7 +56782,7 @@ async function Wv(e, t) {
 			ref: p
 		}), m = t;
 	} else {
-		let t = await Bv(e, {
+		let t = await Py(e, {
 			sourceQuery: n,
 			ref: r,
 			targetParent: i,
@@ -56334,10 +56800,10 @@ async function Wv(e, t) {
 	}
 	let g = /* @__PURE__ */ new Map();
 	if (a) {
-		let t = new Set(h.map((e) => e.source.id)), i = (await Kv(n, r)).filter((e) => t.has(e.id));
+		let t = new Set(h.map((e) => e.source.id)), i = (await By(n, r)).filter((e) => t.has(e.id));
 		if (i.length > 0) {
 			let t = typeof a == "object" ? a.keepNameFrom : void 0;
-			g = (await vg(e, {
+			g = (await rv(e, {
 				sourceQuery: n,
 				records: i,
 				cloneMappings: h,
@@ -56351,11 +56817,11 @@ async function Wv(e, t) {
 		cloneMappings: h
 	};
 }
-async function Gv(e, t) {
+async function zy(e, t) {
 	let { sourceQuery: n, ref: r, targetParent: i } = t;
 	if (r.tagName !== "Private") return;
 	let a = await n.getRecord(r);
-	if (!a || !Nn({ record: a })) return;
+	if (!a || !Ln({ record: a })) return;
 	let o = H({
 		record: a,
 		name: "type",
@@ -56363,12 +56829,12 @@ async function Gv(e, t) {
 	});
 	if (!o) return;
 	let s = (await e.getRecord(i))?.children.filter((e) => e.tagName === "Private") ?? [], c = await e.getRecords(s);
-	for (let t of c) if (!(!t || !Nn({ record: t })) && (await e.any.getAttributes(t)).type === o) return {
+	for (let t of c) if (!(!t || !Ln({ record: t })) && (await e.any.getAttributes(t)).type === o) return {
 		tagName: "Private",
 		id: t.id
 	};
 }
-async function Kv(e, t) {
+async function By(e, t) {
 	let { LNode: n = [], LN: r = [], LN0: i = [] } = await e.findDescendants(t, { collect: [
 		"LNode",
 		"LN",
@@ -56380,10 +56846,10 @@ async function Kv(e, t) {
 		...i
 	];
 }
-async function qv(e, t) {
+async function Vy(e, t) {
 	let n = /* @__PURE__ */ new Map(), r = [];
 	for (let i of t.records) {
-		let t = await Jv(e, {
+		let t = await Hy(e, {
 			record: i,
 			parents: n
 		});
@@ -56392,12 +56858,12 @@ async function qv(e, t) {
 			position: t
 		});
 	}
-	return r.sort((e, t) => Yv({
+	return r.sort((e, t) => Uy({
 		first: e.position,
 		second: t.position
 	})), r.map((e) => e.record);
 }
-async function Jv(e, t) {
+async function Hy(e, t) {
 	let { parents: n } = t, r = [], i = t.record;
 	for (; i.parent;) {
 		let t = i.parent;
@@ -56412,12 +56878,12 @@ async function Jv(e, t) {
 	}
 	return r;
 }
-function Yv(e) {
+function Uy(e) {
 	let { first: t, second: n } = e;
 	for (let e = 0; e < Math.min(t.length, n.length); e++) if (t[e] !== n[e]) return t[e] - n[e];
 	return t.length - n.length;
 }
-async function Xv(e, t) {
+async function Wy(e, t) {
 	let { sourceQuery: n, scopeRef: r, refTagName: i, targetTagName: a, alreadyCloned: o } = t, s = W[i][0].attribute.uuid, { [i]: c = [] } = await n.findDescendants(r, { collect: i }), l = /* @__PURE__ */ new Set();
 	for (let e of c) {
 		let t = H({
@@ -56440,15 +56906,15 @@ async function Xv(e, t) {
 		});
 		s || u.push(i);
 	}
-	return (await qv(n, { records: u })).map(function(e) {
+	return (await Vy(n, { records: u })).map(function(e) {
 		return {
 			tagName: a,
 			id: e.id
 		};
 	});
 }
-async function Zv(e, t) {
-	let { sourceQuery: n, scopeRef: r, refTagName: i, targetTagName: a, resolveTargetParent: o, alreadyCloned: s, omit: c, leaveOut: l } = t, u = await Xv(e, {
+async function Gy(e, t) {
+	let { sourceQuery: n, scopeRef: r, refTagName: i, targetTagName: a, resolveTargetParent: o, alreadyCloned: s, omit: c, leaveOut: l } = t, u = await Wy(e, {
 		sourceQuery: n,
 		scopeRef: r,
 		refTagName: i,
@@ -56456,7 +56922,7 @@ async function Zv(e, t) {
 		alreadyCloned: s
 	}), d = [];
 	for (let t of u) {
-		let r = await Bv(e, {
+		let r = await Py(e, {
 			sourceQuery: n,
 			ref: t,
 			targetParent: await o(t),
@@ -56467,8 +56933,8 @@ async function Zv(e, t) {
 	}
 	return d;
 }
-async function Qv(e, t) {
-	let { sourceQuery: n, scopeTagName: r, scopeRef: i, resolveTargetParent: a, alreadyCloned: o, skip: s = /* @__PURE__ */ new Set(), omit: c, leaveOut: l } = t, u = (wt[r] ?? []).filter((e) => e in W && !s.has(e)), d = Zv, f = [];
+async function Ky(e, t) {
+	let { sourceQuery: n, scopeTagName: r, scopeRef: i, resolveTargetParent: a, alreadyCloned: o, skip: s = /* @__PURE__ */ new Set(), omit: c, leaveOut: l } = t, u = (Tt[r] ?? []).filter((e) => e in W && !s.has(e)), d = Gy, f = [];
 	for (let t of u) for (let r of W[t]) for (let s of r.target) {
 		let r = await d(e, {
 			sourceQuery: n,
@@ -56484,21 +56950,21 @@ async function Qv(e, t) {
 	}
 	return f;
 }
-async function $v(e, t, n) {
-	let r = await ey(e, t, n);
+async function qy(e, t, n) {
+	let r = await Jy(e, t, n);
 	return h(r, {
 		key: "ELEMENT_NOT_FOUND",
 		detail: `No Substation/VoltageLevel/Bay level in the target structure for ${t.tagName}`
 	}), r;
 }
-async function ey(e, t, n) {
+async function Jy(e, t, n) {
 	let r = (await e.findAncestors(t, { stopAtTagName: "Substation" })).find((e) => e.tagName in n), i = r ? n[r.tagName] : void 0;
 	if (i) return {
 		tagName: i.tagName,
 		id: i.id
 	};
 }
-function ty(e) {
+function Yy(e) {
 	let { sourceQuery: t, structure: n, cloneIndex: r } = e;
 	return async function(e) {
 		let i = await t.findAncestors(e, {
@@ -56522,11 +56988,11 @@ function ty(e) {
 		});
 	};
 }
-function ny() {
+function Xy() {
 	return { candidates: /* @__PURE__ */ new Map() };
 }
-async function ry(e, t) {
-	let { sourceQuery: n, sourceRef: r, policy: i, resolved: a, decision: o, anchor: s } = t, c = t.pass ?? ny(), l = {
+async function Zy(e, t) {
+	let { sourceQuery: n, sourceRef: r, policy: i, resolved: a, decision: o, anchor: s } = t, c = t.pass ?? Xy(), l = {
 		id: r.id,
 		tagName: i.tagName,
 		kind: "shared",
@@ -56535,7 +57001,7 @@ async function ry(e, t) {
 		locked: a.locked
 	};
 	if (a.existing) {
-		let t = R(a.existing), n = a.locked ? [await oy(e, t)] : await ay(e, {
+		let t = R(a.existing), n = a.locked ? [await eb(e, t)] : await $y(e, {
 			policy: i,
 			anchor: s,
 			pass: c
@@ -56547,7 +57013,7 @@ async function ry(e, t) {
 			...a.projectOwned ? { projectOwned: !0 } : {}
 		};
 	}
-	let u = await ay(e, {
+	let u = await $y(e, {
 		policy: i,
 		anchor: s,
 		pass: c
@@ -56556,7 +57022,7 @@ async function ry(e, t) {
 		...l,
 		candidates: u
 	};
-	let d = await n.any.getAttribute(r, { name: i.key }), f = o && "create" in o ? o.create.name : void 0, p = await iy(e, {
+	let d = await n.any.getAttribute(r, { name: i.key }), f = o && "create" in o ? o.create.name : void 0, p = await Qy(e, {
 		sourceQuery: n,
 		sourceRef: r,
 		anchor: s
@@ -56568,63 +57034,63 @@ async function ry(e, t) {
 		...p ? { parentPath: p } : {}
 	};
 }
-async function iy(e, t) {
+async function Qy(e, t) {
 	let { sourceQuery: n, sourceRef: r, anchor: i } = t;
-	if (i) return (await lr(e, await $v(n, r, await jv(e, i))))?.path || void 0;
+	if (i) return (await pr(e, await qy(n, r, await Ty(e, i))))?.path || void 0;
 }
-async function ay(e, t) {
+async function $y(e, t) {
 	let { policy: n, anchor: r, pass: i } = t, a = `${n.tagName}|${r?.id ?? ""}`, o = i.candidates.get(a);
 	if (o) return [...o];
-	let s = await sy(e, { anchor: r }), c = await e.any.getRecordsByTagName(n.tagName), l = [];
+	let s = await tb(e, { anchor: r }), c = await e.any.getRecordsByTagName(n.tagName), l = [];
 	for (let t of c) {
-		let n = R(t), r = await oy(e, n), i = cy({
+		let n = R(t), r = await eb(e, n), i = nb({
 			anchorChainIds: s,
-			ancestorIds: (await e.any.findAncestors(n)).map(uy)
+			ancestorIds: (await e.any.findAncestors(n)).map(ib)
 		});
 		l.push({
 			candidate: r,
 			distance: i
 		});
 	}
-	let u = l.sort(ly).map((e) => e.candidate);
+	let u = l.sort(rb).map((e) => e.candidate);
 	return i.candidates.set(a, u), [...u];
 }
-async function oy(e, t) {
-	let { title: n } = await rv(e, t);
+async function eb(e, t) {
+	let { title: n } = await Zv(e, t);
 	return {
 		ref: t,
 		title: n,
-		path: (await lr(e, t))?.path ?? ""
+		path: (await pr(e, t))?.path ?? ""
 	};
 }
-async function sy(e, t) {
+async function tb(e, t) {
 	let { anchor: n } = t;
 	if (!n?.id) return [];
 	let r = await e.any.findAncestors(n);
-	return [n.id, ...r.map(uy)];
+	return [n.id, ...r.map(ib)];
 }
-function cy(e) {
+function nb(e) {
 	let { anchorChainIds: t, ancestorIds: n } = e, r = t.findIndex((e) => n.includes(e));
 	return r === -1 ? Infinity : r;
 }
-function ly(e, t) {
+function rb(e, t) {
 	return e.distance === t.distance ? e.candidate.path.localeCompare(t.candidate.path) : e.distance < t.distance ? -1 : 1;
 }
-function uy(e) {
+function ib(e) {
 	return e.id;
 }
-var dy = [{
+var ab = [{
 	tagName: "AllocationRole",
 	key: "name"
-}], fy = [{
+}], ob = [{
 	tagName: "FunctionCategory",
 	key: "name"
-}], py = [...dy, ...fy];
-function my(e) {
-	return py.find((t) => t.tagName === e);
+}], sb = [...ab, ...ob];
+function cb(e) {
+	return sb.find((t) => t.tagName === e);
 }
-async function hy(e, t) {
-	let { sourceQuery: n, sourceRef: r, policy: i, decision: a } = t, o = t.matchKey ?? "templateUuid", s = t.copy ? await gy(e, {
+async function lb(e, t) {
+	let { sourceQuery: n, sourceRef: r, policy: i, decision: a } = t, o = t.matchKey ?? "templateUuid", s = t.copy ? await ub(e, {
 		sourceRef: r,
 		copy: t.copy
 	}) : void 0;
@@ -56641,15 +57107,15 @@ async function hy(e, t) {
 			undecided: !1
 		};
 	}
-	if (a) return Cy({
+	if (a) return _b({
 		reason: "decision",
 		ambiguous: !1,
 		undecided: !1
 	});
-	let l = await by(n, {
+	let l = await mb(n, {
 		sourceRef: r,
 		landings: t.landings
-	}), u = c ? await xy(e, {
+	}), u = c ? await hb(e, {
 		policy: i,
 		matchKey: o,
 		sourceUuid: c,
@@ -56663,7 +57129,7 @@ async function hy(e, t) {
 		projectOwned: !1,
 		undecided: !1
 	};
-	let d = await n.any.getAttribute(r, { name: i.key }), f = d && l ? await Sy(e, {
+	let d = await n.any.getAttribute(r, { name: i.key }), f = d && l ? await gb(e, {
 		landsOn: l,
 		tagName: i.tagName,
 		attributes: { [i.key]: d }
@@ -56679,23 +57145,23 @@ async function hy(e, t) {
 			undecided: !1
 		};
 	}
-	return f.length > 1 ? Cy({
+	return f.length > 1 ? _b({
 		reason: "name",
 		ambiguous: !0,
 		undecided: !0
-	}) : u.length > 1 ? Cy({
+	}) : u.length > 1 ? _b({
 		reason: "lineage",
 		ambiguous: !0,
 		undecided: !0
-	}) : Cy({
+	}) : _b({
 		reason: "none",
 		ambiguous: !1,
 		undecided: !1
 	});
 }
-async function gy(e, t) {
+async function ub(e, t) {
 	let { sourceRef: n, copy: r } = t, i = await e.any.getRecord(n);
-	if (i && await _y(e, {
+	if (i && await db(e, {
 		element: i,
 		copy: r
 	})) return {
@@ -56707,27 +57173,27 @@ async function gy(e, t) {
 		undecided: !1
 	};
 }
-async function _y(e, t) {
+async function db(e, t) {
 	let { element: n, copy: r } = t, i = await e.any.findAncestors(n);
 	if (i.some((e) => r.rootIds.has(e.id))) return !1;
 	let a = i.find((e) => K(e.tagName));
 	if (!a || r.landingIds.length === 0) return !1;
 	let o = r.landingIds.filter((e) => e !== a.id);
 	if (o.length === 0) return !0;
-	if (r.landings) return (await vy(e, { landings: r.landings })).every((e) => e.has(a.id));
-	let s = await e.any.findDescendants(a), c = new Set(Object.values(s).flat().map(yy));
+	if (r.landings) return (await fb(e, { landings: r.landings })).every((e) => e.has(a.id));
+	let s = await e.any.findDescendants(a), c = new Set(Object.values(s).flat().map(pb));
 	return o.every((e) => c.has(e));
 }
-async function vy(e, t) {
+async function fb(e, t) {
 	let { landings: n } = t, r = await e.any.findAncestorsOfEach(n);
 	return n.map(function(e, t) {
-		return new Set([e.id ?? "", ...(r[t] ?? []).map(yy)]);
+		return new Set([e.id ?? "", ...(r[t] ?? []).map(pb)]);
 	});
 }
-function yy(e) {
+function pb(e) {
 	return e.id;
 }
-async function by(e, t) {
+async function mb(e, t) {
 	let { landings: n } = t, r = await e.any.getRecord(t.sourceRef);
 	for (; r?.parent;) {
 		if (r = await e.any.getRecord(r.parent), !r || !K(r.tagName)) continue;
@@ -56741,18 +57207,18 @@ async function by(e, t) {
 		})?.target;
 	}
 }
-async function xy(e, t) {
+async function hb(e, t) {
 	let { policy: n, matchKey: r, sourceUuid: i, landsOn: a } = t, o = { [r]: i };
 	return r === "uuid" ? e.any.findByAttributes({
 		tagName: n.tagName,
 		attributes: o
-	}) : a ? Sy(e, {
+	}) : a ? gb(e, {
 		landsOn: a,
 		tagName: n.tagName,
 		attributes: o
 	}) : [];
 }
-async function Sy(e, t) {
+async function gb(e, t) {
 	let { landsOn: n, tagName: r, attributes: i } = t, a = await e.any.findByAttributes({
 		tagName: r,
 		attributes: i
@@ -56760,7 +57226,7 @@ async function Sy(e, t) {
 	for (let t of a) (t.parent ? await e.any.getRecord(t.parent) : void 0)?.parent?.id === n.id && o.push(t);
 	return o;
 }
-function Cy(e) {
+function _b(e) {
 	let { reason: t, ambiguous: n, undecided: r } = e;
 	return {
 		reason: t,
@@ -56770,7 +57236,7 @@ function Cy(e) {
 		undecided: r
 	};
 }
-var wy = new Map([
+var vb = new Map([
 	["FCDA", [
 		"doName",
 		"daName",
@@ -56780,14 +57246,14 @@ var wy = new Map([
 	["ClientLN", ["apRef"]],
 	["Association", ["associationID"]]
 ]);
-async function Ty(e, t, n) {
+async function yb(e, t, n) {
 	let r = X.get(t.tagName);
 	if (!r) return;
 	let i = await e.any.getAttributes(t), a = [];
 	for (let e of r) {
 		let t = i[e.uuid];
 		if (!t) continue;
-		let r = Dy({
+		let r = xb({
 			uuidValue: t,
 			targetTags: e.target,
 			options: n
@@ -56795,20 +57261,20 @@ async function Ty(e, t, n) {
 		if (r === void 0) return;
 		a.push(`${e.uuid}=${r}`);
 	}
-	if (a.length !== 0) return [a.sort().join("|"), ...Ey({
+	if (a.length !== 0) return [a.sort().join("|"), ...bb({
 		tagName: t.tagName,
 		attributes: i
 	})].join("|");
 }
-function Ey(e) {
-	return (wy.get(e.tagName) ?? []).map((t) => `${t}=${e.attributes[t] ?? ""}`);
+function bb(e) {
+	return (vb.get(e.tagName) ?? []).map((t) => `${t}=${e.attributes[t] ?? ""}`);
 }
-function Dy(e) {
+function xb(e) {
 	let { uuidValue: t, targetTags: n, options: r } = e;
 	switch (r.side) {
 		case "source": return t;
 		case "project": return r.redirectedSourceUuids?.get(t) ?? (r.readsSourceUuids ? t : void 0);
-		case "instance": return r.redirectedSourceUuids?.get(t) ?? Oy({
+		case "instance": return r.redirectedSourceUuids?.get(t) ?? Sb({
 			uuidValue: t,
 			targetTags: n,
 			matchKey: r.matchKey,
@@ -56817,38 +57283,38 @@ function Dy(e) {
 		default: return l("ASSERTION_FAILED", { detail: `referenceIdentity: unhandled side ${String(r)}` });
 	}
 }
-function Oy(e) {
-	return e.matchKey === "uuid" ? e.uuidValue : ky(e) || e.uuidValue;
+function Sb(e) {
+	return e.matchKey === "uuid" ? e.uuidValue : Cb(e) || e.uuidValue;
 }
-function ky(e) {
+function Cb(e) {
 	let { uuidValue: t, targetTags: n, targetLineages: r } = e, i = r.get(t) ?? [];
 	for (let e of n) {
 		let t = i.find((t) => t.tagName === e);
 		if (t) return t.lineage;
 	}
 }
-async function Ay(e, t) {
+async function wb(e, t) {
 	let n = W[t.tagName];
 	if (!n) return;
 	let r = [];
 	for (let i of n) {
 		let n = await e.any.getAttribute(t, { name: i.attribute.uuid });
 		if (!n) continue;
-		let a = await Py(e, n, i.target);
+		let a = await Ob(e, n, i.target);
 		a !== void 0 && r.push(`${i.attribute.uuid}=${a}`);
 	}
 	return r.length > 0 ? r.sort().join("|") : void 0;
 }
-async function jy(e, t) {
+async function Tb(e, t) {
 	let n = X.get(t.tagName);
 	if (!n) return;
-	let r = await e.any.getAttributes(t), i = [...new Set(n.flatMap((e) => e.names))].sort().flatMap((e) => r[e] ? [`${e}=${r[e]}`] : []), a = To.has(t.tagName) ? t.value.trim() : "";
-	if (a && i.push(`#text=${a}`), i.length !== 0) return [...i, ...Ey({
+	let r = await e.any.getAttributes(t), i = [...new Set(n.flatMap((e) => e.names))].sort().flatMap((e) => r[e] ? [`${e}=${r[e]}`] : []), a = ko.has(t.tagName) ? t.value.trim() : "";
+	if (a && i.push(`#text=${a}`), i.length !== 0) return [...i, ...bb({
 		tagName: t.tagName,
 		attributes: r
 	})].join("|");
 }
-async function My(e, t, n) {
+async function Eb(e, t, n) {
 	let { placeholderLineages: r, targetLineages: i } = n;
 	if (r.size === 0) return;
 	let a = W[t.tagName];
@@ -56857,7 +57323,7 @@ async function My(e, t, n) {
 	for (let e of a) {
 		let t = o[e.attribute.uuid];
 		if (!t) continue;
-		let n = ky({
+		let n = Cb({
 			uuidValue: t,
 			targetTags: e.target,
 			targetLineages: i
@@ -56865,7 +57331,7 @@ async function My(e, t, n) {
 		if (n && r.has(n)) return n;
 	}
 }
-async function Ny(e, t) {
+async function Db(e, t) {
 	for (let n of t.targetTags) {
 		let [r] = await e.any.findByAttributes({
 			tagName: n,
@@ -56874,14 +57340,14 @@ async function Ny(e, t) {
 		if (r) return r;
 	}
 }
-async function Py(e, t, n) {
-	let r = await Ny(e, {
+async function Ob(e, t, n) {
+	let r = await Db(e, {
 		uuidValue: t,
 		targetTags: n
 	});
 	if (r) return await e.any.getAttribute(r, { name: "name" }) || void 0;
 }
-async function Fy(e, t) {
+async function kb(e, t) {
 	let n = /* @__PURE__ */ new Map();
 	for (let { sourceUuid: r, target: i } of t ?? []) {
 		let t = await e.any.getAttribute(i, { name: "uuid" });
@@ -56889,8 +57355,8 @@ async function Fy(e, t) {
 	}
 	return n;
 }
-async function Iy(e, t) {
-	let { nodes: n, matchKey: r, referrerTags: i } = t, a = await Eh(e, { named: Ly({
+async function Ab(e, t) {
+	let { nodes: n, matchKey: r, referrerTags: i } = t, a = await xf(e, { named: jb({
 		nodes: n,
 		referrerTags: i
 	}) });
@@ -56903,23 +57369,23 @@ async function Iy(e, t) {
 		}) || void 0
 	}))]));
 }
-function Ly(e) {
+function jb(e) {
 	let t = [], n = [...e.nodes];
 	for (; n.length > 0;) {
 		let r = n.pop();
 		if (!r) break;
-		n.push(...r.tree), e.referrerTags.has(r.tagName) && t.push(...wh(r));
+		n.push(...r.tree), e.referrerTags.has(r.tagName) && t.push(...yf(r));
 	}
 	return t;
 }
-async function Ry(e, t) {
-	let { sourceQuery: n, sourceSatellites: r, instanceSatelliteRefs: i, matchKey: a } = t, o = /* @__PURE__ */ new Map(), s = /* @__PURE__ */ new Set(), c = await zy({
+async function Mb(e, t) {
+	let { sourceQuery: n, sourceSatellites: r, instanceSatelliteRefs: i, matchKey: a } = t, o = /* @__PURE__ */ new Map(), s = /* @__PURE__ */ new Set(), c = await Nb({
 		reader: e,
 		refs: i
-	}), l = await Iy(e, {
+	}), l = await Ab(e, {
 		nodes: [...c.values()],
 		matchKey: a,
-		referrerTags: pn
+		referrerTags: mn
 	});
 	async function u({ source: t, instanceRef: r }) {
 		let i = await n.any.getAttribute(t.ref, { name: "uuid" });
@@ -56929,13 +57395,13 @@ async function Ry(e, t) {
 		let i = await n.any.getTree(t.ref), o = c.get(r.id);
 		if (!i || !o) return !1;
 		let s = /* @__PURE__ */ new Set();
-		if (await By(n, {
+		if (await Pb(n, {
 			node: i,
 			side: { side: "source" },
 			identities: s
 		}), s.size === 0) return !1;
 		let u = /* @__PURE__ */ new Set();
-		return await By(e, {
+		return await Pb(e, {
 			node: o,
 			side: {
 				side: "instance",
@@ -57002,7 +57468,7 @@ async function Ry(e, t) {
 		undecidedSourceIds: h
 	};
 }
-async function zy(e) {
+async function Nb(e) {
 	let { reader: t } = e, n = /* @__PURE__ */ new Map();
 	for (let r of e.refs) {
 		let e = await t.any.getTree(r);
@@ -57010,22 +57476,22 @@ async function zy(e) {
 	}
 	return n;
 }
-async function By(e, t) {
+async function Pb(e, t) {
 	let { node: n, side: r, identities: i } = t;
 	if (n.tagName in W) {
-		let t = await Ty(e, n, r);
+		let t = await yb(e, n, r);
 		t && i.add(t);
 	}
-	for (let t of n.tree) await By(e, {
+	for (let t of n.tree) await Pb(e, {
 		node: t,
 		side: r,
 		identities: i
 	});
 }
-async function Vy(e, t) {
+async function Fb(e, t) {
 	let { sourceQuery: n, satelliteRefs: r, instanceSatelliteRefs: i = [], decisionMappings: a } = t, o = t.matchKey ?? "templateUuid", s = [];
 	for (let e of r) {
-		let t = my(e.tagName), n = e.id;
+		let t = cb(e.tagName), n = e.id;
 		n && s.push({
 			ref: {
 				...e,
@@ -57042,7 +57508,7 @@ async function Vy(e, t) {
 			id: t
 		});
 	}
-	let { pairs: l, undecidedSourceIds: u } = await Hy(e, {
+	let { pairs: l, undecidedSourceIds: u } = await Ib(e, {
 		sourceQuery: n,
 		sourceSatellites: s,
 		instanceSatelliteRefs: c,
@@ -57063,7 +57529,7 @@ async function Vy(e, t) {
 			continue;
 		}
 		if (!i) continue;
-		let c = await hy(e, {
+		let c = await lb(e, {
 			sourceQuery: n,
 			sourceRef: r,
 			policy: i,
@@ -57080,8 +57546,8 @@ async function Vy(e, t) {
 	}
 	return d;
 }
-async function Hy(e, t) {
-	let { sourceSatellites: n, instanceSatelliteRefs: r, decisionMappings: i, ...a } = t, o = await Ry(e, {
+async function Ib(e, t) {
+	let { sourceSatellites: n, instanceSatelliteRefs: r, decisionMappings: i, ...a } = t, o = await Mb(e, {
 		...a,
 		sourceSatellites: n,
 		instanceSatelliteRefs: r
@@ -57091,7 +57557,7 @@ async function Hy(e, t) {
 		t && (s.add(e), "existing" in t && t.existing.id && c.add(t.existing.id));
 	}
 	if (s.size === 0) return o;
-	let l = new Set([...o.pairs.values()].map((e) => e.existing.id)), u = await Ry(e, {
+	let l = new Set([...o.pairs.values()].map((e) => e.existing.id)), u = await Mb(e, {
 		...a,
 		sourceSatellites: n.filter((e) => !o.pairs.has(e.ref.id) && !s.has(e.ref.id)),
 		instanceSatelliteRefs: r.filter((e) => !l.has(e.id) && !c.has(e.id))
@@ -57101,7 +57567,7 @@ async function Hy(e, t) {
 		undecidedSourceIds: u.undecidedSourceIds
 	};
 }
-async function Uy(e) {
+async function Lb(e) {
 	let { sourceQuery: t, satelliteRefs: n, resolvedMappings: r } = e, i = [];
 	for (let e of n) {
 		let n = e.id ? r.get(e.id)?.existing : void 0;
@@ -57114,59 +57580,59 @@ async function Uy(e) {
 	}
 	return i;
 }
-async function Wy(e, t) {
+async function Rb(e, t) {
 	let { node: n, index: r, matchKey: i } = t, a = await e.any.getAttribute(n, { name: i });
 	a && r.set(a, n);
-	for (let t of n.tree) await Wy(e, {
+	for (let t of n.tree) await Rb(e, {
 		node: t,
 		index: r,
 		matchKey: i
 	});
 }
-async function Gy(e, t) {
+async function zb(e, t) {
 	let { node: n, out: r } = t, i = await e.any.getAttribute(n, { name: "uuid" });
 	i && r.add(i);
-	for (let t of n.tree) await Gy(e, {
+	for (let t of n.tree) await zb(e, {
 		node: t,
 		out: r
 	});
 }
-async function Ky(e) {
-	let [t, n] = await Promise.all([qy(e.query), qy(e.otherQuery)]);
+async function Bb(e) {
+	let [t, n] = await Promise.all([Vb(e.query), Vb(e.otherQuery)]);
 	return {
 		fileUuid: t,
 		otherFileUuid: n,
 		sameFile: t !== void 0 && t === n
 	};
 }
-async function qy(e) {
+async function Vb(e) {
 	let [t] = await e.getRecordsByTagName("Header");
 	if (t) return H({
 		record: t,
 		name: "uuid"
 	}) || void 0;
 }
-async function Jy(e) {
-	let { sourceQuery: t, target: n } = e, { sameFile: r } = await Ky({
+async function Hb(e) {
+	let { sourceQuery: t, target: n } = e, { sameFile: r } = await Bb({
 		query: n,
 		otherQuery: t
 	});
 	if (!r) return;
 	let i = (await Promise.all([...X.keys()].map(function(e) {
 		return t.any.getRecordsByTagName(e);
-	}))).flat().flatMap((e) => wh({
+	}))).flat().flatMap((e) => yf({
 		tagName: e.tagName,
 		attributes: e.attributes
 	}));
 	if (i.length === 0) return /* @__PURE__ */ new Set();
-	let [a, o] = await Promise.all([Eh(n, { named: i }), Eh(t, { named: i })]), s = e.leftOut ?? /* @__PURE__ */ new Set(), c = s.size > 0 || e.within ? await Xy(t, {
+	let [a, o] = await Promise.all([xf(n, { named: i }), xf(t, { named: i })]), s = e.leftOut ?? /* @__PURE__ */ new Set(), c = s.size > 0 || e.within ? await Wb(t, {
 		found: o,
 		leftOut: s,
 		within: e.within
 	}) : [...o.keys()];
 	return new Set([...a.keys(), ...c]);
 }
-function Yy(e) {
+function Ub(e) {
 	let { tagName: t, sourceAttributes: n, instanceAttributes: r, uuids: i } = e;
 	return (X.get(t) ?? []).flatMap(function(e) {
 		let t = n[e.uuid];
@@ -57176,30 +57642,30 @@ function Yy(e) {
 		}];
 	});
 }
-async function Xy(e, t) {
+async function Wb(e, t) {
 	let n = [...t.found].flatMap(([e, t]) => t.map((t) => [e, t])), r = await e.findAncestorsOfEach(n.map(([, e]) => e), { stopAtTagName: "Substation" });
 	return n.flatMap(function([e, n], i) {
 		let a = [n, ...r[i] ?? []];
 		return (!t.within || a.some((e) => e.id === t.within?.id)) && !a.some((e) => t.leftOut.has(e.id)) ? [e] : [];
 	});
 }
-async function Zy(e) {
+async function Gb(e) {
 	let { policy: t, sourceQuery: n, baseQuery: r } = e;
 	switch (t.removalBase) {
 		case "none": return { kind: "none" };
 		case "lineage": return { kind: "lineage" };
 		case "revision": {
-			let t = e.target ? await Jy({
+			let t = e.target ? await Hb({
 				sourceQuery: n,
 				target: e.target,
 				within: e.within
 			}) : void 0, i = t ? { holds: t } : {};
-			return r ? (await nb({
+			return r ? (await Xb({
 				sourceQuery: n,
 				baseQuery: r
 			}), {
 				kind: "revision",
-				uuids: await rb(r),
+				uuids: await Zb(r),
 				...i
 			}) : {
 				kind: "no-revision",
@@ -57209,7 +57675,7 @@ async function Zy(e) {
 		default: return l("ASSERTION_FAILED", { detail: `resolveRemovalBase: unhandled removal base ${String(t.removalBase)}` });
 	}
 }
-function Qy(e) {
+function Kb(e) {
 	let { tagName: t, lineage: n, inSource: r, removalBase: i } = e;
 	if (r) return "still-held";
 	switch (i.kind) {
@@ -57220,10 +57686,10 @@ function Qy(e) {
 		default: return l("ASSERTION_FAILED", { detail: `classifyUnmatched: unhandled removal base ${String(i)}` });
 	}
 }
-function $y(e) {
-	return xo.has(e.tagName) ? "target-only" : "removed";
+function qb(e) {
+	return To.has(e.tagName) ? "target-only" : "removed";
 }
-function eb(e) {
+function Jb(e) {
 	let { change: t, id: n, accepted: r } = e;
 	switch (t) {
 		case "removed": return !r || r.instanceIds.has(n);
@@ -57231,20 +57697,20 @@ function eb(e) {
 		default: return l("ASSERTION_FAILED", { detail: `acceptsRemoval: unhandled change ${String(t)}` });
 	}
 }
-async function tb(e, t) {
+async function Yb(e, t) {
 	let { dropped: n, accepted: r } = t;
-	for (let { element: t, change: i } of n) eb({
+	for (let { element: t, change: i } of n) Jb({
 		change: i,
 		id: t.id,
 		accepted: r
 	}) && await e.any.getRecord(t) && await e.any.delete(t);
 }
-async function nb(e) {
-	let { sourceQuery: t, baseQuery: n } = e, { fileUuid: r, otherFileUuid: i, sameFile: a } = await Ky({
+async function Xb(e) {
+	let { sourceQuery: t, baseQuery: n } = e, { fileUuid: r, otherFileUuid: i, sameFile: a } = await Bb({
 		query: t,
 		otherQuery: n
 	});
-	!r || !i || a || l(ds.REVISION_BASE_OTHER_FILE, {
+	!r || !i || a || l(hs.REVISION_BASE_OTHER_FILE, {
 		meta: {
 			fileUuid: r,
 			baseFileUuid: i
@@ -57252,26 +57718,26 @@ async function nb(e) {
 		detail: `the previous revision given names the file "${i}", the newer revision "${r}"`
 	});
 }
-async function rb(e) {
+async function Zb(e) {
 	let t = /* @__PURE__ */ new Set(), [n] = await e.getRecordsByTagName("SCL"), r = n ? await e.any.getTree(n) : void 0;
-	return r && await Gy(e, {
+	return r && await zb(e, {
 		node: r,
 		out: t
 	}), t;
 }
-async function ib(e, t) {
+async function Qb(e, t) {
 	let n = /* @__PURE__ */ new Set(), r = await e.any.getTree(t);
-	return r && await ab(e, r, n), n;
+	return r && await $b(e, r, n), n;
 }
-async function ab(e, t, n) {
+async function $b(e, t, n) {
 	if (t.tagName === "FunctionRef") {
 		let r = await e.any.getAttribute(t, { name: "functionUuid" });
 		r && n.add(r);
 	}
-	for (let r of t.tree) await ab(e, r, n);
+	for (let r of t.tree) await $b(e, r, n);
 }
-async function ob(e, t) {
-	let n = await ib(e, t), r = [];
+async function ex(e, t) {
+	let n = await Qb(e, t), r = [];
 	for (let t of n) {
 		let [n] = await e.any.findByAttributes({
 			tagName: "Function",
@@ -57284,29 +57750,29 @@ async function ob(e, t) {
 	}
 	return r;
 }
-async function sb(e, t) {
+async function tx(e, t) {
 	let { targetParent: n, tagName: r, sourceUuid: i, matchKey: a = "templateUuid" } = t;
 	if (!i) return [];
 	let o = await e.any.getTree(n);
-	return o ? cb({
+	return o ? nx({
 		node: o,
 		tagName: r,
 		sourceUuid: i,
 		matchKey: a
 	}) : [];
 }
-function cb(e) {
+function nx(e) {
 	let { node: t, tagName: n, sourceUuid: r, matchKey: i } = e;
 	return t.tagName === n && H({
 		record: t,
 		name: i,
 		defaults: "none"
-	}) === r ? [t] : t.tree.flatMap((t) => cb({
+	}) === r ? [t] : t.tree.flatMap((t) => nx({
 		...e,
 		node: t
 	}));
 }
-async function lb(e, t) {
+async function rx(e, t) {
 	let { tagName: n, sourceUuid: r, matchKey: i = "templateUuid", sourceIdentity: a } = t, o = await e.any.getRecordsByTagName(n), s = r ? o.filter((e) => H({
 		record: e,
 		name: i,
@@ -57315,13 +57781,13 @@ async function lb(e, t) {
 	if (s.length > 0) return s;
 	if ("uuid" in V.definition[n].attributes.details || a?.kind !== "fields") return [];
 	let c = [];
-	for (let t of o) A_(await k_(e, t), a) && c.push(t);
+	for (let t of o) wv(await Cv(e, t), a) && c.push(t);
 	return c.length === 1 ? c : [];
 }
-async function ub(e, t) {
+async function ix(e, t) {
 	let { tagNames: n, uuid: r } = t, i = [];
 	for (let t of n) {
-		let n = await lb(e, {
+		let n = await rx(e, {
 			tagName: t,
 			sourceUuid: r,
 			matchKey: "uuid"
@@ -57330,10 +57796,10 @@ async function ub(e, t) {
 	}
 	return i;
 }
-async function db(e, t) {
+async function ax(e, t) {
 	let { instances: n, targetInstance: r } = t;
 	if (!r) return [...n];
-	let i = new Set(fb(r).map((e) => e.id)), a = [];
+	let i = new Set(ox(r).map((e) => e.id)), a = [];
 	for (let t of n) {
 		if (i.has(t.id)) {
 			a.push(t);
@@ -57346,19 +57812,19 @@ async function db(e, t) {
 	}
 	return a;
 }
-function fb(e) {
-	return pb(e) ? e : [e];
+function ox(e) {
+	return sx(e) ? e : [e];
 }
-function pb(e) {
+function sx(e) {
 	return Array.isArray(e);
 }
-async function mb(e, t) {
+async function cx(e, t) {
 	let n = await e.any.getTree(t);
 	if (!n) return /* @__PURE__ */ new Set();
-	let r = hb({ node: n }), i = r.flatMap((e) => Th(e)), a = await Eh(e, { named: i }), o = i.flatMap((e) => (a.get(e.uuid) ?? []).filter((t) => e.target.includes(t.tagName)).map((e) => e.id));
+	let r = lx({ node: n }), i = r.flatMap((e) => bf(e)), a = await xf(e, { named: i }), o = i.flatMap((e) => (a.get(e.uuid) ?? []).filter((t) => e.target.includes(t.tagName)).map((e) => e.id));
 	return new Set([...r.map((e) => e.id), ...o]);
 }
-function hb(e) {
+function lx(e) {
 	let t = [], n = [e.node];
 	for (; n.length > 0;) {
 		let e = n.pop();
@@ -57366,12 +57832,12 @@ function hb(e) {
 	}
 	return t;
 }
-async function gb(e, t) {
+async function ux(e, t) {
 	let { instances: n } = t, r = /* @__PURE__ */ new Map();
 	if (n.length < 2) return r;
 	let i = /* @__PURE__ */ new Map();
 	for (let t of n) {
-		let n = await mb(e, t);
+		let n = await cx(e, t);
 		i.set(t.id, n);
 	}
 	for (let [e, t] of i) {
@@ -57381,10 +57847,10 @@ async function gb(e, t) {
 	}
 	return r;
 }
-function _b(e, t) {
+function dx(e, t) {
 	let { instanceRootRef: n, sourceUuid: r, matchKey: i } = t, a;
 	async function o() {
-		return (await gb(e, { instances: await lb(e, {
+		return (await ux(e, { instances: await rx(e, {
 			tagName: n.tagName,
 			sourceUuid: r,
 			matchKey: i
@@ -57394,74 +57860,74 @@ function _b(e, t) {
 		return a ??= o(), a;
 	};
 }
-async function vb(e, t) {
+async function fx(e, t) {
 	let { sharedRootRef: n, foreignScope: r } = t, i = /* @__PURE__ */ new Set();
 	if (r.size === 0) return i;
 	let a = await e.any.getTree(n);
-	return a && await yb(e, {
+	return a && await px(e, {
 		node: a,
 		foreignScope: r,
 		foreignReferenceIds: i
 	}), i;
 }
-async function yb(e, t) {
+async function px(e, t) {
 	let { node: n, foreignScope: r, foreignReferenceIds: i } = t;
 	for (let t of n.tree) {
-		if (!pn.has(t.tagName)) {
-			await yb(e, {
+		if (!mn.has(t.tagName)) {
+			await px(e, {
 				node: t,
 				foreignScope: r,
 				foreignReferenceIds: i
 			});
 			continue;
 		}
-		(r.has(t.id) || await bb(e, {
+		(r.has(t.id) || await mx(e, {
 			reference: t,
 			scope: r
 		})) && i.add(t.id);
 	}
 }
-async function bb(e, t) {
+async function mx(e, t) {
 	let { reference: n, scope: r } = t;
-	for (let t of Th(n)) for (let n of t.target) if ((await e.any.findByAttributes({
+	for (let t of bf(n)) for (let n of t.target) if ((await e.any.findByAttributes({
 		tagName: n,
 		attributes: { uuid: t.uuid }
 	})).some((e) => r.has(e.id))) return !0;
 	return !1;
 }
-async function xb(e, t) {
+async function hx(e, t) {
 	let { target: n, containerTagName: r, leavingIds: i } = t;
-	return (await Po(e, {
+	return (await Ro(e, {
 		target: n,
 		containerTagName: r
 	})).every(({ container: e }) => !e || i.has(e.id));
 }
-async function Sb(e, t) {
+async function gx(e, t) {
 	let { satellite: n, instanceScope: r } = t, i = await e.any.getTree(n);
-	return i && await Cb(e, {
+	return i && await _x(e, {
 		node: i,
 		instanceScope: r
-	}) ? !0 : (await Po(e, { target: {
+	}) ? !0 : (await Ro(e, { target: {
 		tagName: n.tagName,
 		id: n.id
 	} })).some(({ ref: e }) => !r.has(e.id));
 }
-async function Cb(e, t) {
+async function _x(e, t) {
 	let { node: n, instanceScope: r } = t;
-	for (let t of Th(n)) for (let n of t.target) if ((await e.any.findByAttributes({
+	for (let t of bf(n)) for (let n of t.target) if ((await e.any.findByAttributes({
 		tagName: n,
 		attributes: { uuid: t.uuid }
 	})).some((e) => !r.has(e.id))) return !0;
-	for (let t of n.tree) if (await Cb(e, {
+	for (let t of n.tree) if (await _x(e, {
 		node: t,
 		instanceScope: r
 	})) return !0;
 	return !1;
 }
-async function wb(e, t) {
-	return (await Vo(e, { element: t })).length > 0;
+async function vx(e, t) {
+	return (await Go(e, { element: t })).length > 0;
 }
-async function Tb(e, t) {
+async function yx(e, t) {
 	let { sourceQuery: n, instancePrimaryRef: r, instanceSatelliteRefs: i, resolvedMappings: a, removalBase: o } = t, { matchKey: s } = t, c = /* @__PURE__ */ new Set();
 	for (let e of a.values()) e.existing && c.add(e.existing.id);
 	let l = [], u;
@@ -57475,7 +57941,7 @@ async function Tb(e, t) {
 				tagName: i.tagName,
 				attributes: { uuid: a }
 			});
-			d = Qy({
+			d = Kb({
 				tagName: i.tagName,
 				lineage: a,
 				inSource: e.length > 0,
@@ -57483,14 +57949,14 @@ async function Tb(e, t) {
 			});
 		}
 		if (d === "still-held") continue;
-		u ??= await mb(e, r);
+		u ??= await cx(e, r);
 		let f = [];
-		await Eb(e, {
+		await bx(e, {
 			node: i,
 			instanceScope: u,
 			contributions: f
 		});
-		let p = a ? !await Sb(e, {
+		let p = a ? !await gx(e, {
 			satellite: i,
 			instanceScope: u
 		}) : !1;
@@ -57503,264 +57969,49 @@ async function Tb(e, t) {
 	}
 	return l;
 }
-async function Eb(e, t) {
+async function bx(e, t) {
 	let { node: n, instanceScope: r, contributions: i } = t;
 	for (let t of n.tree) {
-		if (!pn.has(t.tagName)) {
-			await Eb(e, {
+		if (!mn.has(t.tagName)) {
+			await bx(e, {
 				node: t,
 				instanceScope: r,
 				contributions: i
 			});
 			continue;
 		}
-		await bb(e, {
+		await mx(e, {
 			reference: t,
 			scope: r
 		}) && i.push(t);
 	}
 }
-async function Db(e, t) {
+async function xx(e, t) {
 	let { sourceQuery: n, cloneMappings: r, resolveStructure: i, decisionMappings: a } = t;
 	for (let t of r) {
-		if (!t.source.id || !my(t.source.tagName)) continue;
+		if (!t.source.id || !cb(t.source.tagName)) continue;
 		let r = {
 			tagName: t.source.tagName,
 			id: t.source.id
-		}, o = await $v(n, r, await i(r)), s = a?.get(t.source.id), c = s && "create" in s ? s.create.name : void 0;
-		await qh(e, {
+		}, o = await qy(n, r, await i(r)), s = a?.get(t.source.id), c = s && "create" in s ? s.create.name : void 0;
+		await Hf(e, {
 			ref: t.target,
 			parentRef: o,
 			overrides: c ? { name: c } : void 0
 		});
 	}
 }
-var Ob = {
-	fsd: "Function",
-	asd: "Application"
-}, kb = {
-	levels: [],
-	redirects: []
-};
-new Set(Object.values(Ob));
-var Ab = "outside-references:";
-function jb(e) {
-	return e.tagName === "Function" || e.tagName === "SubFunction" ? "SubFunction" : "Function";
-}
-var Mb = ["FunctionCategory"], Nb = ["AllocationRole"], Pb = [...Mb, ...Nb], Fb = {
-	FunctionCategory: "FunctionCatRef",
-	AllocationRole: "FunctionRef"
-};
-async function Ib(e, t) {
-	let { primaryRef: n, leftOut: r } = t, i = t.containers ?? Mb, a = await e.getRecord(n), { SubFunction: o = [] } = await e.findDescendants(n, { collect: "SubFunction" }), s = [a, ...o].flatMap(function(e) {
-		let t = e ? H({
-			record: e,
-			name: "uuid"
-		}) : void 0;
-		return t ? [t] : [];
-	});
-	if (s.length === 0) return [];
-	let c = [await Lb(e, {
-		container: "FunctionCategory",
-		containers: i,
-		uuids: s
-	}), await Lb(e, {
-		container: "AllocationRole",
-		containers: i,
-		uuids: s
-	})].flat().filter((e) => !r?.has(e.id)), l = c.length > 0 ? await e.any.findAncestorsOfEach(c) : [], u = new Set(i), d = /* @__PURE__ */ new Map();
-	for (let e of l) {
-		let t = e.find(function(e) {
-			return u.has(e.tagName);
-		});
-		t && !d.has(t.id) && d.set(t.id, t);
-	}
-	return (await qv(e, { records: [...d.values()] })).map(function(e) {
-		return R(e);
-	});
-}
-async function Lb(e, t) {
-	let { container: n, containers: r, uuids: i } = t;
-	return r.includes(n) ? e.any.findByAttributes({
-		tagName: Fb[n],
-		attributes: { functionUuid: i }
-	}) : [];
-}
-var Rb = [...hn, ...gn];
-async function zb(e, t) {
-	let n = /* @__PURE__ */ new Set();
-	for (let r of t.roots) {
-		let i = await e.any.getTree(r);
-		i && Bb({
-			node: i,
-			leftOut: t.leftOut,
-			scope: n
-		});
-	}
-	return n;
-}
-function Bb(e) {
-	let { node: t, leftOut: n, scope: r } = e;
-	if (n?.has(t.id)) return;
-	let i = H({
-		record: t,
-		name: "uuid",
-		defaults: "none"
-	});
-	i && r.add(i);
-	for (let e of t.tree) Bb({
-		node: e,
-		leftOut: n,
-		scope: r
-	});
-}
-async function Vb(e, t) {
-	let { root: n, scope: r, omit: i } = t, a = await Hb(e, {
-		root: n,
-		scope: r,
-		omit: i
-	});
-	return new Set(a.map(Yb));
-}
-async function Hb(e, t) {
-	let { scope: n, omit: r, leftOut: i } = t, a = await e.any.getTree(t.root);
-	return a ? Wb({
-		tree: a,
-		scope: n,
-		omit: r,
-		leftOut: i
-	}) : [];
-}
-function Ub(e) {
-	return new Set(Wb(e).map(Yb));
-}
-function Wb(e) {
-	let { tree: t, scope: n, omit: r, leftOut: i } = e, a = [], o = [...t.tree];
-	for (; o.length > 0;) {
-		let e = o.pop();
-		if (r?.includes(e.tagName) || i?.has(e.id)) continue;
-		o.push(...e.tree);
-		let t = Gb({
-			reference: e,
-			scope: n
-		});
-		t && a.push({
-			reference: {
-				tagName: e.tagName,
-				id: e.id
-			},
-			...t
-		});
-	}
-	return a;
-}
-function Gb(e) {
-	let { reference: t, scope: n } = e, r = W[t.tagName];
-	for (let e of r ?? []) {
-		let r = H({
-			record: t,
-			name: e.attribute.uuid,
-			defaults: "none"
-		}), i = H({
-			record: t,
-			name: e.attribute.path,
-			defaults: "none"
-		});
-		if (r && !n.has(r)) return i ? {
-			attribute: e.attribute.path,
-			path: i
-		} : { attribute: e.attribute.uuid };
-	}
-	return Kb({ reference: t });
-}
-function Kb(e) {
-	let { reference: t } = e, n = W[t.tagName];
-	for (let e of n ?? []) {
-		let n = e.target;
-		if (!Jb(n)) continue;
-		let r = H({
-			record: t,
-			name: e.attribute.uuid,
-			defaults: "none"
-		}), i = H({
-			record: t,
-			name: e.attribute.path,
-			defaults: "none"
-		});
-		if (!r && i && !Cf({
-			targets: n,
-			path: i
-		})) return {
-			attribute: e.attribute.path,
-			path: i
-		};
-	}
-}
-function qb(e) {
-	let { omit: t } = e, n = [], r = [e.tree];
-	for (; r.length > 0;) {
-		let e = r.pop();
-		if (t?.includes(e.tagName)) continue;
-		r.push(...e.tree);
-		let i = Kb({ reference: e });
-		i && n.push({
-			reference: {
-				tagName: e.tagName,
-				id: e.id
-			},
-			...i
-		});
-	}
-	return n;
-}
-function Jb(e) {
-	return e.length === 1 && e[0] === "ConnectivityNode";
-}
-function Yb(e) {
-	return e.reference.id;
-}
-async function Xb(e, t) {
-	let n = await Vb(e, t);
-	return t.leftOut ? new Set([...t.leftOut, ...n]) : n;
-}
-async function Zb(e, t) {
-	let n = await Hb(e, t);
-	return {
-		notSelected: new Set([...t.leftOut ?? [], ...n.map(Yb)]),
-		referencesNotPlaced: n
-	};
-}
-function Qb(e) {
-	let { told: t, referencesNotPlaced: n } = e;
-	return n.length === 0 ? t : {
-		...t,
-		referencesNotPlaced: [...t.referencesNotPlaced ?? [], ...n]
-	};
-}
-function $b(e) {
-	let { tree: t, omit: n } = e, r = qb({
-		tree: t,
-		omit: n
-	});
-	return r.length === 0 ? {
-		notSelected: e.notSelected,
-		referencesNotPlaced: r
-	} : {
-		notSelected: new Set([...e.notSelected ?? [], ...r.map(Yb)]),
-		referencesNotPlaced: r
-	};
-}
-function ex(e) {
+function Sx(e) {
 	let t = e.contributedChildren?.get(e.parentTag);
 	return !t || t.has(e.childTag);
 }
-var tx = new Map([["DataSet", "FCDA"]]);
-async function nx(e, t) {
+var Cx = new Map([["DataSet", "FCDA"]]);
+async function wx(e, t) {
 	let { instanceDataSet: n, templateBlocks: r, matchKey: i } = t, a = H({
 		record: n,
 		name: "name",
 		defaults: "none"
-	}), o = await lx(e, { dataSet: n }), s = [], c = [];
+	}), o = await jx(e, { dataSet: n }), s = [], c = [];
 	for (let e of o) {
 		if (H({
 			record: e,
@@ -57771,23 +58022,23 @@ async function nx(e, t) {
 			record: e,
 			name: "confRev",
 			defaults: "none"
-		}), o = ox({
+		}), o = Ox({
 			block: e,
 			matchKey: i,
 			redirectedSourceUuids: t.redirectedSourceUuids
 		}), l = o ? r.get(o) : void 0;
 		if (o && !l) continue;
-		let u = l !== void 0 && sx({
+		let u = l !== void 0 && kx({
 			revision: l.confRev,
 			than: n
 		});
-		if (u && rx({
+		if (u && Tx({
 			template: l,
 			...t
 		})) continue;
-		let d = Du({
+		let d = Ru({
 			value: n,
-			step: 1
+			step: Lu
 		});
 		if (!("next" in d)) {
 			c.push({
@@ -57809,12 +58060,12 @@ async function nx(e, t) {
 		notRaised: c
 	};
 }
-function rx(e) {
+function Tx(e) {
 	return e.writesAll ? !0 : !e.accepted || !e.template ? !1 : e.accepted.sourceIds.has(e.template.id);
 }
-function ix(e) {
-	return new Map(ax(e.sourceTree).flatMap((e) => {
-		if (!ru.has(e.tagName)) return [];
+function Ex(e) {
+	return new Map(Dx(e.sourceTree).flatMap((e) => {
+		if (!pu.has(e.tagName)) return [];
 		let t = H({
 			record: e,
 			name: "uuid",
@@ -57830,10 +58081,10 @@ function ix(e) {
 		}]] : [];
 	}));
 }
-function ax(e) {
-	return [e, ...e.tree.flatMap(ax)];
+function Dx(e) {
+	return [e, ...e.tree.flatMap(Dx)];
 }
-function ox(e) {
+function Ox(e) {
 	let { block: t, matchKey: n } = e, r = H({
 		record: t,
 		name: "uuid",
@@ -57845,23 +58096,23 @@ function ox(e) {
 		defaults: "none"
 	});
 }
-function sx(e) {
+function kx(e) {
 	let { revision: t, than: n } = e;
 	return !/^\d+$/.test(t) || !/^\d+$/.test(n) ? !1 : Number(t) > Number(n);
 }
-async function cx(e, t) {
+async function Ax(e, t) {
 	let n = await e.any.getRecords(t.bumps.map((e) => R(e.controlBlock)));
 	for (let [r, i] of t.bumps.entries()) n[r] && await e.any.update(i.controlBlock, { attributes: { confRev: i.after } });
 }
-async function lx(e, t) {
+async function jx(e, t) {
 	if (!t.dataSet.parent) return [];
-	let n = ((await e.any.getRecord(t.dataSet.parent))?.children ?? []).filter((e) => ru.has(e.tagName));
+	let n = ((await e.any.getRecord(t.dataSet.parent))?.children ?? []).filter((e) => pu.has(e.tagName));
 	return n.length === 0 ? [] : (await e.any.getRecords(n)).filter((e) => e !== void 0);
 }
-async function ux(e, t) {
-	let { sourceNode: n, instanceNode: r, children: i } = t, a = tx.get(n.tagName);
+async function Mx(e, t) {
+	let { sourceNode: n, instanceNode: r, children: i } = t, a = Cx.get(n.tagName);
 	if (!a) return {};
-	let o = i.filter((e) => e.tagName === a), s = hx({
+	let o = i.filter((e) => e.tagName === a), s = Lx({
 		sourceNode: n,
 		tagName: a,
 		placed: new Map(o.flatMap((e) => {
@@ -57870,12 +58121,12 @@ async function ux(e, t) {
 			let n = e.instanceRef?.id;
 			return n ? [[t, n]] : e.change === "added" ? [[t, `+${t}`]] : [];
 		}))
-	}), c = gx({
+	}), c = Rx({
 		templateIds: s,
 		currentIds: [...r.tree.filter((e) => e.tagName === a).map((e) => e.id), ...s.filter((e) => e.startsWith("+"))]
 	}), l = o.some((e) => e.change === "added" || e.change === "removed");
 	if (!c && !l) return {};
-	let { bumps: u, notRaised: d } = await nx(e, {
+	let { bumps: u, notRaised: d } = await wx(e, {
 		instanceDataSet: r,
 		templateBlocks: t.templateBlocks,
 		matchKey: t.matchKey,
@@ -57887,10 +58138,10 @@ async function ux(e, t) {
 		...d.length > 0 ? { confRevNotRaised: d } : {}
 	};
 }
-async function dx(e, t) {
-	let { sourceNode: n, instanceParent: r, accepted: i } = t, a = tx.get(n.tagName);
+async function Nx(e, t) {
+	let { sourceNode: n, instanceParent: r, accepted: i } = t, a = Cx.get(n.tagName);
 	if (!a) return;
-	let o = new Set(n.tree.filter((e) => e.tagName === a).map((e) => e.id)), s = t.added.flatMap((e) => e.source.id && e.target.id && o.has(e.source.id) ? [[e.source.id, e.target.id]] : []), c = await fx(e, {
+	let o = new Set(n.tree.filter((e) => e.tagName === a).map((e) => e.id)), s = t.added.flatMap((e) => e.source.id && e.target.id && o.has(e.source.id) ? [[e.source.id, e.target.id]] : []), c = await Px(e, {
 		sourceNode: n,
 		instanceParent: r,
 		tagName: a,
@@ -57900,7 +58151,7 @@ async function dx(e, t) {
 	c && t.confRevBumps.moved(c);
 	let u = t.removedTags.includes(a);
 	if (!l && s.length === 0 && !u) return;
-	let { bumps: d } = await nx(e, {
+	let { bumps: d } = await wx(e, {
 		instanceDataSet: r,
 		templateBlocks: t.templateBlocks,
 		matchKey: t.matchKey,
@@ -57910,27 +58161,27 @@ async function dx(e, t) {
 	});
 	t.confRevBumps.defer(d);
 }
-async function fx(e, t) {
+async function Px(e, t) {
 	let { sourceNode: n, instanceParent: r, tagName: i, accepted: a } = t;
 	if (a && !a.sourceIds.has(n.id)) return;
-	let o = hx({
+	let o = Lx({
 		sourceNode: n,
 		tagName: i,
 		placed: t.placed
 	}), s = ((await e.any.getRecord(r))?.children ?? []).filter((e) => e.tagName === i).map((e) => e.id);
-	if (gx({
+	if (Rx({
 		templateIds: o,
 		currentIds: s
-	})) return vx(e, {
+	})) return Bx(e, {
 		parent: r,
 		tagName: i,
-		ids: _x({
+		ids: zx({
 			templateIds: o,
 			currentIds: s
 		})
 	});
 }
-function px() {
+function Fx() {
 	let e = [], t = /* @__PURE__ */ new Map();
 	return {
 		defer: function(t) {
@@ -57947,7 +58198,7 @@ function px() {
 		}
 	};
 }
-function mx(e) {
+function Ix(e) {
 	let { movedIds: t } = e;
 	return e.mappings.map((e) => {
 		let n = e.target.id ? t.get(e.target.id) : void 0;
@@ -57960,17 +58211,17 @@ function mx(e) {
 		} : e;
 	});
 }
-function hx(e) {
+function Lx(e) {
 	return e.sourceNode.tree.filter((t) => t.tagName === e.tagName).flatMap((t) => {
 		let n = e.placed.get(t.id);
 		return n ? [n] : [];
 	});
 }
-function gx(e) {
+function Rx(e) {
 	let t = new Set(e.templateIds);
 	return e.currentIds.filter((e) => t.has(e)).some((t, n) => t !== e.templateIds[n]);
 }
-function _x(e) {
+function zx(e) {
 	let t = new Set(e.templateIds), n = [...e.templateIds], r = 0;
 	return e.currentIds.forEach((i, a) => {
 		if (t.has(i)) return;
@@ -57982,7 +58233,7 @@ function _x(e) {
 		n.splice(n.indexOf(o) + 1, 0, i);
 	}), n;
 }
-async function vx(e, t) {
+async function Bx(e, t) {
 	let n = {
 		tagName: t.parent.tagName,
 		id: t.parent.id
@@ -57999,39 +58250,39 @@ async function vx(e, t) {
 	});
 	return new Map(a);
 }
-var yx = new Map([["IED", new Set([
+var Vx = new Map([["IED", new Set([
 	"AccessPoint",
 	"LDevice",
 	"LN0",
 	"LN"
 ])]]);
-function bx(e, t) {
+function Hx(e, t) {
 	let n = [];
-	return xx({
+	return Ux({
 		node: e,
 		scopePrefix: t,
 		out: n,
-		apartTags: yx.get(e.tagName)
+		apartTags: Vx.get(e.tagName)
 	}), n;
 }
-function xx(e) {
+function Ux(e) {
 	let { node: t, scopePrefix: n, out: r, apartTags: i } = e;
 	if (t.change === "unchanged") {
-		for (let n of t.children) xx({
+		for (let n of t.children) Ux({
 			...e,
 			node: n
 		});
 		return;
 	}
 	let a = [], o = [];
-	Sx({
+	Wx({
 		node: t,
 		out: a,
 		apart: o,
 		waitingOnly: t.change === "target-only",
 		apartTags: i
 	}), r.push({
-		id: wx(t, n),
+		id: Kx(t, n),
 		change: t.change,
 		title: `${t.change} ${t.tagName}`,
 		primary: t,
@@ -58040,12 +58291,12 @@ function xx(e) {
 		suggestedAction: t.change === "target-only" || t.requiresDecision ? "skip" : "accept",
 		...t.requiresDecision ? { requiresDecision: t.requiresDecision } : {}
 	});
-	for (let t of o) xx({
+	for (let t of o) Ux({
 		...e,
 		node: t
 	});
 }
-function Sx(e) {
+function Wx(e) {
 	let { node: t, out: n, apart: r, waitingOnly: i, apartTags: a } = e, o = t.change === "modified" || t.change === "moved" || t.change === "unchanged";
 	for (let s of t.children) {
 		let t = !i && o && a?.has(s.tagName), c = s.requiresDecision || s.change === "moved" || !i && s.change === "target-only" || t;
@@ -58053,36 +58304,36 @@ function Sx(e) {
 			r.push(s);
 			continue;
 		}
-		s.change !== "unchanged" && n.push(s), Sx({
+		s.change !== "unchanged" && n.push(s), Wx({
 			...e,
 			node: s
 		});
 	}
 }
-function Cx(e) {
+function Gx(e) {
 	let { instance: t, placedFor: n } = e, r = n.id;
 	if (r) {
 		t.placedFor = n;
-		for (let e of t.groups) e.id = Tx({
+		for (let e of t.groups) e.id = qx({
 			id: e.id,
 			scopePrefix: r
-		}), e.dependsOn = e.dependsOn.map((e) => Tx({
+		}), e.dependsOn = e.dependsOn.map((e) => qx({
 			id: e,
 			scopePrefix: r
 		}));
 	}
 }
-function wx(e, t) {
+function Kx(e, t) {
 	let n = e.sourceRef ?? e.instanceRef, r = n ? `${n.tagName}:${n.id}` : e.tagName;
-	return t ? Tx({
+	return t ? qx({
 		id: r,
 		scopePrefix: t
 	}) : r;
 }
-function Tx(e) {
+function qx(e) {
 	return `${e.scopePrefix}::${e.id}`;
 }
-function Ex(e) {
+function Jx(e) {
 	let { reportInstance: t, dropped: n } = e, r = [];
 	for (let { element: e, change: i } of n) {
 		let n = {
@@ -58091,20 +58342,20 @@ function Ex(e) {
 			instanceRef: R(e),
 			children: []
 		};
-		t.tree.children.push(n), r.push(...bx(n, t.rootRef?.id));
+		t.tree.children.push(n), r.push(...Hx(n, t.rootRef?.id));
 	}
 	return t.groups.push(...r), r.length > 0 && (t.upToDate = !1), r;
 }
-function Dx(e) {
-	let { scopePrefix: t } = e, n = e.referrers.filter((e) => !e.kept), r = new Map(n.map((e) => [e.referrer.id, e])), i = kx({
+function Yx(e) {
+	let { scopePrefix: t } = e, n = e.referrers.filter((e) => !e.kept), r = new Map(n.map((e) => [e.referrer.id, e])), i = Zx({
 		node: e.root,
 		itemsById: r
-	}), a = new Set(Ax(i)), o = n.filter((e) => !a.has(e.referrer.id)).map((e) => jx(e));
+	}), a = new Set(Qx(i)), o = n.filter((e) => !a.has(e.referrer.id)).map((e) => $x(e));
 	return {
 		root: i,
-		groups: Ox({
-			groups: Nx({
-				groups: [...bx(i, t), ...o.flatMap((e) => bx(e, t))],
+		groups: Xx({
+			groups: tS({
+				groups: [...Hx(i, t), ...o.flatMap((e) => Hx(e, t))],
 				referrers: n
 			}),
 			referrers: e.referrers
@@ -58112,7 +58363,7 @@ function Dx(e) {
 		items: o
 	};
 }
-function Ox(e) {
+function Xx(e) {
 	let t = /* @__PURE__ */ new Map();
 	for (let { referrer: n, effect: r, deletedBy: i, kept: a } of e.referrers) {
 		if (!a) continue;
@@ -58134,13 +58385,13 @@ function Ox(e) {
 		} : e;
 	});
 }
-function kx(e) {
-	let { node: t, itemsById: n } = e, r = t.children.map((e) => kx({
+function Zx(e) {
+	let { node: t, itemsById: n } = e, r = t.children.map((e) => Zx({
 		node: e,
 		itemsById: n
 	})), i = t.change === "target-only" && t.instanceRef?.id ? n.get(t.instanceRef.id) : void 0;
 	return i ? i.effect.effect === "cleared" ? {
-		...jx(i),
+		...$x(i),
 		children: r
 	} : {
 		...t,
@@ -58151,10 +58402,10 @@ function kx(e) {
 		children: r
 	};
 }
-function Ax(e) {
-	return [...e.requiresDecision === "names-deleted-data" && e.instanceRef?.id ? [e.instanceRef.id] : [], ...e.children.flatMap(Ax)];
+function Qx(e) {
+	return [...e.requiresDecision === "names-deleted-data" && e.instanceRef?.id ? [e.instanceRef.id] : [], ...e.children.flatMap(Qx)];
 }
-function jx(e) {
+function $x(e) {
 	let { referrer: t, effect: n } = e, r = {
 		tagName: t.tagName,
 		instanceRef: R(t),
@@ -58182,14 +58433,14 @@ function jx(e) {
 		attributeChanges: i
 	};
 }
-function Mx(e) {
-	return [...e.instanceRef?.id ? [e.instanceRef.id] : [], ...e.children.flatMap(Mx)];
+function eS(e) {
+	return [...e.instanceRef?.id ? [e.instanceRef.id] : [], ...e.children.flatMap(eS)];
 }
-function Nx(e) {
+function tS(e) {
 	let { groups: t, referrers: n } = e, r = new Map(t.flatMap((e) => [e.primary, ...e.companions].flatMap((t) => t.instanceRef?.id ? [[t.instanceRef.id, e.id]] : []))), i = new Map(t.flatMap((e) => e.requiresDecision === "names-deleted-data" && e.primary.instanceRef?.id ? [[e.primary.instanceRef.id, e.id]] : [])), a = /* @__PURE__ */ new Map();
 	for (let e of t) {
 		if (e.change !== "target-only") continue;
-		let t = e.primary.children.flatMap(Mx).flatMap((t) => {
+		let t = e.primary.children.flatMap(eS).flatMap((t) => {
 			let n = i.get(t);
 			return n && n !== e.id ? [n] : [];
 		});
@@ -58204,11 +58455,11 @@ function Nx(e) {
 		dependsOn: [...new Set([...e.dependsOn, ...a.get(e.id) ?? []])]
 	} : e);
 }
-var Px = {
+var nS = {
 	entry: "FCDA",
 	input: "ExtRef"
-}, Fx = new Set(G.FCDA[0].target);
-function Ix(e) {
+}, rS = new Set(G.FCDA[0].target);
+function iS(e) {
 	let { index: t, omit: n, notSelected: r } = e, i = [], a = e.node.tree.map((t) => ({
 		child: t,
 		parent: e.node
@@ -58220,7 +58471,7 @@ function Ix(e) {
 			record: e.child,
 			name: "uuid",
 			defaults: "none"
-		}), s = o ? t.get(o) : void 0, c = s?.tagName === Pv(e.child.tagName) ? s : void 0;
+		}), s = o ? t.get(o) : void 0, c = s?.tagName === Oy(e.child.tagName) ? s : void 0;
 		if (c) {
 			i.push({
 				source: e.child,
@@ -58236,19 +58487,19 @@ function Ix(e) {
 	}
 	return i;
 }
-function Lx(e) {
+function aS(e) {
 	let { node: t, sourceId: n, moved: r } = e;
 	return t.sourceRef?.id === n ? r : {
 		...t,
-		children: t.children.map((e) => Lx({
+		children: t.children.map((e) => aS({
 			node: e,
 			sourceId: n,
 			moved: r
 		}))
 	};
 }
-function Rx(e) {
-	let { groups: t } = e, n = Ux(e.instanceTree), r = new Map(t.flatMap((e) => [e.primary, ...e.companions].flatMap((t) => zx(t).map((t) => [t, e])))), i = new Map(t.flatMap((e) => (e.change === "removed" || e.change === "target-only") && e.primary.instanceRef?.id ? [[e.primary.instanceRef.id, e]] : [])), a = /* @__PURE__ */ new Map();
+function oS(e) {
+	let { groups: t } = e, n = dS(e.instanceTree), r = new Map(t.flatMap((e) => [e.primary, ...e.companions].flatMap((t) => sS(t).map((t) => [t, e])))), i = new Map(t.flatMap((e) => (e.change === "removed" || e.change === "target-only") && e.primary.instanceRef?.id ? [[e.primary.instanceRef.id, e]] : [])), a = /* @__PURE__ */ new Map();
 	for (let e of t) {
 		if (e.change !== "moved") continue;
 		let t = e.primary.movedTo?.id ? r.get(e.primary.movedTo.id) : void 0;
@@ -58267,21 +58518,21 @@ function Rx(e) {
 		} : e;
 	});
 }
-function zx(e) {
-	return e.change === "moved" ? [] : [...e.change === "added" && e.sourceRef?.id ? [e.sourceRef.id] : [], ...e.children.flatMap(zx)];
+function sS(e) {
+	return e.change === "moved" ? [] : [...e.change === "added" && e.sourceRef?.id ? [e.sourceRef.id] : [], ...e.children.flatMap(sS)];
 }
-function Bx(e) {
-	let t = Hx(e.instanceTree);
-	return Vx({
+function cS(e) {
+	let t = uS(e.instanceTree);
+	return lS({
 		node: e.root,
 		parentOf: t
 	});
 }
-function Vx(e) {
-	let { node: t, parentOf: n } = e, r = t.children.map((e) => Vx({
+function lS(e) {
+	let { node: t, parentOf: n } = e, r = t.children.map((e) => lS({
 		node: e,
 		parentOf: n
-	})), i = t.change === "moved" && t.movedFrom?.tagName !== void 0 && Mn(t.movedFrom.tagName) && t.instanceRef?.id ? n.get(t.instanceRef.id) : void 0;
+	})), i = t.change === "moved" && t.movedFrom?.tagName !== void 0 && In(t.movedFrom.tagName) && t.instanceRef?.id ? n.get(t.instanceRef.id) : void 0;
 	return i ? {
 		...t,
 		movedFrom: i,
@@ -58291,7 +58542,7 @@ function Vx(e) {
 		children: r
 	};
 }
-function Hx(e) {
+function uS(e) {
 	let t = /* @__PURE__ */ new Map(), n = [e];
 	for (; n.length > 0;) {
 		let e = n.pop();
@@ -58302,7 +58553,7 @@ function Hx(e) {
 	}
 	return t;
 }
-function Ux(e) {
+function dS(e) {
 	let t = /* @__PURE__ */ new Map(), n = [e];
 	for (; n.length > 0;) {
 		let e = n.pop();
@@ -58310,10 +58561,10 @@ function Ux(e) {
 	}
 	return t;
 }
-async function Wx(e, t) {
+async function fS(e, t) {
 	for (let n of t.moves) await e.any.move(R(n.instance), { parent: n.parent });
 }
-function Gx(e) {
+function pS(e) {
 	let { omit: t, notSelected: n } = e, r = /* @__PURE__ */ new Set(), i = [...e.sourceTree.tree];
 	for (; i.length > 0;) {
 		let e = i.pop();
@@ -58327,7 +58578,7 @@ function Gx(e) {
 	}
 	return r;
 }
-function Kx(e) {
+function mS(e) {
 	let { node: t, matchKey: n, movable: r } = e, i = H({
 		record: t,
 		name: n,
@@ -58335,47 +58586,47 @@ function Kx(e) {
 	});
 	return i !== "" && r.has(i);
 }
-function qx(e) {
-	let t = e.node.tree.filter((t) => !Kx({
+function hS(e) {
+	let t = e.node.tree.filter((t) => !mS({
 		...e,
 		node: t
 	}));
-	return [e.node, ...t.flatMap((t) => qx({
+	return [e.node, ...t.flatMap((t) => hS({
 		...e,
 		node: t
 	}))];
 }
-function Jx(e) {
+function gS(e) {
 	let { node: t, picks: n } = e;
-	return t.tree.flatMap((e) => n(e) ? [e] : Jx({
+	return t.tree.flatMap((e) => n(e) ? [e] : gS({
 		node: e,
 		picks: n
 	}));
 }
-function Yx(e) {
-	let t = new Set(Zx(e.root));
-	return t.size === 0 ? e.root : Xx({
+function _S(e) {
+	let t = new Set(yS(e.root));
+	return t.size === 0 ? e.root : vS({
 		node: e.root,
 		movedIds: t
 	});
 }
-function Xx(e) {
+function vS(e) {
 	let { node: t, movedIds: n } = e, r = t.change === "removed" || t.change === "target-only" ? t.children.filter((e) => !e.instanceRef?.id || !n.has(e.instanceRef.id)) : t.children;
 	return {
 		...t,
-		children: r.map((e) => Xx({
+		children: r.map((e) => vS({
 			node: e,
 			movedIds: n
 		}))
 	};
 }
-function Zx(e) {
-	return [...e.change === "moved" && e.instanceRef?.id ? [e.instanceRef.id] : [], ...e.children.flatMap(Zx)];
+function yS(e) {
+	return [...e.change === "moved" && e.instanceRef?.id ? [e.instanceRef.id] : [], ...e.children.flatMap(yS)];
 }
-var Qx = $x();
-function $x() {
+var bS = xS();
+function xS() {
 	let e = /* @__PURE__ */ new Map();
-	for (let t of Zr.get("LNodeType") ?? []) {
+	for (let t of ti.get("LNodeType") ?? []) {
 		let n = e.get(t.refTagName) ?? [];
 		n.push({
 			attribute: t.attribute,
@@ -58384,7 +58635,7 @@ function $x() {
 	}
 	return e;
 }
-function eS() {
+function SS() {
 	return {
 		source: {
 			signatures: /* @__PURE__ */ new Map(),
@@ -58398,9 +58649,9 @@ function eS() {
 		}
 	};
 }
-async function tS(e, t) {
+async function CS(e, t) {
 	let { targetQuery: n, sourceNode: r, instanceNode: i, comparison: a } = t, o = [];
-	for (let { attribute: t, target: s } of Qx.get(i.tagName) ?? []) {
+	for (let { attribute: t, target: s } of bS.get(i.tagName) ?? []) {
 		let c = H({
 			record: r,
 			name: t,
@@ -58418,12 +58669,12 @@ async function tS(e, t) {
 			});
 			continue;
 		}
-		let u = await rS(e, {
+		let u = await TS(e, {
 			side: a.source,
 			tagName: s,
 			id: c
 		});
-		u !== void 0 && (l ? await rS(n, {
+		u !== void 0 && (l ? await TS(n, {
 			side: a.target,
 			tagName: s,
 			id: l
@@ -58435,7 +58686,7 @@ async function tS(e, t) {
 	}
 	return o;
 }
-async function nS(e, t) {
+async function wS(e, t) {
 	let { side: n, tagName: r } = t, i = n.recordsByTag.get(r);
 	if (i) return i;
 	let a = /* @__PURE__ */ new Map();
@@ -58449,13 +58700,13 @@ async function nS(e, t) {
 	}
 	return n.recordsByTag.set(r, a), a;
 }
-async function rS(e, t) {
+async function TS(e, t) {
 	let { side: n, tagName: r, id: i } = t, a = `${r}#${i}`;
 	if (n.byId.has(a)) return n.byId.get(a);
-	let o = (await nS(e, {
+	let o = (await wS(e, {
 		side: n,
 		tagName: r
-	})).get(i), s = o ? await tg(e, {
+	})).get(i), s = o ? await B_(e, {
 		ref: {
 			tagName: r,
 			id: o.id
@@ -58465,63 +58716,62 @@ async function rS(e, t) {
 	}) : void 0;
 	return n.byId.set(a, s), s;
 }
-var iS = "eng-right-fix";
-async function aS(e, t) {
-	let n = await sS(e, t);
+async function ES(e, t) {
+	let n = await OS(e, t);
 	if (n.removed.size === 0 && n.retyped.size === 0) return [];
-	let r = n.retyped.size > 0 ? await qf(t.sourceQuery) : void 0, i = await oS(e, {
-		tagName: Px.entry,
+	let r = n.retyped.size > 0 ? await bm(t.sourceQuery) : void 0, i = await DS(e, {
+		tagName: nS.entry,
 		reads: t.reads
-	}), a = await oS(e, {
-		tagName: Px.input,
+	}), a = await DS(e, {
+		tagName: nS.input,
 		reads: t.reads
 	}), o = [...i, ...a].flatMap((e) => {
 		if (n.removedIds.has(e.id)) return [];
-		let t = uS({
+		let t = jS({
 			record: e,
 			targets: n,
 			types: r
 		});
 		return t ? [{
 			referrer: e,
-			effect: e.tagName === Px.input ? yu({
+			effect: e.tagName === nS.input ? ku({
 				record: e,
 				scope: t.scope
 			}) : { effect: "deleted" },
 			...t
 		}] : [];
-	}), s = o.length > 0 ? await Ul(e) : /* @__PURE__ */ new Map(), c = await Wl(e, {
+	}), s = o.length > 0 ? await Yl(e) : /* @__PURE__ */ new Map(), c = await Xl(e, {
 		records: o.map(({ referrer: e }) => e),
 		fixedIeds: s
 	});
 	return o.map((e) => c.has(e.referrer.id) ? {
 		...e,
-		kept: iS
+		kept: Pd
 	} : e);
 }
-async function oS(e, t) {
+async function DS(e, t) {
 	let { tagName: n, reads: r } = t, i = r?.referrersByTag.get(n);
 	if (i) return i;
 	let a = (await e.getRecordsByTagName(n)).map((e) => L(e));
 	return r?.referrersByTag.set(n, a), a;
 }
-async function sS(e, t) {
-	let n = new Map(mS(t.sourceTree).flatMap((e) => {
+async function OS(e, t) {
+	let n = new Map(FS(t.sourceTree).flatMap((e) => {
 		let t = H({
 			record: e,
 			name: "uuid",
 			defaults: "none"
 		});
 		return t ? [[t, e]] : [];
-	})), { removedRoots: r, kept: i } = lS({
+	})), { removedRoots: r, kept: i } = AS({
 		node: t.instanceTree,
 		params: t
-	}), a = r.flatMap((e) => qx({
+	}), a = r.flatMap((e) => hS({
 		node: e,
 		matchKey: t.matchKey,
 		movable: t.movable
 	})), o = new Map(a.flatMap((e) => {
-		if (!Fx.has(e.tagName) && !ru.has(e.tagName)) return [];
+		if (!rS.has(e.tagName) && !pu.has(e.tagName)) return [];
 		let t = H({
 			record: e,
 			name: "uuid",
@@ -58529,8 +58779,8 @@ async function sS(e, t) {
 		});
 		return t ? [[t, e.id]] : [];
 	})), s = /* @__PURE__ */ new Map();
-	for (let r of i.filter((e) => Fx.has(e.tagName))) {
-		let i = await cS(e, {
+	for (let r of i.filter((e) => rS.has(e.tagName))) {
+		let i = await kS(e, {
 			node: r,
 			sourceByUuid: n,
 			params: t
@@ -58543,7 +58793,7 @@ async function sS(e, t) {
 		removedIds: new Set(a.map((e) => e.id))
 	};
 }
-async function cS(e, t) {
+async function kS(e, t) {
 	let { node: n, sourceByUuid: r } = t, { sourceQuery: i, matchKey: a, typeComparison: o } = t.params, s = H({
 		record: n,
 		name: a,
@@ -58554,7 +58804,7 @@ async function cS(e, t) {
 		defaults: "none"
 	});
 	if (!c || !l) return;
-	let u = await tS(i, {
+	let u = await CS(i, {
 		targetQuery: e,
 		sourceNode: c,
 		instanceNode: n,
@@ -58569,26 +58819,26 @@ async function cS(e, t) {
 		templateType: d
 	}];
 }
-function lS(e) {
+function AS(e) {
 	let { node: t } = e, { sourceUuids: n, movable: r, matchKey: i, removalBase: a } = e.params, o = H({
 		record: t,
 		name: i,
 		defaults: "none"
 	});
-	if (o !== "" && Qy({
+	if (o !== "" && Kb({
 		tagName: t.tagName,
 		lineage: o,
 		inSource: n.has(o),
 		removalBase: a
 	}) === "removed") {
-		let n = Jx({
+		let n = gS({
 			node: t,
-			picks: (e) => Kx({
+			picks: (e) => mS({
 				node: e,
 				matchKey: i,
 				movable: r
 			})
-		}).map((t) => lS({
+		}).map((t) => AS({
 			node: t,
 			params: e.params
 		}));
@@ -58597,7 +58847,7 @@ function lS(e) {
 			kept: n.flatMap((e) => e.kept)
 		};
 	}
-	let s = t.tree.map((t) => lS({
+	let s = t.tree.map((t) => AS({
 		node: t,
 		params: e.params
 	}));
@@ -58606,7 +58856,7 @@ function lS(e) {
 		kept: [t, ...s.flatMap((e) => e.kept)]
 	};
 }
-function uS(e) {
+function jS(e) {
 	let { record: t, targets: n, types: r } = e, i = H({
 		record: t,
 		name: "lnUuid",
@@ -58617,7 +58867,7 @@ function uS(e) {
 		deletedBy: a
 	};
 	let o = i ? n.retyped.get(i) : void 0;
-	if (o && r && !dS({
+	if (o && r && !MS({
 		record: t,
 		types: r,
 		lnType: o.templateType
@@ -58625,7 +58875,7 @@ function uS(e) {
 		scope: "data",
 		deletedBy: o.deletedBy
 	};
-	if (t.tagName !== Px.input) return;
+	if (t.tagName !== nS.input) return;
 	let s = H({
 		record: t,
 		name: "srcCBUuid",
@@ -58636,7 +58886,7 @@ function uS(e) {
 		deletedBy: c
 	} : void 0;
 }
-function dS(e) {
+function MS(e) {
 	let { record: t, types: n, lnType: r } = e, i = H({
 		record: t,
 		name: "doName",
@@ -58651,41 +58901,41 @@ function dS(e) {
 		defaults: "none"
 	});
 	if (!i) return !0;
-	let s = pS({
+	let s = PS({
 		types: n,
 		typeId: r,
 		names: i.split("."),
 		continuesObject: !0
 	});
 	if (s === void 0) return !1;
-	if (!a) return !o || fS({
+	if (!a) return !o || NS({
 		types: n,
 		typeId: s,
 		fc: o
 	});
 	let [c, ...l] = a.split("."), u = n.membersById.get(s)?.get(c);
-	return !u || u.continuesObject || o && u.fc !== o ? !1 : l.length === 0 || u.type !== void 0 && pS({
+	return !u || u.continuesObject || o && u.fc !== o ? !1 : l.length === 0 || u.type !== void 0 && PS({
 		types: n,
 		typeId: u.type,
 		names: l,
 		continuesObject: !1
 	}) !== void 0;
 }
-function fS(e) {
+function NS(e) {
 	let { types: t, typeId: n, fc: r } = e;
-	return [...t.membersById.get(n)?.values() ?? []].some((e) => e.continuesObject ? e.type !== void 0 && fS({
+	return [...t.membersById.get(n)?.values() ?? []].some((e) => e.continuesObject ? e.type !== void 0 && NS({
 		types: t,
 		typeId: e.type,
 		fc: r
 	}) : e.fc === r);
 }
-function pS(e) {
+function PS(e) {
 	let { types: t, names: n, continuesObject: r } = e, [i, ...a] = n;
 	if (i === void 0) return e.typeId;
 	let o = t.membersById.get(e.typeId)?.get(i);
 	if (!(!o || o.continuesObject !== r)) {
 		if (a.length === 0) return o.type ?? "";
-		if (o.type) return pS({
+		if (o.type) return PS({
 			types: t,
 			typeId: o.type,
 			names: a,
@@ -58693,11 +58943,11 @@ function pS(e) {
 		});
 	}
 }
-function mS(e) {
-	return [e, ...e.tree.flatMap(mS)];
+function FS(e) {
+	return [e, ...e.tree.flatMap(FS)];
 }
-async function hS(e, t) {
-	let { referrers: n, accepted: r } = t, i = n.filter(({ referrer: e, kept: t }) => !t && (!r || r.instanceIds.has(e.id))), a = await gS(e, { entries: i.flatMap(({ referrer: e }) => e.tagName === Px.entry ? [e] : []) }), o = /* @__PURE__ */ new Set();
+async function IS(e, t) {
+	let { referrers: n, accepted: r } = t, i = n.filter(({ referrer: e, kept: t }) => !t && (!r || r.instanceIds.has(e.id))), a = await LS(e, { entries: i.flatMap(({ referrer: e }) => e.tagName === nS.entry ? [e] : []) }), o = /* @__PURE__ */ new Set();
 	for (let { referrer: t, effect: n } of i) {
 		if (n.effect === "deleted") {
 			await e.any.delete(R(t));
@@ -58711,9 +58961,9 @@ async function hS(e, t) {
 		confRevBumps: a
 	};
 }
-async function gS(e, t) {
-	let n = await vS(e, { refs: t.entries.flatMap(_S) }), r = await vS(e, { refs: (await vS(e, { refs: n.flatMap(_S) })).flatMap((e) => e.children.filter((e) => ru.has(e.tagName))) });
-	return n.flatMap((e) => Ou({
+async function LS(e, t) {
+	let n = await zS(e, { refs: t.entries.flatMap(RS) }), r = await zS(e, { refs: (await zS(e, { refs: n.flatMap(RS) })).flatMap((e) => e.children.filter((e) => pu.has(e.tagName))) });
+	return n.flatMap((e) => zu({
 		dataSetName: H({
 			record: e,
 			name: "name",
@@ -58730,31 +58980,31 @@ async function gS(e, t) {
 		after: t
 	})));
 }
-function _S(e) {
+function RS(e) {
 	return e.parent ? [e.parent] : [];
 }
-async function vS(e, t) {
+async function zS(e, t) {
 	let n = [...new Map(t.refs.map((e) => [e.id, e])).values()];
 	return n.length === 0 ? [] : (await e.any.getRecords(n)).flatMap((e) => e ? [L(e)] : []);
 }
-function yS(e) {
-	let { resolution: t, sourceIsProject: n = !1 } = e;
+function BS(e) {
+	let { resolution: t, copySource: n } = e;
 	return {
 		boundLogicalNodeTypes: t?.boundLogicalNodeTypes ?? "follow",
 		consumerManagedTags: new Set(t?.consumerManagedTags),
 		takeOver: t?.takeOver ?? [],
-		...n ? { sourceIsProject: !0 } : {}
+		...n ? { copySource: n } : {}
 	};
 }
-var bS = new Set([
+var VS = new Set([
 	"LNodeSpecNaming",
 	"FunctionSclRef",
 	"ApplicationSclRef",
 	"SclFileReference",
 	"IEDSourceFiles",
 	"MinRequestedSCDFiles"
-]), xS = ["type"];
-function SS() {
+]), HS = ["type"];
+function US() {
 	let e = /* @__PURE__ */ new Map();
 	return { read: function({ kind: t, record: n, read: r }) {
 		let i = `${t}:${n.id}`, a = e.get(i);
@@ -58763,8 +59013,8 @@ function SS() {
 		return e.set(i, o), o;
 	} };
 }
-async function CS(e, t) {
-	let { targetQuery: n, sourceChild: r, instanceParent: i, index: a, matchedInstanceIds: o } = t, s = t.pairingMemo ?? SS(), c = t.refsAlwaysAdded ?? !1;
+async function WS(e, t) {
+	let { targetQuery: n, sourceChild: r, instanceParent: i, index: a, matchedInstanceIds: o } = t, s = t.pairingMemo ?? US(), c = t.refsAlwaysAdded ?? !1;
 	if (t.pinnedMatches?.has(r.id)) {
 		let e = t.pinnedMatches.get(r.id), n = e ? i.tree.find((t) => t.id === e) : void 0, a = t.keyPairings?.get(r.id);
 		return n ? a === void 0 ? { record: n } : {
@@ -58772,12 +59022,12 @@ async function CS(e, t) {
 			pairedByKey: a
 		} : void 0;
 	}
-	let l = Pv(r.tagName), u = await e.any.getAttribute(r, { name: "uuid" });
+	let l = Oy(r.tagName), u = await e.any.getAttribute(r, { name: "uuid" });
 	if (u) {
 		let c = a.get(u);
 		if (c && c.tagName === l) return { record: c };
 		if (!t.matchContainersByName) return;
-		let d = await RS(e, {
+		let d = await aC(e, {
 			targetQuery: n,
 			sourceChild: r,
 			instanceParent: i,
@@ -58788,15 +59038,15 @@ async function CS(e, t) {
 	}
 	let d = i.tree.filter((e) => e.tagName === l && !t.foreignInstanceIds?.has(e.id)), f = d.filter((e) => !o.has(e.id));
 	if (f.length === 0) return;
-	let p = So.has(r.tagName) || Co.has(r.tagName);
-	return c && p ? MS(e, {
+	let p = Eo.has(r.tagName) || Do.has(r.tagName);
+	return c && p ? $S(e, {
 		targetQuery: n,
 		sourceChild: r,
 		candidates: f,
 		redirectedSourceUuids: t.redirectedSourceUuids,
 		sourceIsProject: t.sourceIsProject,
 		memo: s
-	}) : p ? ES(e, {
+	}) : p ? qS(e, {
 		targetQuery: n,
 		sourceChild: r,
 		siblings: d,
@@ -58806,10 +59056,10 @@ async function CS(e, t) {
 		targetLineages: t.targetLineages,
 		placeholderLineages: t.placeholderLineages ?? /* @__PURE__ */ new Set(),
 		memo: s
-	}) : zS({
+	}) : oC({
 		record: r,
 		tagName: l
-	}).length === 0 ? { record: f[0] } : wS(e, {
+	}).length === 0 ? { record: f[0] } : GS(e, {
 		targetQuery: n,
 		sourceChild: r,
 		siblings: d,
@@ -58817,56 +59067,56 @@ async function CS(e, t) {
 		memo: s
 	});
 }
-async function wS(e, t) {
-	let { targetQuery: n, sourceChild: r, siblings: i, candidates: a, memo: o } = t, s = await TS(e, { record: r });
+async function GS(e, t) {
+	let { targetQuery: n, sourceChild: r, siblings: i, candidates: a, memo: o } = t, s = await KS(e, { record: r });
 	function c(e) {
 		return o.read({
 			kind: "key",
 			record: e,
 			read: function() {
-				return TS(n, { record: e });
+				return KS(n, { record: e });
 			}
 		});
 	}
-	let l = await AS({
+	let l = await ZS({
 		candidates: a,
 		identity: s,
 		identityOf: c
 	});
-	return l && jS({
+	return l && QS({
 		record: l,
 		siblings: i,
 		keyOf: c
 	});
 }
-async function TS(e, t) {
+async function KS(e, t) {
 	let n = await e.any.getAttributes(t.record);
-	return zS({
+	return oC({
 		record: t.record,
-		tagName: Pv(t.record.tagName)
+		tagName: Oy(t.record.tagName)
 	}).map((e) => `${e}=${n[e] ?? ""}`).join("|");
 }
-async function ES(e, t) {
-	let { targetQuery: n, sourceChild: r, siblings: i, candidates: a, matchKey: o, targetLineages: s, memo: c } = t, l = wo.has(r.tagName), u = await Ty(e, r, { side: "source" });
-	if (u === void 0) return l ? PS(e, {
+async function qS(e, t) {
+	let { targetQuery: n, sourceChild: r, siblings: i, candidates: a, matchKey: o, targetLineages: s, memo: c } = t, l = Oo.has(r.tagName), u = await yb(e, r, { side: "source" });
+	if (u === void 0) return l ? tC(e, {
 		targetQuery: n,
 		sourceChild: r,
 		siblings: i,
 		candidates: a,
 		memo: c
-	}) : O_(r.tagName).length > 0 ? wS(e, {
+	}) : Sv(r.tagName).length > 0 ? GS(e, {
 		targetQuery: n,
 		sourceChild: r,
 		siblings: i,
 		candidates: a,
 		memo: c
-	}) : FS(e, {
+	}) : nC(e, {
 		targetQuery: n,
 		sourceChild: r,
 		candidates: a,
 		memo: c
 	});
-	let d = await AS({
+	let d = await ZS({
 		candidates: a,
 		identity: u,
 		identityOf: function(e) {
@@ -58874,7 +59124,7 @@ async function ES(e, t) {
 				kind: "instance",
 				record: e,
 				read: function() {
-					return Ty(n, e, {
+					return yb(n, e, {
 						side: "instance",
 						matchKey: o,
 						redirectedSourceUuids: t.redirectedSourceUuids,
@@ -58884,22 +59134,22 @@ async function ES(e, t) {
 			});
 		}
 	});
-	if (d) return l ? jS({
+	if (d) return l ? QS({
 		record: d,
 		siblings: i,
 		keyOf: function(e) {
-			return DS(n, {
+			return JS(n, {
 				candidate: e,
 				memo: c
 			});
 		}
 	}) : { record: d };
 	if (l) {
-		let t = await PS(e, {
+		let t = await tC(e, {
 			targetQuery: n,
 			sourceChild: r,
 			siblings: i,
-			candidates: await LS(n, {
+			candidates: await iC(n, {
 				candidates: a,
 				memo: c
 			}),
@@ -58907,7 +59157,7 @@ async function ES(e, t) {
 		});
 		if (t) return t;
 	}
-	return NS(e, {
+	return eC(e, {
 		targetQuery: n,
 		sourceChild: r,
 		candidates: a,
@@ -58916,46 +59166,46 @@ async function ES(e, t) {
 		memo: c
 	});
 }
-async function DS(e, t) {
+async function JS(e, t) {
 	let { candidate: n, memo: r } = t;
 	return r.read({
 		kind: "own",
 		record: n,
 		read: async function() {
-			return await OS(e, {
+			return await YS(e, {
 				candidate: n,
 				memo: r
-			}) ?? kS(e, {
+			}) ?? XS(e, {
 				candidate: n,
 				memo: r
 			});
 		}
 	});
 }
-function OS(e, t) {
+function YS(e, t) {
 	let { candidate: n } = t;
 	return t.memo.read({
 		kind: "raw",
 		record: n,
 		read: function() {
-			return Ty(e, n, { side: "source" });
+			return yb(e, n, { side: "source" });
 		}
 	});
 }
-function kS(e, t) {
+function XS(e, t) {
 	let { candidate: n } = t;
 	return t.memo.read({
 		kind: "names",
 		record: n,
 		read: function() {
-			return jy(e, n);
+			return Tb(e, n);
 		}
 	});
 }
-async function AS(e) {
+async function ZS(e) {
 	for (let t of e.candidates) if (await e.identityOf(t) === e.identity) return t;
 }
-async function jS(e) {
+async function QS(e) {
 	let { record: t, siblings: n, keyOf: r } = e, i = await r(t);
 	if (i === void 0) return { record: t };
 	for (let e of n) if (e.id !== t.id && await r(e) === i) return {
@@ -58964,10 +59214,10 @@ async function jS(e) {
 	};
 	return { record: t };
 }
-async function MS(e, t) {
-	let { targetQuery: n, sourceChild: r, candidates: i, redirectedSourceUuids: a, sourceIsProject: o } = t, s = await Ty(e, r, { side: "source" });
+async function $S(e, t) {
+	let { targetQuery: n, sourceChild: r, candidates: i, redirectedSourceUuids: a, sourceIsProject: o } = t, s = await yb(e, r, { side: "source" });
 	if (s === void 0) return;
-	let c = await AS({
+	let c = await ZS({
 		candidates: i,
 		identity: s,
 		identityOf: function(e) {
@@ -58975,7 +59225,7 @@ async function MS(e, t) {
 				kind: "project",
 				record: e,
 				read: function() {
-					return Ty(n, e, {
+					return yb(n, e, {
 						side: "project",
 						redirectedSourceUuids: a,
 						readsSourceUuids: !o
@@ -58986,16 +59236,16 @@ async function MS(e, t) {
 	});
 	return c && { record: c };
 }
-async function NS(e, t) {
+async function eC(e, t) {
 	let { targetQuery: n, sourceChild: r, candidates: i, placeholderLineages: a, memo: o } = t;
 	if (a.size === 0) return;
-	let s = await Ay(e, r);
+	let s = await wb(e, r);
 	if (s !== void 0) for (let e of i) {
 		let r = await o.read({
 			kind: "placeholder",
 			record: e,
 			read: function() {
-				return My(n, e, {
+				return Eb(n, e, {
 					placeholderLineages: a,
 					targetLineages: t.targetLineages
 				});
@@ -59005,7 +59255,7 @@ async function NS(e, t) {
 			kind: "reference-names",
 			record: e,
 			read: function() {
-				return Ay(n, e);
+				return wb(n, e);
 			}
 		}) === s) return {
 			record: e,
@@ -59013,36 +59263,36 @@ async function NS(e, t) {
 		};
 	}
 }
-async function PS(e, t) {
-	let { targetQuery: n, sourceChild: r, memo: i } = t, a = await jy(e, r);
+async function tC(e, t) {
+	let { targetQuery: n, sourceChild: r, memo: i } = t, a = await Tb(e, r);
 	if (a === void 0) return;
 	function o(e) {
-		return kS(n, {
+		return XS(n, {
 			candidate: e,
 			memo: i
 		});
 	}
-	let s = await AS({
+	let s = await ZS({
 		candidates: t.candidates,
 		identity: a,
 		identityOf: o
 	});
-	return s && jS({
+	return s && QS({
 		record: s,
 		siblings: t.siblings,
 		keyOf: function(e) {
-			return DS(n, {
+			return JS(n, {
 				candidate: e,
 				memo: i
 			});
 		}
 	});
 }
-async function FS(e, t) {
-	let { targetQuery: n, sourceChild: r, memo: i } = t, a = await IS(e, { record: r });
+async function nC(e, t) {
+	let { targetQuery: n, sourceChild: r, memo: i } = t, a = await rC(e, { record: r });
 	if (a === void 0) return;
-	let o = await AS({
-		candidates: await LS(n, {
+	let o = await ZS({
+		candidates: await iC(n, {
 			candidates: t.candidates,
 			memo: i
 		}),
@@ -59052,33 +59302,33 @@ async function FS(e, t) {
 				kind: "path",
 				record: e,
 				read: function() {
-					return IS(n, { record: e });
+					return rC(n, { record: e });
 				}
 			});
 		}
 	});
 	return o && { record: o };
 }
-async function IS(e, t) {
+async function rC(e, t) {
 	let n = W[t.record.tagName] ?? [], r = await e.any.getAttributes(t.record), i = n.flatMap((e) => {
 		let t = r[e.attribute.path];
 		return t ? [`${e.attribute.path}=${t}`] : [];
 	});
 	return i.length > 0 ? i.join("|") : void 0;
 }
-async function LS(e, t) {
+async function iC(e, t) {
 	let n = [];
-	for (let r of t.candidates) await OS(e, {
+	for (let r of t.candidates) await YS(e, {
 		candidate: r,
 		memo: t.memo
 	}) === void 0 && n.push(r);
 	return n;
 }
-async function RS(e, t) {
+async function aC(e, t) {
 	let { targetQuery: n, sourceChild: r, instanceParent: i, matchedInstanceIds: a, memo: o } = t, s = await e.any.getAttribute(r, { name: "name" });
 	if (!s) return;
-	let c = Pv(r.tagName);
-	return AS({
+	let c = Oy(r.tagName);
+	return ZS({
 		candidates: i.tree.filter((e) => e.tagName === c && !a.has(e.id)),
 		identity: s,
 		identityOf: function(e) {
@@ -59092,11 +59342,11 @@ async function RS(e, t) {
 		}
 	});
 }
-function zS(e) {
+function oC(e) {
 	let { record: t, tagName: n } = e;
-	return t.tagName === "Private" && !Nn({ record: t }) ? xS : O_(n);
+	return t.tagName === "Private" && !Ln({ record: t }) ? HS : Sv(n);
 }
-var BS = new Set(["IED"]), VS = new Map([["ExtRef", [[
+var sC = new Set(["IED"]), cC = new Map([["ExtRef", [[
 	"intAddr",
 	"pServT",
 	"pLN",
@@ -59112,41 +59362,41 @@ var BS = new Set(["IED"]), VS = new Map([["ExtRef", [[
 	"daName",
 	"serviceType",
 	"srcCBName"
-]]]]), HS = /* @__PURE__ */ new Map();
-function US(e) {
-	let t = `${e.parentTag}>${e.childTag}`, n = HS.get(t);
+]]]]), lC = /* @__PURE__ */ new Map();
+function uC(e) {
+	let t = `${e.parentTag}>${e.childTag}`, n = lC.get(t);
 	if (n !== void 0) return n;
-	let r = kt[e.parentTag]?.contentModel, i = r ? WS({
+	let r = At[e.parentTag]?.contentModel, i = r ? dC({
 		particle: r,
 		childTag: e.childTag
 	}) === !0 : !1;
-	return HS.set(t, i), i;
+	return lC.set(t, i), i;
 }
-function WS(e) {
+function dC(e) {
 	let { particle: t, childTag: n } = e;
 	if (t.kind === "any") return;
 	if (t.kind === "element") return t.name === n ? t.maxOccurs === 1 : void 0;
-	let r = t.particles.map((e) => WS({
+	let r = t.particles.map((e) => dC({
 		particle: e,
 		childTag: n
 	})).filter((e) => e !== void 0);
 	if (r.length !== 0) return r.length === 1 && r[0] && t.maxOccurs === 1;
 }
-function GS(e) {
+function fC(e) {
 	let t = /* @__PURE__ */ new Map(), n = /* @__PURE__ */ new Map(), r = /* @__PURE__ */ new Map(), i = /* @__PURE__ */ new Set(), a = {
 		pinnedMatches: t,
 		redirectedSourceUuids: n,
 		keys: r,
 		twins: i
 	};
-	if (!BS.has(e.sourceTree.tagName)) return a;
+	if (!sC.has(e.sourceTree.tagName)) return a;
 	let o = [[e.sourceTree, e.instanceTree]];
 	for (; o.length > 0;) {
 		let a = o.pop();
 		if (!a) break;
 		let [s, c] = a, l = /* @__PURE__ */ new Set();
 		for (let a of s.tree) {
-			let u = KS({
+			let u = pC({
 				...e,
 				sourceNode: s,
 				sourceChild: a,
@@ -59173,17 +59423,17 @@ function GS(e) {
 	}
 	return a;
 }
-function KS(e) {
-	let { sourceChild: t, instanceNode: n, taken: r, index: i, sourceUuids: a, matchKey: o } = e, s = Pv(t.tagName), c = n.tree.filter((e) => e.tagName === s && !r.has(e.id)), l = H({
+function pC(e) {
+	let { sourceChild: t, instanceNode: n, taken: r, index: i, sourceUuids: a, matchKey: o } = e, s = Oy(t.tagName), c = n.tree.filter((e) => e.tagName === s && !r.has(e.id)), l = H({
 		record: t,
 		name: "uuid",
 		defaults: "none"
 	});
 	if (!l) {
-		let e = O_(s), n = e.length === 0 ? c[0] : c.find((n) => JS({
+		let e = Sv(s), n = e.length === 0 ? c[0] : c.find((n) => hC({
 			record: n,
 			fields: e
-		}) === JS({
+		}) === hC({
 			record: t,
 			fields: e
 		}));
@@ -59198,25 +59448,25 @@ function KS(e) {
 			defaults: "none"
 		});
 		return !t || !a.has(t);
-	}), f = qS({
+	}), f = mC({
 		tagName: s,
 		record: t
 	});
-	if (f.length === 0) return US({
+	if (f.length === 0) return uC({
 		parentTag: e.sourceNode.tagName,
 		childTag: s
 	}) && d.length === 1 ? {
 		record: d[0],
 		key: `only ${s}`
 	} : void 0;
-	let p = JS({
+	let p = hC({
 		record: t,
 		fields: f
-	}), m = d.find((e) => JS({
+	}), m = d.find((e) => hC({
 		record: e,
 		fields: f
 	}) === p);
-	if (m) return n.tree.filter((e) => e.tagName === s && JS({
+	if (m) return n.tree.filter((e) => e.tagName === s && hC({
 		record: e,
 		fields: f
 	}) === p).length > 1 ? {
@@ -59228,93 +59478,93 @@ function KS(e) {
 		key: p
 	};
 }
-function qS(e) {
-	let { tagName: t, record: n } = e, r = O_(t), i = VS.get(t);
+function mC(e) {
+	let { tagName: t, record: n } = e, r = Sv(t), i = cC.get(t);
 	return r.length > 0 || !i ? r : i.find(([e]) => e !== void 0 && H({
 		record: n,
 		name: e,
 		defaults: "none"
 	}) !== "") ?? i.at(-1) ?? [];
 }
-function JS(e) {
+function hC(e) {
 	return e.fields.map((t) => `${t}=${H({
 		record: e.record,
 		name: t,
 		defaults: "none"
 	})}`).join("|");
 }
-var YS = {
+var gC = {
 	attributes: /* @__PURE__ */ new Set(),
 	listedAsKept: /* @__PURE__ */ new Map()
-}, XS = {
-	attributes: new Set(qr),
+}, _C = {
+	attributes: new Set(Zr),
 	listedAsKept: /* @__PURE__ */ new Map()
-}, ZS = {
-	attributes: new Set([Lt, Rt]),
+}, vC = {
+	attributes: new Set([Rt, zt]),
 	listedAsKept: /* @__PURE__ */ new Map()
-}, QS = new Map((Xr.get("LNode") ?? []).map((e) => [e, "bound-logical-node"])), $S = {
-	attributes: new Set([...qr, ...QS.keys()]),
-	listedAsKept: QS
-}, eC = {
-	attributes: new Set([...Ft, ...QS.keys()]),
-	listedAsKept: QS
-}, tC = {
-	attributes: new Set(Ft),
+}, yC = new Map((ei.get("LNode") ?? []).map((e) => [e, "bound-logical-node"])), bC = {
+	attributes: new Set([...Zr, ...yC.keys()]),
+	listedAsKept: yC
+}, xC = {
+	attributes: new Set([...It, ...yC.keys()]),
+	listedAsKept: yC
+}, SC = {
+	attributes: new Set(It),
 	listedAsKept: /* @__PURE__ */ new Map()
-}, nC = new Map([...new Map([["BehaviorDescription", ["fileReference"]], ["Variable", ["value"]]])].map(([e, t]) => [e, {
+}, CC = new Map([...new Map([["BehaviorDescription", ["fileReference"]], ["Variable", ["value"]]])].map(([e, t]) => [e, {
 	attributes: new Set(t),
 	listedAsKept: new Map(t.map((e) => [e, "instance-configuration"]))
-}])), rC = {
+}])), wC = {
 	attributes: new Set(["confRev"]),
 	listedAsKept: new Map([["confRev", "conf-rev-only-rises"]])
-}, iC = new Map([...su].map(([e, t]) => [e, {
+}, TC = new Map([..._u].map(([e, t]) => [e, {
 	attributes: new Set(t),
 	listedAsKept: new Map(t.map((e) => [e, "data-flow"]))
 }]));
-function aC(e) {
+function EC(e) {
 	let { tagName: t, instanceAttributes: n, namesFollow: r } = e;
-	if (ru.has(t) && sC({
+	if (pu.has(t) && OC({
 		template: e.sourceAttributes?.confRev,
 		project: n.confRev
-	})) return rC;
+	})) return wC;
 	if (t === "LNode") {
-		if (!ac({ iedName: n.iedName })) return YS;
-		let t = cC(e.boundLogicalNodeTypes ?? "follow");
-		return e.bindingFollows ? t ? eC : tC : t ? $S : XS;
+		if (!lc({ iedName: n.iedName })) return gC;
+		let t = kC(e.boundLogicalNodeTypes ?? "follow");
+		return e.bindingFollows ? t ? xC : SC : t ? bC : _C;
 	}
-	if (t === "LNodeSpecNaming" && ac({ iedName: n[Lt] })) return ZS;
-	if (!lC(r)) return YS;
-	let i = iC.get(t);
-	return i && oC({
+	if (t === "LNodeSpecNaming" && lc({ iedName: n[Rt] })) return vC;
+	if (!AC(r)) return gC;
+	let i = TC.get(t);
+	return i && DC({
 		owned: i,
 		instanceAttributes: n
-	}) ? i : nC.get(t) ?? YS;
+	}) ? i : CC.get(t) ?? gC;
 }
-function oC(e) {
+function DC(e) {
 	return [...e.owned.attributes].some((t) => t !== "serviceType" && !!e.instanceAttributes[t]);
 }
-function sC(e) {
+function OC(e) {
 	let { template: t, project: n } = e;
 	return !t || !n || !/^\d+$/.test(t) || !/^\d+$/.test(n) ? !1 : Number(t) < Number(n);
 }
-function cC(e) {
+function kC(e) {
 	switch (e) {
 		case "keep": return !0;
 		case "follow": return !1;
 		default: return l("ASSERTION_FAILED", { detail: `projectOwnedAttributes: unhandled type rule ${String(e)}` });
 	}
 }
-function lC(e) {
+function AC(e) {
 	switch (e) {
 		case "project": return !0;
 		case "source": return !1;
 		default: return l("ASSERTION_FAILED", { detail: `projectOwnedAttributes: unhandled names rule ${String(e)}` });
 	}
 }
-async function uC(e, t) {
-	return (await pC(e, t)).map((e) => dC(e));
+async function jC(e, t) {
+	return (await PC(e, t)).map((e) => MC(e));
 }
-function dC(e) {
+function MC(e) {
 	let { source: t, instance: n } = e;
 	if (!n) return {
 		change: "added",
@@ -59341,8 +59591,8 @@ function dC(e) {
 		children: []
 	};
 }
-async function fC(e, t) {
-	let { sourceQuery: n, sourceNode: r, instanceRecord: i, accepted: a } = t, o = await pC(n, {
+async function NC(e, t) {
+	let { sourceQuery: n, sourceNode: r, instanceRecord: i, accepted: a } = t, o = await PC(n, {
 		targetQuery: e,
 		sourceNode: r,
 		instanceNode: i
@@ -59353,10 +59603,10 @@ async function fC(e, t) {
 		value: t.value
 	}));
 }
-async function pC(e, t) {
-	let { targetQuery: n, sourceNode: r, instanceNode: i } = t, a = (await mC(e, { element: r })).filter((e) => e.value.trim() !== "");
+async function PC(e, t) {
+	let { targetQuery: n, sourceNode: r, instanceNode: i } = t, a = (await FC(e, { element: r })).filter((e) => e.value.trim() !== "");
 	if (a.length === 0) return [];
-	let o = await mC(n, { element: i }), s = [], c = /* @__PURE__ */ new Set();
+	let o = await FC(n, { element: i }), s = [], c = /* @__PURE__ */ new Set();
 	for (let e of a) {
 		let t = H({
 			record: e,
@@ -59374,45 +59624,45 @@ async function pC(e, t) {
 	}
 	return s;
 }
-async function mC(e, t) {
-	let n = t.element.children.filter((e) => Mn(e.tagName));
-	return n.length === 0 ? [] : (await e.any.getRecords(n)).filter((e) => e !== void 0 && Nn({ record: e }) && e.children.length === 0);
+async function FC(e, t) {
+	let n = t.element.children.filter((e) => In(e.tagName));
+	return n.length === 0 ? [] : (await e.any.getRecords(n)).filter((e) => e !== void 0 && Ln({ record: e }) && e.children.length === 0);
 }
-var hC = new Map([
-	[Gf.object, "object"],
-	[Gf.attribute, "attribute"],
-	[Gf.subInstance, "either"]
+var IC = new Map([
+	[vm.object, "object"],
+	[vm.attribute, "attribute"],
+	[vm.subInstance, "either"]
 ]);
-function gC(e) {
-	let { sourceTree: t, instanceTree: n, matchKey: r, types: i } = e, a = new Map(vC(t).flatMap((e) => {
-		if (!en.has(e.tagName)) return [];
+function LC(e) {
+	let { sourceTree: t, instanceTree: n, matchKey: r, types: i } = e, a = new Map(zC(t).flatMap((e) => {
+		if (!tn.has(e.tagName)) return [];
 		let t = H({
 			record: e,
 			name: "uuid",
 			defaults: "none"
 		}), n = H({
 			record: e,
-			name: Ls,
+			name: Vs,
 			defaults: "none"
 		});
 		return t && n ? [[t, n]] : [];
 	}));
-	return new Set(vC(n).flatMap((e) => {
-		if (!en.has(e.tagName)) return [];
+	return new Set(zC(n).flatMap((e) => {
+		if (!tn.has(e.tagName)) return [];
 		let t = H({
 			record: e,
 			name: r,
 			defaults: "none"
 		}), n = t ? a.get(t) : void 0;
-		return !n || !i.membersById.has(n) ? [] : e.tree.flatMap((e) => _C({
+		return !n || !i.membersById.has(n) ? [] : e.tree.flatMap((e) => RC({
 			node: e,
 			typeId: n,
 			types: i
 		}));
 	}));
 }
-function _C(e) {
-	let { node: t, typeId: n, types: r } = e, i = hC.get(t.tagName);
+function RC(e) {
+	let { node: t, typeId: n, types: r } = e, i = IC.get(t.tagName);
 	if (i === void 0) return [];
 	let a = H({
 		record: t,
@@ -59420,18 +59670,18 @@ function _C(e) {
 		defaults: "none"
 	}), o = r.membersById.get(n)?.get(a);
 	if (!o || i !== "either" && o.continuesObject !== (i === "object")) return [t.id];
-	if (t.tagName === Gf.attribute || !o.type) return [];
+	if (t.tagName === vm.attribute || !o.type) return [];
 	let s = o.type;
-	return t.tree.flatMap((e) => _C({
+	return t.tree.flatMap((e) => RC({
 		node: e,
 		typeId: s,
 		types: r
 	}));
 }
-function vC(e) {
-	return [e, ...e.tree.flatMap(vC)];
+function zC(e) {
+	return [e, ...e.tree.flatMap(zC)];
 }
-function yC(e) {
+function BC(e) {
 	let { sourceNode: t, instanceNode: n } = e;
 	if (t.tree.length > 0 || n.tree.length > 0) return;
 	let r = n.value.trim(), i = t.value.trim();
@@ -59440,24 +59690,24 @@ function yC(e) {
 		after: i
 	};
 }
-async function bC(e, t) {
-	let { sourceTree: n, instanceTree: r, matchKey: i } = t, a = SC({
+async function VC(e, t) {
+	let { sourceTree: n, instanceTree: r, matchKey: i } = t, a = UC({
 		takeOver: t.takeOver,
 		tree: r
 	});
-	if (!DC(n) && !EC(r)) return {
+	if (!JC(n) && !qC(r)) return {
 		settableValues: /* @__PURE__ */ new Map(),
 		lostData: /* @__PURE__ */ new Set(),
 		takeOver: a
 	};
-	let o = await qf(e);
+	let o = await bm(e);
 	return {
-		settableValues: t.namesFollow === "project" ? new Map(OC({
+		settableValues: t.namesFollow === "project" ? new Map(YC({
 			node: n,
 			context: void 0,
 			types: o
 		})) : /* @__PURE__ */ new Map(),
-		lostData: gC({
+		lostData: LC({
 			sourceTree: n,
 			instanceTree: r,
 			matchKey: i,
@@ -59466,8 +59716,8 @@ async function bC(e, t) {
 		takeOver: a
 	};
 }
-function xC(e) {
-	let { sourceNode: t, instanceNode: n, ownership: r } = e, i = yC({
+function HC(e) {
+	let { sourceNode: t, instanceNode: n, ownership: r } = e, i = BC({
 		sourceNode: t,
 		instanceNode: n
 	});
@@ -59484,50 +59734,50 @@ function xC(e) {
 		reason: "settable-value"
 	} } : { textChange: i };
 }
-function SC(e) {
+function UC(e) {
 	let { takeOver: t, tree: n } = e;
 	if (t === "all") return {
 		all: !0,
 		ids: /* @__PURE__ */ new Set()
 	};
-	let r = new Set((t ?? []).map((e) => wC(e.element)));
+	let r = new Set((t ?? []).map((e) => GC(e.element)));
 	return {
 		all: !1,
-		ids: new Set(CC({
+		ids: new Set(WC({
 			node: n,
 			named: r,
 			within: !1
 		}))
 	};
 }
-function CC(e) {
-	let { node: t, named: n } = e, r = e.within || n.has(wC(t));
-	return [...r ? [t.id] : [], ...t.tree.flatMap((e) => CC({
+function WC(e) {
+	let { node: t, named: n } = e, r = e.within || n.has(GC(t));
+	return [...r ? [t.id] : [], ...t.tree.flatMap((e) => WC({
 		node: e,
 		named: n,
 		within: r
 	}))];
 }
-function wC(e) {
+function GC(e) {
 	return `${e.tagName}:${e.id ?? ""}`;
 }
-function TC(e) {
-	let { node: t, above: n } = e, r = t.instanceRef, i = r ? [...n, wC(r)] : n;
-	return [...t.takenOver ? i : [], ...t.children.flatMap((e) => TC({
+function KC(e) {
+	let { node: t, above: n } = e, r = t.instanceRef, i = r ? [...n, GC(r)] : n;
+	return [...t.takenOver ? i : [], ...t.children.flatMap((e) => KC({
 		node: e,
 		above: i
 	}))];
 }
-function EC(e) {
-	return e.tagName === Gf.object || e.tree.some(EC);
+function qC(e) {
+	return e.tagName === vm.object || e.tree.some(qC);
 }
-function DC(e) {
-	return e.tagName === Gf.value || e.tree.some(DC);
+function JC(e) {
+	return e.tagName === vm.value || e.tree.some(JC);
 }
-function OC(e) {
+function YC(e) {
 	let { node: t, types: n } = e;
-	if (t.tagName === Gf.value) {
-		let r = e.definition && MC({
+	if (t.tagName === vm.value) {
+		let r = e.definition && $C({
 			definition: e.definition,
 			types: n
 		});
@@ -59535,31 +59785,31 @@ function OC(e) {
 	}
 	let r = H({
 		record: t,
-		name: Ls,
+		name: Vs,
 		defaults: "none"
 	}), i = r ? {
 		kind: "logical-node",
 		id: r
-	} : e.context && kC({
+	} : e.context && XC({
 		node: t,
 		context: e.context,
 		types: n
-	}), a = t.tagName === Gf.attribute ? AC({
+	}), a = t.tagName === vm.attribute ? ZC({
 		node: t,
 		context: e.context,
 		types: n
 	}) : e.definition;
-	return t.tree.flatMap((e) => OC({
+	return t.tree.flatMap((e) => YC({
 		node: e,
 		context: i,
 		types: n,
 		definition: a
 	}));
 }
-function kC(e) {
+function XC(e) {
 	let { node: t, context: n, types: r } = e;
-	if (t.tagName !== Gf.object && t.tagName !== Gf.subInstance) return;
-	let i = jC({
+	if (t.tagName !== vm.object && t.tagName !== vm.subInstance) return;
+	let i = QC({
 		node: t,
 		context: n,
 		types: r
@@ -59569,8 +59819,8 @@ function kC(e) {
 		id: i.type
 	};
 }
-function AC(e) {
-	let { node: t, context: n, types: r } = e, i = n ? jC({
+function ZC(e) {
+	let { node: t, context: n, types: r } = e, i = n ? QC({
 		node: t,
 		context: n,
 		types: r
@@ -59582,13 +59832,13 @@ function AC(e) {
 	return {
 		...i?.definition,
 		...a ? { valKind: a } : {},
-		imported: Hn({
+		imported: Kn({
 			instance: t,
 			dataAttribute: i?.record
 		})
 	};
 }
-function jC(e) {
+function QC(e) {
 	let { node: t, context: n, types: r } = e, i = H({
 		record: t,
 		name: "name",
@@ -59596,20 +59846,20 @@ function jC(e) {
 	});
 	return i ? r.membersById.get(n.id)?.get(i) : void 0;
 }
-function MC(e) {
+function $C(e) {
 	let { definition: t, types: n } = e;
 	if (!(t.valKind === "Set" || t.imported === !0)) return;
 	let r = t.bType === "Enum" && t.type ? n.enumerationsById.get(t.type) : void 0;
 	return r ? { allowed: r } : {};
 }
-function NC(e) {
-	let { record: n, attributes: r, counterpartAttributes: i, namesFollow: a } = e, { tagName: o } = n, s = PC({
+function ew(e) {
+	let { record: n, attributes: r, counterpartAttributes: i, namesFollow: a } = e, { tagName: o } = n, s = tw({
 		tagName: o,
 		attributes: r,
 		counterpartAttributes: i,
 		retargets: e.retargets
-	}), c = Yr.get(o)?.attributes ?? [], l = Xr.get(o) ?? [], u = IC(a), d = {};
-	for (let [e, i] of Object.entries(r)) vh.has(e) || s.has(e) || l.includes(e) || e === "name" && !u || c.some((t) => t.name === e) || t({
+	}), c = $r.get(o)?.attributes ?? [], l = ei.get(o) ?? [], u = rw(a), d = {};
+	for (let [e, i] of Object.entries(r)) pf.has(e) || s.has(e) || l.includes(e) || e === "name" && !u || c.some((t) => t.name === e) || t({
 		dialecteConfig: V,
 		record: n,
 		attributeName: e,
@@ -59617,11 +59867,11 @@ function NC(e) {
 	}) || (d[e] = i);
 	return d;
 }
-function PC(e) {
+function tw(e) {
 	let { tagName: t, attributes: n, counterpartAttributes: r, retargets: i } = e, a = X.get(t) ?? [];
 	return new Set(a.flatMap((e) => {
 		let t = e.form === "path" || n[e.uuid] || r[e.uuid] ? e.names : [];
-		return i && FC({
+		return i && nw({
 			uuid: e.uuid,
 			attributes: n,
 			counterpartAttributes: r,
@@ -59629,67 +59879,230 @@ function PC(e) {
 		}) ? t : [e.uuid, ...t];
 	}));
 }
-function FC(e) {
+function nw(e) {
 	let { uuid: t, attributes: n, counterpartAttributes: r, retargets: i } = e, a = i.sourceIs === "attributes" ? n[t] : r[t], o = i.sourceIs === "attributes" ? r[t] : n[t];
 	return !!a && a !== o && i.uuids.has(a ?? "");
 }
-function IC(e) {
+function rw(e) {
 	switch (e) {
 		case "project": return !1;
 		case "source": return !0;
 		default: return l("ASSERTION_FAILED", { detail: `visibleAttributes: unhandled names rule ${String(e)}` });
 	}
 }
-async function LC(e) {
+async function iw(e, t) {
+	let n = /* @__PURE__ */ new Set();
+	for (let r of t.roots) {
+		let i = await e.any.getTree(r);
+		i && aw({
+			node: i,
+			leftOut: t.leftOut,
+			scope: n
+		});
+	}
+	return n;
+}
+function aw(e) {
+	let { node: t, leftOut: n, scope: r } = e;
+	if (n?.has(t.id)) return;
+	let i = H({
+		record: t,
+		name: "uuid",
+		defaults: "none"
+	});
+	i && r.add(i);
+	for (let e of t.tree) aw({
+		node: e,
+		leftOut: n,
+		scope: r
+	});
+}
+async function ow(e, t) {
+	let { root: n, scope: r, omit: i } = t, a = await sw(e, {
+		root: n,
+		scope: r,
+		omit: i
+	});
+	return new Set(a.map(mw));
+}
+async function sw(e, t) {
+	let { scope: n, omit: r, leftOut: i } = t, a = await e.any.getTree(t.root);
+	return a ? lw({
+		tree: a,
+		scope: n,
+		omit: r,
+		leftOut: i
+	}) : [];
+}
+function cw(e) {
+	return new Set(lw(e).map(mw));
+}
+function lw(e) {
+	let { tree: t, scope: n, omit: r, leftOut: i } = e, a = [], o = [...t.tree];
+	for (; o.length > 0;) {
+		let e = o.pop();
+		if (r?.includes(e.tagName) || i?.has(e.id)) continue;
+		o.push(...e.tree);
+		let t = uw({
+			reference: e,
+			scope: n
+		});
+		t && a.push({
+			reference: {
+				tagName: e.tagName,
+				id: e.id
+			},
+			...t
+		});
+	}
+	return a;
+}
+function uw(e) {
+	let { reference: t, scope: n } = e, r = W[t.tagName];
+	for (let e of r ?? []) {
+		let r = H({
+			record: t,
+			name: e.attribute.uuid,
+			defaults: "none"
+		}), i = H({
+			record: t,
+			name: e.attribute.path,
+			defaults: "none"
+		});
+		if (r && !n.has(r)) return i ? {
+			attribute: e.attribute.path,
+			path: i
+		} : { attribute: e.attribute.uuid };
+	}
+	return dw({ reference: t });
+}
+function dw(e) {
+	let { reference: t } = e, n = W[t.tagName];
+	for (let e of n ?? []) {
+		let n = e.target;
+		if (!pw(n)) continue;
+		let r = H({
+			record: t,
+			name: e.attribute.uuid,
+			defaults: "none"
+		}), i = H({
+			record: t,
+			name: e.attribute.path,
+			defaults: "none"
+		});
+		if (!r && i && !Xp({
+			targets: n,
+			path: i
+		})) return {
+			attribute: e.attribute.path,
+			path: i
+		};
+	}
+}
+function fw(e) {
+	let { omit: t } = e, n = [], r = [e.tree];
+	for (; r.length > 0;) {
+		let e = r.pop();
+		if (t?.includes(e.tagName)) continue;
+		r.push(...e.tree);
+		let i = dw({ reference: e });
+		i && n.push({
+			reference: {
+				tagName: e.tagName,
+				id: e.id
+			},
+			...i
+		});
+	}
+	return n;
+}
+function pw(e) {
+	return e.length === 1 && e[0] === "ConnectivityNode";
+}
+function mw(e) {
+	return e.reference.id;
+}
+async function hw(e, t) {
+	let n = await ow(e, t);
+	return t.leftOut ? new Set([...t.leftOut, ...n]) : n;
+}
+async function gw(e, t) {
+	let n = await sw(e, t);
+	return {
+		notSelected: new Set([...t.leftOut ?? [], ...n.map(mw)]),
+		referencesNotPlaced: n
+	};
+}
+function _w(e) {
+	let { told: t, referencesNotPlaced: n } = e;
+	return n.length === 0 ? t : {
+		...t,
+		referencesNotPlaced: [...t.referencesNotPlaced ?? [], ...n]
+	};
+}
+function vw(e) {
+	let { tree: t, omit: n } = e, r = fw({
+		tree: t,
+		omit: n
+	});
+	return r.length === 0 ? {
+		notSelected: e.notSelected,
+		referencesNotPlaced: r
+	} : {
+		notSelected: new Set([...e.notSelected ?? [], ...r.map(mw)]),
+		referencesNotPlaced: r
+	};
+}
+async function yw(e) {
 	let { sourceQuery: t, targetQuery: n, sourceRootRef: r, instanceRootRef: i, keepLeftoverRefs: a } = e, o = e.leftoverRefPolicy, s = e.refsAlwaysAdded ?? !1, c = e.matchKey ?? "templateUuid", u = e.removalBase ?? { kind: "lineage" }, d = e.namesFollow ?? "project", f = e.omit, p = await t.any.getTree(r);
 	p || l("ELEMENT_NOT_FOUND", { detail: "diff: source subtree not found" });
-	let { notSelected: m, referencesNotPlaced: h } = $b({
+	let { notSelected: m, referencesNotPlaced: h } = vw({
 		tree: p,
 		notSelected: e.notSelected,
 		omit: f
 	}), g = h.length > 0 ? { referencesNotPlaced: h } : {}, _ = i ? await n.any.getTree(i) : void 0;
 	if (!_) {
-		let e = zC({
+		let e = xw({
 			node: p,
 			omit: f,
 			notSelected: m
 		});
 		return {
 			root: e,
-			groups: bx(e),
-			summary: QC(e),
+			groups: Hx(e),
+			summary: Pw(e),
 			...g
 		};
 	}
 	let v = /* @__PURE__ */ new Map();
-	await Wy(n, {
+	await Rb(n, {
 		node: _,
 		index: v,
 		matchKey: c
 	});
 	let y = /* @__PURE__ */ new Set();
-	await Gy(t, {
+	await zb(t, {
 		node: p,
 		out: y
 	});
-	let b = await Fy(n, e.redirectMappings), x = GS({
+	let b = await kb(n, e.redirectMappings), x = fC({
 		sourceTree: p,
 		instanceTree: _,
 		index: v,
 		sourceUuids: y,
 		matchKey: c
-	}), S = new Map([...x.redirectedSourceUuids, ...b]), C = ix({ sourceTree: p }), w = await Iy(n, {
+	}), S = new Map([...x.redirectedSourceUuids, ...b]), C = Ex({ sourceTree: p }), w = await Ab(n, {
 		nodes: [_],
 		matchKey: c,
-		referrerTags: So
-	}), T = e.diffPolicy ?? yS({}), E = eS(), D = await bC(t, {
+		referrerTags: Eo
+	}), T = e.diffPolicy ?? BS({}), E = SS(), D = await VC(t, {
 		sourceTree: p,
 		instanceTree: _,
 		matchKey: c,
 		takeOver: T.takeOver,
 		namesFollow: d
-	}), O = "holds" in u ? u.holds : void 0, k = Yx({ root: Bx({
-		root: await RC({
+	}), O = "holds" in u ? u.holds : void 0, k = _S({ root: cS({
+		root: await bw({
 			sourceQuery: t,
 			targetQuery: n,
 			sourceNode: p,
@@ -59724,7 +60137,7 @@ async function LC(e) {
 		}),
 		instanceTree: _
 	}) });
-	_.parent && await $C({
+	_.parent && await Fw({
 		targetQuery: n,
 		parentRef: R(_.parent),
 		renamed: [{
@@ -59732,12 +60145,12 @@ async function LC(e) {
 			child: _
 		}]
 	});
-	let A = await aS(n, {
+	let A = await ES(n, {
 		sourceQuery: t,
 		sourceTree: p,
 		instanceTree: _,
 		sourceUuids: y,
-		movable: Gx({
+		movable: pS({
 			sourceTree: p,
 			omit: f,
 			notSelected: m
@@ -59746,27 +60159,27 @@ async function LC(e) {
 		removalBase: u,
 		typeComparison: E,
 		reads: e.reads
-	}), j = Dx({
+	}), j = Yx({
 		root: k,
 		scopePrefix: _.id,
 		referrers: A
-	}), ee = Rx({
+	}), ee = oS({
 		groups: j.groups,
 		instanceTree: _
 	});
 	return {
 		root: j.root,
 		groups: ee,
-		summary: QC(j.root, ...j.items),
+		summary: Pw(j.root, ...j.items),
 		...g
 	};
 }
-async function RC(e) {
+async function bw(e) {
 	let { sourceQuery: t, targetQuery: n, sourceNode: r, instanceNode: i, index: a, sourceUuids: o, keepLeftoverRefs: s, matchKey: c } = e, { removalBase: l, namesFollow: u } = e, d = e.leftoverRefPolicy, f = e.refsAlwaysAdded ?? !1, p = e.omit, m = e.withinProjectOwned ?? !1, h = e.contributeOnly ?? !1, { changes: g, typeChanges: _, kept: v, unresolvedRetargets: y } = e.skipOwnAttributes ? {
 		changes: [],
 		typeChanges: [],
 		kept: []
-	} : await KC({
+	} : await Ow({
 		sourceQuery: t,
 		targetQuery: n,
 		sourceNode: r,
@@ -59775,22 +60188,22 @@ async function RC(e) {
 		retargetUuids: e.retargetUuids,
 		typeComparison: e.typeComparison,
 		boundLogicalNodeTypes: e.diffPolicy.boundLogicalNodeTypes
-	}), { textChange: b, ...x } = e.skipOwnAttributes ? {} : xC({
+	}), { textChange: b, ...x } = e.skipOwnAttributes ? {} : HC({
 		sourceNode: r,
 		instanceNode: i,
 		ownership: e.valueOwnership
-	}), S = e.skipOwnAttributes ? [] : await uC(t, {
+	}), S = e.skipOwnAttributes ? [] : await jC(t, {
 		targetQuery: n,
 		sourceNode: r,
 		instanceNode: i
-	}), C = /* @__PURE__ */ new Set(), w = SS(), T = [], E = [];
+	}), C = /* @__PURE__ */ new Set(), w = US(), T = [], E = [];
 	for (let g of r.tree) {
-		if (p?.includes(g.tagName) || h && !ex({
+		if (p?.includes(g.tagName) || h && !Sx({
 			parentTag: r.tagName,
 			childTag: g.tagName,
 			contributedChildren: e.contributedChildren
 		})) continue;
-		let _ = await CS(t, {
+		let _ = await WS(t, {
 			targetQuery: n,
 			sourceChild: g,
 			instanceParent: i,
@@ -59811,13 +60224,13 @@ async function RC(e) {
 		if (_) {
 			let r = _.record;
 			C.add(r.id);
-			let v = m && !So.has(g.tagName) && (h || !await XC({
+			let v = m && !Eo.has(g.tagName) && (h || !await Mw({
 				sourceQuery: t,
 				targetQuery: n,
 				sourceNode: g,
 				instanceNode: r,
 				matchKey: c
-			})), y = await RC({
+			})), y = await bw({
 				sourceQuery: t,
 				targetQuery: n,
 				sourceNode: g,
@@ -59855,24 +60268,24 @@ async function RC(e) {
 				child: r
 			});
 		} else if (!e.notSelected?.has(g.id)) {
-			let t = zC({
+			let t = xw({
 				node: g,
 				omit: p,
 				notSelected: e.notSelected
 			});
-			for (let n of Ix({
+			for (let n of iS({
 				node: g,
 				index: a,
 				omit: p,
 				notSelected: e.notSelected
 			})) {
-				let r = await RC({
+				let r = await bw({
 					...e,
 					sourceNode: n.source,
 					instanceNode: n.instance,
 					skipOwnAttributes: !1
 				});
-				r.change = "moved", n.instance.parent && (r.movedFrom = R(n.instance.parent)), r.movedTo = R(n.sourceParent), t = Lx({
+				r.change = "moved", n.instance.parent && (r.movedFrom = R(n.instance.parent)), r.movedTo = R(n.sourceParent), t = aS({
 					node: t,
 					sourceId: n.source.id,
 					moved: r
@@ -59884,7 +60297,7 @@ async function RC(e) {
 			});
 		}
 	}
-	let D = await HC({
+	let D = await ww({
 		sourceQuery: t,
 		sourceNode: r,
 		byName: e.placeholderLineages.size > 0
@@ -59898,13 +60311,13 @@ async function RC(e) {
 		});
 		if (r) {
 			if (m) continue;
-			let n = Qy({
+			let n = Kb({
 				tagName: t.tagName,
 				lineage: r,
 				inSource: o.has(r),
 				removalBase: l
 			});
-			n === "removed" ? S.push(BC(t)) : n === "target-only" && GC({
+			n === "removed" ? S.push(Sw(t)) : n === "target-only" && Dw({
 				node: t,
 				out: S,
 				policy: e.diffPolicy,
@@ -59912,8 +60325,8 @@ async function RC(e) {
 			});
 			continue;
 		}
-		if (So.has(t.tagName) && !dn.has(t.tagName)) {
-			let r = s ? { sibling: !0 } : await UC({
+		if (Eo.has(t.tagName) && !fn.has(t.tagName)) {
+			let r = s ? { sibling: !0 } : await Tw({
 				targetQuery: n,
 				instanceChild: t,
 				sourceRefIdentities: D,
@@ -59922,9 +60335,9 @@ async function RC(e) {
 				placeholderLineages: e.placeholderLineages
 			}), i = r.sibling, a = i && d ? await d(t) === "removed" : !1;
 			if (i && !a) {
-				let e = VC(t);
+				let e = Cw(t);
 				r.pairedByName && (e.pairedByName = r.pairedByName), S.push(e);
-			} else $y({ tagName: t.tagName }) === "removed" ? S.push(BC(t)) : GC({
+			} else qb({ tagName: t.tagName }) === "removed" ? S.push(Sw(t)) : Dw({
 				node: t,
 				out: S,
 				policy: e.diffPolicy,
@@ -59934,10 +60347,10 @@ async function RC(e) {
 		}
 		if (!m) {
 			if (e.valueOwnership.lostData.has(t.id)) {
-				S.push(BC(t));
+				S.push(Sw(t));
 				continue;
 			}
-			GC({
+			Dw({
 				node: t,
 				out: S,
 				policy: e.diffPolicy,
@@ -59945,16 +60358,16 @@ async function RC(e) {
 			});
 		}
 	}
-	await $C({
+	await Fw({
 		targetQuery: n,
 		parentRef: R(i),
 		renamed: T
-	}), await cv(t, {
+	}), await ny(t, {
 		targetQuery: n,
 		parentRef: R(i),
 		added: E
 	});
-	let O = e.skipOwnAttributes ? {} : await ux(n, {
+	let O = e.skipOwnAttributes ? {} : await Mx(n, {
 		sourceNode: r,
 		instanceNode: i,
 		children: S,
@@ -59964,7 +60377,7 @@ async function RC(e) {
 	});
 	return {
 		change: g.length > 0 || _.length > 0 || b || O.orderChange !== void 0 ? "modified" : "unchanged",
-		tagName: Pv(r.tagName),
+		tagName: Oy(r.tagName),
 		sourceRef: R(r),
 		instanceRef: R(i),
 		attributeChanges: g.length > 0 ? g : void 0,
@@ -59977,21 +60390,21 @@ async function RC(e) {
 		children: S
 	};
 }
-function zC(e) {
-	let { node: t, omit: n, notSelected: r } = e, i = t.tree.filter((e) => !n?.includes(e.tagName) && !r?.has(e.id)).map((e) => zC({
+function xw(e) {
+	let { node: t, omit: n, notSelected: r } = e, i = t.tree.filter((e) => !n?.includes(e.tagName) && !r?.has(e.id)).map((e) => xw({
 		node: e,
 		omit: n,
 		notSelected: r
 	}));
 	return {
 		change: "added",
-		tagName: Pv(t.tagName),
+		tagName: Oy(t.tagName),
 		sourceRef: R(t),
 		children: i
 	};
 }
-function BC(e) {
-	let t = e.tree.map((e) => BC(e));
+function Sw(e) {
+	let t = e.tree.map((e) => Sw(e));
 	return {
 		change: "removed",
 		tagName: e.tagName,
@@ -59999,7 +60412,7 @@ function BC(e) {
 		children: t
 	};
 }
-function VC(e) {
+function Cw(e) {
 	return {
 		change: "unchanged",
 		tagName: e.tagName,
@@ -60007,43 +60420,43 @@ function VC(e) {
 		children: []
 	};
 }
-async function HC(e) {
+async function ww(e) {
 	let { sourceQuery: t } = e, n = {
 		uuids: /* @__PURE__ */ new Set(),
 		names: /* @__PURE__ */ new Set()
 	};
 	for (let r of e.sourceNode.tree) {
-		if (!So.has(r.tagName)) continue;
-		let i = await Ty(t, r, { side: "source" });
+		if (!Eo.has(r.tagName)) continue;
+		let i = await yb(t, r, { side: "source" });
 		if (i && n.uuids.add(i), !e.byName) continue;
-		let a = await Ay(t, r);
+		let a = await wb(t, r);
 		a && n.names.add(a);
 	}
 	return n;
 }
-async function UC(e) {
+async function Tw(e) {
 	let { targetQuery: t, instanceChild: n, sourceRefIdentities: r, matchKey: i, placeholderLineages: a } = e;
 	if (r.uuids.size === 0 && r.names.size === 0) return { sibling: !1 };
-	let o = await Ty(t, n, {
+	let o = await yb(t, n, {
 		side: "instance",
 		matchKey: i,
 		targetLineages: e.targetLineages
 	});
 	if (o && r.uuids.has(o)) return { sibling: !0 };
 	if (r.names.size === 0) return { sibling: !1 };
-	let s = await My(t, n, {
+	let s = await Eb(t, n, {
 		placeholderLineages: a,
 		targetLineages: e.targetLineages
 	});
 	if (!s) return { sibling: !1 };
-	let c = await Ay(t, n);
+	let c = await wb(t, n);
 	return !c || !r.names.has(c) ? { sibling: !1 } : {
 		sibling: !0,
 		pairedByName: s
 	};
 }
-function WC(e) {
-	let t = e.tree.map((e) => WC(e));
+function Ew(e) {
+	let t = e.tree.map((e) => Ew(e));
 	return {
 		change: "target-only",
 		tagName: e.tagName,
@@ -60051,12 +60464,12 @@ function WC(e) {
 		children: t
 	};
 }
-function GC(e) {
+function Dw(e) {
 	let { node: t, out: n, policy: r, mayBeTemplates: i } = e;
-	bS.has(t.tagName) || !i && r.consumerManagedTags.has(t.tagName) || n.push(WC(t));
+	VS.has(t.tagName) || !i && r.consumerManagedTags.has(t.tagName) || n.push(Ew(t));
 }
-async function KC(e) {
-	let { sourceQuery: t, targetQuery: n, sourceNode: r, instanceNode: i, namesFollow: a, typeComparison: o } = e, { retargetUuids: s } = e, c = await t.any.getAttributes(r), l = await n.any.getAttributes(i), u = NC({
+async function Ow(e) {
+	let { sourceQuery: t, targetQuery: n, sourceNode: r, instanceNode: i, namesFollow: a, typeComparison: o } = e, { retargetUuids: s } = e, c = await t.any.getAttributes(r), l = await n.any.getAttributes(i), u = ew({
 		record: r,
 		attributes: c,
 		counterpartAttributes: l,
@@ -60065,7 +60478,7 @@ async function KC(e) {
 			uuids: s,
 			sourceIs: "attributes"
 		} } : {}
-	}), d = NC({
+	}), d = ew({
 		record: i,
 		attributes: l,
 		counterpartAttributes: c,
@@ -60074,7 +60487,7 @@ async function KC(e) {
 			uuids: s,
 			sourceIs: "counterpart"
 		} } : {}
-	}), f = aC({
+	}), f = EC({
 		tagName: i.tagName,
 		instanceAttributes: l,
 		sourceAttributes: c,
@@ -60088,7 +60501,7 @@ async function KC(e) {
 	};
 	for (let e of new Set([...Object.keys(u), ...Object.keys(d)])) {
 		let t = d[e], n = u[e];
-		t !== n && qC({
+		t !== n && kw({
 			difference: {
 				name: e,
 				before: t,
@@ -60099,19 +60512,19 @@ async function KC(e) {
 			comparison: p
 		});
 	}
-	let m = await tS(t, {
+	let m = await CS(t, {
 		targetQuery: n,
 		sourceNode: r,
 		instanceNode: i,
 		comparison: o
 	});
-	for (let e of m) qC({
+	for (let e of m) kw({
 		difference: e,
 		owned: f,
 		listedAs: p.typeChanges,
 		comparison: p
 	});
-	let h = s ? Yy({
+	let h = s ? Ub({
 		tagName: i.tagName,
 		sourceAttributes: c,
 		instanceAttributes: l,
@@ -60119,16 +60532,16 @@ async function KC(e) {
 	}) : [];
 	return h.length > 0 && (p.unresolvedRetargets = h), p;
 }
-function qC(e) {
+function kw(e) {
 	let { difference: t, owned: n, listedAs: r, comparison: i } = e, a = n.listedAsKept.get(t.name);
 	a ? i.kept.push({
 		...t,
 		reason: a
 	}) : n.attributes.has(t.name) || r.push(t);
 }
-function JC(e) {
+function Aw(e) {
 	let { instances: t, templateRoots: n } = e, r = t.reduce((e, t) => {
-		let n = QC(t.tree);
+		let n = Pw(t.tree);
 		return {
 			added: e.added + n.added,
 			removed: e.removed + n.removed,
@@ -60147,11 +60560,11 @@ function JC(e) {
 		instances: t,
 		needsDecisions: t.some((e) => e.rootRef !== void 0 && e.groups.length > 0),
 		summary: r,
-		mappings: YC(t),
+		mappings: jw(t),
 		templateInstances: n.flatMap((e) => e.rootRef ? [e.rootRef] : [])
 	};
 }
-function YC(e) {
+function jw(e) {
 	let t = /* @__PURE__ */ new Map();
 	for (let n of e) for (let e of n.mappings) {
 		let n = t.get(e.id);
@@ -60159,14 +60572,14 @@ function YC(e) {
 	}
 	return [...t.values()];
 }
-async function XC(e) {
+async function Mw(e) {
 	let { sourceQuery: t, targetQuery: n, sourceNode: r, instanceNode: i, matchKey: a } = e, o = await t.any.getAttribute(r, { name: "uuid" });
 	return o ? await n.any.getAttribute(i, { name: a }) === o : !1;
 }
-function ZC(e) {
+function Nw(e) {
 	return e.instances.flatMap((e) => e.groups);
 }
-function QC(...e) {
+function Pw(...e) {
 	let t = {
 		added: 0,
 		removed: 0,
@@ -60181,7 +60594,7 @@ function QC(...e) {
 	for (let t of e) n(t);
 	return t;
 }
-async function $C(e) {
+async function Fw(e) {
 	let { targetQuery: t, parentRef: n } = e, r = e.renamed.flatMap(({ node: e, child: t }) => {
 		let n = e.attributeChanges?.find((e) => e.name === "name");
 		return n?.after ? [{
@@ -60192,19 +60605,79 @@ async function $C(e) {
 		}] : [];
 	});
 	if (r.length === 0) return;
-	let i = await Jh(t, {
+	let i = await Uf(t, {
 		parentRef: n,
 		renames: r
 	});
 	for (let [e, { change: t }] of r.entries()) t.after = i[e];
 }
-async function ew(e, t) {
+function Iw(e) {
+	return { refused: e };
+}
+var Lw = {
+	fsd: "Function",
+	asd: "Application"
+}, Rw = {
+	levels: [],
+	redirects: []
+};
+new Set(Object.values(Lw));
+var zw = "outside-references:";
+async function Bw(e) {
+	if (e.scenario !== "copy") return;
+	let [{ id: t }, { id: n }] = await Promise.all([e.query.getDocumentInfo(), e.sourceQuery.getDocumentInfo()]);
+	return t === n ? "same-document" : "other-document";
+}
+function Vw(e) {
+	return e.tagName === "Function" || e.tagName === "SubFunction" ? "SubFunction" : "Function";
+}
+var Hw = ["FunctionCategory"], Uw = ["AllocationRole"], Ww = [...Hw, ...Uw], Gw = {
+	FunctionCategory: "FunctionCatRef",
+	AllocationRole: "FunctionRef"
+};
+async function Kw(e, t) {
+	let { primaryRef: n, leftOut: r } = t, i = t.containers ?? Hw, a = await e.getRecord(n), { SubFunction: o = [] } = await e.findDescendants(n, { collect: "SubFunction" }), s = [a, ...o].flatMap(function(e) {
+		let t = e ? H({
+			record: e,
+			name: "uuid"
+		}) : void 0;
+		return t ? [t] : [];
+	});
+	if (s.length === 0) return [];
+	let c = [await qw(e, {
+		container: "FunctionCategory",
+		containers: i,
+		uuids: s
+	}), await qw(e, {
+		container: "AllocationRole",
+		containers: i,
+		uuids: s
+	})].flat().filter((e) => !r?.has(e.id)), l = c.length > 0 ? await e.any.findAncestorsOfEach(c) : [], u = new Set(i), d = /* @__PURE__ */ new Map();
+	for (let e of l) {
+		let t = e.find(function(e) {
+			return u.has(e.tagName);
+		});
+		t && !d.has(t.id) && d.set(t.id, t);
+	}
+	return (await Vy(e, { records: [...d.values()] })).map(function(e) {
+		return R(e);
+	});
+}
+async function qw(e, t) {
+	let { container: n, containers: r, uuids: i } = t;
+	return r.includes(n) ? e.any.findByAttributes({
+		tagName: Gw[n],
+		attributes: { functionUuid: i }
+	}) : [];
+}
+var Jw = [...gn, ..._n];
+async function Yw(e, t) {
 	let { sourceQuery: n, sourceChild: r, instanceParent: i } = t, a = r.parent;
-	if (!a || !Mn(a.tagName)) return R(i);
+	if (!a || !In(a.tagName)) return R(i);
 	let o = await n.any.getRecord(a);
-	if (!o || !Nn({ record: o })) return R(i);
+	if (!o || !Ln({ record: o })) return R(i);
 	let s = await n.any.getAttributes(o);
-	return await tw(e, {
+	return await Xw(e, {
 		instanceParent: i,
 		tagName: a.tagName,
 		type: s.type
@@ -60213,22 +60686,22 @@ async function ew(e, t) {
 		attributes: s
 	});
 }
-async function tw(e, t) {
+async function Xw(e, t) {
 	let { instanceParent: n, tagName: r, type: i } = t, a = (await e.any.getRecord(n))?.children.filter((e) => e.tagName === r) ?? [], o = await e.any.getRecords(a);
-	for (let e of o) if (!(!e || !Nn({ record: e })) && H({
+	for (let e of o) if (!(!e || !Ln({ record: e })) && H({
 		record: e,
 		name: "type",
 		defaults: "none"
 	}) === (i ?? "")) return e;
 }
-async function nw(e, t) {
+async function Zw(e, t) {
 	let { redirectMappings: n, ...r } = t, { cloneMappings: i } = r;
-	switch (await M_(e, r.mode === "copy" ? {
+	switch (await Ev(e, r.mode === "copy" ? {
 		cloneMappings: i,
 		mode: "keep"
 	} : r), r.mode) {
 		case "keep":
-			await L_(e, { cloneMappings: i }), n?.length && await es(e, {
+			await jv(e, { cloneMappings: i }), n?.length && await is(e, {
 				cloneMappings: i,
 				redirectMappings: n
 			});
@@ -60236,7 +60709,7 @@ async function nw(e, t) {
 		case "strip":
 		case "stamp-template":
 		case "copy":
-			await es(e, {
+			await is(e, {
 				cloneMappings: i,
 				redirectMappings: n
 			});
@@ -60244,46 +60717,46 @@ async function nw(e, t) {
 		default: l("ASSERTION_FAILED", { detail: `finalizeClonedIdentity: unhandled identity mode ${String(r)}` });
 	}
 }
-async function rw(e, t) {
+async function Qw(e, t) {
 	let { sourceQuery: n, sourceRootRef: r, instanceRootRef: i, accepted: a, overrides: o, keepNameTypesFrom: s, matchKey: c, identityMode: l, bumpsCollisions: u, omit: d } = t, f = t.contributeOnly ?? !1, p = f || (t.keepLeftoverRefs ?? !1), m = f || (t.instanceRootIsProjectOwned ?? !1), h = [], g = [], _ = await n.any.getTree(r), v = await e.any.getTree(i);
 	if (!_ || !v) return {
 		cloneMappings: h,
 		landedOn: g
 	};
-	let { notSelected: y } = $b({
+	let { notSelected: y } = vw({
 		tree: _,
 		notSelected: t.notSelected,
 		omit: d
 	}), b = /* @__PURE__ */ new Map();
-	await Wy(e, {
+	await Rb(e, {
 		node: v,
 		index: b,
 		matchKey: c
 	});
 	let x = /* @__PURE__ */ new Set();
-	await Gy(n, {
+	await zb(n, {
 		node: _,
 		out: x
 	});
-	let S = await Fy(e, t.redirectMappings), C = GS({
+	let S = await kb(e, t.redirectMappings), C = fC({
 		sourceTree: _,
 		instanceTree: v,
 		index: b,
 		sourceUuids: x,
 		matchKey: c
-	}), w = new Map([...C.redirectedSourceUuids, ...S]), T = ix({ sourceTree: _ }), E = await Iy(e, {
+	}), w = new Map([...C.redirectedSourceUuids, ...S]), T = Ex({ sourceTree: _ }), E = await Ab(e, {
 		nodes: [v],
 		matchKey: c,
-		referrerTags: So
+		referrerTags: Eo
 	}), D = {
-		comparison: eS(),
+		comparison: SS(),
 		followers: []
-	}, O = await aS(e, {
+	}, O = await ES(e, {
 		sourceQuery: n,
 		sourceTree: _,
 		instanceTree: v,
 		sourceUuids: x,
-		movable: Gx({
+		movable: pS({
 			sourceTree: _,
 			omit: d,
 			notSelected: y
@@ -60291,15 +60764,15 @@ async function rw(e, t) {
 		matchKey: c,
 		removalBase: t.removalBase,
 		typeComparison: D.comparison
-	}), k = px(), A = await hS(e, {
+	}), k = Fx(), A = await IS(e, {
 		referrers: O,
 		accepted: a
 	});
 	k.defer(A.confRevBumps);
-	let j = pw({
+	let j = cT({
 		accepted: a,
 		ids: A.cleared
-	}), ee = await bC(n, {
+	}), ee = await VC(n, {
 		sourceTree: _,
 		instanceTree: v,
 		matchKey: c,
@@ -60307,7 +60780,7 @@ async function rw(e, t) {
 		namesFollow: t.namesFollow
 	}), te = "holds" in t.removalBase ? t.removalBase.holds : void 0;
 	if (!m) {
-		let r = await uw(e, {
+		let r = await aT(e, {
 			sourceQuery: n,
 			instanceRecord: v,
 			sourceNode: _,
@@ -60318,15 +60791,15 @@ async function rw(e, t) {
 			typeFollowing: D,
 			valueOwnership: ee
 		});
-		await fC(e, {
+		await NC(e, {
 			sourceQuery: n,
 			sourceNode: _,
 			instanceRecord: v,
 			accepted: a
-		}), r && u && await Rh(e, { ref: R(v) });
+		}), r && u && await Nf(e, { ref: R(v) });
 	}
 	let ne = [], re = [];
-	return await aw(e, {
+	return await eT(e, {
 		sourceQuery: n,
 		sourceNode: _,
 		instanceParent: v,
@@ -60361,7 +60834,7 @@ async function rw(e, t) {
 		landedOn: g,
 		sourceIsProject: t.sourceIsProject ?? !1,
 		moves: re
-	}), await Wx(e, { moves: re }), t.beforeRemovals && await t.beforeRemovals({ added: h }), m || await cw(e, {
+	}), await fS(e, { moves: re }), t.beforeRemovals && await t.beforeRemovals({ added: h }), m || await rT(e, {
 		instanceNode: v,
 		sourceUuids: x,
 		movedIds: new Set(re.map((e) => e.instance.id)),
@@ -60370,31 +60843,31 @@ async function rw(e, t) {
 		matchKey: c,
 		removalBase: t.removalBase,
 		omit: d
-	}), await cx(e, { bumps: k.list() }), D.followers.length > 0 && await vg(e, {
+	}), await Ax(e, { bumps: k.list() }), D.followers.length > 0 && await rv(e, {
 		sourceQuery: n,
 		records: [],
 		followers: D.followers,
 		keepNameTypesFrom: s
-	}), await iw(e, { pending: ne }), {
-		cloneMappings: mx({
+	}), await $w(e, { pending: ne }), {
+		cloneMappings: Ix({
 			mappings: h,
 			movedIds: k.movedIds()
 		}),
 		landedOn: g
 	};
 }
-async function iw(e, t) {
-	for (let n of t.pending) await e.getRecord(n.ref) && await Gh(e, n);
+async function $w(e, t) {
+	for (let n of t.pending) await e.getRecord(n.ref) && await Bf(e, n);
 }
-async function aw(e, t) {
-	let { sourceQuery: n, sourceNode: r, instanceParent: i, index: a, accepted: o, overrides: s, keepNameTypesFrom: c, matchKey: u, identityMode: d, bumpsCollisions: f, namesFollow: p, omit: m, added: h, pendingCollisions: g, redirectedSourceUuids: _, keepLeftoverRefs: v, withinProjectOwned: y } = t, b = /* @__PURE__ */ new Set(), x = SS(), S = /* @__PURE__ */ new Map(), C = [], w = [];
+async function eT(e, t) {
+	let { sourceQuery: n, sourceNode: r, instanceParent: i, index: a, accepted: o, overrides: s, keepNameTypesFrom: c, matchKey: u, identityMode: d, bumpsCollisions: f, namesFollow: p, omit: m, added: h, pendingCollisions: g, redirectedSourceUuids: _, keepLeftoverRefs: v, withinProjectOwned: y } = t, b = /* @__PURE__ */ new Set(), x = US(), S = /* @__PURE__ */ new Map(), C = [], w = [];
 	for (let C of r.tree) {
-		if (m?.includes(C.tagName) || t.contributeOnly && !ex({
+		if (m?.includes(C.tagName) || t.contributeOnly && !Sx({
 			parentTag: r.tagName,
 			childTag: C.tagName,
 			contributedChildren: t.contributedChildren
 		})) continue;
-		let T = await CS(n, {
+		let T = await WS(n, {
 			targetQuery: e,
 			sourceChild: C,
 			instanceParent: i,
@@ -60414,20 +60887,20 @@ async function aw(e, t) {
 		});
 		if (T) {
 			let r = T.record;
-			b.add(r.id), S.set(C.id, r.id), T.pairedByKey !== void 0 && u === "templateUuid" && (!o || o.instanceIds.has(r.id)) && await fw(e, {
+			b.add(r.id), S.set(C.id, r.id), T.pairedByKey !== void 0 && u === "templateUuid" && (!o || o.instanceIds.has(r.id)) && await sT(e, {
 				sourceChild: C,
 				matched: r
-			}), t.contributeOnly && await ow(e, {
+			}), t.contributeOnly && await tT(e, {
 				sourceQuery: n,
 				sourceChild: C,
 				match: T,
 				landedOn: t.landedOn
-			}), t.contributeOnly || y && !So.has(C.tagName) && !await sw(e, {
+			}), t.contributeOnly || y && !Eo.has(C.tagName) && !await nT(e, {
 				sourceQuery: n,
 				sourceNode: C,
 				matched: r,
 				matchKey: u
-			}) || (await uw(e, {
+			}) || (await aT(e, {
 				sourceQuery: n,
 				instanceRecord: r,
 				sourceNode: C,
@@ -60437,12 +60910,12 @@ async function aw(e, t) {
 				retargetUuids: t.retargetUuids,
 				typeFollowing: t.typeFollowing,
 				valueOwnership: t.valueOwnership
-			}) && w.push(r), await fC(e, {
+			}) && w.push(r), await NC(e, {
 				sourceQuery: n,
 				sourceNode: C,
 				instanceRecord: r,
 				accepted: o
-			})), await aw(e, {
+			})), await eT(e, {
 				sourceQuery: n,
 				sourceNode: C,
 				instanceParent: r,
@@ -60484,16 +60957,16 @@ async function aw(e, t) {
 			continue;
 		}
 		if (t.notSelected?.has(C.id) || o && !o.sourceIds.has(C.id)) continue;
-		let E = await ew(e, {
+		let E = await Yw(e, {
 			sourceQuery: n,
 			sourceChild: C,
 			instanceParent: i
-		}), D = Ix({
+		}), D = iS({
 			node: C,
 			index: a,
 			omit: m,
 			notSelected: t.notSelected
-		}), O = D.length > 0 ? new Set([...t.notSelected ?? [], ...D.map((e) => e.source.id)]) : t.notSelected, { cloneMappings: k } = await Wv(e, {
+		}), O = D.length > 0 ? new Set([...t.notSelected ?? [], ...D.map((e) => e.source.id)]) : t.notSelected, { cloneMappings: k } = await Ry(e, {
 			sourceQuery: n,
 			ref: R(C),
 			targetParent: R(E),
@@ -60506,7 +60979,7 @@ async function aw(e, t) {
 			if (o && !o.sourceIds.has(r.source.id)) continue;
 			let i = k.find((e) => e.source.id === r.sourceParent.id)?.target;
 			if (!i) return l("ASSERTION_FAILED", { detail: `the move of ${r.instance.tagName} "${r.instance.id}" found no clone of its new parent ${r.sourceParent.tagName} "${r.sourceParent.id}"` });
-			await uw(e, {
+			await aT(e, {
 				sourceQuery: n,
 				instanceRecord: r.instance,
 				sourceNode: r.source,
@@ -60516,12 +60989,12 @@ async function aw(e, t) {
 				retargetUuids: t.retargetUuids,
 				typeFollowing: t.typeFollowing,
 				valueOwnership: t.valueOwnership
-			}), await fC(e, {
+			}), await NC(e, {
 				sourceQuery: n,
 				sourceNode: r.source,
 				instanceRecord: r.instance,
 				accepted: o
-			}), await aw(e, {
+			}), await eT(e, {
 				...t,
 				sourceNode: r.source,
 				instanceParent: r.instance
@@ -60530,13 +61003,13 @@ async function aw(e, t) {
 				parent: i
 			});
 		}
-		h.push(...k), d && await nw(e, {
+		h.push(...k), d && await Zw(e, {
 			cloneMappings: k,
 			mode: d
 		});
 		let A = k.find((e) => e.source.id === C.id);
 		if (A) {
-			let t = R(i), n = f ? await Rh(e, {
+			let t = R(i), n = f ? await Nf(e, {
 				ref: A.target,
 				parentRef: t,
 				overrides: s?.get(C.id)
@@ -60547,16 +61020,16 @@ async function aw(e, t) {
 			});
 		}
 	}
-	for (let t of f ? w : []) await Rh(e, { ref: R(t) });
+	for (let t of f ? w : []) await Nf(e, { ref: R(t) });
 	for (let n of i.tree) if (!b.has(n.id) && !m?.includes(n.tagName) && !await e.any.getAttribute(n, { name: u })) {
-		if (So.has(n.tagName) && !dn.has(n.tagName) && $y({ tagName: n.tagName }) === "removed") {
+		if (Eo.has(n.tagName) && !fn.has(n.tagName) && qb({ tagName: n.tagName }) === "removed") {
 			if (v && !o || o && !o.instanceIds.has(n.id)) continue;
 		} else if (t.valueOwnership.lostData.has(n.id)) {
 			if (o && !o.instanceIds.has(n.id)) continue;
 		} else if (!o || !o.instanceIds.has(n.id)) continue;
 		await e.any.getRecord(n) && (await e.any.delete(n), C.push(n.tagName));
 	}
-	t.contributeOnly || await dx(e, {
+	t.contributeOnly || await Nx(e, {
 		sourceNode: r,
 		instanceParent: i,
 		pairs: S,
@@ -60569,20 +61042,20 @@ async function aw(e, t) {
 		templateBlocks: t.templateBlocks
 	});
 }
-async function ow(e, t) {
+async function tT(e, t) {
 	let { sourceQuery: n, sourceChild: r, match: i, landedOn: a } = t, o = await n.any.getAttribute(r, { name: "uuid" });
 	o && await e.any.getAttribute(i.record, { name: "uuid" }) !== o && a.push({
 		sourceUuid: o,
 		target: R(i.record)
 	});
 }
-async function sw(e, t) {
+async function nT(e, t) {
 	let { sourceQuery: n, sourceNode: r, matched: i, matchKey: a } = t, o = await n.any.getAttribute(r, { name: "uuid" });
 	return o ? await e.any.getAttribute(i, { name: a }) === o : !1;
 }
-async function cw(e, t) {
+async function rT(e, t) {
 	let { instanceNode: n, sourceUuids: r, accepted: i, matchKey: a, removalBase: o, omit: s } = t, c = [];
-	await lw(e, {
+	await iT(e, {
 		node: n,
 		sourceUuids: r,
 		pairedByKey: t.pairedByKey,
@@ -60595,33 +61068,33 @@ async function cw(e, t) {
 	});
 	for (let t of c) await e.any.getRecord(t) && await e.any.delete(t);
 }
-async function lw(e, t) {
+async function iT(e, t) {
 	let { node: n, sourceUuids: r, accepted: i, matchKey: a, removalBase: o, omit: s, movedIds: c, out: l } = t;
 	if (s?.includes(n.tagName)) return;
-	let u = await e.any.getAttribute(n, { name: a }), d = u ? Qy({
+	let u = await e.any.getAttribute(n, { name: a }), d = u ? Kb({
 		tagName: n.tagName,
 		lineage: u,
 		inSource: r.has(u) || t.pairedByKey.has(n.id),
 		removalBase: o
-	}) : "still-held", f = d === "still-held" ? n.tree : Jx({
+	}) : "still-held", f = d === "still-held" ? n.tree : gS({
 		node: n,
 		picks: (e) => c.has(e.id)
 	});
-	d !== "still-held" && eb({
+	d !== "still-held" && Jb({
 		change: d,
 		id: n.id,
 		accepted: i
 	}) && l.push(n);
-	for (let n of f) await lw(e, {
+	for (let n of f) await iT(e, {
 		...t,
 		node: n
 	});
 }
-async function uw(e, t) {
+async function aT(e, t) {
 	let { sourceQuery: n, instanceRecord: r, sourceNode: i, accepted: a, overrides: o, namesFollow: s } = t, { retargetUuids: c } = t;
 	if (a && !a.sourceIds.has(i.id)) return !1;
 	let l = await n.any.getAttributes(i), u = await e.any.getAttributes(r), d = {
-		...NC({
+		...ew({
 			record: i,
 			attributes: l,
 			counterpartAttributes: u,
@@ -60632,7 +61105,7 @@ async function uw(e, t) {
 			} } : {}
 		}),
 		...o?.get(i.id)
-	}, f = NC({
+	}, f = ew({
 		record: r,
 		attributes: u,
 		counterpartAttributes: l,
@@ -60641,7 +61114,7 @@ async function uw(e, t) {
 			uuids: c,
 			sourceIs: "counterpart"
 		} } : {}
-	}), p = aC({
+	}), p = EC({
 		tagName: r.tagName,
 		instanceAttributes: u,
 		sourceAttributes: l,
@@ -60652,7 +61125,7 @@ async function uw(e, t) {
 		let t = e in d ? d[e] : l[e];
 		p.attributes.has(e) || f[e] !== t && (m[e] = t);
 	}
-	let { textChange: h } = xC({
+	let { textChange: h } = HC({
 		sourceNode: i,
 		instanceNode: r,
 		ownership: t.valueOwnership
@@ -60660,7 +61133,7 @@ async function uw(e, t) {
 	return (g || h) && await e.any.update(r, {
 		...g ? { attributes: m } : {},
 		...h ? { value: i.value } : {}
-	}), await dw(e, {
+	}), await oT(e, {
 		sourceQuery: n,
 		instanceRecord: r,
 		sourceNode: i,
@@ -60668,9 +61141,9 @@ async function uw(e, t) {
 		typeFollowing: t.typeFollowing
 	}), "name" in m;
 }
-async function dw(e, t) {
+async function oT(e, t) {
 	let { sourceQuery: n, instanceRecord: r, sourceNode: i, accepted: a, typeFollowing: o } = t;
-	a && !a.typeChangeIds.has(i.id) || (await tS(n, {
+	a && !a.typeChangeIds.has(i.id) || (await CS(n, {
 		targetQuery: e,
 		sourceNode: i,
 		instanceNode: r,
@@ -60680,7 +61153,7 @@ async function dw(e, t) {
 		target: R(r)
 	});
 }
-async function fw(e, t) {
+async function sT(e, t) {
 	let n = H({
 		record: t.sourceChild,
 		name: "uuid",
@@ -60688,20 +61161,20 @@ async function fw(e, t) {
 	});
 	n && await e.any.update(t.matched, { attributes: { templateUuid: n } });
 }
-function pw(e) {
+function cT(e) {
 	let { accepted: t, ids: n } = e;
 	return !t || n.size === 0 ? t : {
 		...t,
 		instanceIds: new Set([...t.instanceIds].filter((e) => !n.has(e)))
 	};
 }
-async function mw(e, t) {
-	let { sourceQuery: n, source: r, target: i } = t, a = await Xb(n, {
+async function lT(e, t) {
+	let { sourceQuery: n, source: r, target: i } = t, a = await hw(n, {
 		root: r,
 		scope: t.scope,
 		leftOut: t.leftOut,
 		omit: t.omit
-	}), { cloneMappings: o, landedOn: s } = await rw(e, {
+	}), { cloneMappings: o, landedOn: s } = await Qw(e, {
 		sourceQuery: n,
 		sourceRootRef: r,
 		instanceRootRef: i,
@@ -60726,15 +61199,15 @@ async function mw(e, t) {
 		}] : [], ...s]
 	};
 }
-async function hw(e, t) {
-	let { sourceQuery: n, source: r, target: i } = t, { notSelected: a, referencesNotPlaced: o } = await Zb(n, {
+async function uT(e, t) {
+	let { sourceQuery: n, source: r, target: i } = t, { notSelected: a, referencesNotPlaced: o } = await gw(n, {
 		root: r,
 		scope: t.scope,
 		leftOut: t.leftOut,
 		omit: t.omit
 	});
-	return Qb({
-		told: await LC({
+	return _w({
+		told: await yw({
 			sourceQuery: n,
 			targetQuery: e,
 			sourceRootRef: r,
@@ -60753,11 +61226,11 @@ async function hw(e, t) {
 			placeholderLineages: t.placeholderLineages,
 			sourceIsProject: t.sourceIsProject
 		}),
-		referencesNotPlaced: t.sourceIsProject === !0 && r.id === i.id ? [] : o
+		referencesNotPlaced: t.sameDocument === !0 && r.id === i.id ? [] : o
 	});
 }
-async function gw(e, t) {
-	let { sourceQuery: n, scopeRef: r, targetParent: i, leftOut: a } = t, o = t.placementLevels ?? await _w(e, {
+async function dT(e, t) {
+	let { sourceQuery: n, scopeRef: r, targetParent: i, leftOut: a } = t, o = t.placementLevels ?? await fT(e, {
 		sourceQuery: n,
 		scopeRef: r,
 		targetParent: i
@@ -60775,13 +61248,13 @@ async function gw(e, t) {
 			continue;
 		}
 		if (r.context ? !f : a?.has(o.id)) continue;
-		let g = p && s.get(p) || r.parentTarget || i, _ = await Sw(e, {
+		let g = p && s.get(p) || r.parentTarget || i, _ = await _T(e, {
 			sourceQuery: n,
 			source: o,
 			parentTarget: g,
 			name: h
 		});
-		t.placementLevels && await qh(e, {
+		t.placementLevels && await Hf(e, {
 			ref: _,
 			parentRef: g
 		}), s.set(o.id, _), c.add(o.id);
@@ -60791,7 +61264,7 @@ async function gw(e, t) {
 			target: _
 		});
 	}
-	let p = await zb(n, {
+	let p = await iw(n, {
 		roots: [r],
 		leftOut: a
 	}), m = new Set([...p, ...t.implementationUuids ?? []]);
@@ -60799,26 +61272,26 @@ async function gw(e, t) {
 		if (!c.has(r.id) && !l.has(r.id)) continue;
 		let i = s.get(r.id);
 		if (!i) continue;
-		let o = await mw(e, {
+		let o = await lT(e, {
 			sourceQuery: n,
 			source: r,
 			target: i,
 			scope: m,
-			omit: Rb,
+			omit: Jw,
 			leftOut: a,
 			matchKey: t.matchKey ?? "templateUuid"
 		});
 		u.push(...o.cloneMappings), d.push(...o.redirectMappings.filter((e) => e.target.id !== i.id));
 	}
 	return {
-		structure: await Cw(e, n, r, s),
+		structure: await vT(e, n, r, s),
 		frameIndex: s,
 		cloneMappings: u,
 		redirectMappings: d
 	};
 }
-async function _w(e, t) {
-	let { sourceQuery: n, scopeRef: r, targetParent: i } = t, a = await bw(n, r), o = await vw(n, r), s = await yw(e, i), c = [];
+async function fT(e, t) {
+	let { sourceQuery: n, scopeRef: r, targetParent: i } = t, a = await hT(n, r), o = await pT(n, r), s = await mT(e, i), c = [];
 	for (let e of a) {
 		let t = e.id;
 		if (!t) continue;
@@ -60843,44 +61316,44 @@ async function _w(e, t) {
 	}
 	return c;
 }
-async function vw(e, t) {
+async function pT(e, t) {
 	let n = await e.findAncestors(t, { stopAtTagName: "Substation" }), r = /* @__PURE__ */ new Set();
 	for (let e of n) K(e.tagName) && e.id && e.id !== t.id && r.add(e.id);
 	return r;
 }
-async function yw(e, t) {
+async function mT(e, t) {
 	let n = await e.getRecord(t);
 	if (!n) return {};
 	let r = await e.findAncestors(t, { stopAtTagName: "Substation" }), i = {};
 	for (let e of [n, ...r]) K(e.tagName) && (i[e.tagName] = e);
 	return i;
 }
-async function bw(e, t) {
+async function hT(e, t) {
 	let n = [], r = (await e.findAncestors(t, { stopAtTagName: "Substation" })).filter((e) => K(e.tagName) && e.id !== t.id).reverse();
 	for (let e of r) n.push({
 		tagName: e.tagName,
 		id: e.id
 	});
 	n.push(t);
-	let i = hn, a = i.indexOf(t.tagName), o = i.length - 1 - a, s = a >= 0 && o > 0 ? await e.any.getTree(t, { depth: o }) : void 0;
-	for (let e of i) s && n.push(...xw({
+	let i = gn, a = i.indexOf(t.tagName), o = i.length - 1 - a, s = a >= 0 && o > 0 ? await e.any.getTree(t, { depth: o }) : void 0;
+	for (let e of i) s && n.push(...gT({
 		node: s,
 		tagName: e
 	}));
 	return n;
 }
-function xw(e) {
+function gT(e) {
 	let { node: t, tagName: n } = e;
 	return t.tree.flatMap(function(e) {
 		if (!K(e.tagName)) return [];
-		let t = xw({
+		let t = gT({
 			node: e,
 			tagName: n
 		});
 		return e.tagName === n ? [R(e), ...t] : t;
 	});
 }
-async function Sw(e, t) {
+async function _T(e, t) {
 	let { sourceQuery: n, source: r, parentTarget: i, name: a } = t, o = await n.any.getRecord(r), s = [];
 	for (let e of o?.attributes ?? []) e.name !== "uuid" && (a && e.name === "name" || s.push(e));
 	return a && s.push({
@@ -60891,7 +61364,7 @@ async function Sw(e, t) {
 		attributes: s
 	}));
 }
-async function Cw(e, t, n, r) {
+async function vT(e, t, n, r) {
 	let i = [n, ...await t.findAncestors(n, { stopAtTagName: "Substation" })], a = {};
 	for (let t of i) {
 		if (!K(t.tagName) || !t.id) continue;
@@ -60902,24 +61375,24 @@ async function Cw(e, t, n, r) {
 	}
 	return a;
 }
-async function ww(e, t) {
-	let { sourceQuery: n, scopeRef: r, anchor: i, decisionMappings: a, leftOut: o } = t, s = await bw(n, r), c = await vw(n, r);
+async function yT(e, t) {
+	let { sourceQuery: n, scopeRef: r, anchor: i, decisionMappings: a, leftOut: o } = t, s = await hT(n, r), c = await pT(n, r);
 	t.rootIsContext && r.id && c.add(r.id);
-	let l = await jv(e, i), [u] = await e.getRecordsByTagName("SCL"), d = [];
+	let l = await Ty(e, i), [u] = await e.getRecordsByTagName("SCL"), d = [];
 	for (let t of s) {
 		let r = t.id;
 		if (!r || !K(t.tagName) || o?.has(r)) continue;
 		let i = {
 			...t,
 			id: r
-		}, s = await Tw({
+		}, s = await bT({
 			sourceQuery: n,
 			sourceRef: i,
 			levels: d
 		}), f = c.has(r);
 		if (s?.undecided) {
 			d.push({
-				...Aw({
+				...TT({
 					sourceRef: i,
 					ambiguous: !1
 				}),
@@ -60933,10 +61406,10 @@ async function ww(e, t) {
 			sourceRef: i,
 			parentTarget: s ? s.resolved.existing && R(s.resolved.existing) : R(u),
 			decision: a?.get(r)
-		}, m = f ? await Ew(e, {
+		}, m = f ? await xT(e, {
 			...p,
 			anchorChain: l
-		}) : await Dw(e, p);
+		}) : await ST(e, p);
 		d.push({
 			...m,
 			context: f,
@@ -60945,55 +61418,55 @@ async function ww(e, t) {
 	}
 	return d;
 }
-async function Tw(e) {
+async function bT(e) {
 	let { sourceQuery: t, sourceRef: n, levels: r } = e, i = await t.findAncestors(n, { stopAtTagName: "Substation" });
 	for (let e of i) {
 		let t = r.find((t) => t.sourceRef.id === e.id);
 		if (t) return t;
 	}
 }
-async function Ew(e, t) {
-	let { sourceRef: n, parentTarget: r, decision: i, anchorChain: a } = t, o = await Ow(e, t);
+async function xT(e, t) {
+	let { sourceRef: n, parentTarget: r, decision: i, anchorChain: a } = t, o = await CT(e, t);
 	if (o) return o;
-	if (i || !r) return jw({
+	if (i || !r) return ET({
 		...t,
 		ambiguous: !1
 	});
 	let s = await e.any.getChildren(r, n.tagName), c = a[n.tagName], l = c && s.find((e) => e.id === c.id);
-	return l ? kw({
+	return l ? wT({
 		...t,
 		existing: l,
 		reason: "anchor"
-	}) : s.length === 1 ? kw({
+	}) : s.length === 1 ? wT({
 		...t,
 		existing: s[0],
 		reason: "only"
-	}) : s.length > 1 ? Aw({
+	}) : s.length > 1 ? TT({
 		sourceRef: n,
 		parentTarget: r,
 		ambiguous: !0
-	}) : jw({
+	}) : ET({
 		...t,
 		ambiguous: !1
 	});
 }
-async function Dw(e, t) {
-	return await Ow(e, t) || jw({
+async function ST(e, t) {
+	return await CT(e, t) || ET({
 		...t,
 		ambiguous: !1
 	});
 }
-async function Ow(e, t) {
+async function CT(e, t) {
 	let { decision: n } = t;
 	if (!n || !("existing" in n)) return;
 	let r = t.read ? t.read.existing : await e.any.getRecord(n.existing);
-	if (r) return kw({
+	if (r) return wT({
 		...t,
 		existing: r,
 		reason: "decision"
 	});
 }
-function kw(e) {
+function wT(e) {
 	let { sourceRef: t, parentTarget: n, existing: r, reason: i } = e;
 	return {
 		sourceRef: t,
@@ -61009,7 +61482,7 @@ function kw(e) {
 		undecided: !1
 	};
 }
-function Aw(e) {
+function TT(e) {
 	let { sourceRef: t, parentTarget: n, ambiguous: r } = e;
 	return {
 		sourceRef: t,
@@ -61024,7 +61497,7 @@ function Aw(e) {
 		undecided: !0
 	};
 }
-async function jw(e) {
+async function ET(e) {
 	let { sourceQuery: t, sourceRef: n, parentTarget: r, decision: i, ambiguous: a } = e, o = i && "create" in i ? i.create.name : void 0, s = await t.any.getAttribute(n, { name: "name" }), c = s === "TEMPLATE" ? n.tagName : s, l = o ?? c ?? n.tagName;
 	return {
 		sourceRef: n,
@@ -61040,16 +61513,16 @@ async function jw(e) {
 		undecided: !1
 	};
 }
-var Mw = hn;
-async function Nw(e, t) {
+var DT = gn;
+async function OT(e, t) {
 	let { sourceQuery: n, primaryRefs: r, anchor: i, decisionMappings: a } = t;
-	if (t.levels === "source") return { levels: await Iw(e, t) };
-	let o = await jv(e, i), s = Pw(Object.keys(o)), c = /* @__PURE__ */ new Map(), l = -1;
+	if (t.levels === "source") return { levels: await jT(e, t) };
+	let o = await Ty(e, i), s = kT(Object.keys(o)), c = /* @__PURE__ */ new Map(), l = -1;
 	for (let t of r) {
-		let r = Pw((await n.findAncestors(t, { stopAtTagName: "Substation" })).map((e) => e.tagName));
+		let r = kT((await n.findAncestors(t, { stopAtTagName: "Substation" })).map((e) => e.tagName));
 		if (r <= s) continue;
 		l = Math.max(l, r);
-		let o = await ww(e, {
+		let o = await yT(e, {
 			sourceQuery: n,
 			scopeRef: t,
 			anchor: i,
@@ -61058,21 +61531,21 @@ async function Nw(e, t) {
 		for (let e of o) c.set(e.sourceRef.id, e);
 	}
 	return c.size === 0 ? { levels: [] } : {
-		levels: [...c.values()].sort(Fw),
+		levels: [...c.values()].sort(AT),
 		offLevel: {
-			templateLevel: Mw[l],
-			startedFrom: Mw[s]
+			templateLevel: DT[l],
+			startedFrom: DT[s]
 		}
 	};
 }
-function Pw(e) {
-	return Math.max(-1, ...e.map((e) => Mw.indexOf(e)));
+function kT(e) {
+	return Math.max(-1, ...e.map((e) => DT.indexOf(e)));
 }
-function Fw(e, t) {
-	return Mw.indexOf(e.sourceRef.tagName) - Mw.indexOf(t.sourceRef.tagName);
+function AT(e, t) {
+	return DT.indexOf(e.sourceRef.tagName) - DT.indexOf(t.sourceRef.tagName);
 }
-async function Iw(e, t) {
-	let { sourceQuery: n, anchor: r, decisionMappings: i } = t, a = t.sourceLevels ?? await Lw(t);
+async function jT(e, t) {
+	let { sourceQuery: n, anchor: r, decisionMappings: i } = t, a = t.sourceLevels ?? await MT(t);
 	if (a.length <= 1) return [];
 	let o = await e.any.getRecord(r), s = a.flatMap(function({ sourceRef: e }) {
 		let t = i?.get(e.id);
@@ -61093,7 +61566,7 @@ async function Iw(e, t) {
 		};
 		if (u?.undecided) {
 			f.push({
-				...Aw({
+				...TT({
 					sourceRef: r,
 					ambiguous: !1
 				}),
@@ -61104,7 +61577,7 @@ async function Iw(e, t) {
 		let m = u ? u.resolved.existing : o;
 		if (!m) {
 			f.push({
-				...Aw({
+				...TT({
 					sourceRef: r,
 					ambiguous: !0
 				}),
@@ -61120,7 +61593,7 @@ async function Iw(e, t) {
 			sourceRef: r,
 			parentTarget: h,
 			decision: i?.get(r.id)
-		}, _ = g.decision, v = await Ow(e, {
+		}, _ = g.decision, v = await CT(e, {
 			...g,
 			read: _ && "existing" in _ ? { existing: l.get(_.existing.id ?? "") } : void 0
 		});
@@ -61139,18 +61612,18 @@ async function Iw(e, t) {
 			record: e,
 			name: "name",
 			defaults: "none"
-		}) === y), x = b ? kw({
+		}) === y), x = b ? wT({
 			...g,
 			existing: b,
 			reason: "name"
-		}) : Rw({
+		}) : NT({
 			parentTag: m.tagName,
 			primaryTags: c
-		}) ? kw({
+		}) ? wT({
 			...g,
 			existing: m,
 			reason: "anchor"
-		}) : Aw({
+		}) : TT({
 			sourceRef: r,
 			parentTarget: h,
 			ambiguous: !0
@@ -61162,7 +61635,7 @@ async function Iw(e, t) {
 	}
 	return f;
 }
-async function Lw(e) {
+async function MT(e) {
 	let { sourceQuery: t, primaryRefs: n } = e, r = await t.findAncestorsOfEach(n, { stopAtTagName: "Substation" }), i = /* @__PURE__ */ new Map();
 	return n.forEach(function(e, t) {
 		let [n, ...a] = (r[t] ?? []).filter((e) => K(e.tagName));
@@ -61182,16 +61655,13 @@ async function Lw(e) {
 			primaryTags: new Set([e.tagName]),
 			primaryIds: e.id ? [e.id] : []
 		});
-	}), [...i.values()].sort((e, t) => Mw.indexOf(e.sourceRef.tagName) - Mw.indexOf(t.sourceRef.tagName));
+	}), [...i.values()].sort((e, t) => DT.indexOf(e.sourceRef.tagName) - DT.indexOf(t.sourceRef.tagName));
 }
-function Rw(e) {
+function NT(e) {
 	let t = V.children[e.parentTag] ?? [];
 	return [...e.primaryTags].every((e) => t.includes(e));
 }
-function zw(e) {
-	return { refused: e };
-}
-function Bw(e) {
+function PT(e) {
 	let { sourceLevels: t, landings: n } = e, r = /* @__PURE__ */ new Map();
 	for (let { sourceRef: e, primaryIds: i } of t) {
 		let t = n.get(e.id);
@@ -61199,7 +61669,7 @@ function Bw(e) {
 	}
 	return r;
 }
-function Vw(e) {
+function FT(e) {
 	let { anchor: t, functionLandings: n } = e, r = /* @__PURE__ */ new Map();
 	for (let e of [t, ...n?.values() ?? []]) e.id && r.set(e.id, e);
 	return {
@@ -61208,19 +61678,19 @@ function Vw(e) {
 		landings: [...r.values()]
 	};
 }
-var Hw = ["Variable", "BehaviorDescription"], Uw = new Set(Hw), Ww = new Set(gn.filter(function(e) {
-	return !Uw.has(e);
-})), Gw = new Map(Object.entries(W).flatMap(function([e, t]) {
+var IT = ["Variable", "BehaviorDescription"], LT = new Set(IT), RT = new Set(_n.filter(function(e) {
+	return !LT.has(e);
+})), zT = new Map(Object.entries(W).flatMap(function([e, t]) {
 	return t.flatMap(function(t) {
 		return t.target.every(function(e) {
-			return Uw.has(e);
+			return LT.has(e);
 		}) ? [[e, {
 			uuid: t.attribute.uuid,
 			targets: t.target
 		}]] : [];
 	});
-})), Kw = Hw.flatMap(function(e) {
-	return St[e].flatMap(function(t) {
+})), BT = IT.flatMap(function(e) {
+	return Ct[e].flatMap(function(t) {
 		let n = W[t];
 		return n ? [{
 			satelliteTag: e,
@@ -61229,16 +61699,16 @@ var Hw = ["Variable", "BehaviorDescription"], Uw = new Set(Hw), Ww = new Set(gn.
 		}] : [];
 	});
 });
-async function qw(e, t) {
-	return (await Jw(e, t)).map(function(e) {
+async function VT(e, t) {
+	return (await HT(e, t)).map(function(e) {
 		return e.satelliteRef;
 	});
 }
-async function Jw(e, t) {
+async function HT(e, t) {
 	let { primaryRef: n, composedRefs: r = [], leftOut: i } = t, a = await e.any.getTree(n);
 	if (!a) return [];
 	let o = /* @__PURE__ */ new Set(), s = [];
-	nT({
+	XT({
 		node: a,
 		subtreeIds: o,
 		targets: s
@@ -61246,14 +61716,14 @@ async function Jw(e, t) {
 	for (let t of r) {
 		if (o.has(t.id ?? "")) continue;
 		let n = await e.any.getTree(t);
-		n && nT({
+		n && XT({
 			node: n,
 			subtreeIds: o,
 			targets: i?.has(n.id) ? [] : s
 		});
 	}
 	let c = /* @__PURE__ */ new Set();
-	t.frame && rT({
+	t.frame && ZT({
 		node: a,
 		levelHeld: c
 	});
@@ -61268,15 +61738,15 @@ async function Jw(e, t) {
 			position: t
 		});
 	});
-	let u = t.index ?? await Qw(e), d = [];
+	let u = t.index ?? await KT(e), d = [];
 	for (let e of u.values()) {
 		let n = e.satelliteRef.id ?? "";
 		if (o.has(n) && !c.has(n)) continue;
-		let r = tT({
+		let r = YT({
 			indexed: e,
 			targetsByUuid: l,
 			leftOut: i
-		}), a = c.has(n) && eT({
+		}), a = c.has(n) && JT({
 			indexed: e,
 			scope: t.scope,
 			leftOut: i
@@ -61294,17 +61764,17 @@ async function Jw(e, t) {
 			}))
 		});
 	}
-	return Yw(e, { found: d });
+	return UT(e, { found: d });
 }
-async function Yw(e, t) {
-	let n = await Zw(e, { refs: t.found.map(function(e) {
+async function UT(e, t) {
+	let n = await GT(e, { refs: t.found.map(function(e) {
 		return e.satellite.satelliteRef;
 	}) });
 	return [...t.found].sort(function(e, t) {
-		return e.first - t.first || Xw({
+		return e.first - t.first || WT({
 			rank: n,
 			satellite: e.satellite
-		}) - Xw({
+		}) - WT({
 			rank: n,
 			satellite: t.satellite
 		});
@@ -61312,21 +61782,21 @@ async function Yw(e, t) {
 		return e.satellite;
 	});
 }
-function Xw(e) {
+function WT(e) {
 	return e.rank.get(e.satellite.satelliteRef.id ?? "") ?? 0;
 }
-async function Zw(e, t) {
+async function GT(e, t) {
 	if (t.refs.length < 2) return /* @__PURE__ */ new Map();
-	let n = await qv(e, { records: (await e.any.getRecords([...t.refs])).filter(function(e) {
+	let n = await Vy(e, { records: (await e.any.getRecords([...t.refs])).filter(function(e) {
 		return e !== void 0;
 	}) });
 	return new Map(n.map(function(e, t) {
 		return [e.id, t];
 	}));
 }
-async function Qw(e) {
+async function KT(e) {
 	let t = /* @__PURE__ */ new Map(), n = /* @__PURE__ */ new Map();
-	for (let r of Hw) for (let i of await e.getRecordsByTagName(r)) {
+	for (let r of IT) for (let i of await e.getRecordsByTagName(r)) {
 		let e = H({
 			record: i,
 			name: "uuid",
@@ -61348,7 +61818,7 @@ async function Qw(e) {
 		let t = n.get(e.templateUuid);
 		t && (e.lineages = [e.uuid, ...t]);
 	}
-	for (let { tagName: n, pairs: r } of Kw) for (let i of await e.getRecordsByTagName(n)) {
+	for (let { tagName: n, pairs: r } of BT) for (let i of await e.getRecordsByTagName(n)) {
 		let e = i.parent ? t.get(i.parent.id) : void 0;
 		if (!e) continue;
 		let a = r.flatMap(function(e) {
@@ -61380,7 +61850,7 @@ async function Qw(e) {
 	}
 	return t;
 }
-async function $w(e, t) {
+async function qT(e, t) {
 	let n = /* @__PURE__ */ new Map();
 	for (let { satelliteRef: e, uuid: r } of t.satellites) {
 		let t = n.get(e.tagName);
@@ -61402,7 +61872,7 @@ async function $w(e, t) {
 	for (let { satelliteRef: e, uuid: n } of t.satellites) r.has(n) && i.add(e.id ?? "");
 	return i;
 }
-function eT(e) {
+function JT(e) {
 	let { indexed: t, scope: n, leftOut: r } = e;
 	return n ? t.references.some(function(e) {
 		return !r?.has(e.id) && e.names.some(function(e) {
@@ -61410,7 +61880,7 @@ function eT(e) {
 		});
 	}) : !1;
 }
-function tT(e) {
+function YT(e) {
 	let { indexed: t, targetsByUuid: n, leftOut: r } = e, i = /* @__PURE__ */ new Map();
 	for (let e of t.references) if (!r?.has(e.id)) for (let t of e.names) {
 		let e = n.get(t.uuid);
@@ -61418,7 +61888,7 @@ function tT(e) {
 	}
 	return [...i.values()];
 }
-function nT(e) {
+function XT(e) {
 	let { node: t, subtreeIds: n, targets: r } = e;
 	n.add(t.id), H({
 		record: t,
@@ -61426,26 +61896,26 @@ function nT(e) {
 		defaults: "none",
 		fullObject: !0
 	}) !== void 0 && r.push(t);
-	for (let e of t.tree) nT({
+	for (let e of t.tree) XT({
 		node: e,
 		subtreeIds: n,
 		targets: r
 	});
 }
-function rT(e) {
+function ZT(e) {
 	let { node: t, levelHeld: n } = e;
-	for (let e of t.tree) Uw.has(e.tagName) ? n.add(e.id) : Ww.has(e.tagName) || rT({
+	for (let e of t.tree) LT.has(e.tagName) ? n.add(e.id) : RT.has(e.tagName) || ZT({
 		node: e,
 		levelHeld: n
 	});
 }
-var iT = {
+var QT = {
 	landed: /* @__PURE__ */ new Map(),
 	byTarget: /* @__PURE__ */ new Map()
 };
-async function aT(e) {
+async function $T(e) {
 	let { landings: t, projectQuery: n, matchKey: r } = e;
-	if (t.length === 0) return iT;
+	if (t.length === 0) return QT;
 	let i = /* @__PURE__ */ new Map(), a = /* @__PURE__ */ new Map(), o = await n.any.getRecords(t.map(function(e) {
 		return e.target;
 	}));
@@ -61457,7 +61927,7 @@ async function aT(e) {
 		});
 		r && i.set(e.sourceUuid, r);
 	});
-	let s = await Qw(n);
+	let s = await KT(n);
 	for (let e of s.values()) for (let t of e.references) for (let n of t.names) {
 		let t = a.get(n.uuid) ?? [];
 		t.push({
@@ -61471,7 +61941,7 @@ async function aT(e) {
 		projectIndex: s
 	};
 }
-function oT(e) {
+function eE(e) {
 	let { satellite: t, held: n } = e, r = /* @__PURE__ */ new Set(), i;
 	if (t.satelliteRef.tagName !== "Variable") return {
 		referenceIds: r,
@@ -61492,41 +61962,41 @@ function oT(e) {
 		copy: i
 	};
 }
-function sT(e) {
+function tE(e) {
 	let { satellites: t, index: n, held: r } = e, i = /* @__PURE__ */ new Set();
 	for (let { satelliteRef: e } of t) {
 		let t = n.get(e.id ?? "");
-		for (let e of oT({
+		for (let e of eE({
 			satellite: t,
 			held: r
 		}).referenceIds) i.add(e);
 	}
 	return i;
 }
-async function cT(e, t) {
-	let { sourceQuery: n, primaryRef: r, composedRefs: i, structure: a, leftOut: o } = t, { bumpsCollisions: s, scope: c, notPlaced: l } = t, { index: u } = t, d = t.satellites ?? await Jw(n, {
+async function nE(e, t) {
+	let { sourceQuery: n, primaryRef: r, composedRefs: i, structure: a, leftOut: o } = t, { bumpsCollisions: s, scope: c, notPlaced: l } = t, { index: u } = t, d = t.satellites ?? await HT(n, {
 		primaryRef: r,
 		composedRefs: i,
 		leftOut: l ? new Set([...o ?? [], ...l]) : o,
 		index: u,
 		scope: c
-	}), f = t.referenced?.satelliteRefs ?? [], p = t.referenced?.leaveOut, m = new Set(f.map(fT)), h = d.filter(function(e) {
-		let n = fT(e.satelliteRef);
+	}), f = t.referenced?.satelliteRefs ?? [], p = t.referenced?.leaveOut, m = new Set(f.map(oE)), h = d.filter(function(e) {
+		let n = oE(e.satelliteRef);
 		return !m.has(n) && !t.carried?.notPlaced.has(n);
-	}), g = t.sourceIsProject ? /* @__PURE__ */ new Set() : await $w(e, { satellites: h }), _ = t.held ? sT({
+	}), g = t.sourceIsProject ? /* @__PURE__ */ new Set() : await qT(e, { satellites: h }), _ = t.held ? tE({
 		satellites: h,
 		index: u,
 		held: t.held
 	}) : void 0, v = [...f, ...h.filter(function(e) {
-		return !g.has(fT(e.satelliteRef));
+		return !g.has(oE(e.satelliteRef));
 	}).map(function(e) {
 		return e.satelliteRef;
-	})], y = t.frame ? lT(t.frame) : void 0, b = [];
+	})], y = t.frame ? rE(t.frame) : void 0, b = [];
 	for (let e of v) {
-		let r = await n.findAncestors(e, { stopAtTagName: "Substation" }), [i] = r, o = y && i ? dT({
+		let r = await n.findAncestors(e, { stopAtTagName: "Substation" }), [i] = r, o = y && i ? aE({
 			holder: i,
 			landings: y
-		}) : void 0, s = o ?? t.landingOf?.(r) ?? uT({
+		}) : void 0, s = o ?? t.landingOf?.(r) ?? iE({
 			ancestors: r,
 			structure: a
 		});
@@ -61535,7 +62005,7 @@ async function cT(e, t) {
 			holderTag: i?.tagName,
 			targetParent: s,
 			landed: !!o,
-			leaveOut: m.has(fT(e)) ? p : void 0
+			leaveOut: m.has(oE(e)) ? p : void 0
 		});
 	}
 	b.sort(function(e, t) {
@@ -61543,7 +62013,7 @@ async function cT(e, t) {
 	});
 	let x = [], S = [], C = [];
 	for (let r of b) {
-		let { satelliteRef: i, holderTag: a, targetParent: l, landed: u } = r, d = await Bv(e, {
+		let { satelliteRef: i, holderTag: a, targetParent: l, landed: u } = r, d = await Py(e, {
 			sourceQuery: n,
 			ref: i,
 			targetParent: l,
@@ -61552,7 +62022,7 @@ async function cT(e, t) {
 					...o ?? [],
 					...t.carried?.leaveOut ?? [],
 					..._ ?? [],
-					...t.sourceIsProject ? [] : Ub({
+					...t.sameDocument ? [] : cw({
 						tree: e,
 						scope: c
 					})
@@ -61567,7 +62037,7 @@ async function cT(e, t) {
 			from: a ?? "",
 			to: l.tagName
 		}), !s) continue;
-		let p = await qh(e, {
+		let p = await Hf(e, {
 			ref: f,
 			parentRef: l
 		});
@@ -61583,7 +62053,7 @@ async function cT(e, t) {
 		renamed: C
 	};
 }
-function lT(e) {
+function rE(e) {
 	let t = /* @__PURE__ */ new Map();
 	for (let n of e.cloneMappings) n.source.id && t.set(n.source.id, n.target);
 	let n = /* @__PURE__ */ new Map();
@@ -61593,15 +62063,15 @@ function lT(e) {
 		byUuid: n
 	};
 }
-function uT(e) {
+function iE(e) {
 	let { ancestors: t, structure: n } = e, r = t.find(function(e) {
 		return e.tagName in n;
-	}), i = hn.map(function(e) {
+	}), i = gn.map(function(e) {
 		return n[e];
 	}).find(Boolean);
 	return R(r ? n[r.tagName] : i);
 }
-function dT(e) {
+function aE(e) {
 	let { holder: t, landings: n } = e, r = H({
 		record: t,
 		name: "uuid",
@@ -61609,13 +62079,13 @@ function dT(e) {
 	});
 	return n.byId.get(t.id) ?? (r ? n.byUuid.get(r) : void 0);
 }
-function fT(e) {
+function oE(e) {
 	return e.id ?? "";
 }
-function pT(e) {
-	return [e, ...e.tree.flatMap(pT)];
+function sE(e) {
+	return [e, ...e.tree.flatMap(sE)];
 }
-var mT = new Set(["LNode", ...V.ancestors.LNode]);
+var cE = new Set(["LNode", ...V.ancestors.LNode]);
 new Set(Object.entries(W).filter(function([, e]) {
 	return e.some(function(e) {
 		return e.target.includes("ConnectivityNode");
@@ -61623,18 +62093,18 @@ new Set(Object.entries(W).filter(function([, e]) {
 }).map(function([e]) {
 	return e;
 }));
-var hT = new Set(["SourceRef", "ControlRef"]), gT = new Set([
+var lE = new Set(["SourceRef", "ControlRef"]), uE = new Set([
 	"Application",
 	"FunctionRole",
 	"AllocationRole"
 ]);
-function _T(e) {
-	let { record: t, pair: n, target: r } = e, i = vT({
+function dE(e) {
+	let { record: t, pair: n, target: r } = e, i = fE({
 		record: t,
 		pair: n,
 		target: r
 	}), a = [];
-	for (let e of yT(n)) H({
+	for (let e of pE(n)) H({
 		record: t,
 		name: e,
 		defaults: "none",
@@ -61645,9 +62115,9 @@ function _T(e) {
 		removed: a
 	};
 }
-function vT(e) {
+function fE(e) {
 	let { record: t, pair: n, target: r } = e;
-	if (!hT.has(t.tagName) || !n.target.includes("LNode")) return {};
+	if (!lE.has(t.tagName) || !n.target.includes("LNode")) return {};
 	let i = U({
 		record: t,
 		defaults: "none"
@@ -61660,7 +62130,7 @@ function vT(e) {
 	}), c = {};
 	return !i.pLN && s && (c.pLN = s), !i.pDO && a && (c.pDO = a), t.tagName === "SourceRef" && !i.pDA && o && (c.pDA = o), c;
 }
-function yT(e) {
+function pE(e) {
 	return [
 		e.attribute.uuid,
 		e.attribute.path,
@@ -61669,15 +62139,15 @@ function yT(e) {
 		})
 	];
 }
-var bT = g_.forbidden, xT = __.forbidden, ST = ["desc", ...g_.required], CT = [f_.uuid, fh.attribute.uuid], wT = Ra.flatMap((e) => fh.tuple[e] ?? []), TT = [p_.uuid], ET = [
-	...$t,
+var mE = T_.forbidden, hE = E_.forbidden, gE = ["desc", ...T_.required], _E = [x_.uuid, Md.attribute.uuid], vE = Ha.flatMap((e) => Md.tuple[e] ?? []), yE = [S_.uuid], bE = [
+	...en,
 	"GSEControl",
 	"SampledValueControl",
 	"ReportControl"
-], DT = "@", OT = {
-	kinds: rp,
-	attribute: tp
-}, kT = [
+], xE = new Set(bE), SE = "@", CE = {
+	kinds: Am,
+	attribute: Om
+}, wE = [
 	"Inputs",
 	"ExtRef",
 	"Outputs",
@@ -61691,7 +62161,7 @@ var bT = g_.forbidden, xT = __.forbidden, ST = ["desc", ...g_.required], CT = [f
 	"GSEControl",
 	"SampledValueControl",
 	"ReportControl"
-], AT = {
+], TE = {
 	input: {
 		inside: "keep",
 		present: "reduce",
@@ -61718,8 +62188,34 @@ var bT = g_.forbidden, xT = __.forbidden, ST = ["desc", ...g_.required], CT = [f
 		absent: "keep-listed"
 	}
 };
-({ ...AT }), { ...AT };
-var jT = {
+({ ...TE }), { ...TE };
+var EE = {
+	input: {
+		inside: "keep",
+		present: "keep-listed",
+		absent: "reduce"
+	},
+	output: {
+		inside: "keep",
+		present: "keep-listed",
+		absent: "reduce"
+	},
+	"client-list": {
+		inside: "keep",
+		present: "keep",
+		absent: "remove"
+	},
+	association: {
+		inside: "keep",
+		present: "keep",
+		absent: "keep-listed"
+	},
+	supervision: {
+		inside: "keep",
+		present: "keep-listed",
+		absent: "keep-listed"
+	}
+}, DE = {
 	"source-signal": {
 		holder: "SourceRef",
 		uuidAttribute: "sourceLNodeUuid",
@@ -61754,14 +62250,14 @@ var jT = {
 	POWER_SYSTEM_RELATION: "a power system relation of the topology: kept as written, not grouped yet"
 };
 Z.APPLICATION_ALLOCATION_ROLE, Z.SHARED_ROLE_REFERENCE, Z.SATELLITE_PAIR, Z.IMPLEMENTATION_LINK, Z.PROCESS_RESOURCE_LINK, Z.PROCESS_RESOURCE_LINK, Z.IMPLEMENTATION_MAPPING, Z.IMPLEMENTATION_MAPPING, Z.SHARED_ROLE_REFERENCE, Z.APPLICATION_VARIANT, Z.SATELLITE_PAIR, Z.SATELLITE_PAIR, Z.BELOW_FUNCTION_REFERENCE, Z.BELOW_FUNCTION_REFERENCE, Z.BELOW_FUNCTION_REFERENCE, Z.SATELLITE_PAIR, Z.SATELLITE_PAIR, Z.POWER_SYSTEM_RELATION, Z.SHARED_ROLE_REFERENCE, Z.MANDATORY_ECHO, Z.SHARED_ROLE_REFERENCE, Z.PROCESS_RESOURCE_BINDING, Z.IMPLEMENTATION_MAPPING, Z.IMPLEMENTATION_LINK, Z.PROCESS_RESOURCE_LINK, Z.PROCESS_RESOURCE_LINK, Z.SATELLITE_PAIR, Z.SHARED_ROLE_REFERENCE;
-var MT = new Map(Object.entries(jT).map(function([e, t]) {
+var OE = new Map(Object.entries(DE).map(function([e, t]) {
 	let n = W[t.holder].find((e) => e.attribute.uuid === t.uuidAttribute);
 	return [t.holder, n ? [{
 		family: e,
 		pair: n
 	}] : []];
 }));
-async function NT(e) {
+async function kE(e) {
 	let { roots: t, sourceQuery: n, destinationQuery: r, policy: i } = e, [a, o] = await Promise.all([n.any.getRecords([...t]), n.any.findDescendantsOfEach([...t])]), s = [...a.flatMap((e) => e ? [e] : []), ...o.flatMap((e) => Object.values(e).flat())], c = new Set(s.flatMap((e) => {
 		let t = H({
 			record: e,
@@ -61769,12 +62265,12 @@ async function NT(e) {
 			defaults: "none"
 		});
 		return t ? [t] : [];
-	})), l = s.filter(Y).flatMap(PT), u = l.filter((e) => !c.has(e.uuid)), d = await Ts(r, { sought: u.map((e) => ({
+	})), l = s.filter(Y).flatMap(AE), u = l.filter((e) => !c.has(e.uuid)), d = await ks(r, { sought: u.map((e) => ({
 		uuid: e.uuid,
 		targetTagNames: e.pair.target
 	})) }), f = new Map(u.map((e, t) => [e.record.id, d[t]])), p = [], m = /* @__PURE__ */ new Set(), h = [], g = [];
 	for (let e of l) {
-		let t = f.get(e.record.id), n = c.has(e.uuid) ? "inside" : t ? "present" : "absent", { drop: r } = jT[e.family], a = i[e.family][n] === "drop", o = R(e.record);
+		let t = f.get(e.record.id), n = c.has(e.uuid) ? "inside" : t ? "present" : "absent", { drop: r } = DE[e.family], a = i[e.family][n] === "drop", o = R(e.record);
 		if (p.push({
 			holder: o,
 			family: e.family,
@@ -61787,7 +62283,7 @@ async function NT(e) {
 			m.add(e.record.id);
 			continue;
 		}
-		let s = _T({
+		let s = dE({
 			record: e.record,
 			pair: e.pair,
 			target: t
@@ -61808,8 +62304,8 @@ async function NT(e) {
 		warnings: g
 	};
 }
-function PT(e) {
-	return (MT.get(e.tagName) ?? []).flatMap(function({ family: t, pair: n }) {
+function AE(e) {
+	return (OE.get(e.tagName) ?? []).flatMap(function({ family: t, pair: n }) {
 		let r = H({
 			record: e,
 			name: n.attribute.uuid,
@@ -61823,7 +62319,7 @@ function PT(e) {
 		}] : [];
 	});
 }
-async function FT(e) {
+async function jE(e) {
 	let { roots: t, sourceQuery: n, destinationQuery: r, policy: i, processPolicy: a } = e, o = t.filter((e) => e.depth === "interface" || e.ref.tagName === "IED"), s = t.flatMap((e) => e.depth === "whole" && e.ref.tagName !== "IED" ? [e.ref] : []);
 	h(o.length === 0 || i, {
 		key: "ELEMENT_NOT_FOUND",
@@ -61833,16 +62329,16 @@ async function FT(e) {
 		ref: s[0],
 		detail: "planReferences: a root that is no IED needs a policy for the process families"
 	});
-	let c = await Promise.all([o.length > 0 && i ? LT({
+	let c = await Promise.all([o.length > 0 && i ? NE({
 		...e,
 		roots: o,
 		policy: i
-	}) : IT(), s.length > 0 && a ? NT({
+	}) : ME(), s.length > 0 && a ? kE({
 		roots: s,
 		sourceQuery: n,
 		destinationQuery: r,
 		policy: a
-	}) : IT()]);
+	}) : ME()]);
 	return {
 		references: c.flatMap((e) => e.references),
 		leaveOut: new Set(c.flatMap((e) => [...e.leaveOut])),
@@ -61850,7 +62346,7 @@ async function FT(e) {
 		warnings: c.flatMap((e) => e.warnings)
 	};
 }
-function IT() {
+function ME() {
 	return {
 		references: [],
 		leaveOut: /* @__PURE__ */ new Set(),
@@ -61858,7 +62354,7 @@ function IT() {
 		warnings: []
 	};
 }
-async function LT(e) {
+async function NE(e) {
 	let { roots: t, sourceQuery: n, destinationQuery: r, policy: i } = e, a = await n.getRecordsByTagName("IED"), o = new Map(a.map((e) => [e.id, e])), s = t.filter((e) => e.depth === "whole"), c = t.flatMap((e) => e.depth === "interface" ? [e] : []);
 	for (let e of c) h(o.has(e.ref.id), {
 		key: "ELEMENT_NOT_FOUND",
@@ -61875,9 +62371,9 @@ async function LT(e) {
 		let r = e.ref;
 		return {
 			ied: t,
-			records: await RT(n, { iedRef: r })
+			records: await PE(n, { iedRef: r })
 		};
-	})), u = await zT({
+	})), u = await FE({
 		destinationQuery: r,
 		rootRecords: l,
 		interfaceIeds: c.map((e) => ({
@@ -61885,18 +62381,18 @@ async function LT(e) {
 			uuids: e.uuids
 		}))
 	});
-	return ZT({
+	return qE({
 		decisions: [...l.flatMap(function({ records: e }) {
-			return [...UT({
+			return [...zE({
 				records: e,
 				landing: u,
 				policy: i
-			}), ...GT({
+			}), ...VE({
 				records: e,
 				landing: u,
 				policy: i
 			})];
-		}), ...await KT({
+		}), ...await HE({
 			sourceQuery: n,
 			roots: t,
 			policy: i
@@ -61904,8 +62400,8 @@ async function LT(e) {
 		rootRecords: l
 	});
 }
-async function RT(e, t) {
-	let { Inputs: n = [], ExtRef: r = [], Outputs: i = [], ExtCtrl: a = [], IEDName: o = [], ClientLN: s = [], Association: c = [], KDC: l = [], LN: u = [], LN0: d = [], GSEControl: f = [], SampledValueControl: p = [], ReportControl: m = [] } = await e.findDescendants(t.iedRef, { collect: [...kT] });
+async function PE(e, t) {
+	let { Inputs: n = [], ExtRef: r = [], Outputs: i = [], ExtCtrl: a = [], IEDName: o = [], ClientLN: s = [], Association: c = [], KDC: l = [], LN: u = [], LN0: d = [], GSEControl: f = [], SampledValueControl: p = [], ReportControl: m = [] } = await e.findDescendants(t.iedRef, { collect: [...wE] });
 	return {
 		Inputs: n.filter(Y),
 		ExtRef: r.filter(Y),
@@ -61922,22 +62418,22 @@ async function RT(e, t) {
 		ReportControl: m.filter(Y)
 	};
 }
-async function zT(e) {
+async function FE(e) {
 	let { destinationQuery: t, rootRecords: n, interfaceIeds: r } = e, i = new Set([...n, ...r].map(({ ied: e }) => H({
 		record: e,
 		name: "name"
 	}))), a = await t.getRecordsByTagName("IED"), o = new Set(a.map((e) => H({
 		record: e,
 		name: "name"
-	})).filter((e) => e !== void 0 && !i.has(e))), s = new Set([...n.flatMap(({ records: e }) => BT(ET.flatMap((t) => e[t]))), ...r.flatMap(({ uuids: e }) => [...e])]), c = await t.getRoot(), l = await t.findDescendants(c, { collect: [...ET] });
+	})).filter((e) => e !== void 0 && !i.has(e))), s = new Set([...n.flatMap(({ records: e }) => IE(bE.flatMap((t) => e[t]))), ...r.flatMap(({ uuids: e }) => [...e])]), c = await t.getRoot(), l = await t.findDescendants(c, { collect: [...bE] });
 	return {
 		insideIeds: i,
 		presentIeds: o,
 		insideUuids: s,
-		presentUuids: new Set(BT(ET.flatMap((e) => l[e] ?? [])).filter((e) => !s.has(e)))
+		presentUuids: new Set(IE(bE.flatMap((e) => l[e] ?? [])).filter((e) => !s.has(e)))
 	};
 }
-function BT(e) {
+function IE(e) {
 	return e.flatMap((e) => {
 		let t = H({
 			record: e,
@@ -61947,15 +62443,15 @@ function BT(e) {
 		return t ? [t] : [];
 	});
 }
-function VT(e) {
+function LE(e) {
 	let { uuids: t, landing: n } = e;
 	return t.every((e) => n.insideUuids.has(e)) ? "inside" : t.every((e) => n.insideUuids.has(e) || n.presentUuids.has(e)) ? "present" : "absent";
 }
-function HT(e) {
+function RE(e) {
 	let { iedName: t, landing: n } = e;
-	return t === DT || n.insideIeds.has(t) ? "inside" : n.presentIeds.has(t) ? "present" : "absent";
+	return t === SE || n.insideIeds.has(t) ? "inside" : n.presentIeds.has(t) ? "present" : "absent";
 }
-function UT(e) {
+function zE(e) {
 	let { records: t, landing: n, policy: r } = e;
 	return [...t.ExtRef.map((e) => ({
 		record: e,
@@ -61968,7 +62464,7 @@ function UT(e) {
 			record: e,
 			name: "iedName",
 			defaults: "none"
-		}), a = (t === "input" ? CT : TT).flatMap((t) => {
+		}), a = (t === "input" ? _E : yE).flatMap((t) => {
 			let n = H({
 				record: e,
 				name: t,
@@ -61977,18 +62473,18 @@ function UT(e) {
 			return n ? [n] : [];
 		});
 		if (!i && a.length === 0) return [];
-		let o = i ? HT({
-			iedName: i,
-			landing: n
-		}) : VT({
+		let o = a.length > 0 ? LE({
 			uuids: a,
 			landing: n
+		}) : RE({
+			iedName: i ?? "",
+			landing: n
 		}), s = r[t][o];
-		return WT({
+		return BE({
 			record: e,
 			family: t,
 			action: s
-		}), [XT({
+		}), [KE({
 			record: e,
 			family: t,
 			direction: "outgoing",
@@ -61998,10 +62494,10 @@ function UT(e) {
 		})];
 	});
 }
-function WT(e) {
+function BE(e) {
 	let { record: t, family: n, action: r } = e, i = !!H({
 		record: t,
-		name: Rl,
+		name: Wl,
 		defaults: "none"
 	});
 	h(r !== "remove" || n === "input" && !i, {
@@ -62009,7 +62505,7 @@ function WT(e) {
 		detail: `planReferences: an ${n === "input" ? "input with an internal address" : "output"} is never left out`
 	});
 }
-function GT(e) {
+function VE(e) {
 	let { records: t, landing: n, policy: r } = e;
 	return [
 		...t.IEDName.map((e) => ({
@@ -62035,7 +62531,7 @@ function GT(e) {
 		}))
 	].flatMap(function({ record: e, family: t, iedName: i }) {
 		if (!i) return [];
-		let a = HT({
+		let a = RE({
 			iedName: i,
 			landing: n
 		}), o = r[t][a];
@@ -62045,7 +62541,7 @@ function GT(e) {
 		}), h(o !== "keep-names", {
 			key: "ASSERTION_FAILED",
 			detail: "planReferences: only an input or an output keeps its source names without their uuids"
-		}), [XT({
+		}), [KE({
 			record: e,
 			family: t,
 			direction: "incoming",
@@ -62055,20 +62551,20 @@ function GT(e) {
 		})];
 	});
 }
-async function KT(e) {
-	let { sourceQuery: t, roots: n, policy: r } = e, i = new Set(n.flatMap((e) => e.depth === "whole" ? [e.ref.id ?? ""] : [])), a = new Set(n.flatMap((e) => e.depth === "interface" ? [...e.controlBlocks] : [])), o = o_(t), s = (await o.iedSection()).logicalNodes.filter(function(e) {
-		return i.has(e.ied.id) && e.record.tagName === "LN" && OT.kinds.some((t) => t.lnClass === H({
+async function HE(e) {
+	let { sourceQuery: t, roots: n, policy: r } = e, i = new Set(n.flatMap((e) => e.depth === "whole" ? [e.ref.id ?? ""] : [])), a = new Set(n.flatMap((e) => e.depth === "interface" ? [...e.controlBlocks] : [])), o = m_(t), s = (await o.iedSection()).logicalNodes.filter(function(e) {
+		return i.has(e.ied.id) && e.record.tagName === "LN" && CE.kinds.some((t) => t.lnClass === H({
 			record: e.record,
 			name: "lnClass"
 		}));
 	});
 	if (s.length === 0) return [];
-	let c = await qT({
+	let c = await UE({
 		context: o,
 		roots: n,
 		rootIds: i,
 		interfaceControlBlocks: a
-	}), l = await JT({
+	}), l = await WE({
 		query: t,
 		logicalNodes: s.map(({ record: e }) => e)
 	}), u = new Set(l.filter(({ value: e }) => c.has(e.id)).map(({ value: e }) => e.value ?? ""));
@@ -62080,7 +62576,7 @@ async function KT(e) {
 			key: "ASSERTION_FAILED",
 			detail: "planReferences: a supervision is the device data model, kept"
 		}), [{
-			...XT({
+			...KE({
 				record: e,
 				family: "supervision",
 				direction: "outgoing",
@@ -62091,7 +62587,7 @@ async function KT(e) {
 		}];
 	});
 }
-async function qT(e) {
+async function UE(e) {
 	let { context: t, roots: n, rootIds: r, interfaceControlBlocks: i } = e, a = await t.iedSection(), o = await t.supervisionIndex();
 	return new Set([...a.controlBlocks.values()].filter((e) => r.has(e.ied.id) || i.has(e.record.id)).flatMap((e) => n.flatMap((t) => {
 		if (t.depth !== "whole") return [];
@@ -62102,9 +62598,9 @@ async function qT(e) {
 		return n ? [n.val.id] : [];
 	})));
 }
-async function JT(e) {
+async function WE(e) {
 	let { query: t, logicalNodes: n } = e, r = await t.any.getChildrenOfEach(n, { tagName: "DOI" }), i = n.flatMap((e, t) => {
-		let n = OT.kinds.find((t) => t.lnClass === H({
+		let n = CE.kinds.find((t) => t.lnClass === H({
 			record: e,
 			name: "lnClass"
 		}));
@@ -62120,7 +62616,7 @@ async function JT(e) {
 	let a = await t.any.getChildrenOfEach(i.map(({ doi: e }) => e), { tagName: "DAI" }), o = i.flatMap(({ ln: e }, t) => (a[t] ?? []).filter((e) => H({
 		record: e,
 		name: "name"
-	}) === OT.attribute).map((t) => ({
+	}) === CE.attribute).map((t) => ({
 		ln: e,
 		dai: t
 	})));
@@ -62131,12 +62627,12 @@ async function JT(e) {
 		value: t
 	})));
 }
-function YT(e) {
+function GE(e) {
 	let t = /* @__PURE__ */ new Map();
 	for (let n of e) n.parent && t.set(n.parent.id, [...t.get(n.parent.id) ?? [], n]);
 	return t;
 }
-function XT(e) {
+function KE(e) {
 	let { record: t, family: n, direction: r, referenceClass: i, iedName: a, action: o } = e;
 	return {
 		record: t,
@@ -62151,19 +62647,19 @@ function XT(e) {
 		action: o
 	};
 }
-function ZT(e) {
-	let { decisions: t, rootRecords: n } = e, r = t.map(QT), i = new Set(r.flatMap((e) => e.leaveOut)), a = n.flatMap(({ records: e }) => rE({
+function qE(e) {
+	let { decisions: t, rootRecords: n } = e, r = t.map(JE), i = new Set(r.flatMap((e) => e.leaveOut)), a = n.flatMap(({ records: e }) => $E({
 		records: e,
 		leaveOut: i
 	}));
 	return {
-		references: t.map(iE),
+		references: t.map(eD),
 		leaveOut: new Set([...i, ...a]),
 		edits: r.flatMap((e) => e.edits),
 		warnings: r.flatMap((e) => e.warnings)
 	};
 }
-function QT(e) {
+function JE(e) {
 	let { record: t, family: n } = e, r = e.action === "keep-names" && e.iedName === void 0 ? "reduce" : e.action;
 	return r === "keep" ? {
 		leaveOut: [],
@@ -62180,22 +62676,22 @@ function QT(e) {
 			},
 			reference: e.reference ?? ""
 		}]
-	} : n === "input" || n === "output" ? $T({
+	} : n === "input" || n === "output" ? YE({
 		decision: e,
 		family: n,
 		action: r
-	}) : eE({
+	}) : XE({
 		decision: e,
 		action: r
 	});
 }
-function $T(e) {
+function YE(e) {
 	let { decision: t, family: n, action: r } = e, { record: i } = t, a = {
 		tagName: i.tagName,
 		id: i.id
 	}, o = t.iedName === void 0 ? {} : { iedName: t.iedName }, s = !!H({
 		record: i,
-		name: Rl,
+		name: Wl,
 		defaults: "none"
 	});
 	if (r === "remove" || r === "reduce" && n === "input" && !s) return {
@@ -62211,7 +62707,7 @@ function $T(e) {
 		leaveOut: [],
 		edits: [{
 			ref: a,
-			attributes: tE({
+			attributes: ZE({
 				record: i,
 				family: n
 			})
@@ -62231,7 +62727,7 @@ function $T(e) {
 			...o
 		}]
 	};
-	let c = nE({
+	let c = QE({
 		record: i,
 		family: n
 	});
@@ -62253,7 +62749,7 @@ function $T(e) {
 		}] : []]
 	};
 }
-function eE(e) {
+function XE(e) {
 	let { decision: t, action: n } = e, { record: r } = t, i = {
 		tagName: r.tagName,
 		id: r.id
@@ -62276,8 +62772,8 @@ function eE(e) {
 		}]
 	};
 }
-function tE(e) {
-	let { record: t, family: n } = e, r = n === "input" ? [...CT, ...wT] : TT;
+function ZE(e) {
+	let { record: t, family: n } = e, r = n === "input" ? [..._E, ...vE] : yE;
 	return Object.fromEntries(r.flatMap(function(e) {
 		return H({
 			record: t,
@@ -62286,79 +62782,83 @@ function tE(e) {
 		}) ? [[e, void 0]] : [];
 	}));
 }
-function nE(e) {
+function QE(e) {
 	let { record: t, family: n } = e, r = U({
 		record: t,
 		defaults: "none"
 	});
 	return {
-		cleared: Object.fromEntries((n === "input" ? bT : xT).filter((e) => r[e] !== void 0).map((e) => [e, void 0])),
-		missing: n === "input" ? ST.filter((e) => !r[e]) : []
+		cleared: Object.fromEntries((n === "input" ? mE : hE).filter((e) => r[e] !== void 0).map((e) => [e, void 0])),
+		missing: n === "input" ? gE.filter((e) => !r[e]) : []
 	};
 }
-function rE(e) {
-	let { records: t, leaveOut: n } = e, r = YT([...t.ExtRef, ...t.ExtCtrl]);
+function $E(e) {
+	let { records: t, leaveOut: n } = e, r = GE([...t.ExtRef, ...t.ExtCtrl]);
 	return [...t.Inputs, ...t.Outputs].filter(function(e) {
 		let t = r.get(e.id) ?? [];
 		return t.length > 0 && t.every((e) => n.has(e.id));
 	}).map((e) => e.id);
 }
-function iE(e) {
+function eD(e) {
 	let { record: t, ...n } = e;
 	return n;
 }
-async function aE(e) {
-	let { roots: t, query: n, dropped: r } = e;
-	return FT({
+async function tD(e) {
+	let { roots: t, sourceQuery: n, destinationQuery: r, copySource: i } = e;
+	return jE({
 		roots: t.map((e) => ({
 			ref: e,
 			depth: "whole"
 		})),
 		sourceQuery: n,
-		destinationQuery: n,
-		processPolicy: oE({ dropped: r })
+		destinationQuery: r,
+		processPolicy: nD({
+			copySource: i,
+			dropped: e.dropped ?? /* @__PURE__ */ new Set()
+		})
 	});
 }
-function oE(e) {
-	return Object.fromEntries(Object.keys(jT).map((t) => [t, {
+function nD(e) {
+	let { copySource: t, dropped: n } = e;
+	return Object.fromEntries(Object.keys(DE).map((e) => [e, {
 		inside: "keep",
-		present: e.dropped.has(t) ? "drop" : "keep",
-		absent: "keep"
+		present: n.has(e) ? "drop" : "keep",
+		absent: t === "same-document" ? "keep" : "drop"
 	}]));
 }
-function sE(e) {
+function rD(e) {
 	let { groups: t, decisions: n } = e, r = /* @__PURE__ */ new Set();
 	for (let e of t) {
-		if (e.kind !== "references" || vv({
+		if (e.kind !== "references" || fy({
 			group: e,
 			decisions: n ?? /* @__PURE__ */ new Map()
 		})) continue;
-		let t = e.id.slice(Ab.length);
-		cE(t) && r.add(t);
+		let t = e.id.slice(zw.length);
+		iD(t) && r.add(t);
 	}
 	return r;
 }
-function cE(e) {
-	return e in jT;
+function iD(e) {
+	return e in DE;
 }
-function lE(e) {
-	return e.trees.flatMap(dE).flatMap(uE);
+function aD(e) {
+	return e.trees.flatMap(sD).flatMap(oD);
 }
-function uE(e) {
-	let t = fE(e), n = t.find((e) => e.tagName === "LNodeSpecNaming"), r = U({
+function oD(e) {
+	let t = cD(e), n = t.find((e) => e.tagName === "LNodeSpecNaming"), r = U({
 		record: e,
 		defaults: "none"
 	}), i = n ? U({
 		record: n,
 		defaults: "none"
-	}) : void 0, a = ac({ iedName: r.iedName }), o = t.flatMap(pE), s = !!i?.[Lt];
+	}) : void 0, a = lc({ iedName: r.iedName }), o = t.flatMap(lD), s = !!i?.[Rt];
 	if (!a && !s && o.length === 0) return [];
 	let c = {
-		lnode: mE({
+		lnode: uD({
 			record: e,
 			current: r,
 			desired: a ? {
-				...ic({
+				...cc({
 					lnodeAttributes: r,
 					specifiedAttributes: i
 				}),
@@ -62368,20 +62868,20 @@ function uE(e) {
 		}),
 		references: o
 	};
-	return n && i && s && (c.specNaming = mE({
+	return n && i && s && (c.specNaming = uD({
 		record: n,
 		current: i,
-		desired: { [Lt]: void 0 }
+		desired: { [Rt]: void 0 }
 	})), [c];
 }
-function dE(e) {
-	return e.tagName === "LNode" ? [e] : e.tree.flatMap(dE);
+function sD(e) {
+	return e.tagName === "LNode" ? [e] : e.tree.flatMap(sD);
 }
-function fE(e) {
-	return e.tree.flatMap((e) => [e, ...fE(e)]);
+function cD(e) {
+	return e.tree.flatMap((e) => [e, ...cD(e)]);
 }
-function pE(e) {
-	let t = Dc.get(e.tagName);
+function lD(e) {
+	let t = jc.get(e.tagName);
 	if (!t) return [];
 	let n = U({
 		record: e,
@@ -62391,14 +62891,14 @@ function pE(e) {
 		r[e.attribute.uuid] = void 0, r[e.attribute.path] = void 0;
 		for (let t of e.companions) r[t.name] = void 0;
 	}
-	let i = mE({
+	let i = uD({
 		record: e,
 		current: n,
 		desired: r
 	});
 	return i.removed.length > 0 ? [i] : [];
 }
-function mE(e) {
+function uD(e) {
 	let { record: t, current: n, desired: r } = e, i = {}, a = [];
 	for (let [e, t] of Object.entries(r)) {
 		let r = n[e] || void 0;
@@ -62417,21 +62917,21 @@ function mE(e) {
 		removed: a.sort()
 	};
 }
-async function hE(e, t) {
+async function dD(e, t) {
 	let { refs: n } = t;
 	if (n.length === 0) return [];
 	let r = await e.any.getRecords([...n]), i = await e.any.findDescendantsOfEach([...n]);
 	return r.flatMap(function(e, t) {
-		return e ? [gE({
+		return e ? [fD({
 			record: e,
 			held: new Map(Object.values(i[t] ?? {}).flat().map((e) => [e.id, e]))
 		})] : [];
 	});
 }
-function gE(e) {
+function fD(e) {
 	let { record: t, held: n } = e, r = t.children.flatMap(function(e) {
 		let t = n.get(e.id);
-		return t ? [gE({
+		return t ? [fD({
 			record: t,
 			held: n
 		})] : [];
@@ -62441,7 +62941,7 @@ function gE(e) {
 		tree: r
 	};
 }
-function _E(e) {
+function pD(e) {
 	let { placementLevels: t } = e, n = e.levelId;
 	for (; n;) {
 		let e = t.find((e) => e.sourceRef.id === n);
@@ -62450,10 +62950,10 @@ function _E(e) {
 		n = e.parentSourceId;
 	}
 }
-function vE(e) {
+function mD(e) {
 	let { placementLevels: t, operation: n } = e, r = t.find((e) => e.undecided && e.resolved.ambiguous);
 	h(!r, {
-		key: ds.MAPPING_UNDECIDED,
+		key: hs.MAPPING_UNDECIDED,
 		meta: {
 			sourceId: r?.sourceRef.id,
 			tagName: r?.sourceRef.tagName,
@@ -62463,10 +62963,10 @@ function vE(e) {
 		detail: `${n}: where the <${r?.sourceRef.tagName}> of the template lands is not decided: several elements of the project qualify, choose one or have a new one created`
 	});
 }
-function yE(e) {
+function hD(e) {
 	let { placementLevels: t } = e, n = /* @__PURE__ */ new Map();
 	for (let e of t) {
-		let r = _E({
+		let r = pD({
 			placementLevels: t,
 			levelId: e.sourceRef.id
 		});
@@ -62474,7 +62974,7 @@ function yE(e) {
 	}
 	return n;
 }
-function bE(e) {
+function gD(e) {
 	let { landings: t } = e;
 	return function(e) {
 		for (let n of e) {
@@ -62483,10 +62983,10 @@ function bE(e) {
 		}
 	};
 }
-function xE(e) {
-	return [e.id, ...e.tree.flatMap(xE)];
+function _D(e) {
+	return [e.id, ...e.tree.flatMap(_D)];
 }
-async function SE(e, t) {
+async function vD(e, t) {
 	let { plan: n, cloneMappings: r } = t;
 	if (n.leaveOut.size === 0 && n.edits.length === 0) return;
 	let i = new Map(r.map((e) => [e.source.id ?? "", e.target]));
@@ -62500,15 +63000,10 @@ async function SE(e, t) {
 	}), o = await e.any.getRecords(a);
 	for (let t of o) t && await e.any.delete(t);
 }
-async function CE(e, t) {
-	if (t.scenario !== "copy") return !1;
-	let { id: n } = await e.getDocumentInfo(), { id: r } = await t.sourceQuery.getDocumentInfo();
-	return n === r;
-}
-async function wE(e, t) {
+async function yD(e, t) {
 	let { units: n } = t, r = [];
 	for (let t of n) {
-		let n = await TE(e, { unit: t });
+		let n = await bD(e, { unit: t });
 		r.push(n);
 	}
 	let i = n.map((e, t) => t);
@@ -62524,7 +63019,7 @@ async function wE(e, t) {
 	}
 	return [...a.values()];
 }
-async function TE(e, t) {
+async function bD(e, t) {
 	let n = {
 		uuids: /* @__PURE__ */ new Set(),
 		referenced: /* @__PURE__ */ new Set()
@@ -62532,12 +63027,12 @@ async function TE(e, t) {
 		tagName: r.tagName,
 		id: r.id
 	});
-	return i && await EE(e, {
-		record: we(i),
+	return i && await xD(e, {
+		record: ge(i),
 		content: n
 	}), n;
 }
-async function EE(e, t) {
+async function xD(e, t) {
 	let { record: n, content: r } = t, i = H({
 		record: n,
 		name: "uuid",
@@ -62554,19 +63049,19 @@ async function EE(e, t) {
 	}
 	for (let t of n.children) {
 		let n = await e.getRecord(t);
-		n && await EE(e, {
+		n && await xD(e, {
 			record: n,
 			content: r
 		});
 	}
 }
-async function DE(e, t) {
-	let { sourceQuery: n, scopeRef: r, within: i, leftOut: a } = t, o = t.matchKey ?? "templateUuid", s = await n.any.getAttribute(r, { name: "uuid" }), c = await lb(e, {
+async function SD(e, t) {
+	let { sourceQuery: n, scopeRef: r, within: i, leftOut: a } = t, o = t.matchKey ?? "templateUuid", s = await n.any.getAttribute(r, { name: "uuid" }), c = await rx(e, {
 		tagName: r.tagName,
 		sourceUuid: s,
 		matchKey: o
 	}), l = [];
-	for (let t of c) await OE(e, {
+	for (let t of c) await CD(e, {
 		level: t,
 		within: i
 	}) && l.push(t);
@@ -62576,13 +63071,13 @@ async function DE(e, t) {
 	})), d = new Set(l.map((e) => e.id)), f = await n.any.getTree(r);
 	if (!f) return u;
 	let p = [];
-	await kE(n, {
+	await wD(n, {
 		node: f,
 		heldElements: p,
 		leftOut: a
 	});
 	for (let a of p) {
-		let c = await n.any.getAttribute(a, { name: "uuid" }), l = await lb(e, {
+		let c = await n.any.getAttribute(a, { name: "uuid" }), l = await rx(e, {
 			tagName: a.tagName,
 			sourceUuid: c,
 			matchKey: o
@@ -62595,7 +63090,7 @@ async function DE(e, t) {
 				name: o,
 				defaults: "none"
 			});
-			l && l !== s && t.unitLineages?.has(l) || await OE(e, {
+			l && l !== s && t.unitLineages?.has(l) || await CD(e, {
 				level: c,
 				within: i
 			}) && (d.add(c.id), u.push({
@@ -62606,27 +63101,27 @@ async function DE(e, t) {
 	}
 	return u;
 }
-async function OE(e, t) {
+async function CD(e, t) {
 	let { level: n, within: r } = t;
 	if (!r) return !0;
 	let i = R(n);
 	return (await e.findAncestors(i, { stopAtTagName: "Substation" })).some((e) => e.id === r.id);
 }
-async function kE(e, t) {
+async function wD(e, t) {
 	let { node: n, heldElements: r, leftOut: i } = t;
-	for (let t of n.tree) my(t.tagName) || i?.has(t.id) || await e.any.getAttribute(t, { name: "uuid" }) && (r.push(t), !K(t.tagName)) || await kE(e, {
+	for (let t of n.tree) cb(t.tagName) || i?.has(t.id) || await e.any.getAttribute(t, { name: "uuid" }) && (r.push(t), !K(t.tagName)) || await wD(e, {
 		node: t,
 		heldElements: r,
 		leftOut: i
 	});
 }
-async function AE(e, t) {
+async function TD(e, t) {
 	let n = t.tree ?? await e.any.getTree(t.scopeRef);
 	if (!n) return {
 		applications: [],
 		functions: []
 	};
-	let r = PE({ node: n });
+	let r = kD({ node: n });
 	return {
 		applications: r.filter(function(e) {
 			return e.tagName === "Application";
@@ -62636,10 +63131,10 @@ async function AE(e, t) {
 		})
 	};
 }
-async function jE(e, t) {
+async function ED(e, t) {
 	let { scopeRef: n, applicationRefs: r, leftOut: i } = t, a = [];
 	for (let t of r) {
-		let n = await ob(e, t);
+		let n = await ex(e, t);
 		a.push(...n.filter(function(e) {
 			return !i?.has(e.id);
 		}));
@@ -62647,17 +63142,17 @@ async function jE(e, t) {
 	let o = /* @__PURE__ */ new Set(), s = /* @__PURE__ */ new Set(), c = /* @__PURE__ */ new Map();
 	for (let t of [n, ...a]) {
 		let r = await e.any.getTree(t);
-		r && (Bb({
+		r && (aw({
 			node: r,
 			leftOut: i,
 			scope: o
-		}), t === n ? ME({
+		}), t === n ? DD({
 			node: r,
 			leftOut: i,
 			trees: c
 		}) : c.set(r.id, r));
 	}
-	for (let e of c.values()) NE({
+	for (let e of c.values()) OD({
 		node: e,
 		ids: s
 	});
@@ -62668,90 +63163,90 @@ async function jE(e, t) {
 		functionTrees: [...c.values()]
 	};
 }
-function ME(e) {
+function DD(e) {
 	let { node: t, leftOut: n, trees: r } = e;
-	for (let i of t.tree) i.tagName === "Function" ? n?.has(i.id) || r.set(i.id, i) : ME({
+	for (let i of t.tree) i.tagName === "Function" ? n?.has(i.id) || r.set(i.id, i) : DD({
 		...e,
 		node: i
 	});
 }
-function NE(e) {
+function OD(e) {
 	let { node: t, ids: n } = e;
 	n.add(t.id);
-	for (let e of t.tree) NE({
+	for (let e of t.tree) OD({
 		node: e,
 		ids: n
 	});
 }
-function PE(e) {
+function kD(e) {
 	return e.node.tree.flatMap(function(e) {
-		return e.tagName === "Application" || e.tagName === "Function" ? [R(e)] : PE({ node: e });
+		return e.tagName === "Application" || e.tagName === "Function" ? [R(e)] : kD({ node: e });
 	});
 }
-function FE(e) {
+function AD(e) {
 	return {
-		root: WE(e),
+		root: zD(e),
 		units: [e],
 		scaffolding: !1,
 		leftOut: /* @__PURE__ */ new Set()
 	};
 }
-async function IE(e, t) {
-	let { scaffolding: n, group: r } = t, i = WE(n), a = [];
+async function jD(e, t) {
+	let { scaffolding: n, group: r } = t, i = zD(n), a = [];
 	for (let t of r) {
-		let n = await e.getRecord(WE(t));
-		n && a.push(we(n));
+		let n = await e.getRecord(zD(t));
+		n && a.push(ge(n));
 	}
-	let o = await Uu(e, { records: a });
+	let o = await ed(e, { records: a });
 	return {
 		root: i,
 		units: r,
 		scaffolding: !0,
-		leftOut: await Uu(e, { records: (await LE(e, { scaffolding: i })).filter((e) => !o.has(e.id)) })
+		leftOut: await ed(e, { records: (await MD(e, { scaffolding: i })).filter((e) => !o.has(e.id)) })
 	};
 }
-async function LE(e, t) {
+async function MD(e, t) {
 	let { scaffolding: n } = t, r = [], i = await e.getRecord(n), a = await e.getRecords(i?.children ?? []);
-	for (let e of a) e && !Nn({ record: e }) && r.push(we(e));
-	let { applications: o, functions: s } = await AE(e, { scopeRef: n }), c = [...o, ...s];
+	for (let e of a) e && !Ln({ record: e }) && r.push(ge(e));
+	let { applications: o, functions: s } = await TD(e, { scopeRef: n }), c = [...o, ...s];
 	for (let t of c) {
 		let n = await e.getRecord(t);
-		n && r.push(we(n));
+		n && r.push(ge(n));
 	}
 	return r;
 }
-async function RE(e, t) {
-	let n = (await e.any.getRecord(WE(t.unit)))?.parent;
+async function ND(e, t) {
+	let n = (await e.any.getRecord(zD(t.unit)))?.parent;
 	if (!n || !K(n.tagName)) return;
-	let [r] = await UE(e, { refs: [{
+	let [r] = await RD(e, { refs: [{
 		tagName: n.tagName,
 		id: n.id
 	}] });
 	return r;
 }
-function zE(e) {
-	return e.name === Bt;
+function PD(e) {
+	return e.name === Vt;
 }
-async function BE(e) {
+async function FD(e) {
 	return {
 		tagName: "SCL",
 		id: (await e.getRoot()).id
 	};
 }
-async function VE(e) {
-	return UE(e, { refs: (await e.getChildren({ tagName: "SCL" }, "Substation")).map((e) => ({
+async function ID(e) {
+	return RD(e, { refs: (await e.getChildren({ tagName: "SCL" }, "Substation")).map((e) => ({
 		tagName: "Substation",
 		id: e.id
 	})) });
 }
-async function HE(e, t) {
-	let { parent: n } = t, r = hn[hn.indexOf(n.tagName) + 1];
-	return r ? UE(e, { refs: (await e.any.getChildren(WE(n), r)).map((e) => ({
+async function LD(e, t) {
+	let { parent: n } = t, r = gn[gn.indexOf(n.tagName) + 1];
+	return r ? RD(e, { refs: (await e.any.getChildren(zD(n), r)).map((e) => ({
 		tagName: r,
 		id: e.id
 	})) }) : [];
 }
-async function UE(e, t) {
+async function RD(e, t) {
 	let n = [];
 	for (let r of t.refs) {
 		let t = await e.any.getRecord(r);
@@ -62769,13 +63264,13 @@ async function UE(e, t) {
 	}
 	return n;
 }
-function WE(e) {
+function zD(e) {
 	return {
 		tagName: e.tagName,
 		id: e.id
 	};
 }
-async function GE(e, t) {
+async function BD(e, t) {
 	let { sourceQuery: n, placementLevels: r, matchKey: i } = t, a = [];
 	for (let t of r) {
 		let r = t.resolved.existing;
@@ -62801,11 +63296,11 @@ async function GE(e, t) {
 			target: o
 		});
 		let u = /* @__PURE__ */ new Map();
-		await Wy(e, {
+		await Rb(e, {
 			node: c,
 			index: u,
 			matchKey: i
-		}), await KE(n, {
+		}), await VD(n, {
 			projectQuery: e,
 			sourceNode: s,
 			instanceNode: c,
@@ -62816,11 +63311,11 @@ async function GE(e, t) {
 	}
 	return a;
 }
-async function KE(e, t) {
+async function VD(e, t) {
 	let { projectQuery: n, sourceNode: r, instanceNode: i, index: a, matchKey: o, landings: s } = t, c = /* @__PURE__ */ new Set();
 	for (let l of r.tree) {
-		if (Rb.includes(l.tagName)) continue;
-		let r = await CS(e, {
+		if (Jw.includes(l.tagName)) continue;
+		let r = await WS(e, {
 			targetQuery: n,
 			sourceChild: l,
 			instanceParent: i,
@@ -62842,14 +63337,14 @@ async function KE(e, t) {
 		u && s.push({
 			sourceUuid: u,
 			target: R(r.record)
-		}), await KE(e, {
+		}), await VD(e, {
 			...t,
 			sourceNode: l,
 			instanceNode: r.record
 		});
 	}
 }
-async function qE(e, t) {
+async function HD(e, t) {
 	let { primaryRef: n, landsOn: r } = t, i = await e.findAncestors(n, { stopAtTagName: "Substation" }), a = [];
 	for (let e of i) {
 		if (!K(e.tagName) || !r(e)) continue;
@@ -62866,14 +63361,14 @@ async function qE(e, t) {
 	}
 	return a;
 }
-function JE(e) {
+function UD(e) {
 	let { scope: t, levels: n } = e;
 	return new Set([...t, ...n.map(function(e) {
 		return e.uuid;
 	})]);
 }
-async function YE(e, t) {
-	let { primaryRef: n, structure: r } = t, i = await qE(e, {
+async function WD(e, t) {
+	let { primaryRef: n, structure: r } = t, i = await HD(e, {
 		primaryRef: n,
 		landsOn: function(e) {
 			return r[e.tagName] !== void 0;
@@ -62890,9 +63385,9 @@ async function YE(e, t) {
 		})
 	};
 }
-async function XE(e) {
+async function GD(e) {
 	let t = [];
-	for (let n of hn) {
+	for (let n of gn) {
 		let r = await e.getRecordsByTagName(n);
 		for (let e of r) {
 			let r = H({
@@ -62909,11 +63404,11 @@ async function XE(e) {
 	}
 	return t;
 }
-function ZE(e) {
+function KD(e) {
 	let { levels: t, structure: n, created: r } = e;
 	return t.flatMap(function(e) {
 		if (r?.has(e.tagName)) return [];
-		let t = QE({
+		let t = qD({
 			structure: n,
 			tagName: e.tagName
 		});
@@ -62923,60 +63418,60 @@ function ZE(e) {
 		}] : [];
 	});
 }
-function QE(e) {
-	let { structure: t } = e, n = hn.indexOf(e.tagName);
-	for (let e of hn.slice(0, n + 1).reverse()) {
+function qD(e) {
+	let { structure: t } = e, n = gn.indexOf(e.tagName);
+	for (let e of gn.slice(0, n + 1).reverse()) {
 		let n = t[e];
 		if (n) return n;
 	}
 }
-function $E(e) {
+function JD(e) {
 	let { levels: t, structure: n } = e;
 	return new Map(t.map(function(e) {
-		let t = QE({
+		let t = qD({
 			structure: n,
 			tagName: e.tagName
 		});
 		return [e.id, t ? R(t) : void 0];
 	}));
 }
-async function eD(e, t) {
-	return ZE({
-		levels: await XE(e),
+async function YD(e, t) {
+	return KD({
+		levels: await GD(e),
 		structure: t.structure,
 		created: t.created
 	});
 }
-async function tD(e, t) {
+async function XD(e, t) {
 	let { levels: n, at: r } = t;
-	return r ? ZE({
+	return r ? KD({
 		levels: n,
-		structure: await jv(e, R(r))
+		structure: await Ty(e, R(r))
 	}) : [];
 }
-function nD(e) {
+function ZD(e) {
 	let { trees: t, scope: n, index: r, held: i } = e, a = {
 		leaveOut: /* @__PURE__ */ new Set(),
 		notPlaced: /* @__PURE__ */ new Set(),
 		copies: /* @__PURE__ */ new Map(),
 		referencesNotPlaced: []
 	};
-	for (let e of t) iD({
+	for (let e of t) $D({
 		node: e,
 		scope: n,
 		index: r,
 		held: i,
 		scoping: a
 	});
-	for (let t of e.satellites ?? []) aD({
+	for (let t of e.satellites ?? []) eO({
 		satelliteId: t.satelliteRef.id ?? "",
 		tagName: t.satelliteRef.tagName,
-		applications: t.references.map(cD),
-		outOfScope: oD({
+		applications: t.references.map(rO),
+		outOfScope: tO({
 			references: t.references,
 			scope: n
 		}),
-		duplicate: oT({
+		duplicate: eE({
 			satellite: t,
 			held: i
 		}),
@@ -62984,26 +63479,26 @@ function nD(e) {
 	});
 	return a;
 }
-async function rD(e, t) {
-	let n = await e.any.getTree(t.functionRef), r = t.index ?? await Qw(e), i = new Set(t.landedLevels.map(function(e) {
+async function QD(e, t) {
+	let n = await e.any.getTree(t.functionRef), r = t.index ?? await KT(e), i = new Set(t.landedLevels.map(function(e) {
 		return e.uuid;
 	}));
-	return n && Bb({
+	return n && aw({
 		node: n,
 		leftOut: void 0,
 		scope: i
-	}), nD({
+	}), ZD({
 		trees: n ? [n] : [],
 		scope: i,
 		index: r,
-		held: iT
+		held: QT
 	});
 }
-function iD(e) {
+function $D(e) {
 	let { node: t, scope: n, index: r, held: i, scoping: a } = e;
 	for (let o of t.tree) {
-		if (!Uw.has(o.tagName)) {
-			let t = Kb({ reference: o });
+		if (!LT.has(o.tagName)) {
+			let t = dw({ reference: o });
 			if (t) {
 				a.leaveOut.add(o.id), a.referencesNotPlaced.push({
 					reference: {
@@ -63014,22 +63509,22 @@ function iD(e) {
 				});
 				continue;
 			}
-			iD({
+			$D({
 				...e,
 				node: o
 			});
 			continue;
 		}
 		let t = r.get(o.id);
-		aD({
+		eO({
 			satelliteId: o.id,
 			tagName: o.tagName,
-			applications: o.tree.filter(sD).map(cD),
-			outOfScope: Wb({
+			applications: o.tree.filter(nO).map(rO),
+			outOfScope: lw({
 				tree: o,
 				scope: n
 			}),
-			duplicate: oT({
+			duplicate: eE({
 				satellite: t,
 				held: i
 			}),
@@ -63037,8 +63532,8 @@ function iD(e) {
 		});
 	}
 }
-function aD(e) {
-	let { satelliteId: t, duplicate: n, scoping: r } = e, i = new Set(e.outOfScope.map(Yb));
+function eO(e) {
+	let { satelliteId: t, duplicate: n, scoping: r } = e, i = new Set(e.outOfScope.map(mw));
 	if (!(e.tagName === "Variable" && e.applications.every(function(e) {
 		return i.has(e) || n.referenceIds.has(e);
 	}))) {
@@ -63048,7 +63543,7 @@ function aD(e) {
 	}
 	r.notPlaced.add(t), r.leaveOut.add(t), r.referencesNotPlaced.push(...e.outOfScope), n.copy && r.copies.set(t, n.copy);
 }
-function oD(e) {
+function tO(e) {
 	let { references: t, scope: n } = e;
 	return t.flatMap(function(e) {
 		let t = e.names.find(function(e) {
@@ -63068,26 +63563,26 @@ function oD(e) {
 		}];
 	});
 }
-function sD(e) {
+function nO(e) {
 	return e.tagName === "VariableApplyTo";
 }
-function cD(e) {
+function rO(e) {
 	return e.id;
 }
-async function lD(e, t) {
+async function iO(e, t) {
 	let { applicationRef: n, leftOut: r } = t;
-	return zb(e, {
-		roots: [n, ...await ob(e, n)],
+	return iw(e, {
+		roots: [n, ...await ex(e, n)],
 		leftOut: r
 	});
 }
-async function uD(e, t) {
+async function aO(e, t) {
 	let n = await e.any.getTree(t.applicationRef), r = /* @__PURE__ */ new Map();
-	if (n && _D({
+	if (n && fO({
 		node: n,
 		references: r
 	}), r.size === 0) return [];
-	let i = t.index ?? await Qw(e), a = [];
+	let i = t.index ?? await KT(e), a = [];
 	for (let e of i.values()) {
 		let t = r.get(e.uuid);
 		t?.targets.includes(e.satelliteRef.tagName) && a.push({
@@ -63095,18 +63590,18 @@ async function uD(e, t) {
 			referenceIds: t.referenceIds
 		});
 	}
-	let o = await Zw(e, { refs: a.map(function(e) {
+	let o = await GT(e, { refs: a.map(function(e) {
 		return e.satelliteRef;
 	}) });
 	return [...a].sort(function(e, t) {
 		return (o.get(e.satelliteRef.id ?? "") ?? 0) - (o.get(t.satelliteRef.id ?? "") ?? 0);
 	});
 }
-async function dD(e, t) {
-	let { applicationRef: n, scope: r, carriedIds: i } = t, a = t.index ?? await Qw(e), o = await uD(e, {
+async function oO(e, t) {
+	let { applicationRef: n, scope: r, carriedIds: i } = t, a = t.index ?? await KT(e), o = await aO(e, {
 		applicationRef: n,
 		index: a
-	}), s = t.held ?? iT, c = await pD(e, {
+	}), s = t.held ?? QT, c = await cO(e, {
 		...t.stoodOn,
 		referenced: o,
 		index: a,
@@ -63147,10 +63642,10 @@ async function dD(e, t) {
 			}
 			continue;
 		}
-		let f = oD({
+		let f = tO({
 			references: u,
 			scope: r
-		}), p = new Set(f.map(Yb)), m = oT({
+		}), p = new Set(f.map(mw)), m = eE({
 			satellite: {
 				satelliteRef: e,
 				lineages: a,
@@ -63178,8 +63673,8 @@ async function dD(e, t) {
 	}
 	return l;
 }
-async function fD(e, t) {
-	let { placed: n, placedUuids: r } = t.roleSatellites, i = await $w(e, { satellites: n.map(function(e) {
+async function sO(e, t) {
+	let { placed: n, placedUuids: r } = t.roleSatellites, i = await qT(e, { satellites: n.map(function(e) {
 		return {
 			satelliteRef: e,
 			uuid: r.get(e.id ?? "") ?? ""
@@ -63189,7 +63684,7 @@ async function fD(e, t) {
 		return !i.has(e.id ?? "");
 	});
 }
-async function pD(e, t) {
+async function cO(e, t) {
 	let { functions: n, projectQuery: r, matchKey: i, referenced: a, index: o } = t, s = /* @__PURE__ */ new Map(), c = /* @__PURE__ */ new Set();
 	if (n.length === 0 || a.length === 0) return {
 		copies: s,
@@ -63220,10 +63715,10 @@ async function pD(e, t) {
 				satellites: []
 			}
 		}, s = await e.any.getTree(t), c = await r.any.getTree(a.target);
-		s && gD({
+		s && dO({
 			node: s,
 			content: o.source
-		}), c && gD({
+		}), c && dO({
 			node: c,
 			content: o.project
 		}), d.push(o);
@@ -63241,7 +63736,7 @@ async function pD(e, t) {
 		for (let n of e.source.satellites) {
 			if (!l.has(n.id)) continue;
 			c.add(n.id);
-			let e = mD({
+			let e = lO({
 				satelliteId: n.id,
 				index: o,
 				copies: t
@@ -63252,7 +63747,7 @@ async function pD(e, t) {
 	let f = new Set(d.flatMap(function(e) {
 		return [...e.source.uuids];
 	})), p = a.filter(function(e) {
-		return !c.has(e.satelliteRef.id ?? "") && hD({
+		return !c.has(e.satelliteRef.id ?? "") && uO({
 			references: e.references,
 			uuids: f
 		});
@@ -63261,7 +63756,7 @@ async function pD(e, t) {
 		copies: s,
 		inside: c
 	};
-	let m = t.projectIndex ?? await Qw(r);
+	let m = t.projectIndex ?? await KT(r);
 	for (let e of p) {
 		let t = e.satelliteRef.id ?? "";
 		c.add(t);
@@ -63276,11 +63771,11 @@ async function pD(e, t) {
 		}).flatMap(function(e) {
 			return [...e.project.uuids];
 		})), a = /* @__PURE__ */ new Map();
-		for (let e of m.values()) hD({
+		for (let e of m.values()) uO({
 			references: e.references,
 			uuids: r
 		}) && a.set(e[i], e.satelliteRef);
-		let l = mD({
+		let l = lO({
 			satelliteId: t,
 			index: o,
 			copies: a
@@ -63292,13 +63787,13 @@ async function pD(e, t) {
 		inside: c
 	};
 }
-function mD(e) {
+function lO(e) {
 	let { satelliteId: t, index: n, copies: r } = e;
 	return n.get(t).lineages.map(function(e) {
 		return r.get(e);
 	}).find(Boolean);
 }
-function hD(e) {
+function uO(e) {
 	let { references: t, uuids: n } = e, r = t.every(function(e) {
 		return e.names.length > 0;
 	}), i = t.flatMap(function(e) {
@@ -63308,20 +63803,20 @@ function hD(e) {
 		return n.has(e.uuid);
 	});
 }
-function gD(e) {
+function dO(e) {
 	let { node: t, content: n } = e, r = H({
 		record: t,
 		name: "uuid",
 		defaults: "none"
 	});
 	r && n.uuids.add(r);
-	for (let e of t.tree) Uw.has(e.tagName) && n.satellites.push(e), gD({
+	for (let e of t.tree) LT.has(e.tagName) && n.satellites.push(e), dO({
 		node: e,
 		content: n
 	});
 }
-function _D(e) {
-	let { node: t, references: n } = e, r = Gw.get(t.tagName);
+function fO(e) {
+	let { node: t, references: n } = e, r = zT.get(t.tagName);
 	if (r) {
 		let e = H({
 			record: t,
@@ -63333,15 +63828,15 @@ function _D(e) {
 			referenceIds: [t.id]
 		});
 	}
-	for (let n of t.tree) _D({
+	for (let n of t.tree) fO({
 		...e,
 		node: n
 	});
 }
-async function vD(e, t) {
-	let { sourceQuery: n, applicationRefs: r, decisionMappings: i, matchKey: a, landings: o, copy: s } = t, c = my("AllocationRole");
+async function pO(e, t) {
+	let { sourceQuery: n, applicationRefs: r, decisionMappings: i, matchKey: a, landings: o, copy: s } = t, c = cb("AllocationRole");
 	if (!c) return /* @__PURE__ */ new Map();
-	let l = await yD(n, { applicationRefs: r }), u = new Set([...l.values()].flatMap(bD)), d = u.size > 0 ? await n.findByAttributes({
+	let l = await mO(n, { applicationRefs: r }), u = new Set([...l.values()].flatMap(hO)), d = u.size > 0 ? await n.findByAttributes({
 		tagName: "AllocationRole",
 		attributes: { uuid: [...u] }
 	}) : [], f = /* @__PURE__ */ new Map();
@@ -63355,7 +63850,7 @@ async function vD(e, t) {
 		let l = {
 			tagName: "AllocationRole",
 			id: t.id
-		}, u = await hy(e, {
+		}, u = await lb(e, {
 			sourceQuery: n,
 			sourceRef: l,
 			policy: c,
@@ -63376,7 +63871,7 @@ async function vD(e, t) {
 	}));
 	return p;
 }
-async function yD(e, t) {
+async function mO(e, t) {
 	let n = /* @__PURE__ */ new Map();
 	for (let e of t.applicationRefs) n.set(e.id, /* @__PURE__ */ new Set());
 	let r = await e.getRecordsByTagName("AllocationRoleRef");
@@ -63389,10 +63884,10 @@ async function yD(e, t) {
 	}
 	return n;
 }
-function bD(e) {
+function hO(e) {
 	return [...e];
 }
-async function xD(e) {
+async function gO(e) {
 	let { instances: t, children: n, policy: r, decisionMappings: i } = e, a = [];
 	for (let e of n) {
 		let n = /* @__PURE__ */ new Set();
@@ -63437,7 +63932,7 @@ async function xD(e) {
 				});
 				continue;
 			}
-			let u = i?.get(SD({
+			let u = i?.get(_O({
 				instance: a,
 				child: e.ref
 			}));
@@ -63468,18 +63963,18 @@ async function xD(e) {
 	}
 	return a;
 }
-function SD(e) {
-	return Tx({
+function _O(e) {
+	return qx({
 		id: e.child.id ?? "",
 		scopePrefix: e.instance.id
 	});
 }
-async function CD(e, t) {
+async function vO(e, t) {
 	let { child: n, instance: r, choice: i } = t, a = [];
-	for (let t of i.candidates) a.push(await oy(e, R(t)));
-	let o = i.decision && "create" in i.decision ? (await lr(e, i.level))?.path : void 0;
+	for (let t of i.candidates) a.push(await eb(e, R(t)));
+	let o = i.decision && "create" in i.decision ? (await pr(e, i.level))?.path : void 0;
 	return {
-		id: SD({
+		id: _O({
 			instance: r,
 			child: n.ref
 		}),
@@ -63495,7 +63990,7 @@ async function CD(e, t) {
 		candidates: a
 	};
 }
-async function wD(e, t) {
+async function yO(e, t) {
 	let { sourceQuery: n, functionRefs: r, structure: i, placedFor: a } = t, o = [];
 	for (let e of r) {
 		let t = await n.getAttribute(e, { name: "uuid" });
@@ -63506,8 +64001,8 @@ async function wD(e, t) {
 	}
 	let s = /* @__PURE__ */ new Set(), c = {
 		owned: () => [],
-		levelOf: async ({ child: e }) => await $v(n, e.ref, i),
-		lineageAt: async ({ level: r, child: i }) => (await TD(e, {
+		levelOf: async ({ child: e }) => await qy(n, e.ref, i),
+		lineageAt: async ({ level: r, child: i }) => (await bO(e, {
 			sourceQuery: n,
 			level: r,
 			child: i,
@@ -63515,7 +64010,7 @@ async function wD(e, t) {
 		})).filter((e) => !s.has(e.id))
 	}, l = [];
 	for (let e of o) {
-		let [n] = await xD({
+		let [n] = await gO({
 			instances: [a],
 			children: [e],
 			policy: c,
@@ -63525,15 +64020,15 @@ async function wD(e, t) {
 	}
 	return l;
 }
-async function TD(e, t) {
-	let { sourceQuery: n, level: r, child: i, matchKey: a } = t, o = await ED(n, i), s = [];
+async function bO(e, t) {
+	let { sourceQuery: n, level: r, child: i, matchKey: a } = t, o = await xO(n, i), s = [];
 	for (let t of await e.any.getChildren(r, "Function")) {
 		let n = await e.any.getAttribute(t, { name: a });
 		n && o.has(n) && s.push(t);
 	}
 	return s;
 }
-async function ED(e, t) {
+async function xO(e, t) {
 	let n = new Set(t.lineage ? [t.lineage] : []), r = await e.getAttribute(t.ref, { name: "templateUuid" });
 	if (!r) return n;
 	let i = await e.findByAttributes({
@@ -63546,18 +64041,18 @@ async function ED(e, t) {
 	}
 	return n;
 }
-var DD = [{
+var SO = [{
 	refTag: "AllocationRoleRef",
 	uuidAttr: "allocationRoleUuid",
 	targetTag: "AllocationRole"
 }];
-async function OD(e, t) {
+async function CO(e, t) {
 	let { applicationRef: n, leftOut: r } = t, i = await e.any.getTree(n);
 	if (!i) return [];
 	let a = /* @__PURE__ */ new Set(), o = [];
-	for (let t of DD) {
+	for (let t of SO) {
 		let n = /* @__PURE__ */ new Set();
-		await kD(e, {
+		await wO(e, {
 			node: i,
 			refTag: t.refTag,
 			uuidAttr: t.uuidAttr,
@@ -63574,44 +64069,44 @@ async function OD(e, t) {
 	}
 	return o;
 }
-async function kD(e, t) {
+async function wO(e, t) {
 	let { node: n, refTag: r, uuidAttr: i, leftOut: a, out: o } = t;
 	if (!a?.has(n.id)) {
 		if (n.tagName === r) {
 			let t = await e.any.getAttribute(n, { name: i });
 			t && o.add(t);
 		}
-		for (let r of n.tree) await kD(e, {
+		for (let r of n.tree) await wO(e, {
 			...t,
 			node: r
 		});
 	}
 }
-async function AD(e, t) {
-	let { resolved: n, ...r } = t, i = t.target ?? jD({
+async function TO(e, t) {
+	let { resolved: n, ...r } = t, i = t.target ?? EO({
 		sourceRef: t.source,
 		resolved: n
 	});
 	if (i) return {
-		...await mw(e, {
+		...await lT(e, {
 			...r,
 			target: i
 		}),
 		target: i
 	};
 }
-function jD(e) {
+function EO(e) {
 	let { sourceRef: t, resolved: n } = e;
 	if (!n) return;
-	kv({
+	Cy({
 		sourceRef: t,
 		resolved: n
 	});
 	let { existing: r } = n;
 	return r ? R(r) : void 0;
 }
-async function MD(e, t) {
-	let { sourceQuery: n, functionRef: r, targetParentRef: i, omit: a, keepNameTypesFrom: o, asTemplate: s } = t, { cloneMappings: c } = await Wv(e, {
+async function DO(e, t) {
+	let { sourceQuery: n, functionRef: r, targetParentRef: i, omit: a, keepNameTypesFrom: o, asTemplate: s } = t, { cloneMappings: c } = await Ry(e, {
 		sourceQuery: n,
 		ref: r,
 		targetParent: i,
@@ -63626,13 +64121,13 @@ async function MD(e, t) {
 	});
 	return c;
 }
-async function ND(e, t) {
-	let { sourceQuery: n, functionRef: r, structure: i } = t, a = t.placedCategories ?? /* @__PURE__ */ new Map(), o = await PD(n, { functionRef: r }), s = await zb(n, { roots: [r] }), c = [], l = [];
+async function OO(e, t) {
+	let { sourceQuery: n, functionRef: r, structure: i } = t, a = t.placedCategories ?? /* @__PURE__ */ new Map(), o = await kO(n, { functionRef: r }), s = await iw(n, { roots: [r] }), c = [], l = [];
 	for (let r of o) {
 		let o = {
 			tagName: "FunctionCategory",
 			id: r
-		}, u = await AD(e, {
+		}, u = await TO(e, {
 			sourceQuery: n,
 			source: o,
 			resolved: t.categoryMappings.get(r),
@@ -63645,11 +64140,11 @@ async function ND(e, t) {
 			c.push(...u.cloneMappings), l.push(...u.redirectMappings), a.set(r, u.target);
 			continue;
 		}
-		let d = await Bv(e, {
+		let d = await Py(e, {
 			sourceQuery: n,
 			ref: o,
-			targetParent: await $v(n, o, i),
-			leaveOut: await Xb(n, {
+			targetParent: await qy(n, o, i),
+			leaveOut: await hw(n, {
 				root: o,
 				scope: s,
 				leftOut: void 0
@@ -63665,21 +64160,21 @@ async function ND(e, t) {
 		redirectMappings: l
 	};
 }
-async function PD(e, t) {
-	let n = await FD(e, t.functionRef), r = /* @__PURE__ */ new Map();
+async function kO(e, t) {
+	let n = await AO(e, t.functionRef), r = /* @__PURE__ */ new Map();
 	for (let { container: e } of n) e && r.set(e.id, e);
-	let i = await qv(e, { records: [...r.values()] });
+	let i = await Vy(e, { records: [...r.values()] });
 	return new Set(i.map(function(e) {
 		return e.id;
 	}));
 }
-async function FD(e, t) {
-	let n = await Cs.query.findRefsPointingTo(e, {
+async function AO(e, t) {
+	let n = await Ds.query.findRefsPointingTo(e, {
 		target: t,
 		containerTagName: "FunctionCategory"
 	}), { SubFunction: r = [] } = await e.findDescendants(t, { collect: "SubFunction" });
 	for (let t of r) {
-		let r = await Cs.query.findRefsPointingTo(e, {
+		let r = await Ds.query.findRefsPointingTo(e, {
 			target: {
 				tagName: "SubFunction",
 				id: t.id
@@ -63690,51 +64185,52 @@ async function FD(e, t) {
 	}
 	return n;
 }
-var ID = ["Function", "SubFunction"];
-async function LD(e, t) {
-	let { sourceQuery: n, functionRef: r, scope: i, matchKey: a, decisionMappings: o, copy: s } = t, c = [], l = [], u = my("AllocationRole");
-	if (!u) return {
-		cloneMappings: c,
-		redirectMappings: l
+var jO = ["Function", "SubFunction"];
+async function MO(e, t) {
+	let { sourceQuery: n, functionRef: r, scope: i, matchKey: a, decisionMappings: o, copy: s, sameDocument: c, landings: l } = t, u = [], d = [], f = cb("AllocationRole");
+	if (!f) return {
+		cloneMappings: u,
+		redirectMappings: d
 	};
-	let d = await Ib(n, {
+	let p = await Kw(n, {
 		primaryRef: r,
-		containers: Nb
+		containers: Uw
 	});
-	for (let t of d) {
+	for (let t of p) {
 		if (!t.id) continue;
 		let r = {
 			...t,
 			id: t.id
-		}, d = await AD(e, {
+		}, p = await TO(e, {
 			sourceQuery: n,
 			source: r,
-			resolved: await hy(e, {
+			resolved: await lb(e, {
 				sourceQuery: n,
 				sourceRef: r,
-				policy: u,
+				policy: f,
 				decision: o?.get(r.id),
 				matchKey: a,
-				landings: [],
+				landings: l,
 				copy: s
 			}),
 			scope: i,
 			matchKey: a,
-			sourceIsProject: !0
+			sourceIsProject: !0,
+			sameDocument: c
 		});
-		d && (c.push(...d.cloneMappings), l.push(...d.redirectMappings));
+		p && (u.push(...p.cloneMappings), d.push(...p.redirectMappings));
 	}
 	return {
-		cloneMappings: c,
-		redirectMappings: l
+		cloneMappings: u,
+		redirectMappings: d
 	};
 }
-async function RD(e, t) {
-	let { sourceQuery: n, decisionMappings: r, matchKey: i, landings: a, copy: o } = t, s = my("FunctionCategory"), c = /* @__PURE__ */ new Map();
+async function NO(e, t) {
+	let { sourceQuery: n, decisionMappings: r, matchKey: i, landings: a, copy: o } = t, s = cb("FunctionCategory"), c = /* @__PURE__ */ new Map();
 	if (!s) return c;
 	let l = await n.getRecordsByTagName("FunctionCategory");
 	for (let t of l) {
-		let l = await hy(e, {
+		let l = await lb(e, {
 			sourceQuery: n,
 			sourceRef: {
 				tagName: "FunctionCategory",
@@ -63750,31 +64246,31 @@ async function RD(e, t) {
 	}
 	return c;
 }
-async function zD(e, t) {
-	let { sourceQuery: n, applicationRef: r, structure: i, omit: a, keepNameTypesFrom: o, leftOut: s } = t, c = t.decisionMappings, l = t.matchKey ?? "templateUuid", u = t.roles && t.categoryMappings ? [] : await eD(n, { structure: i }), { copy: d } = t, f = d ? await ob(n, r) : void 0, p = d && f ? Vw({
+async function PO(e, t) {
+	let { sourceQuery: n, applicationRef: r, structure: i, omit: a, keepNameTypesFrom: o, leftOut: s } = t, c = t.decisionMappings, l = t.matchKey ?? "templateUuid", u = t.roles && t.categoryMappings ? [] : await YD(n, { structure: i }), { copy: d } = t, f = d ? await ex(n, r) : void 0, p = d?.sameDocument && f ? FT({
 		rootIds: [r.id ?? "", ...f.map((e) => e.id)],
 		anchor: d.placeUnder,
 		functionLandings: d.functionLandings
-	}) : void 0, m = t.roles ?? await BD(e, {
+	}) : void 0, m = t.roles ?? await FO(e, {
 		sourceQuery: n,
 		applicationRef: r,
 		decisionMappings: c,
 		matchKey: l,
 		landings: u,
 		copy: p
-	}), h = t.categoryMappings ?? await RD(e, {
+	}), h = t.categoryMappings ?? await NO(e, {
 		sourceQuery: n,
 		decisionMappings: c,
 		matchKey: l,
 		landings: u,
 		copy: p
-	}), g = new Map(t.alreadyPlaced), _ = [], v = new Set(t.alreadyPlaced?.keys()), y = d !== void 0, b = (f ? f.filter((e) => !v.has(e.id)) : await Xv(e, {
+	}), g = new Map(t.alreadyPlaced), _ = [], v = new Set(t.alreadyPlaced?.keys()), y = d !== void 0, b = (f ? f.filter((e) => !v.has(e.id)) : await Wy(e, {
 		sourceQuery: n,
 		scopeRef: r,
 		refTagName: "FunctionRef",
 		targetTagName: "Function",
 		alreadyCloned: v
-	})).filter((e) => !s?.has(e.id)), x = t.sharedFunctions === "merge" && !s?.has(r.id) ? await UD(e, {
+	})).filter((e) => !s?.has(e.id)), x = t.sharedFunctions === "merge" && !s?.has(r.id) ? await RO(e, {
 		sourceQuery: n,
 		applicationRef: r,
 		functionRefs: b,
@@ -63786,21 +64282,21 @@ async function zD(e, t) {
 	let w = x.taken.map(({ sourceUuid: e, target: t }) => ({
 		sourceUuid: e,
 		target: t
-	})), T = t.index ?? await Qw(n), E = t.held ?? await aT({
+	})), T = t.index ?? await KT(n), E = t.held ?? await $T({
 		landings: [...t.landings ?? [], ...w],
 		projectQuery: e,
 		matchKey: l
-	}), D = t.carried ?? (d ? GD() : await WD(n, {
+	}), D = t.carried ?? (d ? BO() : await zO(n, {
 		missingFunctions: C,
 		scope: t.scope,
 		index: T,
 		held: E
 	}));
 	for (let t of C) {
-		let r = await MD(e, {
+		let r = await DO(e, {
 			sourceQuery: n,
 			functionRef: t,
-			targetParentRef: d ? d.functionLandings.get(t.id) ?? d.placeUnder : await $v(n, t, i),
+			targetParentRef: d ? d.functionLandings.get(t.id) ?? d.placeUnder : await qy(n, t, i),
 			omit: a,
 			keepNameTypesFrom: o,
 			leaveOut: D.leaveOut
@@ -63810,7 +64306,7 @@ async function zD(e, t) {
 	}
 	let O = t.placedCategories ?? /* @__PURE__ */ new Map(), k = [];
 	for (let r of C) {
-		let a = await ND(e, {
+		let a = await OO(e, {
 			sourceQuery: n,
 			functionRef: r,
 			structure: i,
@@ -63832,7 +64328,7 @@ async function zD(e, t) {
 		satellitesNotPlaced: [],
 		held: E
 	};
-	let { scope: j } = t, ee = new Set([...g.keys(), ...t.placedLater ?? []]), te = await dD(n, {
+	let { scope: j } = t, ee = new Set([...g.keys(), ...t.placedLater ?? []]), te = await oO(n, {
 		applicationRef: r,
 		scope: j,
 		carriedIds: ee,
@@ -63844,11 +64340,11 @@ async function zD(e, t) {
 		index: T,
 		carried: D,
 		held: E
-	}), ne = d ? /* @__PURE__ */ new Set() : await HD(n, {
+	}), ne = d ? /* @__PURE__ */ new Set() : await LO(n, {
 		applicationRef: r,
 		scope: j,
 		leftOut: s
-	}), re = await VD(e, {
+	}), re = await IO(e, {
 		sourceQuery: n,
 		roles: m,
 		matchKey: l,
@@ -63858,11 +64354,11 @@ async function zD(e, t) {
 		sourceIsProject: y
 	});
 	for (let e of re) g.set(e.sourceId, e.existingRef), _.push(...e.contributedMappings);
-	let M = new Set(["FunctionRef", "FunctionCategoryRef"]), ie = await Qv(e, {
+	let M = new Set(["FunctionRef", "FunctionCategoryRef"]), ie = await Ky(e, {
 		sourceQuery: n,
 		scopeTagName: "Application",
 		scopeRef: r,
-		resolveTargetParent: ty({
+		resolveTargetParent: Yy({
 			sourceQuery: n,
 			structure: i,
 			cloneIndex: g
@@ -63880,10 +64376,10 @@ async function zD(e, t) {
 		leaveOut: ne
 	});
 	_.push(...ie);
-	let N = d ? te.placed : await fD(e, { roleSatellites: te }), ae = await Bv(e, {
+	let N = d ? te.placed : await sO(e, { roleSatellites: te }), ae = await Py(e, {
 		sourceQuery: n,
 		ref: r,
-		targetParent: d?.placeUnder ?? await $v(n, r, i),
+		targetParent: d?.placeUnder ?? await qy(n, r, i),
 		omit: a,
 		leaveOut: te.unplacedReferenceIds
 	});
@@ -63898,9 +64394,9 @@ async function zD(e, t) {
 		held: E
 	};
 }
-async function BD(e, t) {
+async function FO(e, t) {
 	let { sourceQuery: n, applicationRef: r, decisionMappings: i, matchKey: a, landings: o, copy: s } = t;
-	return (await vD(e, {
+	return (await pO(e, {
 		sourceQuery: n,
 		applicationRefs: [r],
 		decisionMappings: i,
@@ -63909,10 +64405,10 @@ async function BD(e, t) {
 		copy: s
 	})).get(r.id) ?? [];
 }
-async function VD(e, t) {
+async function IO(e, t) {
 	let { sourceQuery: n, roles: r, matchKey: i, scope: a, leftOut: o } = t, s = [];
 	for (let { sourceRef: c, sourceUuid: l, mapping: u } of r) {
-		kv({
+		Cy({
 			sourceRef: c,
 			resolved: u
 		});
@@ -63921,7 +64417,7 @@ async function VD(e, t) {
 		let d = {
 			tagName: "AllocationRole",
 			id: r.id
-		}, f = await mw(e, {
+		}, f = await lT(e, {
 			sourceQuery: n,
 			source: c,
 			target: d,
@@ -63941,13 +64437,13 @@ async function VD(e, t) {
 	}
 	return s;
 }
-async function HD(e, t) {
-	let { applicationRef: n, scope: r, leftOut: i } = t, a = /* @__PURE__ */ new Set(), o = await OD(e, {
+async function LO(e, t) {
+	let { applicationRef: n, scope: r, leftOut: i } = t, a = /* @__PURE__ */ new Set(), o = await CO(e, {
 		applicationRef: n,
 		leftOut: i
 	});
 	for (let t of o) {
-		let n = await Xb(e, {
+		let n = await hw(e, {
 			root: t,
 			scope: r,
 			leftOut: void 0
@@ -63956,10 +64452,10 @@ async function HD(e, t) {
 	}
 	return a;
 }
-async function UD(e, t) {
-	let { sourceQuery: n, applicationRef: r, structure: i } = t, a = await $v(n, r, i), o = await e.any.getRecord(a);
+async function RO(e, t) {
+	let { sourceQuery: n, applicationRef: r, structure: i } = t, a = await qy(n, r, i), o = await e.any.getRecord(a);
 	if (!o) return { taken: [] };
-	let s = await wD(e, {
+	let s = await yO(e, {
 		sourceQuery: n,
 		functionRefs: t.functionRefs,
 		structure: i,
@@ -63970,7 +64466,7 @@ async function UD(e, t) {
 	for (let { child: e, standings: t } of s) {
 		let n = t.get(o.id);
 		h(n?.kind !== "undecided", {
-			key: ds.MAPPING_UNDECIDED,
+			key: hs.MAPPING_UNDECIDED,
 			meta: {
 				sourceId: e.ref.id,
 				tagName: e.ref.tagName,
@@ -63985,20 +64481,20 @@ async function UD(e, t) {
 	}
 	return { taken: c };
 }
-async function WD(e, t) {
+async function zO(e, t) {
 	let n = [];
 	for (let r of t.missingFunctions) {
 		let t = await e.any.getTree(r);
 		t && n.push(t);
 	}
-	return nD({
+	return ZD({
 		trees: n,
 		scope: t.scope,
 		index: t.index,
 		held: t.held
 	});
 }
-function GD() {
+function BO() {
 	return {
 		leaveOut: /* @__PURE__ */ new Set(),
 		notPlaced: /* @__PURE__ */ new Set(),
@@ -64006,8 +64502,8 @@ function GD() {
 		referencesNotPlaced: []
 	};
 }
-async function KD(e, t) {
-	let { sourceQuery: n, applicationRef: r, instance: i, functionRefs: a, heldFunctions: o } = t, s = await mb(e, i), c = /* @__PURE__ */ new Map(), l = [];
+async function VO(e, t) {
+	let { sourceQuery: n, applicationRef: r, instance: i, functionRefs: a, heldFunctions: o } = t, s = await cx(e, i), c = /* @__PURE__ */ new Map(), l = [];
 	for (let e of a) {
 		let t = (o.get(e.id) ?? []).filter((e) => s.has(e.id));
 		c.set(e.id, t);
@@ -64027,14 +64523,14 @@ async function KD(e, t) {
 		}
 	}), {
 		ownedFunctions: c,
-		heldLevels: await AO(e, {
+		heldLevels: await Tk(e, {
 			sourceQuery: n,
 			counterparts: l
 		})
 	};
 }
-async function qD(e, t) {
-	let { sourceQuery: n, applicationRef: r, applicationInstances: i, anchor: a, matchKey: o } = t, s = await ob(n, r);
+async function HO(e, t) {
+	let { sourceQuery: n, applicationRef: r, applicationInstances: i, anchor: a, matchKey: o } = t, s = await ex(n, r);
 	if (s.length === 0) return [];
 	let c = [], l = /* @__PURE__ */ new Map();
 	for (let t of s) {
@@ -64043,7 +64539,7 @@ async function qD(e, t) {
 			ref: t,
 			lineage: r
 		});
-		let i = await lb(e, {
+		let i = await rx(e, {
 			tagName: "Function",
 			sourceUuid: r,
 			matchKey: o
@@ -64052,7 +64548,7 @@ async function qD(e, t) {
 	}
 	let u = /* @__PURE__ */ new Map();
 	for (let t of i) {
-		let i = await KD(e, {
+		let i = await VO(e, {
 			sourceQuery: n,
 			applicationRef: r,
 			instance: t,
@@ -64061,34 +64557,34 @@ async function qD(e, t) {
 		});
 		u.set(t.id, i);
 	}
-	let d = a ? await jv(e, a) : void 0, f = {
+	let d = a ? await Ty(e, a) : void 0, f = {
 		owned: ({ instance: e, child: t }) => u.get(e.id)?.ownedFunctions.get(t.ref.id) ?? [],
 		levelOf: async ({ instance: e, child: t }) => {
 			let r = u.get(e.id)?.heldLevels;
-			return (r ? await jO(n, {
+			return (r ? await Ek(n, {
 				sourceRef: t.ref,
 				heldLevels: r
 			}) : void 0) ?? await f.anchorLevelOf?.(t);
 		},
-		lineageAt: ({ level: t, child: n }) => sb(e, {
+		lineageAt: ({ level: t, child: n }) => tx(e, {
 			targetParent: t,
 			tagName: "Function",
 			sourceUuid: n.lineage,
 			matchKey: o
 		}),
-		anchorLevelOf: async (e) => d ? await ey(n, e.ref, d) : void 0
+		anchorLevelOf: async (e) => d ? await Jy(n, e.ref, d) : void 0
 	};
-	return xD({
+	return gO({
 		instances: i,
 		children: c,
 		policy: f,
 		decisionMappings: t.decisionMappings
 	});
 }
-async function JD(e, t) {
-	let { sourceQuery: n, applicationRef: r, instances: i, matchKey: a, removalBase: o } = t, s = await ib(n, r), c = await YD(n, { refs: t.standaloneFunctions ?? [] }), l = new Set(i.map((e) => e.id ?? "")), u = /* @__PURE__ */ new Set(), d = /* @__PURE__ */ new Map();
+async function UO(e, t) {
+	let { sourceQuery: n, applicationRef: r, instances: i, matchKey: a, removalBase: o } = t, s = await Qb(n, r), c = await WO(n, { refs: t.standaloneFunctions ?? [] }), l = new Set(i.map((e) => e.id ?? "")), u = /* @__PURE__ */ new Set(), d = /* @__PURE__ */ new Map();
 	for (let t of i) {
-		let n = await ib(e, R(t)), r = [];
+		let n = await Qb(e, R(t)), r = [];
 		for (let t of n) {
 			let [n] = await e.any.findByAttributes({
 				tagName: "Function",
@@ -64097,13 +64593,13 @@ async function JD(e, t) {
 			if (!n || u.has(n.id)) continue;
 			let i = await e.any.getAttribute(n, { name: a });
 			if (!i) continue;
-			let d = Qy({
+			let d = Kb({
 				tagName: n.tagName,
 				lineage: i,
 				inSource: s.has(i) || c.has(i),
 				removalBase: o
 			});
-			d !== "still-held" && (await wb(e, n) || await xb(e, {
+			d !== "still-held" && (await vx(e, n) || await hx(e, {
 				target: R(n),
 				containerTagName: "Application",
 				leavingIds: l
@@ -64116,7 +64612,7 @@ async function JD(e, t) {
 	}
 	return d;
 }
-async function YD(e, t) {
+async function WO(e, t) {
 	if (t.refs.length === 0) return /* @__PURE__ */ new Set();
 	let n = await e.any.getRecords([...t.refs]);
 	return new Set(n.flatMap((e) => {
@@ -64128,19 +64624,19 @@ async function YD(e, t) {
 		return t ? [t] : [];
 	}));
 }
-var XD = "FunctionalVariantRef", [ZD] = W[XD], QD = ZD.attribute, $D = new Set(ZD.target), eO = new Set([...$D].flatMap((e) => V.parents[e])), tO = W.FunctionRef[0].attribute.uuid, nO = "remove", rO = {
+var GO = "FunctionalVariantRef", [KO] = W[GO], qO = KO.attribute, JO = new Set(KO.target), YO = new Set([...JO].flatMap((e) => V.parents[e])), XO = W.FunctionRef[0].attribute.uuid, ZO = "remove", QO = {
 	variantsNotSelected: [],
 	leftOut: /* @__PURE__ */ new Set(),
 	within: /* @__PURE__ */ new Set()
 };
-async function iO(e, t) {
+async function $O(e, t) {
 	let { applicationRef: n, namesFollow: r } = t;
 	if (r !== "project") return;
 	let i = await e.any.getTree(n);
-	if (!i || !aO(i)) return;
+	if (!i || !ek(i)) return;
 	let [a] = await e.getRecordsByTagName("SCL"), o = a ? await e.any.getTree(a) : void 0;
 	if (!o) return;
-	let s = /* @__PURE__ */ new Map(), c = /* @__PURE__ */ new Map(), l = lO({
+	let s = /* @__PURE__ */ new Map(), c = /* @__PURE__ */ new Map(), l = ik({
 		node: o,
 		id: n.id,
 		parents: s,
@@ -64153,44 +64649,44 @@ async function iO(e, t) {
 		byUuid: c
 	} : void 0;
 }
-function aO(e) {
-	return $D.has(e.tagName) || e.tree.some(aO);
+function ek(e) {
+	return JO.has(e.tagName) || e.tree.some(ek);
 }
-async function oO(e, t) {
+async function tk(e, t) {
 	let { template: n, instance: r, matchKey: i } = t;
-	if (!n || !r) return rO;
+	if (!n || !r) return QO;
 	let a = await e.any.getTree(r);
-	if (!a) return rO;
+	if (!a) return QO;
 	let { application: o, documentTree: s } = n, c = [];
-	if (uO({
+	if (ak({
 		sourceNode: o,
 		instanceNode: a,
 		matchKey: i,
 		out: c
-	}), c.length === 0) return rO;
+	}), c.length === 0) return QO;
 	let l = /* @__PURE__ */ new Set(), u = {
 		kept: /* @__PURE__ */ new Set(),
 		excluded: /* @__PURE__ */ new Set()
 	}, d = c.flatMap((e) => e.selected ? e.notSelected : []);
 	for (let e of d) l.add(e.id);
-	pO({
+	ck({
 		node: o,
 		sets: c,
 		leftOut: l,
 		composition: u,
 		excluded: !1
 	});
-	let f = _O({
+	let f = fk({
 		template: n,
 		composition: u
 	});
 	for (let e of f) l.add(e.id);
-	vO({
+	pk({
 		documentTree: s,
 		leftOut: l
 	});
 	let p = /* @__PURE__ */ new Set();
-	return yO({
+	return mk({
 		node: s,
 		leftOut: l,
 		inside: !1,
@@ -64201,25 +64697,25 @@ async function oO(e, t) {
 		within: p
 	};
 }
-function sO(e) {
+function nk(e) {
 	let [t, ...n] = e;
 	return t ? {
 		variantsNotSelected: [],
-		leftOut: cO({
+		leftOut: rk({
 			ids: t.leftOut,
 			others: n.map((e) => e.leftOut)
 		}),
-		within: cO({
+		within: rk({
 			ids: t.within,
 			others: n.map((e) => e.within)
 		})
-	} : rO;
+	} : QO;
 }
-function cO(e) {
+function rk(e) {
 	let { ids: t, others: n } = e;
 	return new Set([...t].filter((e) => n.every((t) => t.has(e))));
 }
-function lO(e) {
+function ik(e) {
 	let { node: t, id: n, parents: r, byUuid: i } = e, a = H({
 		record: t,
 		name: "uuid",
@@ -64229,7 +64725,7 @@ function lO(e) {
 	let o = t.id === n ? t : void 0;
 	for (let n of t.tree) {
 		r.set(n.id, t);
-		let i = lO({
+		let i = ik({
 			...e,
 			node: n
 		});
@@ -64237,8 +64733,8 @@ function lO(e) {
 	}
 	return o;
 }
-function uO(e) {
-	let { sourceNode: t, instanceNode: n, matchKey: r, out: i } = e, a = t.tree.filter((e) => $D.has(e.tagName)), o = a.filter((e) => fO({
+function ak(e) {
+	let { sourceNode: t, instanceNode: n, matchKey: r, out: i } = e, a = t.tree.filter((e) => JO.has(e.tagName)), o = a.filter((e) => sk({
 		sourceNode: e,
 		instanceNode: n,
 		matchKey: r
@@ -64248,20 +64744,20 @@ function uO(e) {
 		notSelected: a.filter((e) => e !== s)
 	});
 	for (let e of t.tree) {
-		if (!eO.has(e.tagName)) continue;
-		if (c && $D.has(e.tagName) && e !== s) {
-			dO({
+		if (!YO.has(e.tagName)) continue;
+		if (c && JO.has(e.tagName) && e !== s) {
+			ok({
 				sourceNode: e,
 				out: i
 			});
 			continue;
 		}
-		let t = fO({
+		let t = sk({
 			sourceNode: e,
 			instanceNode: n,
 			matchKey: r
 		});
-		t && uO({
+		t && ak({
 			sourceNode: e,
 			instanceNode: t,
 			matchKey: r,
@@ -64269,18 +64765,18 @@ function uO(e) {
 		});
 	}
 }
-function dO(e) {
-	let { sourceNode: t, out: n } = e, r = t.tree.filter((e) => $D.has(e.tagName));
+function ok(e) {
+	let { sourceNode: t, out: n } = e, r = t.tree.filter((e) => JO.has(e.tagName));
 	r.length > 0 && n.push({
 		selected: void 0,
 		notSelected: r
 	});
-	for (let e of t.tree) eO.has(e.tagName) && dO({
+	for (let e of t.tree) YO.has(e.tagName) && ok({
 		sourceNode: e,
 		out: n
 	});
 }
-function fO(e) {
+function sk(e) {
 	let { sourceNode: t, instanceNode: n, matchKey: r } = e, i = n.tree.filter((e) => e.tagName === t.tagName), a = H({
 		record: t,
 		name: "uuid",
@@ -64302,10 +64798,10 @@ function fO(e) {
 		defaults: "none"
 	}) === s) : void 0;
 }
-function pO(e) {
+function ck(e) {
 	let { node: t, sets: n, leftOut: r, composition: i } = e;
 	if (!e.excluded && r.has(t.id)) return;
-	let a = e.excluded || mO({
+	let a = e.excluded || lk({
 		node: t,
 		sets: n,
 		leftOut: r
@@ -64313,22 +64809,22 @@ function pO(e) {
 	if (a && !e.excluded && r.add(t.id), t.tagName === "FunctionRef") {
 		let e = H({
 			record: t,
-			name: tO,
+			name: XO,
 			defaults: "none"
 		});
 		e && (a ? i.excluded : i.kept).add(e);
 	}
-	for (let n of t.tree) pO({
+	for (let n of t.tree) ck({
 		...e,
 		node: n,
 		excluded: a
 	});
 }
-function mO(e) {
-	let { node: t, sets: n, leftOut: r } = e, i = t.tree.filter((e) => e.tagName === XD), a = !1;
+function lk(e) {
+	let { node: t, sets: n, leftOut: r } = e, i = t.tree.filter((e) => e.tagName === GO), a = !1;
 	for (let e of n) {
 		let t = i.flatMap((t) => {
-			let n = hO({
+			let n = uk({
 				marker: t,
 				set: e
 			});
@@ -64339,15 +64835,15 @@ function mO(e) {
 		});
 		if (t.length === 0) continue;
 		for (let { marker: e } of t) r.add(e.id);
-		let n = t.filter(({ marker: e }) => gO(e)), o = t.filter(({ marker: e }) => !gO(e)), s = n.some(({ variant: t }) => t === e.selected), c = o.length > 0 && o.every(({ variant: t }) => t !== e.selected);
+		let n = t.filter(({ marker: e }) => dk(e)), o = t.filter(({ marker: e }) => !dk(e)), s = n.some(({ variant: t }) => t === e.selected), c = o.length > 0 && o.every(({ variant: t }) => t !== e.selected);
 		(s || c) && (a = !0);
 	}
 	return a;
 }
-function hO(e) {
+function uk(e) {
 	let { marker: t, set: n } = e, r = H({
 		record: t,
-		name: QD.uuid,
+		name: qO.uuid,
 		defaults: "none"
 	});
 	if (r) return (n.selected ? [n.selected, ...n.notSelected] : n.notSelected).find((e) => H({
@@ -64356,13 +64852,13 @@ function hO(e) {
 		defaults: "none"
 	}) === r);
 }
-function gO(e) {
+function dk(e) {
 	return H({
 		record: e,
 		name: "update"
-	}) === nO;
+	}) === ZO;
 }
-function _O(e) {
+function fk(e) {
 	let { template: t, composition: n } = e, { parents: r, byUuid: i } = t, a = /* @__PURE__ */ new Set();
 	for (let e of n.kept) {
 		let t = i.get(e);
@@ -64373,33 +64869,33 @@ function _O(e) {
 		return t && !a.has(t.id) ? [t] : [];
 	});
 }
-function vO(e) {
+function pk(e) {
 	let { documentTree: t, leftOut: n } = e, r = 0;
 	for (; n.size !== r;) {
 		r = n.size;
 		let e = /* @__PURE__ */ new Set();
-		bO({
+		hk({
 			node: t,
 			leftOut: n,
 			inside: !1,
 			out: e
-		}), xO({
+		}), gk({
 			node: t,
 			leftOut: n,
 			leftOutUuids: e
 		});
 	}
 }
-function yO(e) {
+function mk(e) {
 	let { node: t, leftOut: n, out: r } = e, i = e.inside || n.has(t.id);
 	i && r.add(t.id);
-	for (let n of t.tree) yO({
+	for (let n of t.tree) mk({
 		...e,
 		node: n,
 		inside: i
 	});
 }
-function bO(e) {
+function hk(e) {
 	let { node: t, leftOut: n, out: r } = e, i = e.inside || n.has(t.id);
 	if (i) {
 		let e = H({
@@ -64409,13 +64905,13 @@ function bO(e) {
 		});
 		e && r.add(e);
 	}
-	for (let n of t.tree) bO({
+	for (let n of t.tree) hk({
 		...e,
 		node: n,
 		inside: i
 	});
 }
-function xO(e) {
+function gk(e) {
 	let { node: t, leftOut: n, leftOutUuids: r } = e;
 	if (!n.has(t.id)) {
 		if ((W[t.tagName] ?? []).some((e) => r.has(H({
@@ -64426,13 +64922,13 @@ function xO(e) {
 			n.add(t.id);
 			return;
 		}
-		for (let n of t.tree) xO({
+		for (let n of t.tree) gk({
 			...e,
 			node: n
 		});
 	}
 }
-async function SO(e, t) {
+async function _k(e, t) {
 	let n = new Map(t.functionTrees.map(function(e) {
 		return [e.id, H({
 			record: e,
@@ -64452,19 +64948,19 @@ async function SO(e, t) {
 	for (let [e, t] of n) i.has(t) && a.add(e);
 	return a;
 }
-async function CO(e, t) {
-	let { sourceQuery: n, primaryRefs: r, anchor: i, decisionMappings: a, operation: o } = t, s = await Nw(e, {
+async function vk(e, t) {
+	let { sourceQuery: n, primaryRefs: r, anchor: i, decisionMappings: a, operation: o } = t, s = await OT(e, {
 		sourceQuery: n,
 		primaryRefs: r,
 		anchor: i,
 		decisionMappings: a
 	}), c = s.levels.at(-1);
 	if (!c) return;
-	vE({
+	mD({
 		placementLevels: s.levels,
 		operation: o
 	});
-	let l = await gw(e, {
+	let l = await dT(e, {
 		sourceQuery: n,
 		scopeRef: c.sourceRef,
 		targetParent: i,
@@ -64479,13 +64975,13 @@ async function CO(e, t) {
 		redirectMappings: l.redirectMappings
 	};
 }
-async function wO(e, t) {
+async function yk(e, t) {
 	let n = [], r = /* @__PURE__ */ new Map();
 	for (let i of t.levels) {
-		let { sourceRef: t, parentSourceId: a, resolved: o, createName: s } = i, c = await DO(e, i), l = await TO(e, {
+		let { sourceRef: t, parentSourceId: a, resolved: o, createName: s } = i, c = await Sk(e, i), l = await bk(e, {
 			level: i,
 			landingPaths: r
-		}), u = await EO(e, {
+		}), u = await xk(e, {
 			level: i,
 			parentPath: l
 		});
@@ -64507,32 +65003,32 @@ async function wO(e, t) {
 	}
 	return n;
 }
-async function TO(e, t) {
+async function bk(e, t) {
 	let { level: n, landingPaths: r } = t;
-	return n.parentTarget ? (await lr(e, n.parentTarget))?.path || void 0 : n.parentSourceId ? r.get(n.parentSourceId) : void 0;
+	return n.parentTarget ? (await pr(e, n.parentTarget))?.path || void 0 : n.parentSourceId ? r.get(n.parentSourceId) : void 0;
 }
-async function EO(e, t) {
+async function xk(e, t) {
 	let { level: n, parentPath: r } = t;
 	if (!n.undecided) {
-		if (n.resolved.existing) return (await lr(e, R(n.resolved.existing)))?.path || void 0;
+		if (n.resolved.existing) return (await pr(e, R(n.resolved.existing)))?.path || void 0;
 		if (n.createName) return r ? `${r}/${n.createName}` : n.createName;
 	}
 }
-async function DO(e, t) {
+async function Sk(e, t) {
 	let { sourceRef: n, parentTarget: r } = t;
 	if (!r) return [];
 	let i = await e.any.getChildren(r, n.tagName), a = [];
 	for (let t of i) {
-		let n = await oy(e, R(t));
+		let n = await eb(e, R(t));
 		a.push(n);
 	}
-	let o = a.sort(OO);
-	return t.parentIsCandidate ? [await oy(e, r), ...o] : o;
+	let o = a.sort(Ck);
+	return t.parentIsCandidate ? [await eb(e, r), ...o] : o;
 }
-function OO(e, t) {
+function Ck(e, t) {
 	return e.path.localeCompare(t.path);
 }
-function kO(e) {
+function wk(e) {
 	let { held: t, ancestries: n, sourceAncestors: r, unitId: i, instanceLevelsList: a } = e, o = t.flatMap(function(e, t) {
 		let o = n[t] ?? [], s = o.find((e) => K(e.tagName)), c = new Set(o.map((e) => e.id)), l = a.find((e) => {
 			let t = e.get(i);
@@ -64560,7 +65056,7 @@ function kO(e) {
 	}
 	return o.filter((e) => (s.get(e.placedFor.id ?? "") ?? 0) <= 1);
 }
-async function AO(e, t) {
+async function Tk(e, t) {
 	let { sourceQuery: n, counterparts: r } = t, i = /* @__PURE__ */ new Map();
 	for (let { source: t, instance: a } of r) {
 		let r = await n.findAncestors(t, { stopAtTagName: "Substation" }), o = await e.findAncestors(a, { stopAtTagName: "Substation" });
@@ -64575,28 +65071,28 @@ async function AO(e, t) {
 	}
 	return i;
 }
-async function jO(e, t) {
+async function Ek(e, t) {
 	let { sourceRef: n, heldLevels: r } = t, i = (await e.findAncestors(n, { stopAtTagName: "Substation" })).find((e) => r.has(e.id));
 	return i && r.get(i.id);
 }
-var MO = { kind: "none" };
-async function NO(e, t) {
+var Dk = { kind: "none" };
+async function Ok(e, t) {
 	let { node: n, levels: r, leftOut: i } = t;
 	if (!K(n.tagName) || i.has(n.id)) return;
 	let a = await e.any.getAttribute(n, { name: "uuid" });
 	a && r.add(a);
-	for (let t of n.tree) await NO(e, {
+	for (let t of n.tree) await Ok(e, {
 		node: t,
 		levels: r,
 		leftOut: i
 	});
 }
-async function PO(e, t) {
+async function kk(e, t) {
 	let { level: n, holdsUnitPrimaries: r, levelUuids: i, matchKey: a, primaries: o } = t;
 	for (let t of n.tree) {
 		if (r && t.tagName === "Function" && o.functions.push(t), r && t.tagName === "Application" && o.applications.push(t), !K(t.tagName)) continue;
 		let n = await e.any.getAttribute(t, { name: a });
-		!n || !i.has(n) || await PO(e, {
+		!n || !i.has(n) || await kk(e, {
 			level: t,
 			holdsUnitPrimaries: !0,
 			levelUuids: i,
@@ -64605,14 +65101,14 @@ async function PO(e, t) {
 		});
 	}
 }
-var FO = ["Terminal", "NeutralPoint"];
-async function IO(e, t) {
+var Ak = ["Terminal", "NeutralPoint"];
+async function jk(e, t) {
 	let { sourceQuery: n, placedLevels: r } = t, i = t.cloneMappings.flatMap(function(e) {
-		if (!FO.includes(e.source.tagName)) return [];
+		if (!Ak.includes(e.source.tagName)) return [];
 		let t = e.source.attributes.find(function(e) {
 			return e.name === "connectivityNode";
 		})?.value;
-		return t && Cf({
+		return t && Xp({
 			targets: ["ConnectivityNode"],
 			path: t
 		}) ? [{
@@ -64623,16 +65119,16 @@ async function IO(e, t) {
 	for (let { path: t } of i) {
 		let i = t.slice(0, t.lastIndexOf("/"));
 		if (a.has(i)) continue;
-		let o = await ha(n, i), s = o ? r.get(o.id) : void 0, c = s ? await lr(e, s) : null;
-		a.set(i, c?.path ? RO(c) : void 0);
+		let o = await ya(n, i), s = o ? r.get(o.id) : void 0, c = s ? await pr(e, s) : null;
+		a.set(i, c?.path ? Nk(c) : void 0);
 	}
 	for (let { mapping: t, path: n } of i) {
 		let r = a.get(n.slice(0, n.lastIndexOf("/")));
 		if (!r) continue;
-		let i = $c({
+		let i = rl({
 			tagName: t.target.tagName,
 			follows: "connectivityNode"
-		}), o = i ? Qc({
+		}), o = i ? nl({
 			derived: i,
 			sourcePath: r
 		}) : [], s = { connectivityNode: r.path };
@@ -64640,27 +65136,27 @@ async function IO(e, t) {
 		await e.any.update(t.target, { attributes: s });
 	}
 }
-async function LO(e, t) {
-	return $E({
-		levels: await XE(e),
+async function Mk(e, t) {
+	return JD({
+		levels: await GD(e),
 		structure: t.structure
 	});
 }
-function RO(e) {
+function Nk(e) {
 	return {
-		path: `${e.path}/${Ht}`,
+		path: `${e.path}/${Ut}`,
 		segments: [...e.segments, {
-			segment: Ht,
+			segment: Ut,
 			separator: "/",
 			ref: { tagName: "ConnectivityNode" }
 		}]
 	};
 }
-async function zO(e, t) {
-	let { sourceQuery: n, functionRefs: r, anchor: i, decisionMappings: a, operation: o } = t, s = await Lw({
+async function Pk(e, t) {
+	let { sourceQuery: n, functionRefs: r, anchor: i, decisionMappings: a, operation: o } = t, s = await MT({
 		sourceQuery: n,
 		primaryRefs: r
-	}), { levels: c } = await Nw(e, {
+	}), { levels: c } = await OT(e, {
 		sourceQuery: n,
 		primaryRefs: r,
 		anchor: i,
@@ -64668,21 +65164,21 @@ async function zO(e, t) {
 		levels: "source",
 		sourceLevels: s
 	});
-	vE({
+	mD({
 		placementLevels: c,
 		operation: o
 	});
-	let l = yE({ placementLevels: c });
+	let l = hD({ placementLevels: c });
 	return {
 		placeUnder: i,
-		landingOf: bE({ landings: l }),
-		functionLandings: Bw({
+		landingOf: gD({ landings: l }),
+		functionLandings: PT({
 			sourceLevels: s,
 			landings: l
 		})
 	};
 }
-async function BO(e, t) {
+async function Fk(e, t) {
 	let { unbinds: n, cloneMappings: r } = t;
 	if (n.length === 0) return;
 	let i = new Map(r.map((e) => [e.source.id ?? "", e.target])), a = n.flatMap((e) => [
@@ -64692,18 +65188,18 @@ async function BO(e, t) {
 	]);
 	for (let t of a) {
 		let n = i.get(t.element.id ?? "");
-		n && await VO(e, {
+		n && await Ik(e, {
 			target: n,
 			write: t
 		});
 	}
 }
-async function VO(e, t) {
+async function Ik(e, t) {
 	let { target: n, write: r } = t, i = { ...r.written };
 	for (let e of r.removed) i[e] = void 0;
 	Object.keys(i).length !== 0 && await e.any.update(n, { attributes: i });
 }
-var HO = {
+var Lk = {
 	instantiate: {
 		matchKey: "templateUuid",
 		matchesInstances: !1,
@@ -64757,149 +65253,155 @@ var HO = {
 		composedFunctions: "all"
 	}
 };
-function UO(e = {}) {
-	let { scenario: t = "template", placesFresh: n = !1 } = e, r = HO[t];
-	return n ? WO(r) : r;
+function Rk(e = {}) {
+	let { scenario: t = "template", placesFresh: n = !1 } = e, r = Lk[t];
+	return n ? zk(r) : r;
 }
-function WO(e) {
+function zk(e) {
 	return {
 		...e,
 		matchesInstances: !1,
 		refsAlwaysAdded: !0
 	};
 }
-function GO(e) {
+function Bk(e) {
 	let { scenario: t = "template", baseQuery: n } = e;
-	!n || HO[t].removalBase === "revision" || l(ds.REVISION_BASE_WITHOUT_FORK, {
+	!n || Lk[t].removalBase === "revision" || l(hs.REVISION_BASE_WITHOUT_FORK, {
 		meta: { scenario: t },
 		detail: `a previous revision is given to "${t}": only a fork reads one`
 	});
 }
-async function KO(e, t) {
-	let { sourceQuery: n, functionRef: r, overrides: i, keepNameTypesFrom: a } = t, o = UO({ scenario: t.scenario ?? "instantiate" }), s = await CE(e, {
+async function Vk(e, t) {
+	let { sourceQuery: n, functionRef: r, overrides: i, keepNameTypesFrom: a } = t, o = Rk({ scenario: t.scenario ?? "instantiate" }), s = await Bw({
+		query: e,
 		sourceQuery: n,
 		scenario: t.scenario
-	}), c = t.resolvePlacement ? await qO(e, {
+	}), c = s !== void 0, u = s === "same-document", d = t.resolvePlacement ? await Hk(e, {
 		...t,
 		matchKey: o.matchKey
 	}) : {
 		targetParent: t.targetParent,
 		cloneMappings: [],
 		redirectMappings: []
-	}, { targetParent: u } = c, d = await jv(e, u), f = await eD(n, { structure: d }), p = s ? Vw({
+	}, { targetParent: f } = d, p = await Ty(e, f), m = await YD(n, { structure: p }), h = u ? FT({
 		rootIds: [r.id ?? ""],
-		anchor: u
-	}) : void 0, m = await RD(e, {
+		anchor: f
+	}) : void 0, g = await NO(e, {
 		sourceQuery: n,
 		decisionMappings: t.decisionMappings,
 		matchKey: o.matchKey,
-		landings: f,
-		copy: p
-	}), h = jb(u) === "SubFunction" ? {
+		landings: m,
+		copy: h
+	}), _ = Vw(f) === "SubFunction" ? {
 		from: "Function",
 		to: "SubFunction"
-	} : void 0, g = await Qw(n), _ = o.placement === "template-levels" ? await YE(n, {
+	} : void 0, v = await KT(n), y = o.placement === "template-levels" ? await WD(n, {
 		primaryRef: r,
-		structure: d
-	}) : kb, v = s ? void 0 : await rD(n, {
+		structure: p
+	}) : Rw, b = c ? void 0 : await QD(n, {
 		functionRef: r,
-		landedLevels: _.levels,
-		index: g
-	}), { cloneMappings: y } = await Wv(e, {
+		landedLevels: y.levels,
+		index: v
+	}), { cloneMappings: x } = await Ry(e, {
 		sourceQuery: n,
 		ref: r,
-		targetParent: u,
-		retagRoot: h,
+		targetParent: f,
+		retagRoot: _,
 		withTypes: { keepNameFrom: a },
-		leaveOut: v?.leaveOut
-	}), { cloneMappings: b, redirectMappings: x } = await ND(e, {
+		leaveOut: b?.leaveOut
+	}), { cloneMappings: S, redirectMappings: C } = await OO(e, {
 		sourceQuery: n,
 		functionRef: r,
-		structure: d,
-		categoryMappings: m,
+		structure: p,
+		categoryMappings: g,
 		matchKey: o.matchKey,
-		sourceIsProject: s
-	}), S = await zb(n, { roots: [r] }), C = p ? await LD(e, {
+		sourceIsProject: c
+	}), w = await iw(n, { roots: [r] }), T = c ? await MO(e, {
 		sourceQuery: n,
 		functionRef: r,
-		scope: S,
+		scope: w,
 		matchKey: o.matchKey,
 		decisionMappings: t.decisionMappings,
-		copy: p
+		copy: h,
+		sameDocument: u,
+		landings: m
 	}) : {
 		cloneMappings: [],
 		redirectMappings: []
-	}, w = await cT(e, {
+	}, E = await nE(e, {
 		sourceQuery: n,
 		primaryRef: r,
-		structure: d,
+		structure: p,
 		bumpsCollisions: o.bumpsCollisions,
-		scope: S,
-		index: g,
-		sourceIsProject: s
-	}), T = [
-		...c.cloneMappings,
-		...y,
-		...b,
-		...C.cloneMappings,
-		...w.cloneMappings
+		scope: w,
+		index: v,
+		sourceIsProject: c,
+		sameDocument: u
+	}), D = [
+		...d.cloneMappings,
+		...x,
+		...S,
+		...T.cloneMappings,
+		...E.cloneMappings
 	];
-	await nw(e, {
-		cloneMappings: T,
+	await Zw(e, {
+		cloneMappings: D,
 		mode: o.placementIdentity,
 		redirectMappings: [
-			...c.redirectMappings,
-			...x,
-			...C.redirectMappings,
-			..._.redirects
+			...d.redirectMappings,
+			...C,
+			...T.redirectMappings,
+			...y.redirects
 		]
-	}), s && await BO(e, {
-		unbinds: lE({ trees: await hE(n, { refs: [r] }) }),
-		cloneMappings: T
-	}), s && t.droppedReferences?.size && await SE(e, {
-		plan: await aE({
+	}), c && await Fk(e, {
+		unbinds: aD({ trees: await dD(n, { refs: [r] }) }),
+		cloneMappings: D
+	}), s && (s === "other-document" || t.droppedReferences?.size) && await vD(e, {
+		plan: await tD({
 			roots: [r],
-			query: n,
+			sourceQuery: n,
+			destinationQuery: e,
+			copySource: s,
 			dropped: t.droppedReferences
 		}),
-		cloneMappings: T
+		cloneMappings: D
 	});
-	async function E() {
-		return d;
+	async function O() {
+		return p;
 	}
-	await Db(e, {
+	await xx(e, {
 		sourceQuery: n,
-		cloneMappings: b,
-		resolveStructure: E,
+		cloneMappings: S,
+		resolveStructure: O,
 		decisionMappings: t.decisionMappings
-	}), await IO(e, {
+	}), await jk(e, {
 		sourceQuery: n,
-		cloneMappings: T,
-		placedLevels: await LO(n, { structure: d })
+		cloneMappings: D,
+		placedLevels: await Mk(n, { structure: p })
 	});
-	let D = y.find((e) => e.source.id === r.id);
-	D || l("ELEMENT_NOT_FOUND", {
+	let k = x.find((e) => e.source.id === r.id);
+	k || l("ELEMENT_NOT_FOUND", {
 		detail: `instantiate.fsd: cloned root not found for ${r.tagName}#${r.id}`,
 		ref: r
 	});
-	let O = D.target;
-	return o.bumpsCollisions && await qh(e, {
-		ref: O,
-		parentRef: u,
+	let A = k.target;
+	return o.bumpsCollisions && await Hf(e, {
+		ref: A,
+		parentRef: f,
 		overrides: i?.get(r.id)
-	}), o.writesProvenance && !t.partOfTemplate && await ms(e, {
+	}), o.writesProvenance && !t.partOfTemplate && await vs(e, {
 		sourceQuery: n,
 		target: {
 			anchor: "function",
-			root: O
+			root: A
 		}
 	}), {
-		functionRef: O,
-		cloneMappings: T
+		functionRef: A,
+		cloneMappings: D
 	};
 }
-async function qO(e, t) {
-	let { sourceQuery: n, functionRef: r, targetParent: i, decisionMappings: a } = t, o = await CO(e, {
+async function Hk(e, t) {
+	let { sourceQuery: n, functionRef: r, targetParent: i, decisionMappings: a } = t, o = await vk(e, {
 		sourceQuery: n,
 		primaryRefs: [r],
 		anchor: i,
@@ -64917,137 +65419,144 @@ async function qO(e, t) {
 		redirectMappings: []
 	};
 }
-async function JO(e, t) {
-	let { sourceQuery: n, applicationRef: r, targetParent: i, overrides: a, keepNameTypesFrom: o } = t, { decisionMappings: s, leftOut: c } = t, l = UO({ scenario: t.scenario ?? "instantiate" }), u = l.composedFunctions === "all" ? await ob(n, r) : await Xv(e, {
+async function Uk(e, t) {
+	let { sourceQuery: n, applicationRef: r, targetParent: i, overrides: a, keepNameTypesFrom: o } = t, { decisionMappings: s, leftOut: c } = t, l = Rk({ scenario: t.scenario ?? "instantiate" }), u = l.composedFunctions === "all" ? await ex(n, r) : await Wy(e, {
 		sourceQuery: n,
 		scopeRef: r,
 		refTagName: "FunctionRef",
 		targetTagName: "Function"
-	}), d = await CE(e, {
+	}), d = await Bw({
+		query: e,
 		sourceQuery: n,
 		scenario: t.scenario
-	}), f = d && K(i.tagName) ? await zO(e, {
+	}), f = d !== void 0, p = d === "same-document", m = f && K(i.tagName) ? await Pk(e, {
 		sourceQuery: n,
 		functionRefs: u,
 		anchor: i,
 		decisionMappings: s,
 		operation: "instantiate.asd (copy)"
-	}) : void 0, p = [r, ...await ob(n, r)].filter((e) => !c?.has(e.id)), m = t.resolvePlacement ? await CO(e, {
+	}) : void 0, h = m ? {
+		...m,
+		sameDocument: p
+	} : void 0, g = [r, ...await ex(n, r)].filter((e) => !c?.has(e.id)), _ = t.resolvePlacement ? await vk(e, {
 		sourceQuery: n,
-		primaryRefs: p,
+		primaryRefs: g,
 		anchor: i,
 		decisionMappings: s,
 		operation: "instantiate.asd",
 		matchKey: l.matchKey
-	}) : void 0, h = m?.structure ?? await jv(e, i), g = l.placement === "template-levels" ? await YE(n, {
+	}) : void 0, v = _?.structure ?? await Ty(e, i), y = l.placement === "template-levels" ? await WD(n, {
 		primaryRef: r,
-		structure: h
-	}) : kb, _ = JE({
-		scope: await lD(n, {
+		structure: v
+	}) : Rw, b = UD({
+		scope: await iO(n, {
 			applicationRef: r,
 			leftOut: c
 		}),
-		levels: g.levels
-	}), v = await Qw(n), y = await zD(e, {
+		levels: y.levels
+	}), x = await KT(n), S = await PO(e, {
 		sourceQuery: n,
 		applicationRef: r,
-		structure: h,
+		structure: v,
 		keepNameTypesFrom: o,
 		decisionMappings: s,
 		leftOut: c,
 		matchKey: l.matchKey,
 		sharedFunctions: t.sharedFunctions,
-		scope: _,
-		index: v,
-		landings: g.redirects,
-		copy: f
-	}), { cloneMappings: b, redirectMappings: x } = y, S = new Set(b.flatMap((e) => e.source.id ?? [])), C = u.filter((e) => !S.has(e.id)).map((e) => e.id), w = await cT(e, {
+		scope: b,
+		index: x,
+		landings: y.redirects,
+		copy: h
+	}), { cloneMappings: C, redirectMappings: w } = S, T = new Set(C.flatMap((e) => e.source.id ?? [])), E = u.filter((e) => !T.has(e.id)).map((e) => e.id), D = await nE(e, {
 		sourceQuery: n,
 		primaryRef: r,
 		composedRefs: u,
-		structure: h,
+		structure: v,
 		leftOut: c,
-		notPlaced: new Set(C),
+		notPlaced: new Set(E),
 		bumpsCollisions: l.bumpsCollisions,
-		scope: _,
-		referenced: y.referenced,
-		index: v,
-		held: y.held,
-		sourceIsProject: d,
-		landingOf: f?.landingOf
-	}), T = [
-		...m?.cloneMappings ?? [],
-		...b,
-		...w.cloneMappings
+		scope: b,
+		referenced: S.referenced,
+		index: x,
+		held: S.held,
+		sourceIsProject: f,
+		sameDocument: p,
+		landingOf: h?.landingOf
+	}), O = [
+		..._?.cloneMappings ?? [],
+		...C,
+		...D.cloneMappings
 	];
-	await nw(e, {
-		cloneMappings: T,
+	await Zw(e, {
+		cloneMappings: O,
 		mode: l.placementIdentity,
 		redirectMappings: [
-			...m?.redirectMappings ?? [],
-			...g.redirects,
-			...x
+			..._?.redirectMappings ?? [],
+			...y.redirects,
+			...w
 		]
-	}), f && await BO(e, {
-		unbinds: lE({ trees: await hE(n, { refs: [r, ...u] }) }),
-		cloneMappings: T
-	}), f && t.droppedReferences?.size && await SE(e, {
-		plan: await aE({
+	}), h && await Fk(e, {
+		unbinds: aD({ trees: await dD(n, { refs: [r, ...u] }) }),
+		cloneMappings: O
+	}), h && d && (d === "other-document" || t.droppedReferences?.size) && await vD(e, {
+		plan: await tD({
 			roots: [r, ...u],
-			query: n,
+			sourceQuery: n,
+			destinationQuery: e,
+			copySource: d,
 			dropped: t.droppedReferences
 		}),
-		cloneMappings: T
+		cloneMappings: O
 	});
 	for (let t of l.bumpsCollisions ? u : []) {
-		let r = b.find((e) => e.source.id === t.id);
+		let r = C.find((e) => e.source.id === t.id);
 		if (!r) continue;
-		let i = f ? f.functionLandings.get(t.id) ?? f.placeUnder : await $v(n, t, h);
-		await qh(e, {
+		let i = h ? h.functionLandings.get(t.id) ?? h.placeUnder : await qy(n, t, v);
+		await Hf(e, {
 			ref: r.target,
 			parentRef: i,
 			overrides: a?.get(t.id)
 		});
 	}
-	async function E() {
-		return h;
+	async function k() {
+		return v;
 	}
-	await Db(e, {
+	await xx(e, {
 		sourceQuery: n,
-		cloneMappings: T,
-		resolveStructure: E,
+		cloneMappings: O,
+		resolveStructure: k,
 		decisionMappings: s
-	}), await IO(e, {
+	}), await jk(e, {
 		sourceQuery: n,
-		cloneMappings: T,
-		placedLevels: await LO(n, { structure: h })
+		cloneMappings: O,
+		placedLevels: await Mk(n, { structure: v })
 	});
-	let D = u.map((e) => b.find((t) => t.source.id === e.id)?.target).filter((e) => !!e), O = b.find((e) => e.source.id === r.id);
-	if (!O) return {
-		composedFunctionRefs: D,
-		cloneMappings: T
+	let A = u.map((e) => C.find((t) => t.source.id === e.id)?.target).filter((e) => !!e), j = C.find((e) => e.source.id === r.id);
+	if (!j) return {
+		composedFunctionRefs: A,
+		cloneMappings: O
 	};
 	if (l.bumpsCollisions) {
-		let t = f?.placeUnder ?? await $v(n, r, h);
-		await qh(e, {
-			ref: O.target,
+		let t = h?.placeUnder ?? await qy(n, r, v);
+		await Hf(e, {
+			ref: j.target,
 			parentRef: t,
 			overrides: a?.get(r.id)
 		});
 	}
-	return l.writesProvenance && !t.partOfTemplate && await ms(e, {
+	return l.writesProvenance && !t.partOfTemplate && await vs(e, {
 		sourceQuery: n,
 		target: {
 			anchor: "application",
-			root: O.target
+			root: j.target
 		}
 	}), {
-		applicationRef: O.target,
-		composedFunctionRefs: D,
-		cloneMappings: T
+		applicationRef: j.target,
+		composedFunctionRefs: A,
+		cloneMappings: O
 	};
 }
-var YO = {
+var Wk = {
 	".fsd": "FSD",
 	".asd": "ASD",
 	".ssd": "SSD",
@@ -65058,15 +65567,15 @@ var YO = {
 	".xml": "SCD",
 	"": "SCD"
 };
-YO[".ssd"];
-async function XO(e, t) {
-	let [n] = await ZO(e, { ieds: [t] });
+Wk[".ssd"];
+async function Gk(e, t) {
+	let [n] = await Kk(e, { ieds: [t] });
 	return n;
 }
-async function ZO(e, t) {
-	let { ieds: n } = t, r = await e.findDescendantsOfEach(n.map(({ iedRef: e }) => e), { collect: [on] }), i = (await e.getRecordsByTagName("Communication")).filter(Y), a = new Set(i.map(({ id: e }) => e)), o = (await e.getRecordsByTagName("SubNetwork")).filter((e) => Y(e) && e.parent && a.has(e.parent.id)), s = new Set(o.map(({ id: e }) => e)), c = (await e.getRecordsByTagName("ConnectedAP")).filter((e) => Y(e) && e.parent && s.has(e.parent.id));
+async function Kk(e, t) {
+	let { ieds: n } = t, r = await e.findDescendantsOfEach(n.map(({ iedRef: e }) => e), { collect: [sn] }), i = (await e.getRecordsByTagName("Communication")).filter(Y), a = new Set(i.map(({ id: e }) => e)), o = (await e.getRecordsByTagName("SubNetwork")).filter((e) => Y(e) && e.parent && a.has(e.parent.id)), s = new Set(o.map(({ id: e }) => e)), c = (await e.getRecordsByTagName("ConnectedAP")).filter((e) => Y(e) && e.parent && s.has(e.parent.id));
 	return n.map(function({ iedRef: e, iedName: t }, n) {
-		return QO({
+		return qk({
 			accessPoints: (r[n]?.AccessPoint ?? []).filter((t) => t.parent?.id === e.id),
 			iedName: t,
 			communications: i,
@@ -65075,7 +65584,7 @@ async function ZO(e, t) {
 		});
 	});
 }
-function QO(e) {
+function qk(e) {
 	let { accessPoints: t, iedName: n, communications: r, networks: i, connections: a } = e, o = t.map((e) => U({ record: e })), s = new Set(o.map(({ name: e }) => e)), c = new Set(o.flatMap(({ uuid: e }) => e ? [e] : [])), l = /* @__PURE__ */ new Set(), u = /* @__PURE__ */ new Set(), d = /* @__PURE__ */ new Set();
 	for (let e of a) {
 		let t = U({ record: e });
@@ -65090,33 +65599,33 @@ function QO(e) {
 		connections: d
 	};
 }
-async function $O(e, t) {
-	let n = t.instances.flatMap((e) => e.groups), { holders: r, placers: i } = await ek(e, {
+async function Jk(e, t) {
+	let n = t.instances.flatMap((e) => e.groups), { holders: r, placers: i } = await Yk(e, {
 		groups: n,
 		index: t.index
 	});
 	for (let t of n) {
-		let n = await tk(e, {
+		let n = await Xk(e, {
 			group: t,
 			holders: r
 		});
-		n && ik({
+		n && $k({
 			group: t,
 			dependency: n
 		});
-		for (let n of await nk(e, {
+		for (let n of await Zk(e, {
 			group: t,
 			placers: i
-		})) ik({
+		})) $k({
 			group: t,
 			dependency: n
 		});
 	}
 }
-async function ek(e, t) {
+async function Yk(e, t) {
 	let n = /* @__PURE__ */ new Map(), r = /* @__PURE__ */ new Map(), { groups: i, index: a } = t;
 	for (let t of i) {
-		for (let e of rk(t)) {
+		for (let e of Qk(t)) {
 			e.sourceRef?.id && n.set(e.sourceRef.id, t);
 			let i = a.get(e.sourceRef?.id ?? "");
 			i && !r.has(i.uuid) && r.set(i.uuid, t);
@@ -65131,7 +65640,7 @@ async function ek(e, t) {
 		placers: r
 	};
 }
-async function tk(e, t) {
+async function Xk(e, t) {
 	let { group: n, holders: r } = t, { primary: i } = n;
 	if (i.change !== "added" || !i.sourceRef) return;
 	let a = (await e.any.getRecord(R(i.sourceRef)))?.parent;
@@ -65141,17 +65650,17 @@ async function tk(e, t) {
 		a = (await e.any.getRecord(R(a)))?.parent;
 	}
 }
-async function nk(e, t) {
-	let { group: n, placers: r } = t, i = [...rk(n)].flatMap((e) => e.sourceRef && (X.get(e.tagName) ?? []).some((e) => !e.followsOnly) ? [R(e.sourceRef)] : []);
+async function Zk(e, t) {
+	let { group: n, placers: r } = t, i = [...Qk(n)].flatMap((e) => e.sourceRef && (X.get(e.tagName) ?? []).some((e) => !e.followsOnly) ? [R(e.sourceRef)] : []);
 	if (i.length === 0) return [];
 	let a = await e.any.getRecords(i), o = [];
-	for (let e of a) if (e) for (let t of Th(e)) {
+	for (let e of a) if (e) for (let t of bf(e)) {
 		let e = r.get(t.uuid);
 		e && e !== n && !o.includes(e) && o.push(e);
 	}
 	return o;
 }
-function rk(e) {
+function Qk(e) {
 	let t = /* @__PURE__ */ new Set(), n = [e.primary, ...e.companions];
 	for (; n.length > 0;) {
 		let e = n.pop();
@@ -65159,23 +65668,23 @@ function rk(e) {
 	}
 	return t;
 }
-function ik(e) {
+function $k(e) {
 	let { group: t, dependency: n } = e;
 	t.dependsOn.includes(n.id) || t.dependsOn.push(n.id);
 }
-var ak = {
+var eA = {
 	Substation: !0,
 	Line: !0,
 	Process: !0
-}, ok = new Set(hn), sk = new Set(gn);
-async function ck(e, t) {
-	let { scopeRef: n } = t, { applications: r } = await AE(e, { scopeRef: n }), i = await jE(e, {
+}, tA = new Set(gn), nA = new Set(_n);
+async function rA(e, t) {
+	let { scopeRef: n } = t, { applications: r } = await TD(e, { scopeRef: n }), i = await ED(e, {
 		scopeRef: n,
 		applicationRefs: r
-	}), { records: a, ancestryOf: o } = await ka(e, { select: ak }), s = new Set(o(n.id).flatMap(function(e) {
-		return uk(e) ? [e.id] : [];
+	}), { records: a, ancestryOf: o } = await Na(e, { select: eA }), s = new Set(o(n.id).flatMap(function(e) {
+		return aA(e) ? [e.id] : [];
 	})), c = a.filter(function(e) {
-		return e.tagName === "LNode" && Ei({
+		return e.tagName === "LNode" && Ai({
 			record: e,
 			ancestry: o(e.id)
 		});
@@ -65183,7 +65692,7 @@ async function ck(e, t) {
 	return {
 		lnodes: c,
 		carried: new Set(c.flatMap(function(e) {
-			return i.functionContentIds.has(e.id) || lk({
+			return i.functionContentIds.has(e.id) || iA({
 				lnode: e,
 				ancestry: o(e.id),
 				scopeId: n.id,
@@ -65192,18 +65701,18 @@ async function ck(e, t) {
 		}))
 	};
 }
-function lk(e) {
+function iA(e) {
 	let { lnode: t, ancestry: n, scopeId: r, levelsAbove: i } = e;
 	if (n.some((e) => e.id === r)) return !0;
-	let a = n.findLastIndex(uk);
+	let a = n.findLastIndex(aA);
 	if (a < 0 || !i.has(n[a].id)) return !1;
 	let o = n[a + 1] ?? t;
-	return !sk.has(o.tagName);
+	return !nA.has(o.tagName);
 }
-function uk(e) {
-	return ok.has(e.tagName);
+function aA(e) {
+	return tA.has(e.tagName);
 }
-async function dk(e, t) {
+async function oA(e, t) {
 	let { lnodes: n, classifications: r } = t, i = r.map(({ ied: e, name: t, kind: n }) => ({
 		ied: e,
 		name: t,
@@ -65213,15 +65722,15 @@ async function dk(e, t) {
 		byLNode: /* @__PURE__ */ new Map(),
 		ieds: i
 	};
-	let a = new Map(i.map((e) => [e.ied.id, e])), o = await ja(e), s = /* @__PURE__ */ new Map(), c = [];
+	let a = new Map(i.map((e) => [e.ied.id, e])), o = await Fa(e), s = /* @__PURE__ */ new Map(), c = [];
 	for (let e of n) {
-		let t = Ma({
+		let t = Ia({
 			lnode: e,
 			index: o
 		}), n = t && a.get(t.ied.id);
-		n ? s.set(e.id, n) : fk({ lnode: e }) && c.push(e);
+		n ? s.set(e.id, n) : sA({ lnode: e }) && c.push(e);
 	}
-	let l = await pk(e, {
+	let l = await cA(e, {
 		lnodes: c,
 		index: o
 	});
@@ -65234,19 +65743,19 @@ async function dk(e, t) {
 		ieds: i
 	};
 }
-function fk(e) {
+function sA(e) {
 	let { iedName: t, lnUuid: n } = U({
 		record: e.lnode,
 		defaults: "none"
 	});
 	return n ? !1 : t === void 0 || t === "None";
 }
-async function pk(e, t) {
+async function cA(e, t) {
 	let { lnodes: n, index: r } = t, i = /* @__PURE__ */ new Map();
 	if (n.length === 0) return i;
-	let a = await e.findDescendantsOfEach(n, { collect: [...rn] });
+	let a = await e.findDescendantsOfEach(n, { collect: [...an] });
 	return n.forEach(function(e, t) {
-		let n = a[t], o = rn.flatMap((e) => n[e] ?? []).flatMap(function(e) {
+		let n = a[t], o = an.flatMap((e) => n[e] ?? []).flatMap(function(e) {
 			let { mappedLnUuid: t } = U({
 				record: e,
 				defaults: "none"
@@ -65256,16 +65765,16 @@ async function pk(e, t) {
 		o.length > 0 && i.set(e.id, o);
 	}), i;
 }
-function mk(e) {
-	let { ties: t, carried: n, classifications: r } = e, i = Map.groupBy(r, (e) => e.name), a = Map.groupBy(t.filter((e) => e.implementer !== void 0), (e) => e.implementer), o = Map.groupBy(t.filter((e) => ac({ iedName: e.specifiedOn })), (e) => e.specifiedOn);
+function lA(e) {
+	let { ties: t, carried: n, classifications: r } = e, i = Map.groupBy(r, (e) => e.name), a = Map.groupBy(t.filter((e) => e.implementer !== void 0), (e) => e.implementer), o = Map.groupBy(t.filter((e) => lc({ iedName: e.specifiedOn })), (e) => e.specifiedOn);
 	return r.flatMap(function(e) {
-		let { id: t } = e.ied, r = i.get(e.name)?.length === 1, s = a.get(t) ?? [], c = r ? (o.get(e.name) ?? []).filter((e) => e.implementer !== t) : [], l = hk({
+		let { id: t } = e.ied, r = i.get(e.name)?.length === 1, s = a.get(t) ?? [], c = r ? (o.get(e.name) ?? []).filter((e) => e.implementer !== t) : [], l = uA({
 			implemented: s,
 			specified: c,
 			keep: (e) => n.has(e.lnode.id)
 		});
 		if (l.implements.length === 0 && l.specifies.length === 0) return [];
-		let u = hk({
+		let u = uA({
 			implemented: s,
 			specified: c,
 			keep: (e) => !n.has(e.lnode.id)
@@ -65278,15 +65787,15 @@ function mk(e) {
 		}];
 	});
 }
-function hk(e) {
+function uA(e) {
 	let { implemented: t, specified: n, keep: r } = e;
 	return {
 		implements: t.filter(r).map((e) => e.lnode),
 		specifies: n.filter(r).map((e) => e.lnode)
 	};
 }
-var gk = V.definition.IED.attributes.details.name.type;
-function _k(e) {
+var dA = V.definition.IED.attributes.details.name.type;
+function fA(e) {
 	let { record: t, name: n } = e, r = t.attributes.map((e) => e.name === "name" ? {
 		...e,
 		value: n
@@ -65297,20 +65806,20 @@ function _k(e) {
 		tree: []
 	};
 }
-function vk(e) {
-	let { scope: t, anchor: n, name: r, excludeId: i } = e, a = { [Il]: r };
-	return Ah({
+function pA(e) {
+	let { scope: t, anchor: n, name: r, excludeId: i } = e, a = { [Hl]: r };
+	return Tf({
 		scope: t,
 		candidate: a,
 		excludeId: i
 	}) ? {
 		taken: !0,
-		proposal: Ih({
+		proposal: jf({
 			scope: t,
 			parentRef: n,
 			childTag: "IED",
 			candidate: a,
-			attr: Il,
+			attr: Hl,
 			excludeId: i
 		})
 	} : {
@@ -65318,9 +65827,9 @@ function vk(e) {
 		proposal: r
 	};
 }
-function yk(e) {
+function mA(e) {
 	let { name: t, issue: n } = e;
-	return l(ds.IED_NAME_INVALID, {
+	return l(hs.IED_NAME_INVALID, {
 		meta: {
 			name: t,
 			issue: n
@@ -65328,19 +65837,19 @@ function yk(e) {
 		detail: n === "template" ? `the IED is placed under the type name "${t}": choose the name it takes in the project` : `"${t}" is no IED name (${n})`
 	});
 }
-function bk(e) {
+function hA(e) {
 	let { record: t, renames: n } = e;
 	if (t.tagName === "LNodeSpecNaming") {
 		let e = H({
 			record: t,
-			name: Lt,
+			name: Rt,
 			defaults: "none"
 		}), r = n.find(({ from: t }) => t === e);
-		return r ? { attributes: { [Lt]: r.to } } : void 0;
+		return r ? { attributes: { [Rt]: r.to } } : void 0;
 	}
 	let r = G[t.tagName];
 	if (r) for (let { from: e, to: i } of n) {
-		let n = Yl({
+		let n = ru({
 			record: t,
 			pairs: r,
 			oldName: e,
@@ -65349,37 +65858,83 @@ function bk(e) {
 		if (n) return n.value === void 0 ? { attributes: n.attributes } : { value: n.value };
 	}
 }
-var xk = [
+var gA = new Set(["ISD"]), _A = [
 	"IED",
 	"Substation",
 	"VoltageLevel",
 	"Bay"
-];
-function Sk(e) {
+], vA = { IID: EE };
+function yA(e) {
+	return e.fileType === "ISD" && e.iedName !== "SPECIFICATION";
+}
+function bA(e) {
 	let { version: t, revision: n, release: r } = e;
-	return t === as.version ? { originalSclVersion: t } : {
+	return t === ls.version ? { originalSclVersion: t } : {
 		...t ? { originalSclVersion: t } : {},
 		...n ? { originalSclRevision: n } : {},
 		...r ? { originalSclRelease: r } : {}
 	};
 }
 new Map(Object.entries(G).flatMap(([e, t]) => e === "LNode" ? [] : [[e, t.map((e) => e.attribute.uuid)]]));
-var Ck = [q.direct, q.lnode];
-Ck.flatMap((e) => [...Hr[e].values()].flat()).reduce(function(e, t) {
+var xA = [q.direct, q.lnode];
+xA.flatMap((e) => [...Kr[e].values()].flat()).reduce(function(e, t) {
 	return e.set(t.refTagName, [...new Set([...e.get(t.refTagName) ?? [], t.uuidAttr])]), e;
-}, /* @__PURE__ */ new Map()), new Set(Ck.flatMap((e) => [...Hr[e].keys()]));
-function wk(e) {
-	let t = xk.indexOf(e.ref.tagName);
-	return t === -1 ? xk.length : t;
+}, /* @__PURE__ */ new Map()), new Set(xA.flatMap((e) => [...Kr[e].keys()]));
+var SA = [
+	"input-removed",
+	"input-unbound",
+	"input-incomplete",
+	"input-bound-outside",
+	"ied-reference-left-out",
+	"ied-reference-dangling",
+	"supervision-source-absent"
+];
+async function CA(e) {
+	let { sourceQuery: t, destinationQuery: n, iedRef: r, fileType: i } = e, a = i ? vA[i] : void 0;
+	if (!a) return;
+	let o = await jE({
+		roots: [{
+			ref: r,
+			depth: "whole"
+		}],
+		sourceQuery: t,
+		destinationQuery: n,
+		policy: a
+	});
+	return {
+		...o,
+		warnings: o.warnings.filter(wA)
+	};
 }
-function Tk(e) {
-	return Object.hasOwn(YO, e);
+function wA(e) {
+	return SA.includes(e.code);
 }
-function Ek(e) {
+function TA(e) {
+	let t = _A.indexOf(e.ref.tagName);
+	return t === -1 ? _A.length : t;
+}
+async function EA(e) {
+	let { sourceQuery: t, iedRef: n, iedName: r } = e, { connections: i } = await Gk(t, {
+		iedRef: n,
+		iedName: r
+	}), a = [n, ...[...i].map((e) => ({
+		tagName: "ConnectedAP",
+		id: e
+	}))], o = await t.any.getRecords(a), s = await t.any.findDescendantsOfEach(a), c = o.flatMap((e) => e ? [e] : []), l = c.flatMap((e) => e.tagName === "ConnectedAP" && e.parent ? [e.parent] : []), u = await t.any.getRecords(l);
+	return [
+		...c,
+		...s.flatMap((e) => Object.values(e).flat()),
+		...u.flatMap((e) => e ? [e] : [])
+	];
+}
+function DA(e) {
+	return Object.hasOwn(Wk, e);
+}
+function OA(e) {
 	let { report: t, instance: n, standsOn: r } = e;
 	if (!t) return [];
-	let i = t.instances.filter((e) => e.rootRef?.tagName === "Application").length === 1, a = [...uv(t, n.id)];
-	for (let e of t.instances) Dk({
+	let i = t.instances.filter((e) => e.rootRef?.tagName === "Application").length === 1, a = [...iy(t, n.id)];
+	for (let e of t.instances) kA({
 		listed: e,
 		instance: n,
 		standsOn: r,
@@ -65387,23 +65942,23 @@ function Ek(e) {
 	}) && a.push(...e.groups);
 	return a;
 }
-function Dk(e) {
+function kA(e) {
 	let { listed: t, instance: n, standsOn: r, soleInstance: i } = e, { rootRef: a, placedFor: o } = t;
 	return a ? !a.id || a.id === n.id ? !1 : r.has(a.id) : o ? o.id === n.id : i;
 }
-async function Ok(e, t) {
+async function AA(e, t) {
 	let { sourceQuery: n, satelliteRefs: r, removals: i, structure: a, accepted: o, matchKey: s, identityMode: c, bumpsCollisions: l, removalBase: u, namesFollow: d, resolvedMappings: f, decisionMappings: p } = t, m = [];
 	for (let i of r) {
-		let r = i.id ? f.get(i.id) : void 0, h = r?.existing, g = await Xb(n, {
+		let r = i.id ? f.get(i.id) : void 0, h = r?.existing, g = await hw(n, {
 			root: i,
 			scope: t.scope,
 			leftOut: t.notSelected
 		});
 		if (h) {
-			let a = await vb(e, {
+			let a = await fx(e, {
 				sharedRootRef: h,
 				foreignScope: await t.resolveForeignScope?.() ?? /* @__PURE__ */ new Set()
-			}), { cloneMappings: f } = await rw(e, {
+			}), { cloneMappings: f } = await Qw(e, {
 				sourceQuery: n,
 				sourceRootRef: i,
 				instanceRootRef: h,
@@ -65423,18 +65978,18 @@ async function Ok(e, t) {
 			continue;
 		}
 		if (o && i.id && !o.sourceIds.has(i.id)) continue;
-		let _ = await $v(n, i, a), v = await Bv(e, {
+		let _ = await qy(n, i, a), v = await Py(e, {
 			sourceQuery: n,
 			ref: i,
 			targetParent: _,
 			leaveOut: g
 		});
-		if (v && (await nw(e, {
+		if (v && (await Zw(e, {
 			cloneMappings: v.mappings,
 			mode: c
 		}), m.push(...v.mappings), l)) {
 			let t = i.id ? p?.get(i.id) : void 0, n = t && "create" in t ? t.create.name : void 0;
-			await qh(e, {
+			await Hf(e, {
 				ref: R(v.record),
 				parentRef: _,
 				overrides: n ? { name: n } : void 0
@@ -65442,7 +65997,7 @@ async function Ok(e, t) {
 		}
 	}
 	for (let { satellite: t, change: n, whole: r, contributions: a } of i) {
-		if (r && eb({
+		if (r && Jb({
 			change: n,
 			id: t.id,
 			accepted: o
@@ -65450,7 +66005,7 @@ async function Ok(e, t) {
 			await e.any.getRecord(t) && await e.any.delete(t);
 			continue;
 		}
-		for (let t of a) eb({
+		for (let t of a) Jb({
 			change: n,
 			id: t.id,
 			accepted: o
@@ -65458,8 +66013,8 @@ async function Ok(e, t) {
 	}
 	return m;
 }
-async function kk(e, t) {
-	let { sourceQuery: n, description: r, instancePrimaryRef: i } = t, { satelliteRefs: a, instanceSatelliteRefs: o = [] } = r, s = t.matchKey ?? "templateUuid", c = await Vy(e, {
+async function jA(e, t) {
+	let { sourceQuery: n, description: r, instancePrimaryRef: i } = t, { satelliteRefs: a, instanceSatelliteRefs: o = [] } = r, s = t.matchKey ?? "templateUuid", c = await Fb(e, {
 		sourceQuery: n,
 		satelliteRefs: a,
 		instanceSatelliteRefs: o,
@@ -65467,14 +66022,14 @@ async function kk(e, t) {
 		matchKey: s,
 		landings: t.landings,
 		copy: t.copy
-	}), l = i ? await Tb(e, {
+	}), l = i ? await yx(e, {
 		sourceQuery: n,
 		instancePrimaryRef: i,
 		instanceSatelliteRefs: o,
 		resolvedMappings: c,
 		removalBase: t.removalBase,
 		matchKey: s
-	}) : [], u = await Uy({
+	}) : [], u = await Lb({
 		sourceQuery: n,
 		satelliteRefs: a,
 		resolvedMappings: c
@@ -65486,16 +66041,16 @@ async function kk(e, t) {
 		redirectMappings: u
 	};
 }
-async function Ak(e, t) {
+async function MA(e, t) {
 	let { sourceQuery: n, primaryRef: r, instancePrimaryRef: i, matchKey: a } = t;
-	return kk(e, {
+	return jA(e, {
 		sourceQuery: n,
 		description: {
-			satelliteRefs: await qw(n, {
+			satelliteRefs: await VT(n, {
 				primaryRef: r,
 				leftOut: t.selection?.within
 			}),
-			instanceSatelliteRefs: i ? await qw(e, { primaryRef: i }) : [],
+			instanceSatelliteRefs: i ? await VT(e, { primaryRef: i }) : [],
 			scope: t.scope
 		},
 		instancePrimaryRef: i,
@@ -65504,10 +66059,10 @@ async function Ak(e, t) {
 		landings: []
 	});
 }
-async function jk(e, t) {
+async function NA(e, t) {
 	let { sourceQuery: n, reading: r } = t;
 	return {
-		cloneMappings: await Ok(e, {
+		cloneMappings: await AA(e, {
 			sourceQuery: n,
 			satelliteRefs: r.satelliteRefs,
 			removals: r.removals,
@@ -65527,20 +66082,20 @@ async function jk(e, t) {
 		redirectMappings: r.redirectMappings
 	};
 }
-async function Mk(e, t) {
+async function PA(e, t) {
 	let { sourceQuery: n, functionRef: r, instanceRef: i, matchKey: a } = t, o = {
 		tagName: i.tagName,
 		id: i.id
-	}, s = await Ib(n, {
+	}, s = await Kw(n, {
 		primaryRef: r,
 		leftOut: t.selection?.within
-	}), c = await Ib(e, { primaryRef: o }), l = await zb(n, {
+	}), c = await Kw(e, { primaryRef: o }), l = await iw(n, {
 		roots: [r],
 		leftOut: t.selection?.leftOut
-	}), u = await tD(e, {
+	}), u = await XD(e, {
 		levels: t.templateLevels,
 		at: i
-	}), d = await kk(e, {
+	}), d = await jA(e, {
 		sourceQuery: n,
 		description: {
 			satelliteRefs: s,
@@ -65553,14 +66108,14 @@ async function Mk(e, t) {
 		matchKey: a,
 		landings: u
 	});
-	return Av({
+	return wy({
 		satelliteRefs: s,
 		resolvedMappings: d.resolvedMappings
 	}), d;
 }
-async function Nk(e, t) {
-	let { sourceQuery: n, reading: r, targetParent: i } = t, a = await jv(e, i);
-	return Ok(e, {
+async function FA(e, t) {
+	let { sourceQuery: n, reading: r, targetParent: i } = t, a = await Ty(e, i);
+	return AA(e, {
 		sourceQuery: n,
 		satelliteRefs: r.satelliteRefs,
 		removals: r.removals,
@@ -65579,16 +66134,16 @@ async function Nk(e, t) {
 		scope: r.scope
 	});
 }
-function Pk(e) {
+function IA(e) {
 	let { accepted: t, provenanceChanged: n = !1 } = e;
 	return n ? !0 : !t || t.sourceIds.size > 0 || t.instanceIds.size > 0;
 }
-async function Fk(e, t) {
+async function LA(e, t) {
 	let { cloneMappings: n, instanceRootRef: r, matchKey: i } = t;
 	if (n.length === 0) return;
 	let a = [...t.redirectMappings ?? []], o = new Set(a.map((e) => e.sourceUuid));
 	for (let { source: e } of n) {
-		let t = Lk({
+		let t = zA({
 			attributes: e.attributes,
 			name: "uuid"
 		});
@@ -65596,15 +66151,15 @@ async function Fk(e, t) {
 	}
 	let s;
 	async function c() {
-		return s ??= await mb(e, r), s;
+		return s ??= await cx(e, r), s;
 	}
-	for (let { source: t, target: r } of n) for (let n of Th({
+	for (let { source: t, target: r } of n) for (let n of bf({
 		tagName: r.tagName,
 		attributes: t.attributes
 	})) {
 		let t = n.uuid;
 		if (o.has(t)) continue;
-		let r = await Ik(e, {
+		let r = await RA(e, {
 			sourceUuid: t,
 			targetTags: n.target,
 			matchKey: i,
@@ -65618,12 +66173,12 @@ async function Fk(e, t) {
 			}
 		}));
 	}
-	await es(e, {
+	await is(e, {
 		cloneMappings: n,
 		redirectMappings: a
 	});
 }
-async function Ik(e, t) {
+async function RA(e, t) {
 	let { sourceUuid: n, targetTags: r, matchKey: i, resolveInstanceScope: a } = t, o = [];
 	for (let t of r) {
 		let r = await e.any.findByAttributes({
@@ -65636,40 +66191,40 @@ async function Ik(e, t) {
 	let s = await a(), c = o.filter((e) => s.has(e.id));
 	return c.length === 1 ? c[0] : void 0;
 }
-function Lk(e) {
+function zA(e) {
 	let { attributes: t, name: n } = e;
 	return t.find((e) => e.name === n)?.value || void 0;
 }
-async function Rk(e, t) {
+async function BA(e, t) {
 	let { sourceQuery: n, functionRef: r, targetParent: i, scenario: a, report: o, decisions: s, keepNameTypesFrom: c, targetInstance: l } = t, { uuid: u } = await n.getAttributes(r);
-	GO({
+	Bk({
 		scenario: a,
 		baseQuery: t.baseQuery
 	});
-	let d = UO({
+	let d = Rk({
 		scenario: a,
 		placesFresh: t.placesFresh
-	}), { matchKey: f, identityMode: p, bumpsCollisions: m, namesFollow: h } = d, g = t.removalBase ?? await Zy({
+	}), { matchKey: f, identityMode: p, bumpsCollisions: m, namesFollow: h } = d, g = t.removalBase ?? await Gb({
 		policy: d,
 		sourceQuery: n,
 		baseQuery: t.baseQuery,
 		target: e,
 		within: r
-	}), _ = await db(e, {
-		instances: d.matchesInstances ? await sb(e, {
+	}), _ = await ax(e, {
+		instances: d.matchesInstances ? await tx(e, {
 			targetParent: i,
-			tagName: jb(i),
+			tagName: Vw(i),
 			sourceUuid: u,
 			matchKey: f
 		}) : [],
 		targetInstance: l
 	});
 	if (_.length === 0 && d.placementIdentity === "keep") {
-		let n = await ub(e, {
-			tagNames: ID,
+		let n = await ix(e, {
+			tagNames: jO,
 			uuid: u
 		});
-		if (n.length > 0) return zk(e, {
+		if (n.length > 0) return VA(e, {
 			params: {
 				...t,
 				removalBase: g
@@ -65678,15 +66233,15 @@ async function Rk(e, t) {
 		});
 	}
 	if (_.length === 0) {
-		let l = t.placedFor ?? i, u = mv(o, { placedFor: l }), d = s ? Sv({
+		let l = t.placedFor ?? i, u = cy(o, { placedFor: l }), d = s ? gy({
 			groups: u,
 			decisions: s
-		}) : void 0, p = s ? bv({
+		}) : void 0, p = s ? my({
 			groups: u,
 			decisions: s
 		}) : void 0;
 		if (d && !d.sourceIds.has(r.id)) return [];
-		let { functionRef: m, cloneMappings: h } = await KO(e, {
+		let { functionRef: m, cloneMappings: h } = await Vk(e, {
 			sourceQuery: n,
 			functionRef: r,
 			targetParent: i,
@@ -65696,35 +66251,35 @@ async function Rk(e, t) {
 			decisionMappings: t.decisionMappings,
 			resolvePlacement: t.resolvePlacement,
 			partOfTemplate: t.partOfTemplate,
-			droppedReferences: sE({
-				groups: o ? ZC(o) : [],
+			droppedReferences: rD({
+				groups: o ? Nw(o) : [],
 				decisions: s
 			})
 		});
-		t.redirectMappings?.length && await Fk(e, {
+		t.redirectMappings?.length && await LA(e, {
 			cloneMappings: h,
 			instanceRootRef: m,
 			matchKey: f,
 			redirectMappings: t.redirectMappings
 		});
-		let g = pv(o, {
+		let g = sy(o, {
 			sourceRootId: r.id,
 			placedFor: l
 		});
-		return g && av({
+		return g && $v({
 			reportInstance: g,
-			added: iv(h)
+			added: Qv(h)
 		}), [{
 			ref: m,
 			placement: "placed"
 		}];
 	}
-	let v = [], y = await XE(n);
+	let v = [], y = await GD(n);
 	for (let i of _) {
-		let a = R(i), l = uv(o, i.id), { instanceAccepted: _, instanceOverrides: b } = Bk({
+		let a = R(i), l = iy(o, i.id), { instanceAccepted: _, instanceOverrides: b } = HA({
 			instanceGroups: l,
 			decisions: s
-		}), x = await Mk(e, {
+		}), x = await PA(e, {
 			templateLevels: y,
 			sourceQuery: n,
 			functionRef: r,
@@ -65733,7 +66288,7 @@ async function Rk(e, t) {
 			removalBase: g,
 			decisionMappings: t.decisionMappings,
 			selection: t.selection
-		}), S = await Ak(e, {
+		}), S = await MA(e, {
 			sourceQuery: n,
 			primaryRef: r,
 			instancePrimaryRef: R(i),
@@ -65741,7 +66296,7 @@ async function Rk(e, t) {
 			removalBase: g,
 			selection: t.selection,
 			scope: x.scope
-		}), { cloneMappings: C } = await rw(e, {
+		}), { cloneMappings: C } = await Qw(e, {
 			sourceQuery: n,
 			sourceRootRef: r,
 			instanceRootRef: i,
@@ -65755,11 +66310,11 @@ async function Rk(e, t) {
 			namesFollow: h,
 			placeholderLineages: t.placeholderLineages,
 			notSelected: t.selection?.leftOut
-		}), w = _b(e, {
+		}), w = dx(e, {
 			instanceRootRef: i,
 			sourceUuid: u,
 			matchKey: f
-		}), T = await Nk(e, {
+		}), T = await FA(e, {
 			sourceQuery: n,
 			reading: x,
 			targetParent: a,
@@ -65773,7 +66328,7 @@ async function Rk(e, t) {
 			decisionMappings: t.decisionMappings,
 			resolveForeignScope: w,
 			selection: t.selection
-		}), E = await jv(e, a), D = await jk(e, {
+		}), E = await Ty(e, a), D = await NA(e, {
 			sourceQuery: n,
 			reading: S,
 			structure: E,
@@ -65787,10 +66342,10 @@ async function Rk(e, t) {
 			resolveForeignScope: w,
 			selection: t.selection
 		});
-		await IO(e, {
+		await jk(e, {
 			sourceQuery: n,
 			cloneMappings: C,
-			placedLevels: $E({
+			placedLevels: JD({
 				levels: y,
 				structure: E
 			})
@@ -65800,22 +66355,22 @@ async function Rk(e, t) {
 			...T,
 			...D.cloneMappings
 		];
-		await Fk(e, {
+		await LA(e, {
 			cloneMappings: O,
 			instanceRootRef: i,
 			matchKey: f,
 			redirectMappings: [...D.redirectMappings, ...t.redirectMappings ?? []]
 		});
-		let k = dv(o, i.id);
-		k && av({
+		let k = ay(o, i.id);
+		k && $v({
 			reportInstance: k,
-			added: iv(O)
-		}), Pk({
+			added: Qv(O)
+		}), IA({
 			accepted: _,
-			provenanceChanged: (d.writesProvenance && !t.partOfTemplate && yv({
+			provenanceChanged: (d.writesProvenance && !t.partOfTemplate && py({
 				groups: l,
 				decisions: s
-			}) ? await ms(e, {
+			}) ? await vs(e, {
 				sourceQuery: n,
 				target: {
 					anchor: "function",
@@ -65829,11 +66384,11 @@ async function Rk(e, t) {
 	}
 	return v;
 }
-async function zk(e, t) {
+async function VA(e, t) {
 	let { params: n, elements: r } = t, i = [];
 	for (let t of r) {
 		if (!t.parent) continue;
-		let r = await Rk(e, {
+		let r = await BA(e, {
 			...n,
 			targetParent: R(t.parent),
 			targetInstance: R(t),
@@ -65844,14 +66399,14 @@ async function zk(e, t) {
 	}
 	return i;
 }
-function Bk(e) {
+function HA(e) {
 	let { instanceGroups: t, decisions: n } = e;
 	return n ? {
-		instanceAccepted: Sv({
+		instanceAccepted: gy({
 			groups: t,
 			decisions: n
 		}),
-		instanceOverrides: bv({
+		instanceOverrides: my({
 			groups: t,
 			decisions: n
 		})
@@ -65860,27 +66415,27 @@ function Bk(e) {
 		instanceOverrides: void 0
 	};
 }
-async function Vk(e, t) {
+async function UA(e, t) {
 	let { sourceQuery: n, applicationRef: r, targetParent: i, applicationInstances: a, targetInstance: o } = t, s = {
 		functions: [],
 		redirectMappings: /* @__PURE__ */ new Map(),
 		standsOn: /* @__PURE__ */ new Map()
-	}, c = await qD(e, {
+	}, c = await HO(e, {
 		sourceQuery: n,
 		applicationRef: r,
 		applicationInstances: a.map(({ instance: e }) => e),
 		anchor: i,
-		matchKey: UO({ scenario: t.scenario }).matchKey,
+		matchKey: Rk({ scenario: t.scenario }).matchKey,
 		decisionMappings: t.decisionMappings
 	});
 	for (let { child: r, standings: i, unclaimed: l } of c) {
 		let c = r.ref, u = r.lineage, d = /* @__PURE__ */ new Map(), f = /* @__PURE__ */ new Map();
 		for (let { instance: r, accepted: o } of a) {
-			let a = Pk({ accepted: o }), l = i.get(r.id);
+			let a = IA({ accepted: o }), l = i.get(r.id);
 			if (!l) continue;
-			let p = t.selections?.get(r.id) ?? rO;
+			let p = t.selections?.get(r.id) ?? QO;
 			if (l.kind === "owned") {
-				for (let e of l.elements) d.set(e.id, e), f.set(e.id, [...f.get(e.id) ?? [], p]), Uk({
+				for (let e of l.elements) d.set(e.id, e), f.set(e.id, [...f.get(e.id) ?? [], p]), GA({
 					standsOn: s.standsOn,
 					instance: r,
 					functionId: e.id
@@ -65889,11 +66444,11 @@ async function Vk(e, t) {
 			}
 			if (l.kind === "taken") {
 				let e = l.element;
-				d.set(e.id, e), f.set(e.id, [...f.get(e.id) ?? [], p]), Uk({
+				d.set(e.id, e), f.set(e.id, [...f.get(e.id) ?? [], p]), GA({
 					standsOn: s.standsOn,
 					instance: r,
 					functionId: e.id
-				}), u && a && Wk({
+				}), u && a && KA({
 					cascade: s,
 					instance: r,
 					sourceUuid: u,
@@ -65902,7 +66457,7 @@ async function Vk(e, t) {
 				continue;
 			}
 			if (!u || !a && l.kind !== "placed" || (h(l.kind !== "undecided", {
-				key: ds.MAPPING_UNDECIDED,
+				key: hs.MAPPING_UNDECIDED,
 				meta: {
 					sourceId: c.id,
 					tagName: c.tagName,
@@ -65910,7 +66465,7 @@ async function Vk(e, t) {
 				},
 				detail: `which <Function> "${c.id}" the application instance "${r.id}" stands on is not decided: several functions of that lineage qualify, choose one or have a new one placed`
 			}), p.leftOut.has(c.id))) continue;
-			let [m] = await Rk(e, {
+			let [m] = await BA(e, {
 				sourceQuery: n,
 				functionRef: c,
 				targetParent: l.level,
@@ -65926,11 +66481,11 @@ async function Vk(e, t) {
 				redirectMappings: t.redirectMappings,
 				decisionMappings: t.decisionMappings
 			});
-			m?.ref.id && (s.functions.push(m), Uk({
+			m?.ref.id && (s.functions.push(m), GA({
 				standsOn: s.standsOn,
 				instance: r,
 				functionId: m.ref.id
-			}), Wk({
+			}), KA({
 				cascade: s,
 				instance: r,
 				sourceUuid: u,
@@ -65938,28 +66493,28 @@ async function Vk(e, t) {
 			}));
 		}
 		for (let e of l) d.set(e.id, e);
-		let p = await db(e, {
+		let p = await ax(e, {
 			instances: [...d.values()],
 			targetInstance: o
 		});
 		for (let n of p) {
-			let r = await Hk(e, {
+			let r = await WA(e, {
 				params: t,
 				functionRef: c,
 				functionInstance: n,
-				selection: sO(f.get(n.id) ?? [])
+				selection: nk(f.get(n.id) ?? [])
 			});
 			s.functions.push(...r);
 		}
 	}
 	return s;
 }
-async function Hk(e, t) {
+async function WA(e, t) {
 	let { params: n, functionRef: r, functionInstance: i, selection: a } = t, o = {
 		tagName: "Function",
 		id: i.id
 	}, s = i.parent;
-	return s ? Rk(e, {
+	return s ? BA(e, {
 		sourceQuery: n.sourceQuery,
 		functionRef: r,
 		targetParent: {
@@ -65979,62 +66534,62 @@ async function Hk(e, t) {
 		selection: a
 	}) : [];
 }
-function Uk(e) {
+function GA(e) {
 	let { standsOn: t, instance: n, functionId: r } = e, i = t.get(n.id) ?? /* @__PURE__ */ new Set();
 	i.add(r), t.set(n.id, i);
 }
-function Wk(e) {
+function KA(e) {
 	let { cascade: t, instance: n, sourceUuid: r, target: i } = e, a = t.redirectMappings.get(n.id) ?? [];
 	a.push({
 		sourceUuid: r,
 		target: i
 	}), t.redirectMappings.set(n.id, a);
 }
-async function Gk(e, t) {
+async function qA(e, t) {
 	let { sourceQuery: n, applicationRef: r, targetParent: i, scenario: a, report: o, decisions: s, keepNameTypesFrom: c, targetInstance: l } = t, { uuid: u } = await n.getAttributes(r);
-	GO({
+	Bk({
 		scenario: a,
 		baseQuery: t.baseQuery
 	});
-	let d = UO({
+	let d = Rk({
 		scenario: a,
 		placesFresh: t.placesFresh
-	}), { matchKey: f, identityMode: p, bumpsCollisions: m, namesFollow: h } = d, g = t.removalBase ?? await Zy({
+	}), { matchKey: f, identityMode: p, bumpsCollisions: m, namesFollow: h } = d, g = t.removalBase ?? await Gb({
 		policy: d,
 		sourceQuery: n,
 		baseQuery: t.baseQuery,
 		target: e,
 		within: t.applicationRef
-	}), _ = d.matchesInstances ? await lb(e, {
+	}), _ = d.matchesInstances ? await rx(e, {
 		tagName: "Application",
 		sourceUuid: u,
 		matchKey: f
-	}) : [], v = await db(e, {
+	}) : [], v = await ax(e, {
 		instances: _,
 		targetInstance: l
 	});
-	if (v.length === 0 && d.placementIdentity === "keep" && (await ub(e, {
+	if (v.length === 0 && d.placementIdentity === "keep" && (await ix(e, {
 		tagNames: ["Application"],
 		uuid: u
-	})).length > 0) return Gk(e, {
+	})).length > 0) return qA(e, {
 		...t,
 		placesFresh: !1,
 		targetInstance: void 0,
 		removalBase: g
 	});
 	if (v.length === 0) {
-		let l = t.placedFor ?? i, u = mv(o, { placedFor: l }), d = s ? Cv({
+		let l = t.placedFor ?? i, u = cy(o, { placedFor: l }), d = s ? _y({
 			groups: u,
 			decisions: s
-		}).sourceIds : void 0, f = s ? bv({
+		}).sourceIds : void 0, f = s ? my({
 			groups: u,
 			decisions: s
-		}) : void 0, p = await ob(n, r);
+		}) : void 0, p = await ex(n, r);
 		if (d && [r, ...p].every((e) => d.has(e.id))) return {
 			applications: [],
 			functions: []
 		};
-		let { applicationRef: m, composedFunctionRefs: h, cloneMappings: g } = await JO(e, {
+		let { applicationRef: m, composedFunctionRefs: h, cloneMappings: g } = await Uk(e, {
 			sourceQuery: n,
 			applicationRef: r,
 			targetParent: i,
@@ -66044,14 +66599,14 @@ async function Gk(e, t) {
 			decisionMappings: t.decisionMappings,
 			resolvePlacement: t.resolvePlacement,
 			partOfTemplate: t.partOfTemplate,
-			droppedReferences: sE({
-				groups: o ? ZC(o) : [],
+			droppedReferences: rD({
+				groups: o ? Nw(o) : [],
 				decisions: s
 			}),
 			leftOut: d,
 			sharedFunctions: t.sharedFunctions
-		}), _ = iv(g);
-		for (let e of fv(o, { placedFor: l })) av({
+		}), _ = Qv(g);
+		for (let e of oy(o, { placedFor: l })) $v({
 			reportInstance: e,
 			added: _
 		});
@@ -66060,25 +66615,25 @@ async function Gk(e, t) {
 				ref: m,
 				placement: "placed"
 			}] : [],
-			functions: h.map(Kk)
+			functions: h.map(JA)
 		};
 	}
-	let y = [], b = [], x = await gb(e, { instances: _ }), S = /* @__PURE__ */ new Set(), C = await JD(e, {
+	let y = [], b = [], x = await ux(e, { instances: _ }), S = /* @__PURE__ */ new Set(), C = await UO(e, {
 		sourceQuery: n,
 		applicationRef: r,
 		instances: v,
 		matchKey: f,
 		removalBase: g,
 		standaloneFunctions: t.standaloneFunctions
-	}), w = [], T = /* @__PURE__ */ new Map(), E = await iO(n, {
+	}), w = [], T = /* @__PURE__ */ new Map(), E = await $O(n, {
 		applicationRef: r,
 		namesFollow: h
-	}), D = await XE(n);
+	}), D = await GD(n);
 	for (let i of v) {
-		let a = uv(o, i.id), l = s ? Sv({
+		let a = iy(o, i.id), l = s ? gy({
 			groups: a,
 			decisions: s
-		}) : void 0, u = s ? bv({
+		}) : void 0, u = s ? my({
 			groups: a,
 			decisions: s
 		}) : void 0;
@@ -66086,25 +66641,25 @@ async function Gk(e, t) {
 			instance: i,
 			accepted: l
 		});
-		let d = await oO(e, {
+		let d = await tk(e, {
 			template: E,
 			instance: i,
 			matchKey: f
 		});
 		T.set(i.id, d);
-		let _ = await OD(n, {
+		let _ = await CO(n, {
 			applicationRef: r,
 			leftOut: d.within
-		}), v = await OD(e, { applicationRef: {
+		}), v = await CO(e, { applicationRef: {
 			tagName: "Application",
 			id: i.id
-		} }), O = await jv(e, R(i)), k = ZE({
+		} }), O = await Ty(e, R(i)), k = KD({
 			levels: D,
 			structure: O
-		}), A = await lD(n, {
+		}), A = await iO(n, {
 			applicationRef: r,
 			leftOut: d.leftOut
-		}), { resolvedMappings: j, removals: ee, redirectMappings: te } = await kk(e, {
+		}), { resolvedMappings: j, removals: ee, redirectMappings: te } = await jA(e, {
 			sourceQuery: n,
 			description: {
 				satelliteRefs: _,
@@ -66117,14 +66672,14 @@ async function Gk(e, t) {
 			matchKey: f,
 			landings: k
 		});
-		Av({
+		wy({
 			satelliteRefs: _,
 			resolvedMappings: j
 		}), w.push({
 			dropped: C.get(i.id) ?? [],
 			accepted: l
 		});
-		let ne = await Ak(e, {
+		let ne = await MA(e, {
 			sourceQuery: n,
 			primaryRef: r,
 			instancePrimaryRef: {
@@ -66135,7 +66690,7 @@ async function Gk(e, t) {
 			removalBase: g,
 			selection: d,
 			scope: A
-		}), { cloneMappings: re } = await rw(e, {
+		}), { cloneMappings: re } = await Qw(e, {
 			sourceQuery: n,
 			sourceRootRef: r,
 			instanceRootRef: i,
@@ -66154,7 +66709,7 @@ async function Gk(e, t) {
 		async function ie() {
 			return M;
 		}
-		let N = await Ok(e, {
+		let N = await AA(e, {
 			sourceQuery: n,
 			satelliteRefs: _,
 			removals: ee,
@@ -66171,7 +66726,7 @@ async function Gk(e, t) {
 			resolveForeignScope: ie,
 			notSelected: d.leftOut,
 			scope: A
-		}), ae = await jk(e, {
+		}), ae = await NA(e, {
 			sourceQuery: n,
 			reading: ne,
 			structure: O,
@@ -66195,13 +66750,13 @@ async function Gk(e, t) {
 			cloneMappings: oe,
 			redirectMappings: [...te, ...ae.redirectMappings]
 		});
-		let se = dv(o, i.id);
-		se && av({
+		let se = ay(o, i.id);
+		se && $v({
 			reportInstance: se,
-			added: iv(oe)
+			added: Qv(oe)
 		});
 	}
-	let O = await Vk(e, {
+	let O = await UA(e, {
 		sourceQuery: n,
 		applicationRef: r,
 		targetParent: i,
@@ -66217,13 +66772,13 @@ async function Gk(e, t) {
 		decisionMappings: t.decisionMappings,
 		selections: T
 	});
-	for (let { dropped: t, accepted: n } of w) await tb(e, {
+	for (let { dropped: t, accepted: n } of w) await Yb(e, {
 		dropped: t,
 		accepted: n
 	});
 	for (let { instanceRootRef: n, cloneMappings: r, redirectMappings: i } of y) {
 		let a = O.redirectMappings.get(n.id ?? "") ?? [];
-		await Fk(e, {
+		await LA(e, {
 			cloneMappings: r,
 			instanceRootRef: n,
 			matchKey: f,
@@ -66236,15 +66791,15 @@ async function Gk(e, t) {
 	}
 	let k = /* @__PURE__ */ new Set();
 	if (d.writesProvenance && !t.partOfTemplate) for (let t of v) {
-		if (!yv({
-			groups: Ek({
+		if (!py({
+			groups: OA({
 				report: o,
 				instance: t,
 				standsOn: O.standsOn.get(t.id) ?? /* @__PURE__ */ new Set()
 			}),
 			decisions: s
 		})) continue;
-		let { changed: r } = await ms(e, {
+		let { changed: r } = await vs(e, {
 			sourceQuery: n,
 			target: {
 				anchor: "application",
@@ -66257,7 +66812,7 @@ async function Gk(e, t) {
 		r && k.add(t.id);
 	}
 	let A = [];
-	for (let { instance: e, accepted: t } of b) Pk({
+	for (let { instance: e, accepted: t } of b) IA({
 		accepted: t,
 		provenanceChanged: k.has(e.id)
 	}) && A.push({
@@ -66272,39 +66827,39 @@ async function Gk(e, t) {
 		functions: O.functions
 	};
 }
-function Kk(e) {
+function JA(e) {
 	return {
 		ref: e,
 		placement: "placed"
 	};
 }
-function qk(e) {
-	return [e, ...e.tree.flatMap(qk)];
+function YA(e) {
+	return [e, ...e.tree.flatMap(YA)];
 }
-var Jk = ["SSD", "SCD"];
-new Set(Object.keys(YO).filter(function(e) {
-	return Jk.includes(YO[e]);
+var XA = ["SSD", "SCD"];
+new Set(Object.keys(Wk).filter(function(e) {
+	return XA.includes(Wk[e]);
 }));
-function Yk(e) {
-	return [e, ...e.children.flatMap(Yk)];
+function ZA(e) {
+	return [e, ...e.children.flatMap(ZA)];
 }
-function Xk(e) {
+function QA(e) {
 	let { path: t, below: n } = e;
 	return t === n || t.startsWith(`${n}.`);
 }
-function Zk(e) {
-	return [e, ...e.tree.flatMap(Zk)];
+function $A(e) {
+	return [e, ...e.tree.flatMap($A)];
 }
-var Qk = new Set(["Application", "Function"]);
-new Map([["LNode", new Set(qr)], ...[...Dc].map(([e, t]) => [e, new Set(t.map((e) => e.attribute.uuid))])]);
-var $k = W.FunctionRef.flatMap((e) => e.target), eA = (() => {
-	let e = $k[0], t = Object.entries(Mv).filter(([, e]) => $k.includes(e)).map(([e]) => e);
-	return new Map([...$k, ...t].map((t) => [t, e]));
+var ej = new Set(["Application", "Function"]);
+new Map([["LNode", new Set(Zr)], ...[...jc].map(([e, t]) => [e, new Set(t.map((e) => e.attribute.uuid))])]);
+var tj = W.FunctionRef.flatMap((e) => e.target), nj = (() => {
+	let e = tj[0], t = Object.entries(Ey).filter(([, e]) => tj.includes(e)).map(([e]) => e);
+	return new Map([...tj, ...t].map((t) => [t, e]));
 })();
-function tA(e) {
-	return eA.get(e) ?? e;
+function rj(e) {
+	return nj.get(e) ?? e;
 }
-function nA(e) {
+function ij(e) {
 	let { node: t, byTemplateUuid: n, byUuid: r } = e, i = {
 		tagName: t.tagName,
 		id: t.id
@@ -66318,7 +66873,7 @@ function nA(e) {
 			families: /* @__PURE__ */ new Set(),
 			refs: []
 		};
-		e.tagNames.add(t.tagName), e.families.add(tA(t.tagName)), e.refs.push(i), n.set(a, e);
+		e.tagNames.add(t.tagName), e.families.add(rj(t.tagName)), e.refs.push(i), n.set(a, e);
 	}
 	let o = H({
 		record: t,
@@ -66331,42 +66886,42 @@ function nA(e) {
 			ref: i
 		}), r.set(o, e);
 	}
-	for (let e of t.tree) nA({
+	for (let e of t.tree) ij({
 		node: e,
 		byTemplateUuid: n,
 		byUuid: r
 	});
 }
-function rA(e) {
+function aj(e) {
 	let { node: t, content: n, foreignIds: r } = e;
 	n.add(t.id);
-	for (let e of t.tree) r.has(e.id) || e.tagName in Bo && Ho({ tree: e }) || rA({
+	for (let e of t.tree) r.has(e.id) || e.tagName in Wo && Ko({ tree: e }) || aj({
 		node: e,
 		content: n,
 		foreignIds: r
 	});
 }
-function iA(e) {
-	let { node: t, tagName: n } = e, r = t.tree.flatMap((e) => iA({
+function oj(e) {
+	let { node: t, tagName: n } = e, r = t.tree.flatMap((e) => oj({
 		node: e,
 		tagName: n
 	}));
 	return t.tagName === n ? [t, ...r] : r;
 }
-function aA(e) {
+function sj(e) {
 	let { node: t, ids: n } = e;
 	n.add(t.id);
-	for (let e of t.tree) aA({
+	for (let e of t.tree) sj({
 		node: e,
 		ids: n
 	});
 }
-function oA(e) {
-	let { node: t, templateTag: n, unheld: r, ignored: i } = e, a = St[n] ?? [];
+function cj(e) {
+	let { node: t, templateTag: n, unheld: r, ignored: i } = e, a = Ct[n] ?? [];
 	for (let e of t.tree) {
-		let t = Iv(e.tagName);
+		let t = Ay(e.tagName);
 		if (t !== e.tagName && a.includes(t)) {
-			oA({
+			cj({
 				node: e,
 				templateTag: t,
 				unheld: r,
@@ -66375,7 +66930,7 @@ function oA(e) {
 			continue;
 		}
 		if (!a.includes(e.tagName)) {
-			if (zn({ record: e })) {
+			if (Un({ record: e })) {
 				let t = e.tree.filter((e) => !i.includes(e.tagName));
 				for (let e of t) r.add(e.tagName);
 				continue;
@@ -66384,8 +66939,8 @@ function oA(e) {
 		}
 	}
 }
-new Set(["IED", ...tn]), new Set([...hn, ...nn]);
-function sA(e) {
+new Set(["IED", ...nn]), new Set([...gn, ...rn]);
+function lj(e) {
 	let { index: t, leaveOut: n } = e, r = /* @__PURE__ */ new Set(), i = new Set(t.roots.map(function(e) {
 		return e.record.id;
 	}));
@@ -66396,7 +66951,7 @@ function sA(e) {
 	}
 	return r;
 }
-function cA(e) {
+function uj(e) {
 	let { record: t, pair: n, index: r } = e, i = H({
 		record: t,
 		name: n.attribute.uuid,
@@ -66419,7 +66974,7 @@ function cA(e) {
 		named: !0,
 		node: r.byPath.get(a)
 	};
-	let o = _r({
+	let o = xr({
 		resolution: n.resolution,
 		pathAttribute: n.attribute.path,
 		pathValue: a
@@ -66429,16 +66984,16 @@ function cA(e) {
 		node: o ? r.byPath.get(o.lookupKey) : void 0
 	};
 }
-var lA = [
+var dj = [
 	"Server",
 	"GSEControl",
 	"SampledValueControl",
 	"ReportControl"
-], uA = new Set([
+], fj = new Set([
 	"Text",
 	"Private",
 	"LDevice"
-]), dA = new Map(lA.map((e) => [e, new Set(St[e].filter((e) => !uA.has(e) && !So.has(e)))])), fA = new Set([
+]), pj = new Map(dj.map((e) => [e, new Set(Ct[e].filter((e) => !fj.has(e) && !Eo.has(e)))])), mj = new Set([
 	"IED",
 	"AccessPoint",
 	"Server",
@@ -66452,8 +67007,22 @@ var lA = [
 	"RptEnabled",
 	"ConnectedAP"
 ]);
-fh.attribute.uuid, f_.uuid;
-function pA(e) {
+Md.attribute.uuid, x_.uuid;
+function hj(e) {
+	let { index: t, rootId: n, kept: r } = e;
+	return _j({
+		index: t,
+		id: n
+	}).flatMap(function(e) {
+		let n = t.byId.get(e.id);
+		return !n || !r.has(e.id) ? [] : [...xE.has(n.tagName) ? [n] : [], ...hj({
+			index: t,
+			rootId: e.id,
+			kept: r
+		})];
+	});
+}
+function gj(e) {
 	let { index: t } = e, n = [], r = t.byId.get(e.recordId)?.parent;
 	for (; r;) {
 		let e = t.byId.get(r.id);
@@ -66462,32 +67031,32 @@ function pA(e) {
 	}
 	return n;
 }
-function mA(e) {
+function _j(e) {
 	return e.index.byId.get(e.id)?.children ?? [];
 }
-function hA(e) {
+function vj(e) {
 	let { index: t } = e, n = [], r = t.byId.get(e.recordId);
 	for (; r && (n.push(r.id), r.tagName !== "IED");) r = r.parent ? t.byId.get(r.parent.id) : void 0;
 	return n;
 }
-function gA(e) {
-	let { index: t, rootId: n, kept: r } = e, i = t.byId.get(n), a = i && dA.get(i.tagName) || /* @__PURE__ */ new Set();
-	return mA({
+function yj(e) {
+	let { index: t, rootId: n, kept: r } = e, i = t.byId.get(n), a = i && pj.get(i.tagName) || /* @__PURE__ */ new Set();
+	return _j({
 		index: t,
 		id: n
 	}).flatMap(function(e) {
-		return r.has(e.id) || a.has(e.tagName) ? fA.has(e.tagName) && t.byId.has(e.id) ? gA({
+		return r.has(e.id) || a.has(e.tagName) ? mj.has(e.tagName) && t.byId.has(e.id) ? yj({
 			index: t,
 			rootId: e.id,
 			kept: r
 		}) : [] : [e.id];
 	});
 }
-function _A(e) {
-	return e.pairedByName !== void 0 || e.children.some(_A);
+function bj(e) {
+	return e.pairedByName !== void 0 || e.children.some(bj);
 }
-async function vA(e, t) {
-	let { sourceQuery: n, primaryRef: r, satelliteRefs: i, instanceSatelliteRefs: a, report: o, instanceScopeId: s } = t, c = t.matchKey ?? "templateUuid", l = s === void 0, u = t.diffPolicy.sourceIsProject === !0, d = o.groups.find((e) => e.primary.sourceRef?.id === r.id), f = t.reading ?? await kk(e, {
+async function xj(e, t) {
+	let { sourceQuery: n, primaryRef: r, satelliteRefs: i, instanceSatelliteRefs: a, report: o, instanceScopeId: s } = t, c = t.matchKey ?? "templateUuid", l = s === void 0, u = t.diffPolicy.copySource !== void 0, d = t.diffPolicy.copySource === "same-document", f = o.groups.find((e) => e.primary.sourceRef?.id === r.id), p = t.reading ?? await jA(e, {
 		sourceQuery: n,
 		description: {
 			satelliteRefs: i,
@@ -66500,19 +67069,19 @@ async function vA(e, t) {
 		removalBase: t.removalBase,
 		landings: t.landings,
 		copy: t.diffPolicy.copy
-	}), { resolvedMappings: p } = f, m = t.pass ?? ny();
+	}), { resolvedMappings: m } = p, h = t.pass ?? Xy();
 	for (let r of i) {
-		let { target: i, projectOwned: a, mapping: f } = await bA(e, {
+		let { target: i, projectOwned: a, mapping: p } = await Cj(e, {
 			sourceQuery: n,
 			satelliteRef: r,
 			firstTime: l,
-			resolved: r.id ? p.get(r.id) : void 0,
+			resolved: r.id ? m.get(r.id) : void 0,
 			decisionMappings: t.decisionMappings,
 			anchor: t.anchor,
-			pass: m
+			pass: h
 		});
-		f && (o.mappings = [...o.mappings ?? [], f]);
-		let h = l && i ? await hw(e, {
+		p && (o.mappings = [...o.mappings ?? [], p]);
+		let g = l && i ? await uT(e, {
 			sourceQuery: n,
 			source: r,
 			target: R(i),
@@ -66521,45 +67090,46 @@ async function vA(e, t) {
 			leftOut: t.notSelected,
 			redirectMappings: t.redirectMappings,
 			placeholderLineages: t.placeholderLineages,
-			sourceIsProject: u
-		}) : await yA(e, {
+			sourceIsProject: u,
+			sameDocument: d
+		}) : await Sj(e, {
 			...t,
 			satelliteRef: r,
 			instance: i,
 			projectOwned: a,
 			matchKey: c
 		});
-		if (h.referencesNotPlaced?.length && (o.referencesNotPlaced = [...o.referencesNotPlaced ?? [], ...h.referencesNotPlaced]), !(h.summary.added + h.summary.removed + h.summary.modified + h.summary.moved > 0)) {
-			(h.summary.kept > 0 || _A(h.root)) && o.root.children.push(h.root);
+		if (g.referencesNotPlaced?.length && (o.referencesNotPlaced = [...o.referencesNotPlaced ?? [], ...g.referencesNotPlaced]), !(g.summary.added + g.summary.removed + g.summary.modified + g.summary.moved > 0)) {
+			(g.summary.kept > 0 || bj(g.root)) && o.root.children.push(g.root);
 			continue;
 		}
-		d ? d.companions.push(h.root) : o.groups.push(...bx(h.root, s));
+		f ? f.companions.push(g.root) : o.groups.push(...Hx(g.root, s));
 	}
-	if (t.instancePrimaryRef) for (let { satellite: e, change: t, whole: n, contributions: r } of f.removals) for (let i of n ? [e] : r) {
+	if (t.instancePrimaryRef) for (let { satellite: e, change: t, whole: n, contributions: r } of p.removals) for (let i of n ? [e] : r) {
 		let e = {
 			change: t,
 			tagName: i.tagName,
 			instanceRef: R(i),
 			children: []
 		};
-		d && t === "removed" ? d.companions.push(e) : o.groups.push(...bx(e, s));
+		f && t === "removed" ? f.companions.push(e) : o.groups.push(...Hx(e, s));
 	}
 }
-async function yA(e, t) {
-	let { sourceQuery: n, satelliteRef: r, instance: i, matchKey: a } = t, o = i ? await t.resolveForeignScope?.() : void 0, s = i && o ? await vb(e, {
+async function Sj(e, t) {
+	let { sourceQuery: n, satelliteRef: r, instance: i, matchKey: a } = t, o = i ? await t.resolveForeignScope?.() : void 0, s = i && o ? await fx(e, {
 		sharedRootRef: i,
 		foreignScope: o
-	}) : void 0, { notSelected: c, referencesNotPlaced: l } = await Zb(n, {
+	}) : void 0, { notSelected: c, referencesNotPlaced: l } = await gw(n, {
 		root: r,
 		scope: t.scope,
 		leftOut: t.notSelected
-	}), u = await xA(e, {
+	}), u = await wj(e, {
 		sourceQuery: n,
 		satelliteRef: r,
 		matchKey: a
 	});
-	return Qb({
-		told: await LC({
+	return _w({
+		told: await yw({
 			sourceQuery: n,
 			targetQuery: e,
 			sourceRootRef: r,
@@ -66578,10 +67148,10 @@ async function yA(e, t) {
 		referencesNotPlaced: l
 	});
 }
-async function bA(e, t) {
-	let { sourceQuery: n, satelliteRef: r, firstTime: i, resolved: a } = t, o = my(r.tagName), s = r.id;
+async function Cj(e, t) {
+	let { sourceQuery: n, satelliteRef: r, firstTime: i, resolved: a } = t, o = cb(r.tagName), s = r.id;
 	if (a && o && s) {
-		let c = await ry(e, {
+		let c = await Zy(e, {
 			sourceQuery: n,
 			sourceRef: {
 				...r,
@@ -66604,9 +67174,9 @@ async function bA(e, t) {
 		projectOwned: a?.projectOwned ?? !1
 	};
 }
-async function xA(e, t) {
+async function wj(e, t) {
 	let { sourceQuery: n, satelliteRef: r, matchKey: i } = t, a = await n.any.getTree(r), o = /* @__PURE__ */ new Set();
-	return a && await SA(n, {
+	return a && await Tj(n, {
 		node: a,
 		out: o
 	}), async (t) => {
@@ -66615,13 +67185,13 @@ async function xA(e, t) {
 		for (let a of r) {
 			let r = await e.any.getAttribute(t, { name: a.attribute.uuid });
 			if (!r) continue;
-			let s = await CA(e, {
+			let s = await Ej(e, {
 				uuid: r,
 				targetTags: a.target
 			});
 			if (!s) continue;
 			let c = await e.any.getAttribute(s, { name: i });
-			if (c && await CA(n, {
+			if (c && await Ej(n, {
 				uuid: c,
 				targetTags: a.target
 			}) && !o.has(c)) return "removed";
@@ -66629,18 +67199,18 @@ async function xA(e, t) {
 		return "keep";
 	};
 }
-async function SA(e, t) {
+async function Tj(e, t) {
 	let { node: n, out: r } = t, i = W[n.tagName];
 	if (i) for (let t of i) {
 		let i = await e.any.getAttribute(n, { name: t.attribute.uuid });
 		i && r.add(i);
 	}
-	for (let t of n.tree) await SA(e, {
+	for (let t of n.tree) await Tj(e, {
 		node: t,
 		out: r
 	});
 }
-async function CA(e, t) {
+async function Ej(e, t) {
 	let { uuid: n, targetTags: r } = t;
 	for (let t of r) {
 		let [r] = await e.any.findByAttributes({
@@ -66650,14 +67220,14 @@ async function CA(e, t) {
 		if (r) return r;
 	}
 }
-async function wA(e, t) {
-	let { sourceQuery: n, primaryRef: r, instancePrimaryRef: i, report: a, placementListing: o } = t, s = await Jw(n, {
+async function Dj(e, t) {
+	let { sourceQuery: n, primaryRef: r, instancePrimaryRef: i, report: a, placementListing: o } = t, s = await HT(n, {
 		primaryRef: r,
 		leftOut: t.leftOut ?? o?.leftOut ?? t.selection?.within,
 		frame: t.frame,
 		scope: o?.scope ?? t.scope,
 		index: t.index ?? o?.index
-	}), c = o && t.diffPolicy.sourceIsProject !== !0 ? await $w(e, { satellites: s }) : /* @__PURE__ */ new Set(), l = o ? sT({
+	}), c = o && t.diffPolicy.copySource === void 0 ? await qT(e, { satellites: s }) : /* @__PURE__ */ new Set(), l = o ? tE({
 		satellites: s,
 		index: o.index,
 		held: o.held
@@ -66669,11 +67239,11 @@ async function wA(e, t) {
 	}), d = [...(t.referencedRefs ?? []).filter(function(e) {
 		let t = e.id ?? "";
 		return !o?.appliedToPrimaries.has(t) && !o?.framed.has(t);
-	}), ...u], f = o ? TA({
+	}), ...u], f = o ? Oj({
 		satelliteRefs: d,
 		listed: o.satellites
-	}) : d, p = i ? await qw(e, { primaryRef: i }) : [];
-	await vA(e, {
+	}) : d, p = i ? await VT(e, { primaryRef: i }) : [];
+	await xj(e, {
 		pass: t.pass,
 		sourceQuery: n,
 		primaryRef: r,
@@ -66690,7 +67260,7 @@ async function wA(e, t) {
 		diffPolicy: t.diffPolicy,
 		placeholderLineages: t.placeholderLineages,
 		namesFollow: t.namesFollow,
-		notSelected: EA({
+		notSelected: kj({
 			selection: t.selection?.leftOut,
 			referenced: t.referencedLeaveOut,
 			carried: o?.carried.leaveOut,
@@ -66699,7 +67269,7 @@ async function wA(e, t) {
 		scope: o?.scope ?? t.scope
 	});
 }
-function TA(e) {
+function Oj(e) {
 	let { satelliteRefs: t, listed: n } = e, r = [];
 	for (let e of t) {
 		let t = e.id ?? "";
@@ -66707,7 +67277,7 @@ function TA(e) {
 	}
 	return r;
 }
-function EA(e) {
+function kj(e) {
 	let { selection: t, referenced: n, carried: r, duplicates: i } = e;
 	return !n?.size && !r?.size && !i?.size ? t : new Set([
 		...t ?? [],
@@ -66716,26 +67286,26 @@ function EA(e) {
 		...i ?? []
 	]);
 }
-async function DA(e, t) {
+async function Aj(e, t) {
 	let { scope: n, primaryRefs: r, leftOut: i } = t, a = /* @__PURE__ */ new Set(), o = /* @__PURE__ */ new Set(), s = [];
 	for (let n of r) {
 		let r = await e.any.getTree(n);
-		r && (kA({
+		r && (Mj({
 			node: r,
 			satellites: a
-		}), !t.stoodOnIds?.has(r.id) && (OA({
+		}), !t.stoodOnIds?.has(r.id) && (jj({
 			node: r,
 			uuids: o
 		}), r.tagName === "Function" && s.push(r)));
 	}
-	let c = await Qw(e), l = t.held ?? iT, u = t.frame ? await Jw(e, {
+	let c = await KT(e), l = t.held ?? QT, u = t.frame ? await HT(e, {
 		primaryRef: t.frame.primaryRef,
 		composedRefs: t.frame.composedRefs,
 		leftOut: i,
 		frame: !0,
 		index: c,
 		scope: n
-	}) : [], d = nD({
+	}) : [], d = ZD({
 		trees: s,
 		satellites: u.map(function(e) {
 			return c.get(e.satelliteRef.id ?? "");
@@ -66764,32 +67334,32 @@ async function DA(e, t) {
 		leftOut: i
 	};
 }
-function OA(e) {
+function jj(e) {
 	let { node: t, uuids: n } = e, r = H({
 		record: t,
 		name: "uuid",
 		defaults: "none"
 	});
 	r && n.add(r);
-	for (let e of t.tree) OA({
+	for (let e of t.tree) jj({
 		node: e,
 		uuids: n
 	});
 }
-function kA(e) {
+function Mj(e) {
 	let { node: t, satellites: n } = e;
-	for (let e of t.tree) Uw.has(e.tagName) ? n.add(e.id) : kA({
+	for (let e of t.tree) LT.has(e.tagName) ? n.add(e.id) : Mj({
 		node: e,
 		satellites: n
 	});
 }
-async function AA(e, t) {
-	let { sourceQuery: n, functionRef: r, instance: i, report: a } = t, o = await Ib(n, {
+async function Nj(e, t) {
+	let { sourceQuery: n, functionRef: r, instance: i, report: a } = t, o = await Kw(n, {
 		primaryRef: r,
 		leftOut: t.selection?.within,
-		...t.joinsRoles ? { containers: Pb } : {}
-	}), s = i ? await Ib(e, { primaryRef: R(i) }) : [];
-	return await vA(e, {
+		...t.joinsRoles ? { containers: Ww } : {}
+	}), s = i ? await Kw(e, { primaryRef: R(i) }) : [];
+	return await xj(e, {
 		pass: t.pass,
 		sourceQuery: n,
 		primaryRef: r,
@@ -66814,8 +67384,8 @@ async function AA(e, t) {
 		scope: t.scope
 	}), a;
 }
-async function jA(e, t) {
-	let { sourceQuery: n, functionRef: r, instance: i } = t, a = await LC({
+async function Pj(e, t) {
+	let { sourceQuery: n, functionRef: r, instance: i } = t, a = await yw({
 		sourceQuery: n,
 		targetQuery: e,
 		sourceRootRef: r,
@@ -66825,20 +67395,20 @@ async function jA(e, t) {
 		diffPolicy: t.diffPolicy,
 		placeholderLineages: t.placeholderLineages,
 		namesFollow: t.namesFollow,
-		notSelected: MA({
+		notSelected: Fj({
 			leftOut: t.selection?.leftOut,
 			carried: t.placementListing?.carried.leaveOut ?? t.notPlaced
 		})
-	}), o = await n.getAttribute(r, { name: "uuid" }), s = i ? _b(e, {
+	}), o = await n.getAttribute(r, { name: "uuid" }), s = i ? dx(e, {
 		instanceRootRef: i,
 		sourceUuid: o,
 		matchKey: t.matchKey
-	}) : void 0, c = await zb(n, {
+	}) : void 0, c = await iw(n, {
 		roots: [r],
 		leftOut: t.selection?.leftOut
-	}), l = await AA(e, {
+	}), l = await Nj(e, {
 		scope: c,
-		landings: t.placementListing?.landings ?? await tD(e, {
+		landings: t.placementListing?.landings ?? await XD(e, {
 			levels: t.templateLevels,
 			at: i ?? t.anchor
 		}),
@@ -66858,7 +67428,7 @@ async function jA(e, t) {
 		selection: t.selection,
 		joinsRoles: t.joinsRoles
 	});
-	return await wA(e, {
+	return await Dj(e, {
 		scope: c,
 		placementListing: t.placementListing,
 		pass: t.pass,
@@ -66876,15 +67446,15 @@ async function jA(e, t) {
 		selection: t.selection
 	}), l;
 }
-function MA(e) {
+function Fj(e) {
 	let { leftOut: t, carried: n } = e;
 	return n ? new Set([...t ?? [], ...n]) : t;
 }
-async function NA(e, t) {
+async function Ij(e, t) {
 	let { instanceDiff: n, instance: r, sourceQuery: i, sourceRef: a } = t, o = n.groups.length === 0;
 	if (!r) return {
 		rootRef: void 0,
-		title: (await rv(i, a)).title,
+		title: (await Zv(i, a)).title,
 		linked: !1,
 		upToDate: o,
 		tree: n.root,
@@ -66895,7 +67465,7 @@ async function NA(e, t) {
 	let { templateUuid: s, originUuid: c } = await e.any.getAttributes(r), l = !!(s || c);
 	return {
 		rootRef: R(r),
-		title: (await rv(e, r)).title,
+		title: (await Zv(e, r)).title,
 		linked: l,
 		upToDate: o,
 		tree: n.root,
@@ -66904,20 +67474,20 @@ async function NA(e, t) {
 		...n.referencesNotPlaced ? { referencesNotPlaced: n.referencesNotPlaced } : {}
 	};
 }
-async function PA(e, t) {
+async function Lj(e, t) {
 	let { sourceQuery: n, applicationRef: r, functionRefs: i, anchor: a } = t, o = a ? await e.getRecord(a) : void 0;
 	if (!a || !o) return {
 		mappings: [],
 		placed: [...i],
 		taken: []
 	};
-	let s = await jv(e, a), c = await $v(n, r, s), l = await e.any.getRecord(c);
+	let s = await Ty(e, a), c = await qy(n, r, s), l = await e.any.getRecord(c);
 	if (!l) return {
 		mappings: [],
 		placed: [...i],
 		taken: []
 	};
-	let u = await wD(e, {
+	let u = await yO(e, {
 		sourceQuery: n,
 		functionRefs: i,
 		structure: s,
@@ -66928,7 +67498,7 @@ async function PA(e, t) {
 	for (let { child: t, standings: n, choices: r } of u) {
 		let i = n.get(l.id), a = r.get(l.id);
 		if (a) {
-			let n = await CD(e, {
+			let n = await vO(e, {
 				child: t,
 				instance: l,
 				choice: a
@@ -66943,7 +67513,7 @@ async function PA(e, t) {
 			p.push({
 				sourceUuid: t.lineage,
 				target: n
-			}), a || d.push(await FA(e, {
+			}), a || d.push(await Rj(e, {
 				child: t,
 				placedFor: l,
 				element: n
@@ -66957,10 +67527,10 @@ async function PA(e, t) {
 		taken: p
 	};
 }
-async function FA(e, t) {
-	let { child: n, placedFor: r, element: i } = t, a = await oy(e, i);
+async function Rj(e, t) {
+	let { child: n, placedFor: r, element: i } = t, a = await eb(e, i);
 	return {
-		id: SD({
+		id: _O({
 			instance: r,
 			child: n.ref
 		}),
@@ -66974,41 +67544,41 @@ async function FA(e, t) {
 		candidates: [a]
 	};
 }
-async function IA(e, t) {
-	let { sourceQuery: n, applicationRef: r, scenario: i, targetInstance: a, decisionMappings: o } = t, { uuid: s } = await n.getAttributes(r), c = UO({
+async function zj(e, t) {
+	let { sourceQuery: n, applicationRef: r, scenario: i, targetInstance: a, decisionMappings: o } = t, { uuid: s } = await n.getAttributes(r), c = Rk({
 		scenario: i,
 		placesFresh: t.placesFresh
-	}), { matchKey: l, namesFollow: u } = c, d = t.removalBase ?? await Zy({
+	}), { matchKey: l, namesFollow: u } = c, d = t.removalBase ?? await Gb({
 		policy: c,
 		sourceQuery: n,
 		target: e,
 		within: r
-	}), f = c.matchesInstances ? await lb(e, {
+	}), f = c.matchesInstances ? await rx(e, {
 		tagName: "Application",
 		sourceUuid: s,
 		matchKey: l
-	}) : [], p = await db(e, {
+	}) : [], p = await ax(e, {
 		instances: f,
 		targetInstance: a
 	});
-	if (p.length === 0 && c.placementIdentity === "keep" && (await ub(e, {
+	if (p.length === 0 && c.placementIdentity === "keep" && (await ix(e, {
 		tagNames: ["Application"],
 		uuid: s
-	})).length > 0) return IA(e, {
+	})).length > 0) return zj(e, {
 		...t,
 		placesFresh: !1,
 		targetInstance: void 0
 	});
-	let m = await XE(n), h = p.length === 0, g = h ? await ob(n, r) : [], _ = c.placement === "source-levels", v = h && t.anchor && (t.resolvePlacement || _) ? await Nw(e, {
+	let m = await GD(n), h = p.length === 0, g = h ? await ex(n, r) : [], _ = c.placement === "source-levels", v = h && t.anchor && (t.resolvePlacement || _) ? await OT(e, {
 		sourceQuery: n,
 		primaryRefs: _ ? g : [r, ...g],
 		anchor: t.anchor,
 		decisionMappings: o,
 		levels: _ ? "source" : "template"
-	}) : { levels: [] }, y = v.levels.at(-1), b = !_ && y && _E({
+	}) : { levels: [] }, y = v.levels.at(-1), b = !_ && y && pD({
 		placementLevels: v.levels,
 		levelId: y.sourceRef.id
-	}) || t.anchor, x = h && t.diffPolicy.sourceIsProject === !0 && b ? await GA({
+	}) || t.anchor, x = h && t.diffPolicy.copySource === "same-document" && b ? await Jj({
 		sourceQuery: n,
 		applicationRef: r,
 		composedFunctionRefs: g,
@@ -67017,13 +67587,13 @@ async function IA(e, t) {
 	}) : void 0, S = x ? {
 		...t.diffPolicy,
 		copy: x
-	} : t.diffPolicy, C = [], w = /* @__PURE__ */ new Map(), T = h && t.sharedFunctions === "merge" ? await WA(e, {
+	} : t.diffPolicy, C = [], w = /* @__PURE__ */ new Map(), T = h && t.sharedFunctions === "merge" ? await qj(e, {
 		sourceQuery: n,
 		applicationRef: r,
 		anchor: b,
 		decisionMappings: o,
 		matchKey: l
-	}) : void 0, E = h ? t.placementListing ?? await RA(e, {
+	}) : void 0, E = h ? t.placementListing ?? await Vj(e, {
 		sourceQuery: n,
 		applicationRef: r,
 		composedFunctionRefs: g,
@@ -67034,7 +67604,7 @@ async function IA(e, t) {
 		matchKey: l
 	}) : void 0;
 	if (h) {
-		let { instanceDiff: i, satellitesNotPlaced: a } = await LA(e, {
+		let { instanceDiff: i, satellitesNotPlaced: a } = await Bj(e, {
 			templateLevels: m,
 			placementListing: E,
 			pass: t.pass,
@@ -67049,31 +67619,31 @@ async function IA(e, t) {
 			placeholderLineages: t.placeholderLineages,
 			namesFollow: u,
 			stoodOn: T?.taken
-		}), s = await NA(e, {
+		}), s = await Ij(e, {
 			instanceDiff: i,
 			instance: void 0,
 			sourceQuery: n,
 			sourceRef: r
 		});
-		s.mappings = [...await wO(e, { levels: v.levels }), ...s.mappings], a.length > 0 && (s.satellitesNotPlaced = a);
+		s.mappings = [...await yk(e, { levels: v.levels }), ...s.mappings], a.length > 0 && (s.satellitesNotPlaced = a);
 		let c = t.placementListing ? [] : E?.carried.referencesNotPlaced ?? [];
-		C.push(Qb({
+		C.push(_w({
 			told: s,
 			referencesNotPlaced: c
 		}));
 	} else {
-		let i = await gb(e, { instances: f }), a = await iO(n, {
+		let i = await ux(e, { instances: f }), a = await $O(n, {
 			applicationRef: r,
 			namesFollow: u
 		});
 		for (let s of p) {
-			let c = await oO(e, {
+			let c = await tk(e, {
 				template: a,
 				instance: s,
 				matchKey: l
 			});
 			w.set(s.id, c);
-			let { instanceDiff: f } = await LA(e, {
+			let { instanceDiff: f } = await Bj(e, {
 				templateLevels: m,
 				pass: t.pass,
 				sourceQuery: n,
@@ -67088,7 +67658,7 @@ async function IA(e, t) {
 				placeholderLineages: t.placeholderLineages,
 				namesFollow: u,
 				selection: c
-			}), p = await NA(e, {
+			}), p = await Ij(e, {
 				instanceDiff: f,
 				instance: s,
 				sourceQuery: n,
@@ -67097,7 +67667,7 @@ async function IA(e, t) {
 			c.variantsNotSelected.length > 0 && (p.variantsNotSelected = c.variantsNotSelected), C.push(p);
 		}
 	}
-	let D = await zA(e, {
+	let D = await Hj(e, {
 		templateLevels: m,
 		placementListing: E,
 		pass: t.pass,
@@ -67114,8 +67684,8 @@ async function IA(e, t) {
 		namesFollow: u,
 		selections: w,
 		shared: T
-	}), O = h ? [[...C, ...D.instances]] : C.map((e) => [e, ...D.placements.filter((t) => t.placedFor === e.rootRef?.id).map((e) => e.reportInstance)]), k = E?.index ?? t.index ?? await Qw(n);
-	for (let e of O) await $O(n, {
+	}), O = h ? [[...C, ...D.instances]] : C.map((e) => [e, ...D.placements.filter((t) => t.placedFor === e.rootRef?.id).map((e) => e.reportInstance)]), k = E?.index ?? t.index ?? await KT(n);
+	for (let e of O) await Jk(n, {
 		instances: e,
 		index: k
 	});
@@ -67123,7 +67693,7 @@ async function IA(e, t) {
 		let t = C.find((t) => t.rootRef?.id === e.placedFor?.id);
 		t && (t.mappings = [...t.mappings, e]);
 	}
-	let A = await JD(e, {
+	let A = await UO(e, {
 		sourceQuery: n,
 		applicationRef: r,
 		instances: p,
@@ -67133,35 +67703,35 @@ async function IA(e, t) {
 	}), j = [];
 	for (let e of C) {
 		let t = A.get(e.rootRef?.id ?? "") ?? [];
-		j.push(...Ex({
+		j.push(...Jx({
 			reportInstance: e,
 			dropped: t
 		}));
 	}
-	await VA(e, {
+	await Wj(e, {
 		groups: j,
 		referenceGroups: C.flatMap((e) => e.groups)
 	});
-	let ee = JC({
+	let ee = Aw({
 		instances: [...C, ...D.instances],
 		templateRoots: C
 	});
 	return ee.offLevel = v.offLevel, v.levels.some((e) => e.undecided) && (ee.needsDecisions = !0), ee;
 }
-async function LA(e, t) {
-	let { sourceQuery: n, applicationRef: r, instance: i } = t, a = await OD(n, {
+async function Bj(e, t) {
+	let { sourceQuery: n, applicationRef: r, instance: i } = t, a = await CO(n, {
 		applicationRef: r,
 		leftOut: t.selection?.within
-	}), o = i ? await OD(e, { applicationRef: {
+	}), o = i ? await CO(e, { applicationRef: {
 		tagName: "Application",
 		id: i.id
-	} }) : [], s = t.placementListing?.landings ?? await tD(e, {
+	} }) : [], s = t.placementListing?.landings ?? await XD(e, {
 		levels: t.templateLevels,
 		at: i ?? t.anchor
-	}), c = t.placementListing?.scope ?? await lD(n, {
+	}), c = t.placementListing?.scope ?? await iO(n, {
 		applicationRef: r,
 		leftOut: t.selection?.leftOut
-	}), l = await kk(e, {
+	}), l = await jA(e, {
 		sourceQuery: n,
 		description: {
 			satelliteRefs: a,
@@ -67174,7 +67744,7 @@ async function LA(e, t) {
 		removalBase: t.removalBase,
 		landings: s,
 		copy: t.diffPolicy.copy
-	}), u = i ? void 0 : await dD(n, {
+	}), u = i ? void 0 : await oO(n, {
 		applicationRef: r,
 		scope: c,
 		carriedIds: t.placementListing?.satellites ?? /* @__PURE__ */ new Set(),
@@ -67186,7 +67756,7 @@ async function LA(e, t) {
 			projectQuery: e,
 			matchKey: t.matchKey ?? "templateUuid"
 		}
-	}), d = new Set([...t.selection?.leftOut ?? [], ...u?.unplacedReferenceIds ?? []]), f = await LC({
+	}), d = new Set([...t.selection?.leftOut ?? [], ...u?.unplacedReferenceIds ?? []]), f = await yw({
 		sourceQuery: n,
 		targetQuery: e,
 		sourceRootRef: r,
@@ -67202,7 +67772,7 @@ async function LA(e, t) {
 	async function p() {
 		return t.foreignScope ?? /* @__PURE__ */ new Set();
 	}
-	return await vA(e, {
+	return await xj(e, {
 		scope: c,
 		landings: s,
 		redirectMappings: t.stoodOn,
@@ -67227,8 +67797,8 @@ async function LA(e, t) {
 		placeholderLineages: t.placeholderLineages,
 		namesFollow: t.namesFollow,
 		notSelected: t.selection?.leftOut
-	}), await wA(e, {
-		referencedRefs: u ? await fD(e, { roleSatellites: u }) : [],
+	}), await Dj(e, {
+		referencedRefs: u ? await sO(e, { roleSatellites: u }) : [],
 		referencedLeaveOut: u?.leaveOut,
 		scope: c,
 		placementListing: t.placementListing,
@@ -67249,32 +67819,32 @@ async function LA(e, t) {
 		namesFollow: t.namesFollow,
 		selection: t.selection
 	}), {
-		instanceDiff: Qb({
+		instanceDiff: _w({
 			told: f,
 			referencesNotPlaced: u?.referencesNotPlaced ?? []
 		}),
 		satellitesNotPlaced: u?.unplaced ?? []
 	};
 }
-async function RA(e, t) {
-	let { sourceQuery: n, applicationRef: r, composedFunctionRefs: i, anchor: a, placementLevels: o } = t, s = a ? await jv(e, a) : {}, c = new Set(o.map(function(e) {
+async function Vj(e, t) {
+	let { sourceQuery: n, applicationRef: r, composedFunctionRefs: i, anchor: a, placementLevels: o } = t, s = a ? await Ty(e, a) : {}, c = new Set(o.map(function(e) {
 		return e.sourceRef.tagName;
 	}));
 	for (let e of Object.keys(s)) c.add(e);
-	let l = await qE(n, {
+	let l = await HD(n, {
 		primaryRef: r,
 		landsOn: function(e) {
 			return c.has(e.tagName);
 		}
-	}), u = JE({
-		scope: await lD(n, { applicationRef: r }),
+	}), u = UD({
+		scope: await iO(n, { applicationRef: r }),
 		levels: l
 	}), d = new Set((t.placedFunctionRefs ?? i).map(function(e) {
 		return e.id;
 	}));
-	return DA(n, {
+	return Aj(n, {
 		scope: u,
-		held: await aT({
+		held: await $T({
 			landings: [...l.flatMap(function(e) {
 				let t = s[e.tagName];
 				return t ? [{
@@ -67285,7 +67855,7 @@ async function RA(e, t) {
 			projectQuery: e,
 			matchKey: t.matchKey
 		}),
-		landings: await eD(n, {
+		landings: await YD(n, {
 			structure: s,
 			created: new Set(o.filter(function(e) {
 				return !e.resolved.existing;
@@ -67301,14 +67871,14 @@ async function RA(e, t) {
 		}))
 	});
 }
-async function zA(e, t) {
+async function Hj(e, t) {
 	let { sourceQuery: n, applicationRef: r, applicationInstances: i, policy: a, anchor: o } = t, { matchKey: s } = a, c = [];
 	if (i.length === 0) {
-		let i = await ob(n, r), a = t.shared?.placed ?? i, o = t.placementListing?.functions;
+		let i = await ex(n, r), a = t.shared?.placed ?? i, o = t.placementListing?.functions;
 		for (let n of a) {
 			if (o?.has(n.id)) continue;
 			o?.add(n.id);
-			let r = await BA(e, {
+			let r = await Uj(e, {
 				...t,
 				functionRef: n,
 				instance: void 0
@@ -67321,7 +67891,7 @@ async function zA(e, t) {
 			placements: []
 		};
 	}
-	let l = await qD(e, {
+	let l = await HO(e, {
 		sourceQuery: n,
 		applicationRef: r,
 		applicationInstances: i,
@@ -67334,7 +67904,7 @@ async function zA(e, t) {
 		for (let t of i) {
 			let r = a.get(t.id);
 			if (!r) continue;
-			let i = await CD(e, {
+			let i = await vO(e, {
 				child: n,
 				instance: t,
 				choice: r
@@ -67346,24 +67916,24 @@ async function zA(e, t) {
 			let a = r.get(n.id);
 			if (!a || a.kind === "undecided") continue;
 			let o = t.selections.get(n.id);
-			if (a.kind === "owned") for (let e of a.elements) l.set(e.id, e), UA({
+			if (a.kind === "owned") for (let e of a.elements) l.set(e.id, e), Kj({
 				standers: f,
 				functionId: e.id,
 				selection: o
 			});
-			else if (a.kind === "taken") l.set(a.element.id, a.element), UA({
+			else if (a.kind === "taken") l.set(a.element.id, a.element), Kj({
 				standers: f,
 				functionId: a.element.id,
 				selection: o
 			});
 			else if (!o?.leftOut.has(s.id)) {
-				let r = await BA(e, {
+				let r = await Uj(e, {
 					...t,
 					functionRef: s,
 					instance: void 0,
 					anchor: a.level
 				});
-				i.length > 1 && Cx({
+				i.length > 1 && Gx({
 					instance: r,
 					placedFor: n
 				}), c.push(r), d.push({
@@ -67373,16 +67943,16 @@ async function zA(e, t) {
 			}
 		}
 		for (let e of o) l.set(e.id, e);
-		let p = await db(e, {
+		let p = await ax(e, {
 			instances: [...l.values()],
 			targetInstance: t.targetInstance
 		});
 		for (let n of p) {
-			let r = await BA(e, {
+			let r = await Uj(e, {
 				...t,
 				functionRef: s,
 				instance: n,
-				selection: sO(f.get(n.id) ?? [])
+				selection: nk(f.get(n.id) ?? [])
 			});
 			c.push(r);
 		}
@@ -67393,10 +67963,10 @@ async function zA(e, t) {
 		placements: d
 	};
 }
-async function BA(e, t) {
+async function Uj(e, t) {
 	let { sourceQuery: n, functionRef: r, instance: i, policy: a } = t;
-	return NA(e, {
-		instanceDiff: await jA(e, {
+	return Ij(e, {
+		instanceDiff: await Pj(e, {
 			templateLevels: t.templateLevels,
 			placementListing: t.placementListing,
 			pass: t.pass,
@@ -67417,99 +67987,99 @@ async function BA(e, t) {
 		sourceRef: r
 	});
 }
-async function VA(e, t) {
+async function Wj(e, t) {
 	let { groups: n, referenceGroups: r } = t;
 	for (let t of n) {
 		let n = t.primary.instanceRef;
 		if (!n) continue;
 		let i = await e.any.getAttribute(n, { name: "uuid" });
-		for (let n of r) n !== t && await HA(e, {
+		for (let n of r) n !== t && await Gj(e, {
 			group: n,
 			functionUuid: i
 		}) && !t.dependsOn.includes(n.id) && t.dependsOn.push(n.id);
 	}
 }
-async function HA(e, t) {
+async function Gj(e, t) {
 	let { group: n, functionUuid: r } = t;
 	if (!r) return !1;
 	for (let t of [n.primary, ...n.companions]) if (!(t.change !== "removed" || t.tagName !== "FunctionRef" || !t.instanceRef) && await e.any.getAttribute(t.instanceRef, { name: "functionUuid" }) === r) return !0;
 	return !1;
 }
-function UA(e) {
+function Kj(e) {
 	let { standers: t, functionId: n, selection: r } = e, i = t.get(n) ?? [];
-	i.push(r ?? rO), t.set(n, i);
+	i.push(r ?? QO), t.set(n, i);
 }
-async function WA(e, t) {
-	let n = await ob(t.sourceQuery, t.applicationRef);
-	return PA(e, {
+async function qj(e, t) {
+	let n = await ex(t.sourceQuery, t.applicationRef);
+	return Lj(e, {
 		...t,
 		functionRefs: n
 	});
 }
-async function GA(e) {
-	let { sourceQuery: t, applicationRef: n, composedFunctionRefs: r, anchor: i, placementLevels: a } = e, o = Bw({
-		sourceLevels: a.length > 0 ? await Lw({
+async function Jj(e) {
+	let { sourceQuery: t, applicationRef: n, composedFunctionRefs: r, anchor: i, placementLevels: a } = e, o = PT({
+		sourceLevels: a.length > 0 ? await MT({
 			sourceQuery: t,
 			primaryRefs: r
 		}) : [],
-		landings: yE({ placementLevels: a })
+		landings: hD({ placementLevels: a })
 	});
-	return Vw({
+	return FT({
 		rootIds: [n.id ?? "", ...r.map((e) => e.id ?? "")],
 		anchor: i,
 		functionLandings: o
 	});
 }
-async function KA(e, t) {
-	let { sourceQuery: n, functionRef: r, targetParent: i, scenario: a, targetInstance: o, decisionMappings: s } = t, { uuid: c } = await n.getAttributes(r), l = UO({
+async function Yj(e, t) {
+	let { sourceQuery: n, functionRef: r, targetParent: i, scenario: a, targetInstance: o, decisionMappings: s } = t, { uuid: c } = await n.getAttributes(r), l = Rk({
 		scenario: a,
 		placesFresh: t.placesFresh
-	}), u = await XE(n), { matchKey: d, namesFollow: f } = l, p = t.removalBase ?? await Zy({
+	}), u = await GD(n), { matchKey: d, namesFollow: f } = l, p = t.removalBase ?? await Gb({
 		policy: l,
 		sourceQuery: n,
 		target: e,
 		within: r
-	}), m = await db(e, {
-		instances: l.matchesInstances ? await sb(e, {
+	}), m = await ax(e, {
+		instances: l.matchesInstances ? await tx(e, {
 			targetParent: i,
-			tagName: jb(i),
+			tagName: Vw(i),
 			sourceUuid: c,
 			matchKey: d
 		}) : [],
 		targetInstance: o
 	});
 	if (m.length === 0 && l.placementIdentity === "keep") {
-		let n = await ub(e, {
-			tagNames: ID,
+		let n = await ix(e, {
+			tagNames: jO,
 			uuid: c
 		});
-		if (n.length > 0) return qA(e, {
+		if (n.length > 0) return Xj(e, {
 			params: t,
 			elements: n
 		});
 	}
 	if (m.length === 0) {
-		let a = t.resolvePlacement ? await Nw(e, {
+		let a = t.resolvePlacement ? await OT(e, {
 			sourceQuery: n,
 			primaryRefs: [r],
 			anchor: i,
 			decisionMappings: s
-		}) : { levels: [] }, o = a.levels.at(-1), c = o && _E({
+		}) : { levels: [] }, o = a.levels.at(-1), c = o && pD({
 			placementLevels: a.levels,
 			levelId: o.sourceRef.id
-		}) || i, l = t.placementListing || t.diffPolicy.sourceIsProject === !0 ? void 0 : await JA(e, {
+		}) || i, l = t.placementListing || t.diffPolicy.copySource !== void 0 ? void 0 : await Zj(e, {
 			sourceQuery: n,
 			functionRef: r,
 			landing: c,
 			placementLevels: a.levels
-		}), m = t.diffPolicy.sourceIsProject === !0, h = m ? {
+		}), m = t.diffPolicy.copySource !== void 0, h = t.diffPolicy.copySource === "same-document" ? {
 			...t.diffPolicy,
-			copy: Vw({
+			copy: FT({
 				rootIds: [r.id ?? ""],
 				anchor: c
 			})
-		} : t.diffPolicy, g = await NA(e, {
-			instanceDiff: await jA(e, {
+		} : t.diffPolicy, g = await Ij(e, {
+			instanceDiff: await Pj(e, {
 				templateLevels: u,
 				pass: t.pass,
 				sourceQuery: n,
@@ -67530,11 +68100,11 @@ async function KA(e, t) {
 			sourceQuery: n,
 			sourceRef: r
 		});
-		g.mappings = [...await wO(e, { levels: a.levels }), ...g.mappings];
-		let _ = Qb({
+		g.mappings = [...await yk(e, { levels: a.levels }), ...g.mappings];
+		let _ = _w({
 			told: g,
 			referencesNotPlaced: l?.referencesNotPlaced ?? []
-		}), v = JC({
+		}), v = Aw({
 			instances: [_],
 			templateRoots: [_]
 		});
@@ -67542,8 +68112,8 @@ async function KA(e, t) {
 	}
 	let h = [];
 	for (let a of m) {
-		let o = await NA(e, {
-			instanceDiff: await jA(e, {
+		let o = await Ij(e, {
+			instanceDiff: await Pj(e, {
 				templateLevels: u,
 				pass: t.pass,
 				sourceQuery: n,
@@ -67563,16 +68133,16 @@ async function KA(e, t) {
 		});
 		h.push(o);
 	}
-	return JC({
+	return Aw({
 		instances: h,
 		templateRoots: h
 	});
 }
-async function qA(e, t) {
+async function Xj(e, t) {
 	let { params: n, elements: r } = t, i = [];
 	for (let t of r) {
 		if (!t.parent) continue;
-		let r = await KA(e, {
+		let r = await Yj(e, {
 			...n,
 			targetParent: R(t.parent),
 			targetInstance: R(t),
@@ -67581,19 +68151,19 @@ async function qA(e, t) {
 		});
 		i.push(...r.instances);
 	}
-	return JC({
+	return Aw({
 		instances: i,
 		templateRoots: i
 	});
 }
-async function JA(e, t) {
-	let { sourceQuery: n, functionRef: r } = t, i = await jv(e, t.landing), a = new Set(t.placementLevels.map(function(e) {
+async function Zj(e, t) {
+	let { sourceQuery: n, functionRef: r } = t, i = await Ty(e, t.landing), a = new Set(t.placementLevels.map(function(e) {
 		return e.sourceRef.tagName;
 	}));
 	for (let e of Object.keys(i)) a.add(e);
-	return rD(n, {
+	return QD(n, {
 		functionRef: r,
-		landedLevels: await qE(n, {
+		landedLevels: await HD(n, {
 			primaryRef: r,
 			landsOn: function(e) {
 				return a.has(e.tagName);
@@ -67601,27 +68171,54 @@ async function JA(e, t) {
 		})
 	});
 }
-function YA(e) {
-	return [...e.change === "added" && e.sourceRef?.id ? [e.sourceRef.id] : [], ...e.children.flatMap(YA)];
+function Qj(e) {
+	return [...e.change === "added" && e.sourceRef?.id ? [e.sourceRef.id] : [], ...e.children.flatMap(Qj)];
 }
-function XA(e) {
-	let { node: t } = e, n = t.change === "removed" || t.change === "target-only" ? [t] : [], r = t.children.filter((e) => e.change !== "target-only" && !e.requiresDecision).flatMap((e) => XA({ node: e }));
+function $j(e) {
+	let { node: t, leaveOut: n } = e, r = t.children.filter((e) => !tM({
+		node: e,
+		leaveOut: n
+	})).map((e) => $j({
+		node: e,
+		leaveOut: n
+	}));
+	return {
+		...t,
+		children: r
+	};
+}
+function eM(e) {
+	let { node: t, leaveOut: n } = e, r = e.below || tM({
+		node: t,
+		leaveOut: n
+	}), i = r && t.change === "added" ? 1 : 0;
+	return t.children.reduce((e, t) => e + eM({
+		node: t,
+		leaveOut: n,
+		below: r
+	}), i);
+}
+function tM(e) {
+	return e.leaveOut.has(e.node.sourceRef?.id ?? "");
+}
+function nM(e) {
+	let { node: t } = e, n = t.change === "removed" || t.change === "target-only" ? [t] : [], r = t.children.filter((e) => e.change !== "target-only" && !e.requiresDecision).flatMap((e) => nM({ node: e }));
 	return [...n, ...r];
 }
-var ZA = kt.LDevice.attributes.details.inst.type.facets, QA = kt.LN.attributes.details.prefix.type.facets, $A = kt.LN.attributes.details.inst.type.facets;
-RegExp(`^(?:${ZA.pattern[0].join("|")})$`), RegExp(`^(?:${QA.pattern[0].filter((e) => e !== "").join("|")})$`), QA.maxLength, RegExp(`^(?:${$A.pattern[0].join("|")})$`), kt.LDevice.attributes.details.ldName.type.facets.maxLength, new Set([
+var rM = At.LDevice.attributes.details.inst.type.facets, iM = At.LN.attributes.details.prefix.type.facets, aM = At.LN.attributes.details.inst.type.facets;
+RegExp(`^(?:${rM.pattern[0].join("|")})$`), RegExp(`^(?:${iM.pattern[0].filter((e) => e !== "").join("|")})$`), iM.maxLength, RegExp(`^(?:${aM.pattern[0].join("|")})$`), At.LDevice.attributes.details.ldName.type.facets.maxLength, new Set([
 	"Function",
 	"SubFunction",
 	"EqFunction",
 	"EqSubFunction"
 ]), new Set(["SubFunction", "EqSubFunction"]);
-var [ej] = W.FunctionRef, tj = ej.target;
-ej.attribute, nj({
-	from: tj,
+var [oM] = W.FunctionRef, sM = oM.target;
+oM.attribute, cM({
+	from: sM,
 	to: "LNode"
 });
-function nj(e) {
-	let t = St, n = new Set(V.transparentElements), r = /* @__PURE__ */ new Set(), i = [...e.from];
+function cM(e) {
+	let t = Ct, n = new Set(V.transparentElements), r = /* @__PURE__ */ new Set(), i = [...e.from];
 	for (; i.length > 0;) {
 		let e = i.pop();
 		r.has(e) || n.has(e) || (r.add(e), i.push(...t[e] ?? []));
@@ -67633,25 +68230,25 @@ function nj(e) {
 	}
 	return [...r].filter((e) => a.has(e));
 }
-new Set(Object.values(Nt).map((e) => e.uri)), new Set(Object.values(Nt).map((e) => e.prefix).filter(Boolean));
+new Set(Object.values(Pt).map((e) => e.uri)), new Set(Object.values(Pt).map((e) => e.prefix).filter(Boolean));
 //#endregion
 //#region src/data-type-templates/dialecte/query/list-selector-locked-paths.ts
-var rj = V.namespaces.v2019C1.prefix;
-async function ij(e, t) {
+var lM = V.namespaces.v2019C1.prefix;
+async function uM(e, t) {
 	let n = /* @__PURE__ */ new Set(), r = await e.findByAttributes({
 		tagName: "LNode",
 		attributes: { lnType: t }
 	});
 	for (let t of r) {
-		let r = await aj(e, t);
-		for (let t of r) await oj(e, t, [z(t, "name")], n);
+		let r = await dM(e, t);
+		for (let t of r) await fM(e, t, [z(t, "name")], n);
 	}
 	return n;
 }
-async function aj(e, t) {
+async function dM(e, t) {
 	let n = await e.getChildren(t, "DOS");
 	if (n.length) return n;
-	let r = (await e.getChildren(t, "Private")).find((e) => z(e, "type") === rj);
+	let r = (await e.getChildren(t, "Private")).find((e) => z(e, "type") === lM);
 	if (!r) return [];
 	let i = await e.any.getChildren(r, "DOS");
 	return (await e.getRecords(i.map((e) => ({
@@ -67659,13 +68256,13 @@ async function aj(e, t) {
 		id: e.id
 	})))).filter((e) => e !== void 0);
 }
-async function oj(e, t, n, r) {
+async function fM(e, t, n, r) {
 	r.add(n.join("."));
 	let i = await e.any.getChildren(t, "SDS"), a = await e.getRecords(i.map((e) => ({
 		tagName: "SDS",
 		id: e.id
 	})));
-	for (let t of a) t && await oj(e, t, [...n, z(t, "name")], r);
+	for (let t of a) t && await fM(e, t, [...n, z(t, "name")], r);
 	let o = await e.any.getChildren(t, "DAS"), s = await e.getRecords(o.map((e) => ({
 		tagName: "DAS",
 		id: e.id
@@ -67674,36 +68271,36 @@ async function oj(e, t, n, r) {
 }
 //#endregion
 //#region src/data-type-templates/dialecte/query/index.ts
-var sj = /* @__PURE__ */ e({
-	findLnodeTypes: () => vt,
-	findReferencingLnodes: () => ut,
-	isExclusiveIedType: () => ft,
-	listSelectorLockedPaths: () => ij,
-	parseTypeId: () => $e,
-	readExistingLnodeType: () => nt
+var pM = /* @__PURE__ */ e({
+	findLnodeTypes: () => yt,
+	findReferencingLnodes: () => dt,
+	isExclusiveIedType: () => pt,
+	listSelectorLockedPaths: () => uM,
+	parseTypeId: () => et,
+	readExistingLnodeType: () => rt
 });
 //#endregion
 //#region src/data-type-templates/dialecte/query/type-signature.ts
-function cj(e) {
+function mM(e) {
 	return e.cyclic ? "cyclic" : JSON.stringify({
 		cdc: e.cdc,
-		das: [...e.das].sort(fj).map(dj),
-		sdos: [...e.sdos].sort(fj).map((e) => ({
+		das: [...e.das].sort(vM).map(_M),
+		sdos: [...e.sdos].sort(vM).map((e) => ({
 			name: e.name,
-			type: cj(e.type)
+			type: mM(e.type)
 		}))
 	});
 }
-function lj(e) {
-	return e.cyclic ? "cyclic" : JSON.stringify({ bdas: [...e.bdas].sort(fj).map(dj) });
+function hM(e) {
+	return e.cyclic ? "cyclic" : JSON.stringify({ bdas: [...e.bdas].sort(vM).map(_M) });
 }
-function uj(e) {
+function gM(e) {
 	return JSON.stringify({ vals: [...e.vals].sort((e, t) => e.ord - t.ord).map((e) => ({
 		ord: e.ord,
 		value: e.value
 	})) });
 }
-function dj(e) {
+function _M(e) {
 	return {
 		name: e.name,
 		bType: e.bType,
@@ -67713,43 +68310,43 @@ function dj(e) {
 			value: e.value,
 			sGroup: e.sGroup ?? ""
 		})),
-		enumType: e.enumType ? uj(e.enumType) : "",
-		daType: e.daType ? lj(e.daType) : ""
+		enumType: e.enumType ? gM(e.enumType) : "",
+		daType: e.daType ? hM(e.daType) : ""
 	};
 }
-function fj(e, t) {
+function vM(e, t) {
 	return e.name.localeCompare(t.name);
 }
 //#endregion
 //#region src/data-type-templates/dialecte/query/type-references.ts
-async function pj(e, t, n) {
-	if (t === "DOType") return await hj(e, "LNodeType", "DO", n) || await hj(e, "DOType", "SDO", n);
+async function yM(e, t, n) {
+	if (t === "DOType") return await xM(e, "LNodeType", "DO", n) || await xM(e, "DOType", "SDO", n);
 	let r = t === "DAType" ? "Struct" : "Enum";
-	return await gj(e, "DOType", "DA", r, n) || await gj(e, "DAType", "BDA", r, n);
+	return await SM(e, "DOType", "DA", r, n) || await SM(e, "DAType", "BDA", r, n);
 }
-async function mj(e, t, n) {
-	if (t === "LNodeType") return (await e.getChildren(n, "DO")).flatMap((e) => vj("DOType", z(e, "type")));
+async function bM(e, t, n) {
+	if (t === "LNodeType") return (await e.getChildren(n, "DO")).flatMap((e) => wM("DOType", z(e, "type")));
 	if (t === "DOType") {
 		let t = await e.getChildren(n, "DA"), r = await e.getChildren(n, "SDO");
-		return [...t.flatMap(_j), ...r.flatMap((e) => vj("DOType", z(e, "type")))];
+		return [...t.flatMap(CM), ...r.flatMap((e) => wM("DOType", z(e, "type")))];
 	}
-	return t === "DAType" ? (await e.getChildren(n, "BDA")).flatMap(_j) : [];
+	return t === "DAType" ? (await e.getChildren(n, "BDA")).flatMap(CM) : [];
 }
-async function hj(e, t, n, r) {
+async function xM(e, t, n, r) {
 	let i = await e.getRecordsByTagName(t);
 	for (let t of i) if ((await e.getChildren(t, n)).some((e) => z(e, "type") === r)) return !0;
 	return !1;
 }
-async function gj(e, t, n, r, i) {
+async function SM(e, t, n, r, i) {
 	let a = await e.getRecordsByTagName(t);
 	for (let t of a) if ((await e.getChildren(t, n)).some((e) => z(e, "bType") === r && z(e, "type") === i)) return !0;
 	return !1;
 }
-function _j(e) {
+function CM(e) {
 	let t = z(e, "bType");
-	return t === "Struct" ? vj("DAType", z(e, "type")) : t === "Enum" ? vj("EnumType", z(e, "type")) : [];
+	return t === "Struct" ? wM("DAType", z(e, "type")) : t === "Enum" ? wM("EnumType", z(e, "type")) : [];
 }
-function vj(e, t) {
+function wM(e, t) {
 	return t ? [{
 		tagName: e,
 		id: t
@@ -67757,17 +68354,17 @@ function vj(e, t) {
 }
 //#endregion
 //#region src/data-type-templates/dialecte/transaction.ts
-var yj = /* @__PURE__ */ e({
-	deleteLnodeType: () => Sj,
-	duplicateLnodeTypeForLockedRefs: () => xj,
-	isImmutable: () => Tj,
-	saveDraftLnodeType: () => bj,
-	updateUnlockedLnodeRefs: () => wj
+var TM = /* @__PURE__ */ e({
+	deleteLnodeType: () => OM,
+	duplicateLnodeTypeForLockedRefs: () => DM,
+	isImmutable: () => jM,
+	saveDraftLnodeType: () => EM,
+	updateUnlockedLnodeRefs: () => AM
 });
-async function bj(e, t) {
-	let n = await Ej(e), r = [];
+async function EM(e, t) {
+	let n = await MM(e), r = [];
 	for (let i of t.payload.dos) {
-		let t = await Oj(e, n, i.type);
+		let t = await PM(e, n, i.type);
 		r.push({
 			name: i.name,
 			typeId: t
@@ -67775,14 +68372,14 @@ async function bj(e, t) {
 	}
 	let i = t.sourceLnodeTypeId;
 	if (!i) {
-		let i = et(t.baseName, await tt(e, "LNodeType", t.baseName));
-		return await Dj(e, n, i, t.payload, r), { id: i };
+		let i = tt(t.baseName, await nt(e, "LNodeType", t.baseName));
+		return await NM(e, n, i, t.payload, r), { id: i };
 	}
-	let a = await ot(e, "LNodeType", i);
+	let a = await st(e, "LNodeType", i);
 	if (!a) throw Error(`LNodeType not found: ${i}`);
-	if (t.forceNewVersion || await Tj(e, i)) {
-		let a = $e(i).baseName, o = et(a, await tt(e, "LNodeType", a));
-		return await Dj(e, n, o, t.payload, r), await wj(e, {
+	if (t.forceNewVersion || await jM(e, i)) {
+		let a = et(i).baseName, o = tt(a, await nt(e, "LNodeType", a));
+		return await NM(e, n, o, t.payload, r), await AM(e, {
 			fromId: i,
 			toId: o
 		}), {
@@ -67790,7 +68387,7 @@ async function bj(e, t) {
 			replacedId: i
 		};
 	}
-	await xj(e, i);
+	await DM(e, i);
 	let o = await e.getChildren(a, "DO");
 	for (let t of o) await e.delete(t);
 	await e.update(a, { attributes: {
@@ -67806,12 +68403,12 @@ async function bj(e, t) {
 	});
 	return { id: i };
 }
-async function xj(e, t) {
-	let n = (await ut(e, t)).filter((e) => e.tagName === "LNode" && e.isLocked);
+async function DM(e, t) {
+	let n = (await dt(e, t)).filter((e) => e.tagName === "LNode" && e.isLocked);
 	if (!n.length) return;
-	let r = await ot(e, "LNodeType", t);
+	let r = await st(e, "LNodeType", t);
 	if (!r) throw Error(`LNodeType not found: ${t}`);
-	let i = await Ej(e), a = $e(t).baseName, o = et(a, await tt(e, "LNodeType", a)), s = await e.addChild(i, {
+	let i = await MM(e), a = et(t).baseName, o = tt(a, await nt(e, "LNodeType", a)), s = await e.addChild(i, {
 		tagName: "LNodeType",
 		attributes: {
 			id: o,
@@ -67832,47 +68429,47 @@ async function xj(e, t) {
 	}, { attributes: { lnType: o } });
 	return o;
 }
-async function Sj(e, t) {
-	let n = await ut(e, t);
+async function OM(e, t) {
+	let n = await dt(e, t);
 	if (n.length) {
 		let e = n.map((e) => e.path).join(", ");
 		throw Error(`LNodeType "${t}" is referenced by: ${e}`);
 	}
-	let r = await ot(e, "LNodeType", t);
+	let r = await st(e, "LNodeType", t);
 	if (!r) throw Error(`LNodeType not found: ${t}`);
-	let i = mj(e, "LNodeType", r);
-	await i, await e.delete(r), await Cj(e, i);
+	let i = bM(e, "LNodeType", r);
+	await i, await e.delete(r), await kM(e, i);
 }
-async function Cj(e, t) {
+async function kM(e, t) {
 	let n = await t;
 	for (; n.length;) {
 		let t = [];
 		for (let r of n) {
-			if (await pj(e, r.tagName, r.id)) continue;
-			let n = await ot(e, r.tagName, r.id);
-			n && (t.push(...await mj(e, r.tagName, n)), await e.delete(n));
+			if (await yM(e, r.tagName, r.id)) continue;
+			let n = await st(e, r.tagName, r.id);
+			n && (t.push(...await bM(e, r.tagName, n)), await e.delete(n));
 		}
 		n = t;
 	}
 }
-async function wj(e, t) {
+async function AM(e, t) {
 	let n = await e.findByAttributes({
 		tagName: "LNode",
 		attributes: { lnType: t.fromId }
 	});
-	for (let r of n) pt(z(r, "iedName")) || await e.update(r, { attributes: { lnType: t.toId } });
+	for (let r of n) mt(z(r, "iedName")) || await e.update(r, { attributes: { lnType: t.toId } });
 }
-async function Tj(e, t) {
-	return (await ut(e, t)).some((e) => e.tagName !== "LNode");
+async function jM(e, t) {
+	return (await dt(e, t)).some((e) => e.tagName !== "LNode");
 }
-async function Ej(e) {
+async function MM(e) {
 	let t = await e.getRoot();
 	return e.ensureChild(t, {
 		tagName: "DataTypeTemplates",
 		attributes: {}
 	});
 }
-async function Dj(e, t, n, r, i) {
+async function NM(e, t, n, r, i) {
 	let a = await e.addChild(t, {
 		tagName: "LNodeType",
 		attributes: {
@@ -67889,25 +68486,25 @@ async function Dj(e, t, n, r, i) {
 		}
 	});
 }
-async function Oj(e, t, n) {
-	let r = cj(n), i = await Nj(e, "DOType", n.baseName, r, async (t) => {
-		let n = await rt(e, t, /* @__PURE__ */ new Set(), []);
-		return n ? cj(n) : void 0;
+async function PM(e, t, n) {
+	let r = mM(n), i = await zM(e, "DOType", n.baseName, r, async (t) => {
+		let n = await it(e, t, /* @__PURE__ */ new Set(), []);
+		return n ? mM(n) : void 0;
 	});
 	if (i && r !== "cyclic") return i;
-	let a = await jj(e, t, n.das), o = [];
+	let a = await LM(e, t, n.das), o = [];
 	for (let r of n.sdos) o.push({
 		name: r.name,
-		typeId: await Oj(e, t, r.type)
+		typeId: await PM(e, t, r.type)
 	});
-	let s = et(n.baseName, await tt(e, "DOType", n.baseName)), c = await e.addChild(t, {
+	let s = tt(n.baseName, await nt(e, "DOType", n.baseName)), c = await e.addChild(t, {
 		tagName: "DOType",
 		attributes: {
 			id: s,
 			cdc: n.cdc
 		}
 	});
-	for (let t of a) await Mj(e, c, "DA", t.da, t.typeId);
+	for (let t of a) await RM(e, c, "DA", t.da, t.typeId);
 	for (let t of o) await e.addChild(c, {
 		tagName: "SDO",
 		attributes: {
@@ -67917,26 +68514,26 @@ async function Oj(e, t, n) {
 	});
 	return s;
 }
-async function kj(e, t, n) {
-	let r = lj(n), i = await Nj(e, "DAType", n.baseName, r, async (t) => {
-		let n = await it(e, t, /* @__PURE__ */ new Set(), []);
-		return n ? lj(n) : void 0;
+async function FM(e, t, n) {
+	let r = hM(n), i = await zM(e, "DAType", n.baseName, r, async (t) => {
+		let n = await at(e, t, /* @__PURE__ */ new Set(), []);
+		return n ? hM(n) : void 0;
 	});
 	if (i && r !== "cyclic") return i;
-	let a = await jj(e, t, n.bdas), o = et(n.baseName, await tt(e, "DAType", n.baseName)), s = await e.addChild(t, {
+	let a = await LM(e, t, n.bdas), o = tt(n.baseName, await nt(e, "DAType", n.baseName)), s = await e.addChild(t, {
 		tagName: "DAType",
 		attributes: { id: o }
 	});
-	for (let t of a) await Mj(e, s, "BDA", t.da, t.typeId);
+	for (let t of a) await RM(e, s, "BDA", t.da, t.typeId);
 	return o;
 }
-async function Aj(e, t, n) {
-	let r = uj(n), i = await Nj(e, "EnumType", n.baseName, r, async (t) => {
-		let n = await at(e, t);
-		return n ? uj(n) : void 0;
+async function IM(e, t, n) {
+	let r = gM(n), i = await zM(e, "EnumType", n.baseName, r, async (t) => {
+		let n = await ot(e, t);
+		return n ? gM(n) : void 0;
 	});
 	if (i) return i;
-	let a = et(n.baseName, await tt(e, "EnumType", n.baseName)), o = await e.addChild(t, {
+	let a = tt(n.baseName, await nt(e, "EnumType", n.baseName)), o = await e.addChild(t, {
 		tagName: "EnumType",
 		attributes: { id: a }
 	});
@@ -67947,20 +68544,20 @@ async function Aj(e, t, n) {
 	});
 	return a;
 }
-async function jj(e, t, n) {
+async function LM(e, t, n) {
 	let r = [];
 	for (let i of n) {
 		if (i.bType === "Enum" && i.enumType) {
 			r.push({
 				da: i,
-				typeId: await Aj(e, t, i.enumType)
+				typeId: await IM(e, t, i.enumType)
 			});
 			continue;
 		}
 		if (i.bType === "Struct" && i.daType) {
 			r.push({
 				da: i,
-				typeId: await kj(e, t, i.daType)
+				typeId: await FM(e, t, i.daType)
 			});
 			continue;
 		}
@@ -67968,7 +68565,7 @@ async function jj(e, t, n) {
 	}
 	return r;
 }
-async function Mj(e, t, n, r, i) {
+async function RM(e, t, n, r, i) {
 	let a = {
 		name: r.name,
 		bType: r.bType
@@ -67984,19 +68581,19 @@ async function Mj(e, t, n, r, i) {
 		value: t.value
 	});
 }
-async function Nj(e, t, n, r, i) {
+async function zM(e, t, n, r, i) {
 	let a = await e.getRecordsByTagName(t);
 	for (let e of a) {
 		let t = z(e, "id");
-		if ($e(t).baseName === n && await i(t) === r) return t;
+		if (et(t).baseName === n && await i(t) === r) return t;
 	}
 }
 //#endregion
 //#region src/data-type-templates/document-store.ts
-var { document: Pj, isHydrated: Fj, hydrate: Ij, clear: Lj } = A({ extensions: { dataTypeTemplates: {
-	query: sj,
-	transaction: yj
-} } }), Rj = {
+var { document: BM, isHydrated: VM, hydrate: HM, clear: UM } = A({ extensions: { dataTypeTemplates: {
+	query: pM,
+	transaction: TM
+} } }), WM = {
 	findLnodeTypes(e) {
 		return e.query.dataTypeTemplates.findLnodeTypes();
 	},
@@ -68024,11 +68621,11 @@ var { document: Pj, isHydrated: Fj, hydrate: Ij, clear: Lj } = A({ extensions: {
 };
 //#endregion
 //#region src/data-type-templates/draft/draft.ts
-function zj(e) {
-	let t = e.existing ? IM(e.existing) : void 0, n = e.structure.members.map(function(e) {
-		return SM(e, [], t);
+function GM(e) {
+	let t = e.existing ? HN(e.existing) : void 0, n = e.structure.members.map(function(e) {
+		return ON(e, [], t);
 	});
-	return t && zM(n, t), PM(n, e.selectorLockedPaths ?? /* @__PURE__ */ new Set()), {
+	return t && GN(n, t), BN(n, e.selectorLockedPaths ?? /* @__PURE__ */ new Set()), {
 		baseName: e.baseName,
 		lnClass: e.structure.lnClass,
 		namespace: e.structure.namespace,
@@ -68038,18 +68635,18 @@ function zj(e) {
 		warnings: e.existing?.warnings ?? []
 	};
 }
-function Bj(e) {
+function KM(e) {
 	let t = e.namespace.lnNs, n = /* @__PURE__ */ new Set();
 	for (let r of e.nodes) r.kind !== "DO" || r.isCustom || r.memberLnNs && r.memberLnNs !== t && n.add(r.memberLnNs);
 	return [...n];
 }
-function Vj(e) {
+function qM(e) {
 	let t = [];
-	for (let n of e.nodes) if (NM(n)) for (let r of lM(n)) t.push({
+	for (let n of e.nodes) if (zN(n)) for (let r of hN(n)) t.push({
 		name: r,
-		type: vM(n, {
+		type: wN(n, {
 			lnNs: n.name === "NamPlt" ? e.namespace.lnNs : void 0,
-			dataNs: Hj(n, e.namespace.lnNs)
+			dataNs: JM(n, e.namespace.lnNs)
 		})
 	});
 	return {
@@ -68058,163 +68655,163 @@ function Vj(e) {
 		dos: t
 	};
 }
-function Hj(e, t) {
+function JM(e, t) {
 	if (e.isCustom) return "Custom";
 	if (e.memberLnNs && e.memberLnNs !== t) return e.memberLnNs;
 }
-function Uj(e, t, n) {
-	let r = hM(e.nodes, t);
-	!r || r.toggleLocked || !n && Kj(e, r) || !n && tM(e, r) || (r.enabled = n, MM(r, n), n ? (DM(r), kM(e, t), Jj(e, r)) : AM(r), Xj(e, r), Qj(e, r), nM(e, r));
+function YM(e, t, n) {
+	let r = xN(e.nodes, t);
+	!r || r.toggleLocked || !n && QM(e, r) || !n && sN(e, r) || (r.enabled = n, RN(r, n), n ? (NN(r), FN(e, t), eN(e, r)) : IN(r), nN(e, r), iN(e, r), cN(e, r));
 }
-function Wj(e, t) {
-	let n = hM(e.nodes, t);
+function XM(e, t) {
+	let n = xN(e.nodes, t);
 	if (!n || n.toggleLocked) return;
 	let r = Q(n);
 	if (r === "unchecked") {
-		n.enabled = !0, DM(n), kM(e, t), Jj(e, n), Xj(e, n), Qj(e, n), nM(e, n);
+		n.enabled = !0, NN(n), FN(e, t), eN(e, n), nN(e, n), iN(e, n), cN(e, n);
 		return;
 	}
 	if (r === "intermediate") {
-		OM(n), kM(e, t), Jj(e, n), Xj(e, n), Qj(e, n), nM(e, n);
+		PN(n), FN(e, t), eN(e, n), nN(e, n), iN(e, n), cN(e, n);
 		return;
 	}
-	Kj(e, n) || tM(e, n) || (n.enabled = !1, AM(n), Xj(e, n), Qj(e, n), nM(e, n));
+	QM(e, n) || sN(e, n) || (n.enabled = !1, IN(n), nN(e, n), iN(e, n), cN(e, n));
 }
-function Gj(e, t) {
+function ZM(e, t) {
 	if (t.presCond !== "AtLeastOne" || !t.presCondArgs) return [];
 	let n = t.key.split(".").slice(0, -1).join(".");
-	return (n ? hM(e.nodes, n)?.children ?? [] : e.nodes).filter((e) => e.presCond === "AtLeastOne" && e.presCondArgs === t.presCondArgs);
+	return (n ? xN(e.nodes, n)?.children ?? [] : e.nodes).filter((e) => e.presCond === "AtLeastOne" && e.presCondArgs === t.presCondArgs);
 }
-function Kj(e, t) {
-	let n = Gj(e, t);
+function QM(e, t) {
+	let n = ZM(e, t);
 	return !n.length || Q(t) === "unchecked" ? !1 : n.filter((e) => Q(e) !== "unchecked").length <= 1;
 }
-function qj(e, t) {
+function $M(e, t) {
 	if (t.presCond !== "AtMostOne") return [];
 	let n = t.key.split(".").slice(0, -1).join(".");
-	return (n ? hM(e.nodes, n)?.children ?? [] : e.nodes).filter((e) => e.presCond === "AtMostOne");
+	return (n ? xN(e.nodes, n)?.children ?? [] : e.nodes).filter((e) => e.presCond === "AtMostOne");
 }
-function Jj(e, t) {
-	for (let n of qj(e, t)) n.key === t.key || Q(n) === "unchecked" || (n.enabled = !1, MM(n, !1), AM(n));
+function eN(e, t) {
+	for (let n of $M(e, t)) n.key === t.key || Q(n) === "unchecked" || (n.enabled = !1, RN(n, !1), IN(n));
 }
-function Yj(e, t) {
+function tN(e, t) {
 	if (t.presCond !== "AllOrNonePerGroup" || !t.presCondArgs) return [];
 	let n = t.key.split(".").slice(0, -1).join(".");
-	return (n ? hM(e.nodes, n)?.children ?? [] : e.nodes).filter((e) => e.presCond === "AllOrNonePerGroup" && e.presCondArgs === t.presCondArgs);
+	return (n ? xN(e.nodes, n)?.children ?? [] : e.nodes).filter((e) => e.presCond === "AllOrNonePerGroup" && e.presCondArgs === t.presCondArgs);
 }
-function Xj(e, t) {
+function nN(e, t) {
 	let n = t.enabled;
-	for (let r of Yj(e, t)) r.key === t.key || r.toggleLocked || (n ? OM(r) : (r.enabled = !1, MM(r, !1), AM(r)));
+	for (let r of tN(e, t)) r.key === t.key || r.toggleLocked || (n ? PN(r) : (r.enabled = !1, RN(r, !1), IN(r)));
 }
-function Zj(e, t) {
+function rN(e, t) {
 	if (t.presCond !== "AllOnlyOneGroup" || !t.presCondArgs) return [];
 	let n = t.key.split(".").slice(0, -1).join(".");
-	return (n ? hM(e.nodes, n)?.children ?? [] : e.nodes).filter((e) => e.presCond === "AllOnlyOneGroup");
+	return (n ? xN(e.nodes, n)?.children ?? [] : e.nodes).filter((e) => e.presCond === "AllOnlyOneGroup");
 }
-function Qj(e, t) {
+function iN(e, t) {
 	let n = t.enabled;
-	for (let r of Zj(e, t)) {
+	for (let r of rN(e, t)) {
 		if (r.key === t.key || r.toggleLocked) continue;
 		let e = r.presCondArgs === t.presCondArgs;
 		if (e && n) {
-			OM(r);
+			PN(r);
 			continue;
 		}
 		if (e && !n) {
-			r.enabled = !1, MM(r, !1), AM(r);
+			r.enabled = !1, RN(r, !1), IN(r);
 			continue;
 		}
-		!e && n && (r.enabled = !1, MM(r, !1), AM(r));
+		!e && n && (r.enabled = !1, RN(r, !1), IN(r));
 	}
 }
-function $j(e, t) {
+function aN(e, t) {
 	if (t.presCond !== "AllAtLeastOneGroup" || !t.presCondArgs) return [];
 	let n = t.key.split(".").slice(0, -1).join(".");
-	return (n ? hM(e.nodes, n)?.children ?? [] : e.nodes).filter((e) => e.presCond === "AllAtLeastOneGroup");
+	return (n ? xN(e.nodes, n)?.children ?? [] : e.nodes).filter((e) => e.presCond === "AllAtLeastOneGroup");
 }
-function eM(e, t) {
+function oN(e, t) {
 	return e.some((e) => e.presCondArgs === t && Q(e) !== "unchecked");
 }
-function tM(e, t) {
-	let n = $j(e, t);
-	if (!n.length || !t.presCondArgs || !eM(n, t.presCondArgs)) return !1;
+function sN(e, t) {
+	let n = aN(e, t);
+	if (!n.length || !t.presCondArgs || !oN(n, t.presCondArgs)) return !1;
 	let r = [];
 	for (let e of n) e.presCondArgs && !r.includes(e.presCondArgs) && r.push(e.presCondArgs);
-	return r.filter((e) => eM(n, e)).length <= 1;
+	return r.filter((e) => oN(n, e)).length <= 1;
 }
-function nM(e, t) {
+function cN(e, t) {
 	let n = t.enabled;
-	for (let r of $j(e, t)) r.key === t.key || r.toggleLocked || r.presCondArgs !== t.presCondArgs || (n ? OM(r) : (r.enabled = !1, MM(r, !1), AM(r)));
+	for (let r of aN(e, t)) r.key === t.key || r.toggleLocked || r.presCondArgs !== t.presCondArgs || (n ? PN(r) : (r.enabled = !1, RN(r, !1), IN(r)));
 }
 function Q(e) {
-	if (e.enumVals.length) return jM(e);
+	if (e.enumVals.length) return LN(e);
 	if (!e.children.length) return e.bType === "Struct" ? "unchecked" : e.enabled ? "checked" : "unchecked";
 	let t = e.children.map((e) => Q(e));
 	return t.every((e) => e === "checked") ? "checked" : t.some((e) => e !== "unchecked") ? "intermediate" : "unchecked";
 }
-function rM(e, t, n, r) {
-	let i = hM(e.nodes, t);
+function lN(e, t, n, r) {
+	let i = xN(e.nodes, t);
 	if (!i || i.blockedReason) return;
 	let a = i.enumVals.find((e) => e.ord === n);
 	a && (a.selected = r), i.enabled = i.enumVals.some((e) => e.selected !== !1);
 }
-function iM(e, t, n) {
-	let r = hM(e.nodes, t);
+function uN(e, t, n) {
+	let r = xN(e.nodes, t);
 	if (r) {
-		aM(r, n);
-		for (let t of Yj(e, r)) aM(t, n);
+		dN(r, n);
+		for (let t of tN(e, r)) dN(t, n);
 	}
 }
-function aM(e, t) {
-	FM([e], function(e) {
+function dN(e, t) {
+	VN([e], function(e) {
 		e.fcOptions?.includes(t) && (e.fc = t, e.descId = e.fcVariantDescIds?.[t] ?? e.descId);
 	});
 }
-function oM(e) {
+function fN(e) {
 	for (let t of e.children) {
 		if (t.fcOptions?.length) return t;
-		let e = oM(t);
+		let e = fN(t);
 		if (e) return e;
 	}
 }
-function sM(e) {
-	return e.fcOptions?.length ? e : oM(e);
+function pN(e) {
+	return e.fcOptions?.length ? e : fN(e);
 }
-function cM(e) {
+function mN(e) {
 	if (e === "Mmulti") return 1;
 	if (e === "Omulti") return 0;
 }
-function lM(e) {
+function hN(e) {
 	return e.instanceCount === void 0 ? [e.name] : Array.from({ length: e.instanceCount }, (t, n) => `${e.name}${n + 1}`);
 }
-function uM(e) {
+function gN(e) {
 	return e.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 }
-function dM(e, t, n) {
-	if (!e || cM(n) === void 0 || e.has(t)) return;
-	let r = RegExp(`^${uM(t)}(\\d+)$`), i = [...e.entries()].filter(([e]) => r.test(e)).sort((e, t) => Number(r.exec(e[0])[1]) - Number(r.exec(t[0])[1]));
+function _N(e, t, n) {
+	if (!e || mN(n) === void 0 || e.has(t)) return;
+	let r = RegExp(`^${gN(t)}(\\d+)$`), i = [...e.entries()].filter(([e]) => r.test(e)).sort((e, t) => Number(r.exec(e[0])[1]) - Number(r.exec(t[0])[1]));
 	if (i.length) {
 		for (let [, e] of i) e.matched = !0;
-		return fM(e, i[0][0], t), i.length;
+		return vN(e, i[0][0], t), i.length;
 	}
 }
-function fM(e, t, n) {
+function vN(e, t, n) {
 	let r = e.get(t);
 	if (r) {
 		e.set(n, {
 			...r,
 			matched: !1
 		});
-		for (let i of r.childKeys) fM(e, i, `${n}.${i.slice(t.length + 1)}`);
+		for (let i of r.childKeys) vN(e, i, `${n}.${i.slice(t.length + 1)}`);
 	}
 }
-function pM(e, t, n) {
-	let r = hM(e.nodes, t);
+function yN(e, t, n) {
+	let r = xN(e.nodes, t);
 	if (!r) return;
-	let i = cM(r.presCond);
-	i !== void 0 && (r.instanceCount = Math.max(i, n), Uj(e, t, r.instanceCount > 0));
+	let i = mN(r.presCond);
+	i !== void 0 && (r.instanceCount = Math.max(i, n), YM(e, t, r.instanceCount > 0));
 }
-function mM(e, t) {
+function bN(e, t) {
 	let n = {
 		key: t.name,
 		kind: "DO",
@@ -68226,27 +68823,27 @@ function mM(e, t) {
 		enabled: !0,
 		toggleLocked: !1,
 		children: t.cdcMembers.map(function(e) {
-			return SM(e, [t.name], void 0, !0);
+			return ON(e, [t.name], void 0, !0);
 		})
 	};
-	return (t.enumName || t.enumLiterals) && EM(n, t.enumName, t.enumLiterals), DM(n), e.nodes.push(n), n;
+	return (t.enumName || t.enumLiterals) && MN(n, t.enumName, t.enumLiterals), NN(n), e.nodes.push(n), n;
 }
-function hM(e, t) {
+function xN(e, t) {
 	for (let n of e) {
 		if (n.key === t) return n;
-		let e = hM(n.children, t);
+		let e = xN(n.children, t);
 		if (e) return e;
 	}
 }
-function gM(e) {
+function SN(e) {
 	let t = [e.desc ?? ""];
-	return FM(e.nodes, function(e) {
-		if (!NM(e)) return;
+	return VN(e.nodes, function(e) {
+		if (!zN(e)) return;
 		let n = e.enumVals.filter((e) => e.selected !== !1).map((e) => `${e.ord}=${e.value}`).join(",");
 		t.push(`${e.key}|${e.fc ?? ""}|${e.instanceCount ?? ""}|${n}`);
 	}), t.sort().join("\n");
 }
-function _M(e, t) {
+function CN(e, t) {
 	return /^[A-Z][0-9A-Za-z]*$/.test(e) ? e.length > 12 ? {
 		valid: !1,
 		reason: "Name must be at most 12 characters"
@@ -68258,29 +68855,29 @@ function _M(e, t) {
 		reason: "Name must start with an uppercase letter and contain only letters or digits (A-Z, a-z, 0-9)"
 	};
 }
-function vM(e, t) {
+function wN(e, t) {
 	let n = [], r = [];
-	for (let t of e.children) if (NM(t)) {
+	for (let t of e.children) if (zN(t)) {
 		if (t.kind === "DA") {
-			for (let e of lM(t)) n.push({
-				...yM(t),
+			for (let e of hN(t)) n.push({
+				...TN(t),
 				name: e
 			});
 			continue;
 		}
-		if (t.kind === "SDO") for (let e of lM(t)) r.push({
+		if (t.kind === "SDO") for (let e of hN(t)) r.push({
 			name: e,
-			type: vM(t, {})
+			type: wN(t, {})
 		});
 	}
-	return xM(n, "lnNs", t.lnNs), xM(n, "dataNs", t.dataNs), {
+	return DN(n, "lnNs", t.lnNs), DN(n, "dataNs", t.dataNs), {
 		baseName: `${e.cdc ?? "DO"}.${e.name}`,
 		cdc: e.cdc ?? "",
 		das: n,
 		sdos: r
 	};
 }
-function yM(e) {
+function TN(e) {
 	let t = e.bType ?? "VisString255", n = {
 		name: e.name,
 		bType: t,
@@ -68294,21 +68891,21 @@ function yM(e) {
 			ord: e.ord,
 			value: e.value
 		}))
-	}), t === "Struct" && (n.daType = bM(e)), n;
+	}), t === "Struct" && (n.daType = EN(e)), n;
 }
-function bM(e) {
+function EN(e) {
 	return {
 		baseName: e.structName ?? e.key,
-		bdas: e.children.filter((e) => NM(e) && (e.kind === "BDA" || e.kind === "DA")).flatMap(function(e) {
-			return lM(e).map((t) => ({
-				...yM(e),
+		bdas: e.children.filter((e) => zN(e) && (e.kind === "BDA" || e.kind === "DA")).flatMap(function(e) {
+			return hN(e).map((t) => ({
+				...TN(e),
 				fc: void 0,
 				name: t
 			}));
 		})
 	};
 }
-function xM(e, t, n) {
+function DN(e, t, n) {
 	if (!n) return;
 	let r = e.find((e) => e.name === t);
 	if (r) {
@@ -68322,8 +68919,8 @@ function xM(e, t, n) {
 		vals: [{ value: n }]
 	});
 }
-function SM(e, t, n, r = !1, i = !0) {
-	let a = [...t, e.name], o = a.join("."), s = dM(n, o, e.presCond), c = n?.get(o), l = e.presCond === "M", u = e.presCond === "Mmulti", d = l || u, f = e.presCond === "F" || e.presCond === "na", p = f ? !1 : n ? !!c : d && i, m = c?.fc ?? e.fc, h = e.fcVariantDescIds && m ? e.fcVariantDescIds[m] ?? e.descId : e.descId, g = {
+function ON(e, t, n, r = !1, i = !0) {
+	let a = [...t, e.name], o = a.join("."), s = _N(n, o, e.presCond), c = n?.get(o), l = e.presCond === "M", u = e.presCond === "Mmulti", d = l || u, f = e.presCond === "F" || e.presCond === "na", p = f ? !1 : n ? !!c : d && i, m = c?.fc ?? e.fc, h = e.fcVariantDescIds && m ? e.fcVariantDescIds[m] ?? e.descId : e.descId, g = {
 		key: o,
 		kind: e.kind,
 		name: e.name,
@@ -68335,28 +68932,28 @@ function SM(e, t, n, r = !1, i = !0) {
 		fc: m,
 		fcOptions: e.fcOptions,
 		fcVariantDescIds: e.fcVariantDescIds,
-		bType: CM(e),
+		bType: kN(e),
 		structName: e.typeKind === "CONSTRUCTED" ? e.type : void 0,
 		enumName: e.enumName,
-		enumVals: wM(e, c),
+		enumVals: AN(e, c),
 		vals: c?.vals,
 		valKind: c?.valKind,
 		memberLnNs: e.kind === "DO" ? e.namespace?.lnNs : void 0,
 		isCustom: !1,
 		enabled: p,
 		toggleLocked: d || f,
-		instanceCount: s ?? cM(e.presCond),
+		instanceCount: s ?? mN(e.presCond),
 		children: e.children.map(function(e) {
-			return SM(e, a, n, r, p);
+			return ON(e, a, n, r, p);
 		})
 	};
-	return g.enabled || MM(g, !1), c && (c.matched = !0), g;
+	return g.enabled || RN(g, !1), c && (c.matched = !0), g;
 }
-function CM(e) {
+function kN(e) {
 	if (!(e.kind === "DO" || e.kind === "SDO")) return e.typeKind === "ENUMERATED" ? "Enum" : e.typeKind === "CONSTRUCTED" ? "Struct" : e.type;
 }
-function wM(e, t) {
-	let n = TM(e), r = t?.enumVals;
+function AN(e, t) {
+	let n = jN(e), r = t?.enumVals;
 	if (!r) return n;
 	let i = new Set(r.map((e) => e.value)), a = n.map((e) => ({
 		...e,
@@ -68368,7 +68965,7 @@ function wM(e, t) {
 	});
 	return a;
 }
-function TM(e) {
+function jN(e) {
 	return e.enumLiterals?.length ? e.enumLiterals.map(function(e) {
 		return {
 			ord: Number(e.literalVal),
@@ -68377,58 +68974,58 @@ function TM(e) {
 		};
 	}) : [];
 }
-function EM(e, t, n) {
-	FM(e.children, function(e) {
+function MN(e, t, n) {
+	VN(e.children, function(e) {
 		e.bType !== "Enum" || e.enumVals.length || (e.enumName = e.enumName ?? t, e.enumVals = n ? [...n] : e.enumVals);
 	});
 }
-function DM(e) {
-	for (let t of e.children) (t.presCond === "M" || t.presCond === "Mmulti") && (t.enabled = !0, MM(t, !0), OM(t));
+function NN(e) {
+	for (let t of e.children) (t.presCond === "M" || t.presCond === "Mmulti") && (t.enabled = !0, RN(t, !0), PN(t));
 }
-function OM(e) {
+function PN(e) {
 	if (!(e.presCond === "F" || e.presCond === "na")) {
-		e.enabled = !0, MM(e, !0);
-		for (let t of e.children) OM(t);
+		e.enabled = !0, RN(e, !0);
+		for (let t of e.children) PN(t);
 	}
 }
-function kM(e, t) {
+function FN(e, t) {
 	let n = t.split(".");
 	for (let t = n.length - 1; t > 0; t--) {
-		let r = hM(e.nodes, n.slice(0, t).join("."));
+		let r = xN(e.nodes, n.slice(0, t).join("."));
 		if (!r) return;
-		DM(r);
+		NN(r);
 	}
 }
-function AM(e) {
-	for (let t of e.children) t.enabled = !1, MM(t, !1), AM(t);
+function IN(e) {
+	for (let t of e.children) t.enabled = !1, RN(t, !1), IN(t);
 }
-function jM(e) {
+function LN(e) {
 	let t = e.enumVals.filter((e) => e.selected !== !1).length;
 	return t === e.enumVals.length ? "checked" : t > 0 ? "intermediate" : "unchecked";
 }
-function MM(e, t) {
+function RN(e, t) {
 	for (let n of e.enumVals) n.selected = t;
 }
-function NM(e) {
+function zN(e) {
 	return Q(e) !== "unchecked";
 }
-function PM(e, t) {
-	FM(e, function(e) {
+function BN(e, t) {
+	VN(e, function(e) {
 		t.has(e.key) && (e.toggleLocked = !0, e.blockedReason = `This ${e.kind} is selected as a ${e.kind === "DO" || e.kind === "SDO" ? "DOS" : "DAS"} and cannot be unselected or modified`);
 	});
 }
-function FM(e, t) {
-	for (let n of e) t(n), FM(n.children, t);
+function VN(e, t) {
+	for (let n of e) t(n), VN(n.children, t);
 }
-function IM(e) {
+function HN(e) {
 	let t = /* @__PURE__ */ new Map();
-	for (let n of e.dos) LM(t, [n.name], "DO", n.type);
+	for (let n of e.dos) UN(t, [n.name], "DO", n.type);
 	return t;
 }
-function LM(e, t, n, r) {
+function UN(e, t, n, r) {
 	let i = t.join("."), a = [];
-	for (let n of r.das) a.push([...t, n.name].join(".")), RM(e, [...t, n.name], "DA", n);
-	for (let n of r.sdos) a.push([...t, n.name].join(".")), LM(e, [...t, n.name], "SDO", n.type);
+	for (let n of r.das) a.push([...t, n.name].join(".")), WN(e, [...t, n.name], "DA", n);
+	for (let n of r.sdos) a.push([...t, n.name].join(".")), UN(e, [...t, n.name], "SDO", n.type);
 	e.set(i, {
 		kind: n,
 		name: t[t.length - 1] ?? "",
@@ -68437,9 +69034,9 @@ function LM(e, t, n, r) {
 		childKeys: a
 	});
 }
-function RM(e, t, n, r) {
+function WN(e, t, n, r) {
 	let i = t.join("."), a = [];
-	if (r.daType) for (let n of r.daType.bdas) a.push([...t, n.name].join(".")), RM(e, [...t, n.name], "BDA", n);
+	if (r.daType) for (let n of r.daType.bdas) a.push([...t, n.name].join(".")), WN(e, [...t, n.name], "BDA", n);
 	e.set(i, {
 		kind: n,
 		name: t[t.length - 1] ?? "",
@@ -68455,13 +69052,13 @@ function RM(e, t, n, r) {
 		childKeys: a
 	});
 }
-function zM(e, t) {
+function GN(e, t) {
 	let n = [...t.entries()].filter(function([e, t]) {
 		return !t.matched && t.kind === "DO" && !e.includes(".");
 	});
-	for (let [r, i] of n) e.push(BM(r, i, t));
+	for (let [r, i] of n) e.push(KN(r, i, t));
 }
-function BM(e, t, n) {
+function KN(e, t, n) {
 	return t.matched = !0, {
 		key: e,
 		kind: t.kind,
@@ -68478,13 +69075,13 @@ function BM(e, t, n) {
 		toggleLocked: !1,
 		children: t.childKeys.map(function(e) {
 			let t = n.get(e);
-			return t ? BM(e, t, n) : void 0;
+			return t ? KN(e, t, n) : void 0;
 		}).filter((e) => !!e)
 	};
 }
 //#endregion
 //#region src/nsd/cdc-categories.ts
-var VM = [
+var qN = [
 	"ASG",
 	"CSG",
 	"CUG",
@@ -68494,7 +69091,7 @@ var VM = [
 	"SPG",
 	"TSG",
 	"VSG"
-], HM = {
+], JN = {
 	DPL: {
 		category: "Descriptions",
 		subCategory: "Description information (§7.8)",
@@ -68758,14 +69355,14 @@ var VM = [
 };
 //#endregion
 //#region src/nsd/nsd.service.ts
-async function UM() {
-	let e = await QM(), t = [];
+async function YN() {
+	let e = await iP(), t = [];
 	for (let n of e.nsdDocs) {
 		let r = await n.document.query.getRecordsByTagName("LNClass");
 		for (let i of r) {
 			let r = $(i, "name");
 			if (!r || $(i, "isExtension") === "true") continue;
-			let a = await oN(e, r);
+			let a = await fP(e, r);
 			t.push({
 				lnClass: r,
 				documentId: n.documentId,
@@ -68778,14 +69375,14 @@ async function UM() {
 		return e.lnClass.localeCompare(t.lnClass) || e.namespace.label.localeCompare(t.namespace.label);
 	});
 }
-async function WM(e) {
-	let t = await QM(), n = t.nsdDocs.find(function(t) {
+async function XN(e) {
+	let t = await iP(), n = t.nsdDocs.find(function(t) {
 		return t.documentId === e.documentId;
 	});
 	if (!n) throw Error(`NSD document not found: ${e.documentId}`);
-	let r = await aN(t, n, e.lnClass);
+	let r = await dP(t, n, e.lnClass);
 	if (!r.length) throw Error(`LNClass not found: ${e.lnClass}`);
-	let i = await oN(t, e.lnClass), a = [...r, ...i], o = [], s = /* @__PURE__ */ new Set();
+	let i = await fP(t, e.lnClass), a = [...r, ...i], o = [], s = /* @__PURE__ */ new Set();
 	for (let n of a) {
 		let r = {
 			tagName: n.tagName,
@@ -68793,7 +69390,7 @@ async function WM(e) {
 		}, i = await n.doc.document.query.getChildren(r, "DataObject");
 		for (let r of i) {
 			let i = $(r, "name");
-			!i || s.has(i) || (s.add(i), o.push(await cN(t, {
+			!i || s.has(i) || (s.add(i), o.push(await mP(t, {
 				record: r,
 				declaringClass: n.name,
 				requestedClass: e.lnClass,
@@ -68807,8 +69404,8 @@ async function WM(e) {
 		members: o
 	};
 }
-async function GM() {
-	let e = await QM(), t = [];
+async function ZN() {
+	let e = await iP(), t = [];
 	for (let [n, r] of e.cdcs) {
 		let i = $(r.record, "titleID") || void 0;
 		t.push({
@@ -68816,8 +69413,8 @@ async function GM() {
 			enumParameterized: $(r.record, "enumParameterized") === "true",
 			descId: $(r.record, "descID") || void 0,
 			titleId: i,
-			title: await JM(e, i),
-			categoryLabel: HM[n]?.category,
+			title: await eP(e, i),
+			categoryLabel: JN[n]?.category,
 			namespace: r.doc.namespace
 		});
 	}
@@ -68825,17 +69422,17 @@ async function GM() {
 		return e.name.localeCompare(t.name);
 	});
 }
-async function KM(e) {
-	return lN(await QM(), {
+async function QN(e) {
+	return hP(await iP(), {
 		cdcName: e.cdc,
 		parameterizedEnumName: e.parameterizedEnumName,
 		seen: /* @__PURE__ */ new Set()
 	});
 }
-async function qM(e) {
-	if (e) return JM(await QM(), e);
+async function $N(e) {
+	if (e) return eP(await iP(), e);
 }
-async function JM(e, t) {
+async function eP(e, t) {
 	if (t) for (let n of e.nsdocDocs) {
 		let e = (await n.query.findByAttributes({
 			tagName: "Doc",
@@ -68844,22 +69441,22 @@ async function JM(e, t) {
 		if (e) return e;
 	}
 }
-async function YM(e) {
-	let t = (await QM()).presenceConditions.get(e);
+async function tP(e) {
+	let t = (await iP()).presenceConditions.get(e);
 	if (!t) return;
 	let n = $(t.record, "descID") || void 0;
 	return {
 		name: e,
 		descId: n,
-		description: await qM(n)
+		description: await $N(n)
 	};
 }
-var XM, ZM = -1;
-function QM() {
-	return (!XM || ZM !== Se.value) && (ZM = Se.value, XM = $M()), XM;
+var nP, rP = -1;
+function iP() {
+	return (!nP || rP !== Se.value) && (rP = Se.value, nP = aP()), nP;
 }
-async function $M() {
-	let e = await xe(), t = await e.getDocuments(), n = {
+async function aP() {
+	let e = await be(), t = await e.getDocuments(), n = {
 		nsdDocs: [],
 		nsdocDocs: [],
 		cdcs: /* @__PURE__ */ new Map(),
@@ -68869,7 +69466,7 @@ async function $M() {
 		presenceConditions: /* @__PURE__ */ new Map()
 	};
 	for (let r of t) {
-		let t = e.openDocument(r.id), i = await me(t);
+		let t = e.openDocument(r.id), i = await he(t);
 		if (i.isNsdoc) {
 			n.nsdocDocs.push(t);
 			continue;
@@ -68877,13 +69474,13 @@ async function $M() {
 		let a = {
 			documentId: r.id,
 			document: t,
-			namespace: iN(i)
+			namespace: uP(i)
 		};
-		n.nsdDocs.push(a), await eN(n, a);
+		n.nsdDocs.push(a), await oP(n, a);
 	}
 	return n;
 }
-async function eN(e, t) {
+async function oP(e, t) {
 	let { query: n } = t.document, r = [
 		{
 			tagName: "CDC",
@@ -68907,7 +69504,7 @@ async function eN(e, t) {
 		for (let n of r) {
 			let r = $(n, "name");
 			if (!r) continue;
-			i === "CDC" && tN(e, r, n, t);
+			i === "CDC" && sP(e, r, n, t);
 			let o = a.get(r);
 			if (!o) {
 				a.set(r, {
@@ -68916,15 +69513,15 @@ async function eN(e, t) {
 				});
 				continue;
 			}
-			i === "ConstructedAttribute" && await nN(a, r, o, {
+			i === "ConstructedAttribute" && await cP(a, r, o, {
 				record: n,
 				doc: t
 			});
 		}
 	}
 }
-function tN(e, t, n, r) {
-	if (!VM.includes(t)) return;
+function sP(e, t, n, r) {
+	if (!qN.includes(t)) return;
 	let i = $(n, "variant");
 	if (!i) return;
 	let a = e.cdcVariants.get(t);
@@ -68933,30 +69530,30 @@ function tN(e, t, n, r) {
 		doc: r
 	});
 }
-async function nN(e, t, n, r) {
-	await rN(n) || await rN(r) && e.set(t, r);
+async function cP(e, t, n, r) {
+	await lP(n) || await lP(r) && e.set(t, r);
 }
-async function rN(e) {
+async function lP(e) {
 	return (await e.doc.document.query.getChildren({
 		tagName: "ConstructedAttribute",
 		id: e.record.id
 	}, "SubDataAttribute")).length > 0;
 }
-function iN(e) {
+function uP(e) {
 	return {
 		id: e.id,
 		version: e.version,
 		revision: e.revision,
 		release: e.release,
-		label: `${e.id} v${be(e)}`,
+		label: `${e.id} v${ye(e)}`,
 		lnNs: `${e.id}:${e.version}${e.revision}${e.release}`
 	};
 }
-async function aN(e, t, n) {
+async function dP(e, t, n) {
 	let r = [], i = n, a = !0, o = /* @__PURE__ */ new Set();
 	for (; i && !o.has(i);) {
 		o.add(i);
-		let n = await sN(e, t, i, a);
+		let n = await pP(e, t, i, a);
 		if (!n) break;
 		r.unshift({
 			name: i,
@@ -68967,7 +69564,7 @@ async function aN(e, t, n) {
 	}
 	return r;
 }
-async function oN(e, t) {
+async function fP(e, t) {
 	let n = [];
 	for (let r of e.nsdDocs) {
 		let e = await r.document.query.findByAttributes({
@@ -68983,7 +69580,7 @@ async function oN(e, t) {
 	}
 	return n;
 }
-async function sN(e, t, n, r) {
+async function pP(e, t, n, r) {
 	let i = [t, ...e.nsdDocs.filter((e) => e.documentId !== t.documentId)], a = r ? ["LNClass"] : ["LNClass", "AbstractLNClass"];
 	for (let e of i) for (let t of a) {
 		let r = await e.document.query.findByAttributes({
@@ -68997,7 +69594,7 @@ async function sN(e, t, n, r) {
 		};
 	}
 }
-async function cN(e, t) {
+async function mP(e, t) {
 	let { record: n } = t, r = $(n, "type"), i = $(n, "underlyingType") || void 0;
 	return {
 		kind: "DO",
@@ -69009,14 +69606,14 @@ async function cN(e, t) {
 		descId: $(n, "descID") || void 0,
 		inheritedFrom: t.declaringClass === t.requestedClass ? void 0 : t.declaringClass,
 		namespace: t.namespace,
-		children: await lN(e, {
+		children: await hP(e, {
 			cdcName: r,
 			parameterizedEnumName: i,
 			seen: /* @__PURE__ */ new Set()
 		})
 	};
 }
-async function lN(e, t) {
+async function hP(e, t) {
 	let n = e.cdcs.get(t.cdcName);
 	if (!n) return [];
 	let r = `CDC:${t.cdcName}`;
@@ -69024,9 +69621,9 @@ async function lN(e, t) {
 	let i = new Set(t.seen).add(r), { query: a } = n.doc.document, o = {
 		tagName: "CDC",
 		id: n.record.id
-	}, s = [], c = await uN(e, t.cdcName), l = await a.getChildren(o, "DataAttribute");
+	}, s = [], c = await gP(e, t.cdcName), l = await a.getChildren(o, "DataAttribute");
 	for (let r of l) {
-		let a = await fN(e, {
+		let a = await vP(e, {
 			record: r,
 			kind: "DA",
 			parameterizedEnumName: t.parameterizedEnumName,
@@ -69051,7 +69648,7 @@ async function lN(e, t) {
 			cdc: r,
 			descId: $(t, "descID") || void 0,
 			namespace: n.doc.namespace,
-			children: await lN(e, {
+			children: await hP(e, {
 				cdcName: r,
 				parameterizedEnumName: $(t, "underlyingType") || void 0,
 				seen: i
@@ -69060,7 +69657,7 @@ async function lN(e, t) {
 	}
 	return s;
 }
-async function uN(e, t) {
+async function gP(e, t) {
 	let n = e.cdcVariants.get(t), r = /* @__PURE__ */ new Map();
 	if (!n || n.size < 2) return r;
 	let i = /* @__PURE__ */ new Map();
@@ -69081,18 +69678,18 @@ async function uN(e, t) {
 		let n = {};
 		for (let [e, r] of t) r && (n[e] = r);
 		r.set(e, {
-			fcOptions: dN([...t.keys()]),
+			fcOptions: _P([...t.keys()]),
 			descIds: n
 		});
 	}
 	return r;
 }
-function dN(e) {
+function _P(e) {
 	return [...e].sort(function(e, t) {
 		return e === "SP" ? -1 : t === "SP" ? 1 : e.localeCompare(t);
 	});
 }
-async function fN(e, t) {
+async function vP(e, t) {
 	let { record: n } = t, r = $(n, "typeKind") || void 0, i = $(n, "type") || void 0, a = {
 		kind: t.kind,
 		name: $(n, "name"),
@@ -69105,13 +69702,13 @@ async function fN(e, t) {
 		namespace: t.namespace,
 		children: []
 	};
-	return r === "ENUMERATED" && (a.enumName = i || t.parameterizedEnumName, a.enumLiterals = await mN(e, a.enumName)), r === "CONSTRUCTED" && i && (a.children = await pN(e, {
+	return r === "ENUMERATED" && (a.enumName = i || t.parameterizedEnumName, a.enumLiterals = await bP(e, a.enumName)), r === "CONSTRUCTED" && i && (a.children = await yP(e, {
 		name: i,
 		parameterizedEnumName: t.parameterizedEnumName,
 		seen: t.seen
 	})), a;
 }
-async function pN(e, t) {
+async function yP(e, t) {
 	let n = e.constructedAttributes.get(t.name);
 	if (!n) return [];
 	let r = `CA:${t.name}`;
@@ -69120,7 +69717,7 @@ async function pN(e, t) {
 		tagName: "ConstructedAttribute",
 		id: n.record.id
 	}, "SubDataAttribute"), o = [];
-	for (let r of a) o.push(await fN(e, {
+	for (let r of a) o.push(await vP(e, {
 		record: r,
 		kind: "BDA",
 		parameterizedEnumName: t.parameterizedEnumName,
@@ -69129,7 +69726,7 @@ async function pN(e, t) {
 	}));
 	return o;
 }
-async function mN(e, t) {
+async function bP(e, t) {
 	if (!t) return [];
 	let n = e.enumerations.get(t);
 	return n ? (await n.doc.document.query.getChildren({
@@ -69148,9 +69745,9 @@ function $(e, t) {
 }
 //#endregion
 //#region src/data-type-templates/data-type-templates.store.ts
-var hN = "This type is exclusively used by IED LN instances and cannot be modified.", gN = j("data-type-templates", function() {
+var xP = "This type is exclusively used by IED LN instances and cannot be modified.", SP = j("data-type-templates", function() {
 	let e = c([]), t = c(), n = c(), r = c([]), i = c(!1), a = c(!1), o = c(), s = c(), l = c(""), u = c(!0), d = c(""), f = c("all"), p = c(""), m = c(!1), h = c(), g = c(!1), _ = I(function() {
-		return n.value ? gM(n.value) !== p.value : !1;
+		return n.value ? SN(n.value) !== p.value : !1;
 	}), v = I(function() {
 		let t = l.value.trim().toLowerCase(), n = e.value.filter(function(e) {
 			return t ? e.id.toLowerCase().includes(t) || e.lnClass.toLowerCase().includes(t) : !0;
@@ -69160,14 +69757,14 @@ var hN = "This type is exclusively used by IED LN instances and cannot be modifi
 		});
 	});
 	async function y() {
-		e.value = await Rj.findLnodeTypes(Pj.value);
+		e.value = await WM.findLnodeTypes(BM.value);
 	}
 	async function b(e) {
-		t.value = e, a.value = !1, s.value = void 0, await oe(e), await ae(e), o.value = await Rj.isExclusiveIedType(Pj.value, e) ? hN : void 0;
+		t.value = e, a.value = !1, s.value = void 0, await oe(e), await ae(e), o.value = await WM.isExclusiveIedType(BM.value, e) ? xP : void 0;
 	}
 	async function x(e, i) {
-		n.value = zj({
-			structure: await WM({
+		n.value = GM({
+			structure: await XN({
 				lnClass: e.lnClass,
 				documentId: e.documentId
 			}),
@@ -69177,34 +69774,34 @@ var hN = "This type is exclusively used by IED LN instances and cannot be modifi
 	async function S() {
 		let e = t.value;
 		if (!(!e || !n.value)) {
-			if (await Rj.isExclusiveIedType(Pj.value, e)) {
-				o.value = hN;
+			if (await WM.isExclusiveIedType(BM.value, e)) {
+				o.value = xP;
 				return;
 			}
 			a.value = !0;
 		}
 	}
 	function C(e, t) {
-		!n.value || !a.value || Uj(n.value, e, t);
+		!n.value || !a.value || YM(n.value, e, t);
 	}
 	function w(e) {
-		!n.value || !a.value || Wj(n.value, e);
+		!n.value || !a.value || XM(n.value, e);
 	}
 	function T(e, t, r) {
-		!n.value || !a.value || rM(n.value, e, t, r);
+		!n.value || !a.value || lN(n.value, e, t, r);
 	}
 	function E(e, t) {
-		!n.value || !a.value || iM(n.value, e, t);
+		!n.value || !a.value || uN(n.value, e, t);
 	}
 	function D(e, t) {
-		!n.value || !a.value || pM(n.value, e, t);
+		!n.value || !a.value || yN(n.value, e, t);
 	}
 	function O(e) {
-		!n.value || !a.value || mM(n.value, e);
+		!n.value || !a.value || bN(n.value, e);
 	}
 	function k(e, t) {
 		if (!n.value || !a.value) return;
-		let r = hM(n.value.nodes, e);
+		let r = xN(n.value.nodes, e);
 		!r || r.toggleLocked || (r.enumVals = t);
 	}
 	async function A(e) {
@@ -69212,9 +69809,9 @@ var hN = "This type is exclusively used by IED LN instances and cannot be modifi
 		if (!t) return !1;
 		s.value = void 0;
 		try {
-			let n = await Rj.saveDraft(Pj.value, {
+			let n = await WM.saveDraft(BM.value, {
 				baseName: t.baseName,
-				payload: Vj(t),
+				payload: qM(t),
 				sourceLnodeTypeId: t.sourceLnodeTypeId,
 				forceNewVersion: e?.forceNewVersion
 			});
@@ -69276,33 +69873,33 @@ var hN = "This type is exclusively used by IED LN instances and cannot be modifi
 	async function N(e) {
 		s.value = void 0;
 		try {
-			await Rj.remove(Pj.value, e), t.value === e && (t.value = void 0, n.value = void 0, r.value = []), await y();
+			await WM.remove(BM.value, e), t.value === e && (t.value = void 0, n.value = void 0, r.value = []), await y();
 		} catch (e) {
 			s.value = e instanceof Error ? e.message : String(e);
 		}
 	}
 	async function ae(e) {
-		r.value = await Rj.findReferencingLnodes(Pj.value, e);
+		r.value = await WM.findReferencingLnodes(BM.value, e);
 	}
 	async function oe(e) {
-		let t = await Rj.readExistingLnodeType(Pj.value, e);
+		let t = await WM.readExistingLnodeType(BM.value, e);
 		if (!t) {
 			n.value = void 0;
 			return;
 		}
-		let r = await Rj.listSelectorLockedPaths(Pj.value, e);
-		n.value = zj({
+		let r = await WM.listSelectorLockedPaths(BM.value, e);
+		n.value = GM({
 			structure: await se(t.lnClass),
-			baseName: $e(e).baseName,
+			baseName: et(e).baseName,
 			existing: t,
 			selectorLockedPaths: r
-		}), p.value = gM(n.value);
+		}), p.value = SN(n.value);
 	}
 	async function se(e) {
-		let t = (await UM()).find(function(t) {
+		let t = (await YN()).find(function(t) {
 			return t.lnClass === e;
 		});
-		return t ? WM({
+		return t ? XN({
 			lnClass: t.lnClass,
 			documentId: t.documentId
 		}) : {
@@ -69355,15 +69952,15 @@ var hN = "This type is exclusively used by IED LN instances and cannot be modifi
 		continueAfterSave: re,
 		unsavedChangesDialogOpen: m
 	};
-}), _N = {
+}), CP = {
 	key: 0,
 	class: "lnode-type-list__error"
-}, vN = /* @__PURE__ */ N(/* @__PURE__ */ i({
+}, wP = /* @__PURE__ */ N(/* @__PURE__ */ i({
 	__name: "lnode-type-list",
 	setup(e) {
-		let t = gN(), { filteredLnodeTypes: r, selectedLnodeTypeId: i, listSearch: a, listSortAscending: o, error: s } = se(t);
+		let t = SP(), { filteredLnodeTypes: r, selectedLnodeTypeId: i, listSearch: a, listSortAscending: o, error: s } = se(t);
 		ce({
-			document: Pj,
+			document: BM,
 			fetcher: async function() {
 				return await t.refreshLnodeTypes(), !0;
 			},
@@ -69372,7 +69969,7 @@ var hN = "This type is exclusively used by IED LN instances and cannot be modifi
 		let l = c(), u = c(), d = c([]);
 		async function p() {
 			await t.runWithUnsavedGuard(async function() {
-				d.value = await UM(), l.value?.open();
+				d.value = await YN(), l.value?.open();
 			});
 		}
 		async function m(e, n) {
@@ -69391,15 +69988,15 @@ var hN = "This type is exclusively used by IED LN instances and cannot be modifi
 			});
 		}
 		return (e, t) => (M(), n(P, null, [
-			C(je, null, {
-				header: f(() => [C(Fe, {
+			C(Me, null, {
+				header: f(() => [C(Ie, {
 					search: T(a),
 					ascending: T(o),
 					onSearch: t[0] ||= (e) => a.value = e,
 					onSort: t[1] ||= (e) => o.value = e,
 					onNew: p
-				}, null, 8, ["search", "ascending"]), T(s) ? (M(), n("p", _N, y(T(s)), 1)) : S("", !0)]),
-				list: f(() => [C(ze, {
+				}, null, 8, ["search", "ascending"]), T(s) ? (M(), n("p", CP, y(T(s)), 1)) : S("", !0)]),
+				list: f(() => [C(Be, {
 					"l-node-types": T(r),
 					"selected-id": T(i),
 					onSelect: g,
@@ -69407,29 +70004,29 @@ var hN = "This type is exclusively used by IED LN instances and cannot be modifi
 				}, null, 8, ["l-node-types", "selected-id"])]),
 				_: 1
 			}),
-			C(Ye, {
+			C(Xe, {
 				ref_key: "lnClassDialog",
 				ref: l,
 				"ln-classes": d.value,
 				onCreate: m
 			}, null, 8, ["ln-classes"]),
-			C(Qe, {
+			C($e, {
 				ref_key: "deleteConfirmDialog",
 				ref: u,
 				onConfirm: h
 			}, null, 512)
 		], 64));
 	}
-}), [["__scopeId", "data-v-d3cfc3c5"]]), yN = { class: "modal-box add-do-dialog" }, bN = { class: "add-do-dialog__list" }, xN = ["onClick"], SN = {
+}), [["__scopeId", "data-v-d3cfc3c5"]]), TP = { class: "modal-box add-do-dialog" }, EP = { class: "add-do-dialog__list" }, DP = ["onClick"], OP = {
 	key: 0,
 	class: "add-do-dialog__description"
-}, CN = { class: "add-do-dialog__namespace" }, wN = {
+}, kP = { class: "add-do-dialog__namespace" }, AP = {
 	key: 0,
 	class: "add-do-dialog__empty"
-}, TN = {
+}, jP = {
 	key: 0,
 	class: "add-do-dialog__error"
-}, EN = { class: "add-do-dialog__actions" }, DN = ["disabled"], ON = /* @__PURE__ */ N(/* @__PURE__ */ i({
+}, MP = { class: "add-do-dialog__actions" }, NP = ["disabled"], PP = /* @__PURE__ */ N(/* @__PURE__ */ i({
 	__name: "add-do-dialog",
 	props: {
 		cdcs: { default: () => [] },
@@ -69474,11 +70071,11 @@ var hN = "This type is exclusively used by IED LN instances and cannot be modifi
 			ref_key: "dialogElement",
 			ref: o,
 			class: "modal"
-		}, [k("div", yN, [
+		}, [k("div", TP, [
 			k("button", {
 				class: "btn btn-sm btn-circle btn-ghost add-do-dialog__close",
 				onClick: g
-			}, [C(he)]),
+			}, [C(pe)]),
 			t[2] ||= k("h3", { class: "add-do-dialog__title" }, "Add Data Object", -1),
 			b(k("input", {
 				"onUpdate:modelValue": t[0] ||= (e) => s.value = e,
@@ -69486,30 +70083,30 @@ var hN = "This type is exclusively used by IED LN instances and cannot be modifi
 				type: "search",
 				placeholder: "Search CDC..."
 			}, null, 512), [[ne, s.value]]),
-			k("ul", bN, [(M(!0), n(P, null, p(d.value, (e) => (M(), n("li", {
+			k("ul", EP, [(M(!0), n(P, null, p(d.value, (e) => (M(), n("li", {
 				key: e.name,
 				class: w(["add-do-dialog__row", { "add-do-dialog__row--selected": e === u.value }]),
 				onClick: (t) => u.value = e
 			}, [
 				k("span", null, y(e.name), 1),
-				v(e) ? (M(), n("span", SN, y(v(e)), 1)) : S("", !0),
-				k("span", CN, "[" + y(e.namespace.label) + "]", 1)
-			], 10, xN))), 128)), d.value.length ? S("", !0) : (M(), n("li", wN, "No CDCs found."))]),
+				v(e) ? (M(), n("span", OP, y(v(e)), 1)) : S("", !0),
+				k("span", kP, "[" + y(e.namespace.label) + "]", 1)
+			], 10, DP))), 128)), d.value.length ? S("", !0) : (M(), n("li", AP, "No CDCs found."))]),
 			b(k("input", {
 				"onUpdate:modelValue": t[1] ||= (e) => l.value = e,
 				class: "input input-sm add-do-dialog__name",
 				type: "text",
 				placeholder: "DO name"
 			}, null, 512), [[ne, l.value]]),
-			l.value.trim() && f.value.reason ? (M(), n("p", TN, y(f.value.reason), 1)) : S("", !0),
-			k("div", EN, [k("button", {
+			l.value.trim() && f.value.reason ? (M(), n("p", jP, y(f.value.reason), 1)) : S("", !0),
+			k("div", MP, [k("button", {
 				class: "btn btn-sm btn-primary",
 				disabled: !m.value,
 				onClick: _
-			}, "Add", 8, DN)])
+			}, "Add", 8, NP)])
 		])], 512));
 	}
-}), [["__scopeId", "data-v-f9c51e84"]]), kN = { class: "modal-box enum-editor" }, AN = { class: "enum-editor__title" }, jN = { class: "enum-editor__list" }, MN = ["onUpdate:modelValue"], NN = ["onUpdate:modelValue"], PN = ["onClick"], FN = ["onClick"], IN = ["onClick"], LN = /* @__PURE__ */ N(/* @__PURE__ */ i({
+}), [["__scopeId", "data-v-f9c51e84"]]), FP = { class: "modal-box enum-editor" }, IP = { class: "enum-editor__title" }, LP = { class: "enum-editor__list" }, RP = ["onUpdate:modelValue"], zP = ["onUpdate:modelValue"], BP = ["onClick"], VP = ["onClick"], HP = ["onClick"], UP = /* @__PURE__ */ N(/* @__PURE__ */ i({
 	__name: "enum-editor",
 	emits: ["save"],
 	setup(e, { expose: t, emit: r }) {
@@ -69548,13 +70145,13 @@ var hN = "This type is exclusively used by IED LN instances and cannot be modifi
 			ref_key: "dialogElement",
 			ref: a,
 			class: "modal"
-		}, [k("div", kN, [
+		}, [k("div", FP, [
 			k("button", {
 				class: "btn btn-sm btn-circle btn-ghost enum-editor__close",
 				onClick: d
-			}, [C(he)]),
-			k("h3", AN, "EnumType — " + y(s.value), 1),
-			k("ul", jN, [(M(!0), n(P, null, p(l.value, (e, t) => (M(), n("li", {
+			}, [C(pe)]),
+			k("h3", IP, "EnumType — " + y(s.value), 1),
+			k("ul", LP, [(M(!0), n(P, null, p(l.value, (e, t) => (M(), n("li", {
 				key: t,
 				class: "enum-editor__row"
 			}, [
@@ -69563,7 +70160,7 @@ var hN = "This type is exclusively used by IED LN instances and cannot be modifi
 					class: "input input-xs enum-editor__ord",
 					type: "number",
 					title: "Ordinal"
-				}, null, 8, MN), [[
+				}, null, 8, RP), [[
 					ne,
 					e.ord,
 					void 0,
@@ -69574,22 +70171,22 @@ var hN = "This type is exclusively used by IED LN instances and cannot be modifi
 					class: "input input-xs enum-editor__value",
 					type: "text",
 					placeholder: "Value"
-				}, null, 8, NN), [[ne, e.value]]),
+				}, null, 8, zP), [[ne, e.value]]),
 				k("button", {
 					class: "btn btn-xs btn-ghost",
 					title: "Move up",
 					onClick: (e) => h(t, -1)
-				}, "↑", 8, PN),
+				}, "↑", 8, BP),
 				k("button", {
 					class: "btn btn-xs btn-ghost",
 					title: "Move down",
 					onClick: (e) => h(t, 1)
-				}, "↓", 8, FN),
+				}, "↓", 8, VP),
 				k("button", {
 					class: "btn btn-xs btn-ghost",
 					title: "Remove",
 					onClick: (e) => m(t)
-				}, [C(Te)], 8, IN)
+				}, [C(Te)], 8, HP)
 			]))), 128))]),
 			k("div", { class: "enum-editor__actions" }, [k("button", {
 				class: "btn btn-sm",
@@ -69600,11 +70197,11 @@ var hN = "This type is exclusively used by IED LN instances and cannot be modifi
 			}, "Apply")])
 		])], 512));
 	}
-}), [["__scopeId", "data-v-fb6c3661"]]), RN = { class: "lnode-type-details-header" }, zN = { class: "lnode-type-details-header__row" }, BN = { class: "lnode-type-details-header__title-group" }, VN = { class: "lnode-type-details-header__title" }, HN = {
+}), [["__scopeId", "data-v-fb6c3661"]]), WP = { class: "lnode-type-details-header" }, GP = { class: "lnode-type-details-header__row" }, KP = { class: "lnode-type-details-header__title-group" }, qP = { class: "lnode-type-details-header__title" }, JP = {
 	key: 0,
 	class: "lnode-type-details-header__namespace",
 	"data-testid": "dtt-namespace-info"
-}, UN = { class: "lnode-type-details-header__row" }, WN = ["value"], GN = { class: "join lnode-type-details-header__filters" }, KN = ["data-testid", "onClick"], qN = ["disabled", "title"], JN = ["disabled"], YN = ["disabled"], XN = /* @__PURE__ */ N(/* @__PURE__ */ i({
+}, YP = { class: "lnode-type-details-header__row" }, XP = ["value"], ZP = { class: "join lnode-type-details-header__filters" }, QP = ["data-testid", "onClick"], $P = ["disabled", "title"], eF = ["disabled"], tF = ["disabled"], nF = /* @__PURE__ */ N(/* @__PURE__ */ i({
 	__name: "header",
 	props: {
 		title: { default: "" },
@@ -69657,12 +70254,12 @@ var hN = "This type is exclusively used by IED LN instances and cannot be modifi
 		function l(e) {
 			i("search", e.target.value);
 		}
-		return (e, t) => (M(), n("div", RN, [k("div", zN, [k("span", BN, [k("span", VN, y(r.title), 1), r.namespaceInfo ? (M(), n("span", HN, y(r.namespaceInfo), 1)) : S("", !0)]), r.hasSelection ? (M(), n("button", {
+		return (e, t) => (M(), n("div", WP, [k("div", GP, [k("span", KP, [k("span", qP, y(r.title), 1), r.namespaceInfo ? (M(), n("span", JP, y(r.namespaceInfo), 1)) : S("", !0)]), r.hasSelection ? (M(), n("button", {
 			key: 0,
 			class: "btn btn-xs btn-ghost",
 			"data-testid": "dtt-references-btn",
 			onClick: t[0] ||= (e) => i("toggle-references")
-		}, " References (" + y(r.referenceCount) + ") ", 1)) : S("", !0)]), k("div", UN, [
+		}, " References (" + y(r.referenceCount) + ") ", 1)) : S("", !0)]), k("div", YP, [
 			k("input", {
 				class: "input input-sm lnode-type-details-header__search",
 				type: "search",
@@ -69670,13 +70267,13 @@ var hN = "This type is exclusively used by IED LN instances and cannot be modifi
 				value: r.search,
 				"data-testid": "dtt-tree-search",
 				onInput: l
-			}, null, 40, WN),
-			k("div", GN, [(M(), n(P, null, p(s, (e) => k("button", {
+			}, null, 40, XP),
+			k("div", ZP, [(M(), n(P, null, p(s, (e) => k("button", {
 				key: e,
 				class: w(["btn btn-sm join-item", { "btn-active": r.filter === e }]),
 				"data-testid": `dtt-filter-${e}`,
 				onClick: (t) => i("filter", e)
-			}, y(c[e]), 11, KN)), 64))]),
+			}, y(c[e]), 11, QP)), 64))]),
 			r.isEditing ? (M(), n("button", {
 				key: 0,
 				class: "btn btn-sm",
@@ -69690,7 +70287,7 @@ var hN = "This type is exclusively used by IED LN instances and cannot be modifi
 				title: r.editBlockedReason,
 				"data-testid": "dtt-edit-btn",
 				onClick: t[2] ||= (e) => i("edit")
-			}, " Edit ", 8, qN)) : S("", !0),
+			}, " Edit ", 8, $P)) : S("", !0),
 			r.isEditing ? (M(), n("button", {
 				key: 2,
 				class: "btn btn-sm btn-ghost",
@@ -69703,29 +70300,29 @@ var hN = "This type is exclusively used by IED LN instances and cannot be modifi
 				disabled: !r.hasChange && !r.isNew,
 				"data-testid": "dtt-save-btn",
 				onClick: t[4] ||= (e) => i("save")
-			}, y(r.isNew ? "Save" : "Finish Editing"), 9, JN)) : S("", !0),
+			}, y(r.isNew ? "Save" : "Finish Editing"), 9, eF)) : S("", !0),
 			r.isEditing && !r.isNew ? (M(), n("button", {
 				key: 4,
 				class: "btn btn-sm btn-outline",
 				disabled: !r.hasChange,
 				"data-testid": "dtt-new-version-btn",
 				onClick: t[5] ||= (e) => i("new-version")
-			}, " New Version ", 8, YN)) : S("", !0)
+			}, " New Version ", 8, tF)) : S("", !0)
 		])]));
 	}
-}), [["__scopeId", "data-v-9b5aed3f"]]), ZN = {
+}), [["__scopeId", "data-v-9b5aed3f"]]), rF = {
 	key: 0,
 	class: "modal-box info-popup"
-}, QN = { class: "info-popup__title" }, $N = { class: "info-popup__grid" }, eP = {
+}, iF = { class: "info-popup__title" }, aF = { class: "info-popup__grid" }, oF = {
 	key: 0,
 	class: "info-popup__condition-description"
-}, tP = { "data-testid": "dtt-node-type-default-label" }, nP = { "data-testid": "dtt-node-type-default-value" }, rP = {
+}, sF = { "data-testid": "dtt-node-type-default-label" }, cF = { "data-testid": "dtt-node-type-default-value" }, lF = {
 	key: 0,
 	class: "info-popup__meta"
-}, iP = {
+}, uF = {
 	key: 1,
 	class: "info-popup__meta"
-}, aP = /* @__PURE__ */ N(/* @__PURE__ */ i({
+}, dF = /* @__PURE__ */ N(/* @__PURE__ */ i({
 	__name: "info-popup",
 	props: { info: { default: void 0 } },
 	setup(e, { expose: t }) {
@@ -69745,61 +70342,61 @@ var hN = "This type is exclusively used by IED LN instances and cannot be modifi
 			ref_key: "dialogElement",
 			ref: i,
 			class: "modal"
-		}, [r.info ? (M(), n("div", ZN, [
+		}, [r.info ? (M(), n("div", rF, [
 			k("button", {
 				class: "btn btn-sm btn-circle btn-ghost info-popup__close",
 				onClick: o
-			}, [C(he)]),
-			k("h3", QN, y(r.info.name), 1),
-			k("dl", $N, [
+			}, [C(pe)]),
+			k("h3", iF, y(r.info.name), 1),
+			k("dl", aF, [
 				t[4] ||= k("dt", null, "Condition:", -1),
-				k("dd", null, [de(y(r.info.condition) + " ", 1), r.info.conditionDescription ? (M(), n("span", eP, " — " + y(r.info.conditionDescription), 1)) : S("", !0)]),
+				k("dd", null, [de(y(r.info.condition) + " ", 1), r.info.conditionDescription ? (M(), n("span", oF, " — " + y(r.info.conditionDescription), 1)) : S("", !0)]),
 				r.info.type ? (M(), n(P, { key: 0 }, [t[0] ||= k("dt", null, "Type:", -1), k("dd", null, y(r.info.type), 1)], 64)) : S("", !0),
-				r.info.values?.length ? (M(!0), n(P, { key: 1 }, p(r.info.values, (e, t) => (M(), n(P, { key: t }, [k("dt", tP, y(e.label) + ":", 1), k("dd", nP, y(e.value), 1)], 64))), 128)) : S("", !0),
+				r.info.values?.length ? (M(!0), n(P, { key: 1 }, p(r.info.values, (e, t) => (M(), n(P, { key: t }, [k("dt", sF, y(e.label) + ":", 1), k("dd", cF, y(e.value), 1)], 64))), 128)) : S("", !0),
 				r.info.inheritedFrom ? (M(), n(P, { key: 2 }, [t[1] ||= k("dt", null, "Inherited:", -1), k("dd", null, y(r.info.inheritedFrom), 1)], 64)) : S("", !0),
 				r.info.cdc ? (M(), n(P, { key: 3 }, [t[2] ||= k("dt", null, "CDC:", -1), k("dd", null, [
 					de(y(r.info.cdc) + " ", 1),
-					r.info.cdcTitle ? (M(), n("span", rP, " - " + y(r.info.cdcTitle), 1)) : S("", !0),
-					r.info.cdcCategory ? (M(), n("span", iP, " (" + y(r.info.cdcCategory) + ") ", 1)) : S("", !0)
+					r.info.cdcTitle ? (M(), n("span", lF, " - " + y(r.info.cdcTitle), 1)) : S("", !0),
+					r.info.cdcCategory ? (M(), n("span", uF, " (" + y(r.info.cdcCategory) + ") ", 1)) : S("", !0)
 				])], 64)) : S("", !0),
 				r.info.description ? (M(), n(P, { key: 4 }, [t[3] ||= k("dt", null, "Description:", -1), k("dd", null, y(r.info.description), 1)], 64)) : S("", !0)
 			])
 		])) : S("", !0)], 512));
 	}
-}), [["__scopeId", "data-v-612a6466"]]), oP = {}, sP = { class: "lnode-type-details-layout" }, cP = { class: "lnode-type-details-layout__header" }, lP = { class: "lnode-type-details-layout__body" }, uP = { class: "lnode-type-details-layout__tree" }, dP = { class: "lnode-type-details-layout__references" };
-function fP(e, t) {
-	return M(), n("section", sP, [k("header", cP, [m(e.$slots, "header", {}, void 0, !0)]), k("div", lP, [k("div", uP, [m(e.$slots, "tree", {}, void 0, !0)]), k("aside", dP, [m(e.$slots, "references", {}, void 0, !0)])])]);
+}), [["__scopeId", "data-v-612a6466"]]), fF = {}, pF = { class: "lnode-type-details-layout" }, mF = { class: "lnode-type-details-layout__header" }, hF = { class: "lnode-type-details-layout__body" }, gF = { class: "lnode-type-details-layout__tree" }, _F = { class: "lnode-type-details-layout__references" };
+function vF(e, t) {
+	return M(), n("section", pF, [k("header", mF, [m(e.$slots, "header", {}, void 0, !0)]), k("div", hF, [k("div", gF, [m(e.$slots, "tree", {}, void 0, !0)]), k("aside", _F, [m(e.$slots, "references", {}, void 0, !0)])])]);
 }
-var pP = /* @__PURE__ */ N(oP, [["render", fP], ["__scopeId", "data-v-ce2d87fb"]]), mP = {
+var yF = /* @__PURE__ */ N(fF, [["render", vF], ["__scopeId", "data-v-ce2d87fb"]]), bF = {
 	class: "reference-panel",
 	"data-testid": "dtt-reference-panel"
-}, hP = { class: "reference-panel__header" }, gP = { class: "reference-panel__list" }, _P = ["title"], vP = {
+}, xF = { class: "reference-panel__header" }, SF = { class: "reference-panel__list" }, CF = ["title"], wF = {
 	key: 0,
 	class: "reference-panel__empty"
-}, yP = /* @__PURE__ */ N(/* @__PURE__ */ i({
+}, TF = /* @__PURE__ */ N(/* @__PURE__ */ i({
 	__name: "reference-panel",
 	props: { references: { default: () => [] } },
 	emits: ["collapse"],
 	setup(e, { emit: t }) {
 		let r = e, i = t;
-		return (e, t) => (M(), n("div", mP, [k("div", hP, [k("span", null, "References (" + y(r.references.length) + ")", 1), k("button", {
+		return (e, t) => (M(), n("div", bF, [k("div", xF, [k("span", null, "References (" + y(r.references.length) + ")", 1), k("button", {
 			class: "btn btn-xs btn-ghost",
 			onClick: t[0] ||= (e) => i("collapse")
-		}, "collapse")]), k("ul", gP, [(M(!0), n(P, null, p(r.references, (e) => (M(), n("li", {
+		}, "collapse")]), k("ul", SF, [(M(!0), n(P, null, p(r.references, (e) => (M(), n("li", {
 			key: e.recordId,
 			"data-testid": "dtt-reference-item"
 		}, [k("span", { class: w(["badge badge-xs", e.isLocked ? "badge-error" : "badge-success"]) }, y(e.isLocked ? "locked" : "unlocked"), 3), k("span", {
 			class: "reference-panel__path",
 			title: e.path
-		}, [de(y(e.path) + " ", 1), e.iedName ? (M(), n(P, { key: 0 }, [de(" (" + y(e.iedName) + ")", 1)], 64)) : S("", !0)], 8, _P)]))), 128)), r.references.length ? S("", !0) : (M(), n("li", vP, "No references."))])]));
+		}, [de(y(e.path) + " ", 1), e.iedName ? (M(), n(P, { key: 0 }, [de(" (" + y(e.iedName) + ")", 1)], 64)) : S("", !0)], 8, CF)]))), 128)), r.references.length ? S("", !0) : (M(), n("li", wF, "No references."))])]));
 	}
 }), [["__scopeId", "data-v-4531446f"]]);
 //#endregion
 //#region src/data-type-templates/lnode-type-details/type-default-values.ts
-function bP(e) {
-	return Q(e) !== "unchecked" && !!(e.vals?.length || e.children.some(bP));
+function EF(e) {
+	return Q(e) !== "unchecked" && !!(e.vals?.length || e.children.some(EF));
 }
-function xP(e, t = {}) {
+function DF(e, t = {}) {
 	return e.map((e) => {
 		let n = [`valKind: ${t.valKind ?? "Set"}`];
 		return e.sGroup && n.push(t.fc === "SG" ? `setting group ${e.sGroup}` : `sGroup: ${e.sGroup}`), {
@@ -69808,25 +70405,25 @@ function xP(e, t = {}) {
 		};
 	});
 }
-function SP(e) {
-	return e.kind !== "DA" && e.kind !== "BDA" || Q(e) === "unchecked" ? [] : xP(e.vals ?? [], {
+function OF(e) {
+	return e.kind !== "DA" && e.kind !== "BDA" || Q(e) === "unchecked" ? [] : DF(e.vals ?? [], {
 		fc: e.fc,
 		valKind: e.valKind
 	});
 }
 //#endregion
 //#region src/data-type-templates/lnode-type-details/all-at-least-one-group-row.vue?vue&type=script&setup=true&lang.ts
-var CP = {
+var kF = {
 	key: 0,
 	class: "badge badge-xs badge-warning badge-soft",
 	title: "A Val is defined here or on a child node.",
 	"aria-label": "A Val is defined here or on a child node.",
 	"data-testid": "dtt-node-value-marker"
-}, wP = {
+}, AF = {
 	key: 2,
 	class: "tree-node__name",
 	"data-testid": "dtt-allatleastonegroup-readonly"
-}, TP = /* @__PURE__ */ N(/* @__PURE__ */ i({
+}, jF = /* @__PURE__ */ N(/* @__PURE__ */ i({
 	__name: "all-at-least-one-group-row",
 	props: {
 		groups: {},
@@ -69863,7 +70460,7 @@ var CP = {
 				n !== r && u(e.members[0], r);
 			}
 		}
-		let f = I(() => r.groups.some((e) => e.members.some(bP)));
+		let f = I(() => r.groups.some((e) => e.members.some(EF)));
 		return (e, t) => (M(), n("div", {
 			class: "tree-node__row",
 			style: E({ paddingLeft: `${.5 + r.depth * 1.25}rem` }),
@@ -69874,7 +70471,7 @@ var CP = {
 				class: "badge badge-xs badge-warning",
 				"data-testid": "dtt-node-condition-badge"
 			}, " AllAtLeastOneGroup ", -1),
-			f.value ? (M(), n("span", CP, " Val ")) : S("", !0),
+			f.value ? (M(), n("span", kF, " Val ")) : S("", !0),
 			r.isEditing ? (M(), F(T(re), {
 				key: 1,
 				class: "tree-node__allatleastonegroup-select",
@@ -69883,20 +70480,20 @@ var CP = {
 				options: c.value,
 				separator: "; ",
 				"onUpdate:modelValue": d
-			}, null, 8, ["model-value", "options"])) : (M(), n("span", wP, y(l.value), 1))
+			}, null, 8, ["model-value", "options"])) : (M(), n("span", AF, y(l.value), 1))
 		], 4));
 	}
-}), [["__scopeId", "data-v-b9b7a52f"]]), EP = {
+}), [["__scopeId", "data-v-b9b7a52f"]]), MF = {
 	key: 0,
 	class: "badge badge-xs badge-warning badge-soft",
 	title: "A Val is defined here or on a child node.",
 	"aria-label": "A Val is defined here or on a child node.",
 	"data-testid": "dtt-node-value-marker"
-}, DP = {
+}, NF = {
 	key: 2,
 	class: "tree-node__name",
 	"data-testid": "dtt-allonlyonegroup-readonly"
-}, OP = /* @__PURE__ */ N(/* @__PURE__ */ i({
+}, PF = /* @__PURE__ */ N(/* @__PURE__ */ i({
 	__name: "all-only-one-group-row",
 	props: {
 		groups: {},
@@ -69936,7 +70533,7 @@ var CP = {
 				t && f(t.members[0], !0);
 			}
 		}
-		let m = I(() => r.groups.some((e) => e.members.some(bP)));
+		let m = I(() => r.groups.some((e) => e.members.some(EF)));
 		return (e, t) => (M(), n("div", {
 			class: "tree-node__row",
 			style: E({ paddingLeft: `${.5 + r.depth * 1.25}rem` }),
@@ -69947,7 +70544,7 @@ var CP = {
 				class: "badge badge-xs badge-warning",
 				"data-testid": "dtt-node-condition-badge"
 			}, " AllOnlyOneGroup ", -1),
-			m.value ? (M(), n("span", EP, " Val ")) : S("", !0),
+			m.value ? (M(), n("span", MF, " Val ")) : S("", !0),
 			r.isEditing ? (M(), F(T(O), {
 				key: 1,
 				class: "tree-node__allonlyonegroup-select",
@@ -69956,26 +70553,26 @@ var CP = {
 				options: c.value,
 				"display-value": u,
 				"onUpdate:modelValue": p
-			}, null, 8, ["model-value", "options"])) : (M(), n("span", DP, y(d.value), 1))
+			}, null, 8, ["model-value", "options"])) : (M(), n("span", NF, y(d.value), 1))
 		], 4));
 	}
-}), [["__scopeId", "data-v-11e35bff"]]), kP = ["checked", "disabled"], AP = {
+}), [["__scopeId", "data-v-11e35bff"]]), FF = ["checked", "disabled"], IF = {
 	class: "badge badge-xs badge-warning",
 	"data-testid": "dtt-node-condition-badge"
-}, jP = {
+}, LF = {
 	key: 0,
 	class: "badge badge-xs badge-warning badge-soft",
 	title: "A Val is defined here or on a child node.",
 	"aria-label": "A Val is defined here or on a child node.",
 	"data-testid": "dtt-node-value-marker"
-}, MP = {
+}, RF = {
 	class: "tree-node__name",
 	"data-testid": "dtt-allornonepergroup-label"
-}, NP = ["value", "disabled"], PP = ["value"], FP = {
+}, zF = ["value", "disabled"], BF = ["value"], VF = {
 	key: 2,
 	class: "badge badge-xs badge-ghost tree-node__setting-fc",
 	"data-testid": "dtt-allornonepergroup-setting-fc-readonly"
-}, IP = /* @__PURE__ */ N(/* @__PURE__ */ i({
+}, HF = /* @__PURE__ */ N(/* @__PURE__ */ i({
 	__name: "all-or-none-per-group-row",
 	props: {
 		members: {},
@@ -70013,13 +70610,13 @@ var CP = {
 		}
 		let g = I(() => {
 			let e = r.members[0];
-			return e ? sM(e) : void 0;
+			return e ? pN(e) : void 0;
 		});
 		function _(e) {
 			let t = r.members[0];
 			t && i("set-fc", t.key, e.target.value);
 		}
-		let v = I(() => r.members.some(bP));
+		let v = I(() => r.members.some(EF));
 		return (e, t) => (M(), n("div", {
 			class: "tree-node__row",
 			style: E({ paddingLeft: `${.5 + r.depth * 1.25}rem` }),
@@ -70034,11 +70631,11 @@ var CP = {
 				disabled: !r.isEditing || m.value,
 				"data-testid": "dtt-allornonepergroup-toggle",
 				onChange: h
-			}, null, 40, kP),
+			}, null, 40, FF),
 			t[0] ||= k("span", { class: "tree-node__expander tree-node__expander--leaf" }, null, -1),
-			k("span", AP, " AllOrNonePerGroup(" + y(r.args) + ") ", 1),
-			v.value ? (M(), n("span", jP, " Val ")) : S("", !0),
-			k("span", MP, y(f.value), 1),
+			k("span", IF, " AllOrNonePerGroup(" + y(r.args) + ") ", 1),
+			v.value ? (M(), n("span", LF, " Val ")) : S("", !0),
+			k("span", RF, y(f.value), 1),
 			r.isEditing && g.value ? (M(), n("select", {
 				key: 1,
 				class: "select select-xs tree-node__setting-fc",
@@ -70049,23 +70646,23 @@ var CP = {
 			}, [(M(!0), n(P, null, p(g.value?.fcOptions, (e) => (M(), n("option", {
 				key: e,
 				value: e
-			}, y(e), 9, PP))), 128))], 40, NP)) : !r.isEditing && g.value ? (M(), n("span", FP, y(g.value?.fc), 1)) : S("", !0)
+			}, y(e), 9, BF))), 128))], 40, zF)) : !r.isEditing && g.value ? (M(), n("span", VF, y(g.value?.fc), 1)) : S("", !0)
 		], 4));
 	}
-}), [["__scopeId", "data-v-db425c93"]]), LP = {
+}), [["__scopeId", "data-v-db425c93"]]), UF = {
 	class: "badge badge-xs badge-warning",
 	"data-testid": "dtt-node-condition-badge"
-}, RP = {
+}, WF = {
 	key: 0,
 	class: "badge badge-xs badge-warning badge-soft",
 	title: "A Val is defined here or on a child node.",
 	"aria-label": "A Val is defined here or on a child node.",
 	"data-testid": "dtt-node-value-marker"
-}, zP = {
+}, GF = {
 	key: 2,
 	class: "tree-node__name",
 	"data-testid": "dtt-atleastone-readonly"
-}, BP = /* @__PURE__ */ N(/* @__PURE__ */ i({
+}, KF = /* @__PURE__ */ N(/* @__PURE__ */ i({
 	__name: "at-least-one-group-row",
 	props: {
 		members: {},
@@ -70099,15 +70696,15 @@ var CP = {
 				}
 			}
 		}
-		let u = I(() => r.members.some(bP));
+		let u = I(() => r.members.some(EF));
 		return (e, t) => (M(), n("div", {
 			class: "tree-node__row",
 			style: E({ paddingLeft: `${.5 + r.depth * 1.25}rem` }),
 			"data-testid": "dtt-atleastone-group"
 		}, [
 			t[0] ||= k("span", { class: "tree-node__expander tree-node__expander--leaf" }, null, -1),
-			k("span", LP, " AtLeastOne(" + y(r.args) + ") ", 1),
-			u.value ? (M(), n("span", RP, " Val ")) : S("", !0),
+			k("span", UF, " AtLeastOne(" + y(r.args) + ") ", 1),
+			u.value ? (M(), n("span", WF, " Val ")) : S("", !0),
 			r.isEditing ? (M(), F(T(re), {
 				key: 1,
 				class: "tree-node__atleastone-select",
@@ -70115,20 +70712,20 @@ var CP = {
 				"model-value": o.value,
 				options: s.value,
 				"onUpdate:modelValue": l
-			}, null, 8, ["model-value", "options"])) : (M(), n("span", zP, y(c.value), 1))
+			}, null, 8, ["model-value", "options"])) : (M(), n("span", GF, y(c.value), 1))
 		], 4));
 	}
-}), [["__scopeId", "data-v-21c19575"]]), VP = {
+}), [["__scopeId", "data-v-21c19575"]]), qF = {
 	key: 0,
 	class: "badge badge-xs badge-warning badge-soft",
 	title: "A Val is defined here or on a child node.",
 	"aria-label": "A Val is defined here or on a child node.",
 	"data-testid": "dtt-node-value-marker"
-}, HP = {
+}, JF = {
 	key: 2,
 	class: "tree-node__name",
 	"data-testid": "dtt-atmostone-readonly"
-}, UP = /* @__PURE__ */ N(/* @__PURE__ */ i({
+}, YF = /* @__PURE__ */ N(/* @__PURE__ */ i({
 	__name: "at-most-one-group-row",
 	props: {
 		members: {},
@@ -70163,7 +70760,7 @@ var CP = {
 				t && d(t, !0);
 			}
 		}
-		let p = I(() => r.members.some(bP));
+		let p = I(() => r.members.some(EF));
 		return (e, t) => (M(), n("div", {
 			class: "tree-node__row",
 			style: E({ paddingLeft: `${.5 + r.depth * 1.25}rem` }),
@@ -70174,7 +70771,7 @@ var CP = {
 				class: "badge badge-xs badge-warning",
 				"data-testid": "dtt-node-condition-badge"
 			}, " AtMostOne ", -1),
-			p.value ? (M(), n("span", VP, " Val ")) : S("", !0),
+			p.value ? (M(), n("span", qF, " Val ")) : S("", !0),
 			r.isEditing ? (M(), F(T(O), {
 				key: 1,
 				class: "tree-node__atmostone-select",
@@ -70183,13 +70780,13 @@ var CP = {
 				options: c.value,
 				"display-value": l,
 				"onUpdate:modelValue": f
-			}, null, 8, ["model-value", "options"])) : (M(), n("span", HP, y(u.value), 1))
+			}, null, 8, ["model-value", "options"])) : (M(), n("span", JF, y(u.value), 1))
 		], 4));
 	}
 }), [["__scopeId", "data-v-f54796ac"]]);
 //#endregion
 //#region src/data-type-templates/lnode-type-details/cdc-groups.ts
-function WP(e, t) {
+function XF(e, t) {
 	let n = /* @__PURE__ */ new Map();
 	for (let r of e) {
 		let e = t[r.cdc ?? ""]?.categoryLabel ?? "Other", i = n.get(e) ?? [];
@@ -70208,7 +70805,7 @@ function WP(e, t) {
 }
 //#endregion
 //#region src/data-type-templates/lnode-type-details/all-at-least-one-groups.ts
-function GP(e) {
+function ZF(e) {
 	let t = [], n = !1;
 	for (let r of e) {
 		if (r.presCond !== "AllAtLeastOneGroup" || !r.presCondArgs) {
@@ -70235,7 +70832,7 @@ function GP(e) {
 }
 //#endregion
 //#region src/data-type-templates/lnode-type-details/all-only-one-groups.ts
-function KP(e) {
+function QF(e) {
 	let t = [], n = !1;
 	for (let r of e) {
 		if (r.presCond !== "AllOnlyOneGroup" || !r.presCondArgs) {
@@ -70262,7 +70859,7 @@ function KP(e) {
 }
 //#endregion
 //#region src/data-type-templates/lnode-type-details/all-or-none-per-group-groups.ts
-function qP(e) {
+function $F(e) {
 	let t = [], n = /* @__PURE__ */ new Set();
 	for (let r of e) {
 		if (r.presCond !== "AllOrNonePerGroup" || !r.presCondArgs) {
@@ -70285,7 +70882,7 @@ function qP(e) {
 }
 //#endregion
 //#region src/data-type-templates/lnode-type-details/at-least-one-groups.ts
-function JP(e) {
+function eI(e) {
 	let t = [], n = /* @__PURE__ */ new Set();
 	for (let r of e) {
 		if (r.presCond !== "AtLeastOne" || !r.presCondArgs) {
@@ -70308,7 +70905,7 @@ function JP(e) {
 }
 //#endregion
 //#region src/data-type-templates/lnode-type-details/at-most-one-groups.ts
-function YP(e) {
+function tI(e) {
 	let t = [], n = !1;
 	for (let r of e) {
 		if (r.presCond !== "AtMostOne") {
@@ -70330,7 +70927,7 @@ function YP(e) {
 }
 //#endregion
 //#region src/data-type-templates/lnode-type-details/presence-groups.ts
-function XP(e) {
+function nI(e) {
 	function t(e) {
 		let t = /* @__PURE__ */ new Map(), n = /* @__PURE__ */ new Set();
 		for (let r of e) if (r.type !== "node") {
@@ -70343,20 +70940,20 @@ function XP(e) {
 		};
 	}
 	let n = [
-		t(YP(e)),
-		t(qP(e)),
-		t(KP(e).map((e) => e.type === "node" ? e : {
+		t(tI(e)),
+		t($F(e)),
+		t(QF(e).map((e) => e.type === "node" ? e : {
 			type: "allOnlyOneGroup",
 			groups: e.groups,
 			members: e.groups.flatMap((e) => e.members)
 		})),
-		t(GP(e).map((e) => e.type === "node" ? e : {
+		t(ZF(e).map((e) => e.type === "node" ? e : {
 			type: "allAtLeastOneGroup",
 			groups: e.groups,
 			members: e.groups.flatMap((e) => e.members)
 		}))
 	], r = [];
-	for (let t of JP(e)) {
+	for (let t of eI(e)) {
 		if (t.type !== "node") {
 			r.push(t);
 			continue;
@@ -70369,63 +70966,63 @@ function XP(e) {
 }
 //#endregion
 //#region src/nsd/icons/info-icon.vue
-var ZP = {}, QP = {
+var rI = {}, iI = {
 	viewBox: "0 0 64 64",
 	width: "1em",
 	height: "1em",
 	"aria-hidden": "true",
 	focusable: "false"
 };
-function $P(e, t) {
-	return M(), n("svg", QP, [...t[0] ||= [k("path", {
+function aI(e, t) {
+	return M(), n("svg", iI, [...t[0] ||= [k("path", {
 		fill: "currentColor",
 		d: "M32 4C16.536 4 4 16.536 4 32s12.536 28 28 28 28-12.536 28-28S47.464 4 32 4zm0 4c13.255 0 24 10.745 24 24S45.255 56 32 56 8 45.255 8 32 18.745 8 32 8zm0 10a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm-2 12v16h4V30h-4z"
 	}, null, -1)]]);
 }
-var eF = /* @__PURE__ */ N(ZP, [["render", $P]]), tF = { class: "tree-node" }, nF = ["title"], rF = ["checked", "disabled"], iF = {
+var oI = /* @__PURE__ */ N(rI, [["render", aI]]), sI = { class: "tree-node" }, cI = ["title"], lI = ["checked", "disabled"], uI = {
 	key: 1,
 	class: "tree-node__expander tree-node__expander--leaf"
-}, aF = { class: "tree-node__name" }, oF = {
+}, dI = { class: "tree-node__name" }, fI = {
 	key: 2,
 	class: "tree-node__cdc",
 	"data-testid": "dtt-node-cdc"
-}, sF = {
+}, pI = {
 	key: 3,
 	class: "badge badge-xs badge-warning badge-soft",
 	title: "A Val is defined here or on a child node.",
 	"aria-label": "A Val is defined here or on a child node.",
 	"data-testid": "dtt-node-value-marker"
-}, cF = {
+}, mI = {
 	key: 4,
 	class: "badge badge-xs badge-accent"
-}, lF = {
+}, hI = {
 	key: 5,
 	class: "badge badge-xs badge-warning",
 	"data-testid": "dtt-node-condition-badge"
-}, uF = {
+}, gI = {
 	key: 6,
 	class: "badge badge-xs badge-ghost",
 	"data-testid": "dtt-node-base-ns"
-}, dF = {
+}, _I = {
 	key: 7,
 	class: "badge badge-xs badge-ghost",
 	"data-testid": "dtt-node-member-ns"
-}, fF = ["value", "disabled"], pF = ["value"], mF = {
+}, vI = ["value", "disabled"], yI = ["value"], bI = {
 	key: 9,
 	class: "badge badge-xs badge-ghost tree-node__setting-fc",
 	"data-testid": "dtt-setting-fc-readonly"
-}, hF = {
+}, xI = {
 	key: 10,
 	class: "tree-node__instance-count"
-}, gF = ["min", "value"], _F = { "data-testid": "dtt-instance-count-unit" }, vF = {
+}, SI = ["min", "value"], CI = { "data-testid": "dtt-instance-count-unit" }, wI = {
 	key: 11,
 	class: "badge badge-xs badge-ghost",
 	"data-testid": "dtt-instance-count-readonly"
-}, yF = ["disabled"], bF = [
+}, TI = ["disabled"], EI = [
 	"checked",
 	"disabled",
 	"onChange"
-], xF = { class: "badge badge-xs badge-ghost tree-node__enum-ord" }, SF = { class: "tree-node__name" }, CF = /* @__PURE__ */ N(/* @__PURE__ */ i({
+], DI = { class: "badge badge-xs badge-ghost tree-node__enum-ord" }, OI = { class: "tree-node__name" }, kI = /* @__PURE__ */ N(/* @__PURE__ */ i({
 	__name: "tree-node",
 	props: {
 		node: {},
@@ -70475,7 +71072,7 @@ var eF = /* @__PURE__ */ N(ZP, [["render", $P]]), tF = { class: "tree-node" }, n
 			return e.children.filter((e) => r.visibleKeys.has(e.key));
 		}
 		function f(e) {
-			return XP(d(e));
+			return nI(d(e));
 		}
 		function m(e) {
 			return r.isEditing ? e.enumVals : e.enumVals.filter((e) => e.selected !== !1);
@@ -70493,7 +71090,7 @@ var eF = /* @__PURE__ */ N(ZP, [["render", $P]]), tF = { class: "tree-node" }, n
 			return !!(e.memberLnNs && r.lnNs && e.memberLnNs !== r.lnNs);
 		}
 		function w(e) {
-			if (e.kind === "DO") return sM(e);
+			if (e.kind === "DO") return pN(e);
 		}
 		function D(e, t) {
 			i("set-fc", e.key, t.target.value);
@@ -70514,7 +71111,7 @@ var eF = /* @__PURE__ */ N(ZP, [["render", $P]]), tF = { class: "tree-node" }, n
 		}
 		return (e, t) => {
 			let s = _("TreeNode", !0);
-			return M(), n("div", tF, [k("div", {
+			return M(), n("div", sI, [k("div", {
 				class: "tree-node__row",
 				style: E({ paddingLeft: `${.5 + r.depth * 1.25}rem` }),
 				title: r.node.blockedReason,
@@ -70529,19 +71126,19 @@ var eF = /* @__PURE__ */ N(ZP, [["render", $P]]), tF = { class: "tree-node" }, n
 					disabled: !r.isEditing || r.node.toggleLocked,
 					"data-testid": "dtt-node-toggle",
 					onChange: o
-				}, null, 40, rF),
+				}, null, 40, lI),
 				v(r.node) ? (M(), n("button", {
 					key: 0,
 					class: "tree-node__expander",
 					onClick: t[0] ||= (e) => i("expand", r.node.key)
-				}, y(r.expandedKeys.has(r.node.key) ? "▼" : "▶"), 1)) : (M(), n("span", iF)),
-				k("span", aF, y(r.node.name), 1),
-				r.node.cdc ? (M(), n("span", oF, y(r.node.cdc), 1)) : S("", !0),
-				T(bP)(r.node) ? (M(), n("span", sF, " Val ")) : S("", !0),
-				r.node.isCustom ? (M(), n("span", cF, "custom")) : S("", !0),
-				l(r.node) ? (M(), n("span", lF, y(r.node.presCond), 1)) : S("", !0),
-				r.node.name === "NamPlt" && r.lnNs ? (M(), n("span", uF, y(r.lnNs), 1)) : S("", !0),
-				x(r.node) ? (M(), n("span", dF, y(r.node.memberLnNs), 1)) : S("", !0),
+				}, y(r.expandedKeys.has(r.node.key) ? "▼" : "▶"), 1)) : (M(), n("span", uI)),
+				k("span", dI, y(r.node.name), 1),
+				r.node.cdc ? (M(), n("span", fI, y(r.node.cdc), 1)) : S("", !0),
+				T(EF)(r.node) ? (M(), n("span", pI, " Val ")) : S("", !0),
+				r.node.isCustom ? (M(), n("span", mI, "custom")) : S("", !0),
+				l(r.node) ? (M(), n("span", hI, y(r.node.presCond), 1)) : S("", !0),
+				r.node.name === "NamPlt" && r.lnNs ? (M(), n("span", gI, y(r.lnNs), 1)) : S("", !0),
+				x(r.node) ? (M(), n("span", _I, y(r.node.memberLnNs), 1)) : S("", !0),
 				r.isEditing && w(r.node) ? (M(), n("select", {
 					key: 8,
 					class: "select select-xs tree-node__setting-fc",
@@ -70552,27 +71149,27 @@ var eF = /* @__PURE__ */ N(ZP, [["render", $P]]), tF = { class: "tree-node" }, n
 				}, [(M(!0), n(P, null, p(w(r.node)?.fcOptions, (e) => (M(), n("option", {
 					key: e,
 					value: e
-				}, y(e), 9, pF))), 128))], 40, fF)) : !r.isEditing && w(r.node) ? (M(), n("span", mF, y(w(r.node)?.fc), 1)) : S("", !0),
-				r.isEditing && A(r.node) !== void 0 ? (M(), n("label", hF, [k("input", {
+				}, y(e), 9, yI))), 128))], 40, vI)) : !r.isEditing && w(r.node) ? (M(), n("span", bI, y(w(r.node)?.fc), 1)) : S("", !0),
+				r.isEditing && A(r.node) !== void 0 ? (M(), n("label", xI, [k("input", {
 					type: "number",
 					class: "input input-xs tree-node__instance-count-input",
 					"data-testid": "dtt-instance-count",
 					min: A(r.node),
 					value: r.node.instanceCount,
 					onChange: t[2] ||= (e) => ee(r.node, e)
-				}, null, 40, gF), k("span", _F, y(j(r.node.instanceCount)), 1)])) : !r.isEditing && A(r.node) !== void 0 ? (M(), n("span", vF, y(r.node.instanceCount) + " " + y(j(r.node.instanceCount)), 1)) : S("", !0),
+				}, null, 40, SI), k("span", CI, y(j(r.node.instanceCount)), 1)])) : !r.isEditing && A(r.node) !== void 0 ? (M(), n("span", wI, y(r.node.instanceCount) + " " + y(j(r.node.instanceCount)), 1)) : S("", !0),
 				r.isEditing && r.node.bType === "Enum" && r.node.enabled ? (M(), n("button", {
 					key: 12,
 					class: "btn btn-xs btn-ghost tree-node__enum",
 					disabled: r.node.toggleLocked,
 					onClick: t[3] ||= (e) => i("edit-enum", r.node.key)
-				}, " enum ", 8, yF)) : S("", !0),
+				}, " enum ", 8, TI)) : S("", !0),
 				k("button", {
 					class: "tree-node__info",
 					title: "Details",
 					onClick: t[4] ||= (e) => i("info", r.node.key)
-				}, [C(eF)])
-			], 12, nF), r.expandedKeys.has(r.node.key) ? (M(), n(P, { key: 0 }, [(M(!0), n(P, null, p(f(r.node), (e) => (M(), n(P, { key: e.type === "node" ? e.node.key : e.type === "atLeastOneGroup" ? `alo:${e.args}` : e.type === "atMostOneGroup" ? `amo:${e.members[0]?.key}` : e.type === "allOrNonePerGroupGroup" ? `aonp:${e.args}` : e.type === "allOnlyOneGroup" ? `aoo:${e.members[0]?.key}` : `aalo:${e.members[0]?.key}` }, [e.type === "node" ? (M(), F(s, {
+				}, [C(oI)])
+			], 12, cI), r.expandedKeys.has(r.node.key) ? (M(), n(P, { key: 0 }, [(M(!0), n(P, null, p(f(r.node), (e) => (M(), n(P, { key: e.type === "node" ? e.node.key : e.type === "atLeastOneGroup" ? `alo:${e.args}` : e.type === "atMostOneGroup" ? `amo:${e.members[0]?.key}` : e.type === "allOrNonePerGroupGroup" ? `aonp:${e.args}` : e.type === "allOnlyOneGroup" ? `aoo:${e.members[0]?.key}` : `aalo:${e.members[0]?.key}` }, [e.type === "node" ? (M(), F(s, {
 				key: 0,
 				node: e.node,
 				depth: r.depth + 1,
@@ -70595,7 +71192,7 @@ var eF = /* @__PURE__ */ N(ZP, [["render", $P]]), tF = { class: "tree-node" }, n
 				"expanded-keys",
 				"is-editing",
 				"ln-ns"
-			])) : e.type === "atLeastOneGroup" ? (M(), F(BP, {
+			])) : e.type === "atLeastOneGroup" ? (M(), F(KF, {
 				key: 1,
 				members: e.members,
 				args: e.args,
@@ -70608,7 +71205,7 @@ var eF = /* @__PURE__ */ N(ZP, [["render", $P]]), tF = { class: "tree-node" }, n
 				"args",
 				"depth",
 				"is-editing"
-			])) : e.type === "atMostOneGroup" ? (M(), F(UP, {
+			])) : e.type === "atMostOneGroup" ? (M(), F(YF, {
 				key: 2,
 				members: e.members,
 				depth: r.depth + 1,
@@ -70619,7 +71216,7 @@ var eF = /* @__PURE__ */ N(ZP, [["render", $P]]), tF = { class: "tree-node" }, n
 				"members",
 				"depth",
 				"is-editing"
-			])) : e.type === "allOrNonePerGroupGroup" ? (M(), F(IP, {
+			])) : e.type === "allOrNonePerGroupGroup" ? (M(), F(HF, {
 				key: 3,
 				members: e.members,
 				args: e.args,
@@ -70633,7 +71230,7 @@ var eF = /* @__PURE__ */ N(ZP, [["render", $P]]), tF = { class: "tree-node" }, n
 				"args",
 				"depth",
 				"is-editing"
-			])) : e.type === "allOnlyOneGroup" ? (M(), F(OP, {
+			])) : e.type === "allOnlyOneGroup" ? (M(), F(PF, {
 				key: 4,
 				groups: e.groups,
 				depth: r.depth + 1,
@@ -70644,7 +71241,7 @@ var eF = /* @__PURE__ */ N(ZP, [["render", $P]]), tF = { class: "tree-node" }, n
 				"groups",
 				"depth",
 				"is-editing"
-			])) : (M(), F(TP, {
+			])) : (M(), F(jF, {
 				key: 5,
 				groups: e.groups,
 				depth: r.depth + 1,
@@ -70668,19 +71265,19 @@ var eF = /* @__PURE__ */ N(ZP, [["render", $P]]), tF = { class: "tree-node" }, n
 					disabled: !r.isEditing || !!r.node.blockedReason,
 					"data-testid": "dtt-enum-val-toggle",
 					onChange: (t) => b(r.node, e.ord, t)
-				}, null, 40, bF),
-				k("span", xF, y(e.ord), 1),
-				k("span", SF, y(e.value), 1)
+				}, null, 40, EI),
+				k("span", DI, y(e.ord), 1),
+				k("span", OI, y(e.value), 1)
 			], 4))), 128)) : S("", !0)], 64)) : S("", !0)]);
 		};
 	}
-}), [["__scopeId", "data-v-a7b7cab3"]]), wF = { class: "lnode-type-tree" }, TF = {
+}), [["__scopeId", "data-v-a7b7cab3"]]), AI = { class: "lnode-type-tree" }, jI = {
 	key: 0,
 	class: "lnode-type-tree__group-header"
-}, EF = {
+}, MI = {
 	key: 0,
 	class: "lnode-type-tree__empty"
-}, DF = /* @__PURE__ */ N(/* @__PURE__ */ i({
+}, NI = /* @__PURE__ */ N(/* @__PURE__ */ i({
 	__name: "tree",
 	props: {
 		nodes: { default: () => [] },
@@ -70717,10 +71314,10 @@ var eF = /* @__PURE__ */ N(ZP, [["render", $P]]), tF = { class: "tree-node" }, n
 		}), l = I(function() {
 			return r.nodes.filter((e) => o.value.has(e.key));
 		}), u = I(function() {
-			return WP(l.value, r.cdcMetadataByName);
+			return XF(l.value, r.cdcMetadataByName);
 		});
 		function d(e) {
-			return XP(e);
+			return nI(e);
 		}
 		function f(e) {
 			let t = new Set(a.value);
@@ -70751,7 +71348,7 @@ var eF = /* @__PURE__ */ N(ZP, [["render", $P]]), tF = { class: "tree-node" }, n
 			for (let t of r.nodes) o.value.has(t.key) && e.add(t.key);
 			return e;
 		}
-		return (e, t) => (M(), n("div", wF, [
+		return (e, t) => (M(), n("div", AI, [
 			(M(!0), n(P, null, p(r.warnings, (e) => (M(), n("p", {
 				key: e,
 				class: "lnode-type-tree__warning"
@@ -70759,7 +71356,7 @@ var eF = /* @__PURE__ */ N(ZP, [["render", $P]]), tF = { class: "tree-node" }, n
 			(M(!0), n(P, null, p(u.value, (e) => (M(), n("div", {
 				key: e.key,
 				class: "lnode-type-tree__group"
-			}, [e.showHeader ? (M(), n("div", TF, y(e.label), 1)) : S("", !0), (M(!0), n(P, null, p(d(e.nodes), (e) => (M(), n(P, { key: e.type === "node" ? e.node.key : e.type === "atLeastOneGroup" ? `alo:${e.args}` : e.type === "atMostOneGroup" ? `amo:${e.members[0]?.key}` : e.type === "allOrNonePerGroupGroup" ? `aonp:${e.args}` : e.type === "allOnlyOneGroup" ? `aoo:${e.members[0]?.key}` : `aalo:${e.members[0]?.key}` }, [e.type === "node" ? (M(), F(CF, {
+			}, [e.showHeader ? (M(), n("div", jI, y(e.label), 1)) : S("", !0), (M(!0), n(P, null, p(d(e.nodes), (e) => (M(), n(P, { key: e.type === "node" ? e.node.key : e.type === "atLeastOneGroup" ? `alo:${e.args}` : e.type === "atMostOneGroup" ? `amo:${e.members[0]?.key}` : e.type === "allOrNonePerGroupGroup" ? `aonp:${e.args}` : e.type === "allOnlyOneGroup" ? `aoo:${e.members[0]?.key}` : `aalo:${e.members[0]?.key}` }, [e.type === "node" ? (M(), F(kI, {
 				key: 0,
 				node: e.node,
 				"visible-keys": o.value,
@@ -70780,7 +71377,7 @@ var eF = /* @__PURE__ */ N(ZP, [["render", $P]]), tF = { class: "tree-node" }, n
 				"expanded-keys",
 				"is-editing",
 				"ln-ns"
-			])) : e.type === "atLeastOneGroup" ? (M(), F(BP, {
+			])) : e.type === "atLeastOneGroup" ? (M(), F(KF, {
 				key: 1,
 				members: e.members,
 				args: e.args,
@@ -70791,13 +71388,13 @@ var eF = /* @__PURE__ */ N(ZP, [["render", $P]]), tF = { class: "tree-node" }, n
 				"members",
 				"args",
 				"is-editing"
-			])) : e.type === "atMostOneGroup" ? (M(), F(UP, {
+			])) : e.type === "atMostOneGroup" ? (M(), F(YF, {
 				key: 2,
 				members: e.members,
 				"is-editing": r.isEditing,
 				onToggle: t[9] ||= (e, t) => i("toggle", e, t),
 				onToggleBranch: t[10] ||= (e) => i("toggle-branch", e)
-			}, null, 8, ["members", "is-editing"])) : e.type === "allOrNonePerGroupGroup" ? (M(), F(IP, {
+			}, null, 8, ["members", "is-editing"])) : e.type === "allOrNonePerGroupGroup" ? (M(), F(HF, {
 				key: 3,
 				members: e.members,
 				args: e.args,
@@ -70809,38 +71406,38 @@ var eF = /* @__PURE__ */ N(ZP, [["render", $P]]), tF = { class: "tree-node" }, n
 				"members",
 				"args",
 				"is-editing"
-			])) : e.type === "allOnlyOneGroup" ? (M(), F(OP, {
+			])) : e.type === "allOnlyOneGroup" ? (M(), F(PF, {
 				key: 4,
 				groups: e.groups,
 				"is-editing": r.isEditing,
 				onToggle: t[14] ||= (e, t) => i("toggle", e, t),
 				onToggleBranch: t[15] ||= (e) => i("toggle-branch", e)
-			}, null, 8, ["groups", "is-editing"])) : (M(), F(TP, {
+			}, null, 8, ["groups", "is-editing"])) : (M(), F(jF, {
 				key: 5,
 				groups: e.groups,
 				"is-editing": r.isEditing,
 				onToggle: t[16] ||= (e, t) => i("toggle", e, t),
 				onToggleBranch: t[17] ||= (e) => i("toggle-branch", e)
 			}, null, 8, ["groups", "is-editing"]))], 64))), 128))]))), 128)),
-			l.value.length ? S("", !0) : (M(), n("p", EF, "No elements to show."))
+			l.value.length ? S("", !0) : (M(), n("p", MI, "No elements to show."))
 		]));
 	}
-}), [["__scopeId", "data-v-c215ebbd"]]), OF = {
+}), [["__scopeId", "data-v-c215ebbd"]]), PI = {
 	key: 0,
 	class: "lnode-type-details__error"
-}, kF = {
+}, FI = {
 	key: 1,
 	class: "lnode-type-details__placeholder"
-}, AF = /* @__PURE__ */ N(/* @__PURE__ */ i({
+}, II = /* @__PURE__ */ N(/* @__PURE__ */ i({
 	__name: "lnode-type-details",
 	setup(e) {
-		let t = gN(), { draft: r, references: i, referencePanelOpen: a, isEditing: s, editBlockedReason: l, error: u, hasChange: d, treeSearch: p, treeFilter: m, selectedLnodeTypeId: h } = se(t), g = I(function() {
+		let t = SP(), { draft: r, references: i, referencePanelOpen: a, isEditing: s, editBlockedReason: l, error: u, hasChange: d, treeSearch: p, treeFilter: m, selectedLnodeTypeId: h } = se(t), g = I(function() {
 			return !!r.value && !r.value?.sourceLnodeTypeId;
 		}), _ = I(function() {
 			return r.value ? g.value ? `${r.value.baseName} (new ${r.value.lnClass} draft)` : h.value ?? "" : "Select an LNodeType";
 		}), v = I(function() {
 			if (!r.value) return;
-			let e = r.value.namespace.lnNs, t = Bj(r.value), n = g.value ? e : `${r.value.lnClass} · ${e}`;
+			let e = r.value.namespace.lnNs, t = KM(r.value), n = g.value ? e : `${r.value.lnClass} · ${e}`;
 			return t.length ? `${n}, ${t.join(", ")}` : n;
 		}), b = I(function() {
 			return !s.value && !!h.value;
@@ -70856,20 +71453,20 @@ var eF = /* @__PURE__ */ N(ZP, [["render", $P]]), tF = { class: "tree-node" }, n
 		});
 		let E = c(), D = c();
 		async function O(e) {
-			let t = r.value ? hM(r.value.nodes, e) : void 0;
+			let t = r.value ? xN(r.value.nodes, e) : void 0;
 			if (!t) return;
-			let n = await YM(t.presCond);
+			let n = await tP(t.presCond);
 			D.value = {
 				name: t.name,
 				condition: t.presCond,
 				conditionDescription: n?.description,
 				type: t.bType ?? (t.kind === "DO" || t.kind === "SDO" ? "structure" : void 0),
 				inheritedFrom: t.inheritedFrom,
-				values: SP(t),
+				values: OF(t),
 				cdc: t.cdc,
 				cdcTitle: t.cdc ? w.value[t.cdc]?.title : void 0,
 				cdcCategory: t.cdc ? w.value[t.cdc]?.categoryLabel : void 0,
-				description: await qM(t.descId)
+				description: await $N(t.descId)
 			}, E.value?.open();
 		}
 		let k = c();
@@ -70877,13 +71474,13 @@ var eF = /* @__PURE__ */ N(ZP, [["render", $P]]), tF = { class: "tree-node" }, n
 			await j(), k.value?.open();
 		}
 		async function j() {
-			x.value = await GM();
+			x.value = await ZN();
 		}
 		function ee(e) {
-			return r.value ? _M(e, r.value) : { valid: !1 };
+			return r.value ? CN(e, r.value) : { valid: !1 };
 		}
 		async function te(e) {
-			let n = await KM({ cdc: e.cdc.name });
+			let n = await QN({ cdc: e.cdc.name });
 			t.addCustomDataObject({
 				name: e.name,
 				cdc: e.cdc.name,
@@ -70892,7 +71489,7 @@ var eF = /* @__PURE__ */ N(ZP, [["render", $P]]), tF = { class: "tree-node" }, n
 		}
 		let ne = c();
 		function re(e) {
-			let t = r.value ? hM(r.value.nodes, e) : void 0;
+			let t = r.value ? xN(r.value.nodes, e) : void 0;
 			t && ne.value?.open({
 				key: e,
 				title: t.enumName ?? t.key,
@@ -70903,12 +71500,12 @@ var eF = /* @__PURE__ */ N(ZP, [["render", $P]]), tF = { class: "tree-node" }, n
 			t.updateEnumVals(e, n);
 		}
 		function ae(e) {
-			let t = (r.value ? hM(r.value.nodes, e) : void 0)?.children.find((e) => e.bType === "Enum" && e.enabled);
+			let t = (r.value ? xN(r.value.nodes, e) : void 0)?.children.find((e) => e.bType === "Enum" && e.enabled);
 			t && re(t.key);
 		}
 		return (e, o) => (M(), n(P, null, [
-			C(pP, null, {
-				header: f(() => [C(XN, {
+			C(yF, null, {
+				header: f(() => [C(nF, {
 					title: _.value,
 					"namespace-info": v.value,
 					search: T(p),
@@ -70941,8 +71538,8 @@ var eF = /* @__PURE__ */ N(ZP, [["render", $P]]), tF = { class: "tree-node" }, n
 					"onEdit",
 					"onCancel",
 					"onNewVersion"
-				]), T(u) ? (M(), n("p", OF, y(T(u)), 1)) : S("", !0)]),
-				tree: f(() => [T(r) ? (M(), F(DF, {
+				]), T(u) ? (M(), n("p", PI, y(T(u)), 1)) : S("", !0)]),
+				tree: f(() => [T(r) ? (M(), F(NI, {
 					key: 0,
 					nodes: T(r).nodes,
 					search: T(p),
@@ -70973,34 +71570,34 @@ var eF = /* @__PURE__ */ N(ZP, [["render", $P]]), tF = { class: "tree-node" }, n
 					"onToggleEnumVal",
 					"onSetFc",
 					"onSetInstanceCount"
-				])) : (M(), n("p", kF, " Select an LNodeType from the list or create a new one. "))]),
-				references: f(() => [T(a) && T(h) ? (M(), F(yP, {
+				])) : (M(), n("p", FI, " Select an LNodeType from the list or create a new one. "))]),
+				references: f(() => [T(a) && T(h) ? (M(), F(TF, {
 					key: 0,
 					references: T(i),
 					onCollapse: o[4] ||= (e) => a.value = !1
 				}, null, 8, ["references"])) : S("", !0)]),
 				_: 1
 			}),
-			C(aP, {
+			C(dF, {
 				ref_key: "infoPopup",
 				ref: E,
 				info: D.value
 			}, null, 8, ["info"]),
-			C(ON, {
+			C(PP, {
 				ref_key: "addDoDialog",
 				ref: k,
 				cdcs: x.value,
 				"validate-name": ee,
 				onCreate: te
 			}, null, 8, ["cdcs"]),
-			C(LN, {
+			C(UP, {
 				ref_key: "enumEditor",
 				ref: ne,
 				onSave: N
 			}, null, 512)
 		], 64));
 	}
-}), [["__scopeId", "data-v-3831da5c"]]), jF = { class: "modal-box" }, MF = { class: "modal-action" }, NF = /* @__PURE__ */ i({
+}), [["__scopeId", "data-v-3831da5c"]]), LI = { class: "modal-box" }, RI = { class: "modal-action" }, zI = /* @__PURE__ */ i({
 	__name: "unsaved-changes-dialog",
 	props: { open: {
 		type: Boolean,
@@ -71025,10 +71622,10 @@ var eF = /* @__PURE__ */ N(ZP, [["render", $P]]), tF = { class: "tree-node" }, n
 			class: "modal",
 			"data-testid": "dtt-unsaved-dialog",
 			onClose: t[3] ||= (e) => i("keep-editing")
-		}, [k("div", jF, [
+		}, [k("div", LI, [
 			t[4] ||= k("h3", { class: "font-bold text-lg" }, "Unsaved changes", -1),
 			t[5] ||= k("p", { class: "py-4" }, "Save changes before continuing?", -1),
-			k("div", MF, [
+			k("div", RI, [
 				k("button", {
 					class: "btn",
 					"data-testid": "dtt-unsaved-keep",
@@ -71050,14 +71647,14 @@ var eF = /* @__PURE__ */ N(ZP, [["render", $P]]), tF = { class: "tree-node" }, n
 			class: "modal-backdrop"
 		}, [k("button", null, "close")], -1)], 544));
 	}
-}), PF = { "data-testid": "dtt-root" }, FF = {
+}), BI = { "data-testid": "dtt-root" }, VI = {
 	key: 1,
 	"data-testid": "dtt-no-file"
-}, IF = /* @__PURE__ */ N(/* @__PURE__ */ i({
+}, HI = /* @__PURE__ */ N(/* @__PURE__ */ i({
 	__name: "data-type-templates",
 	setup(e) {
-		let t = gN(), { unsavedChangesDialogOpen: r } = se(t);
-		return (e, i) => (M(), n("main", PF, [T(Fj) ? (M(), n(P, { key: 0 }, [C(vN, { class: "pane" }), C(AF, { class: "pane" })], 64)) : (M(), n("p", FF, "No SCL file is open.")), C(NF, {
+		let t = SP(), { unsavedChangesDialogOpen: r } = se(t);
+		return (e, i) => (M(), n("main", BI, [T(VM) ? (M(), n(P, { key: 0 }, [C(wP, { class: "pane" }), C(II, { class: "pane" })], 64)) : (M(), n("p", VI, "No SCL file is open.")), C(zI, {
 			open: T(r),
 			onKeepEditing: T(t).keepEditingAfterUnsavedPrompt,
 			onDiscardAndContinue: T(t).continueAfterDiscard,
@@ -71072,16 +71669,16 @@ var eF = /* @__PURE__ */ N(ZP, [["render", $P]]), tF = { class: "tree-node" }, n
 }), [["__scopeId", "data-v-c82fcc52"]]);
 //#endregion
 //#region set-editor.ts
-function LF(e, t) {
+function UI(e, t) {
 	h(document.getElementById(e), { detail: `could not find root element: ${e}` });
 	let n = le(t), r = (e) => {
-		Fj.value && e === Pj.value.documentId || (e ? Ij(t.project.openDocument(e)) : Lj());
+		VM.value && e === BM.value.documentId || (e ? HM(t.project.openDocument(e)) : UM());
 	};
 	r(t.activeDocumentId.value);
-	let i = t.activeDocumentId.subscribe(r), a = ue(), o = ae(IF);
+	let i = t.activeDocumentId.subscribe(r), a = ue(), o = ae(HI);
 	return o.use(a), o.mount(`#${e}`), () => {
-		i(), o.unmount(), ee(a), n(), Lj();
+		i(), o.unmount(), ee(a), n(), UM();
 	};
 }
 //#endregion
-export { LF as default };
+export { UI as default };
