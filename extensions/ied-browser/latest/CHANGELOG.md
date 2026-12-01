@@ -7,6 +7,13 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## [Unreleased]
 
+## [69] - 2026-12-01
+
+### Added
+
+- **Export CID** on a real IED (right-click in the IED Browser): saves a CID of that IED for its configuration tool, with this IED only or with the IEDs that send data to it, and on request the substation part related to it. Receivers and report clients naming an IED not in the file are removed. Once saved, everything the export removed or changed is listed. The project is not changed.
+- When a CID cannot be written, the menu entry is disabled and says why: the IED has no network address, or it comes from another project, and this project may hold only part of it.
+
 ## [65] - 2026-11-23
 
 ### Added
