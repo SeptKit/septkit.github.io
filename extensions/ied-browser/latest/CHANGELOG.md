@@ -7,6 +7,12 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## [Unreleased]
 
+## [72] - 2026-12-01
+
+### Added
+
+- **Export CID** with the IEDs that send data to it now also lists, once saved, each sending IED the file adds, with its control blocks and logical nodes; those IEDs are written read-only (fix engineering right).
+
 ## [71] - 2026-12-01
 
 ### Added
