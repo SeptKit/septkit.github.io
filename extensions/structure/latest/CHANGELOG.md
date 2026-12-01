@@ -7,6 +7,12 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## [UNRELEASED]
 
+## [137] - 2026-12-01
+
+### Fixed
+
+- Hide descendant-count badges for assigned Functions without descendants.
+
 ## [136] - 2026-11-30
 
 ### Added

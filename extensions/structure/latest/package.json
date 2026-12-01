@@ -1,7 +1,7 @@
 {
 	"name": "@septkit/ext-structure",
 	"displayName": "Structure",
-	"version": "136",
+	"version": "137",
 	"description": "SeptKit extension to manage structures in SCL",
 	"private": true,
 	"type": "module",
