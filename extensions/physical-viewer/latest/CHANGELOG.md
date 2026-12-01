@@ -7,6 +7,12 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## [UNRELEASED]
 
+## [12] - 2026-12-01
+
+### Added
+
+- View terminal functions, designations, and types for physical resources.
+
 ## [9] - 2026-11-30
 
 ### Changed
