@@ -7,6 +7,13 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## [Unreleased]
 
+## [70] - 2026-12-01
+
+### Added
+
+- **Export IID** on a real IED (right-click in the IED Browser): saves an IID of that IED alone, as the project holds it, for its configuration tool to change and hand back; on request with the substation part related to it. Once saved, the inputs and references to IEDs not in the file are listed (they keep their binding), and so are the LNodes bound to the IED when the substation part is left out. The project is not changed.
+- An IED that comes from another project with a restricted engineering right offers no IID: the menu entry is disabled and says why.
+
 ## [69] - 2026-12-01
 
 ### Added
