@@ -7,6 +7,14 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## [Unreleased]
 
+## [71] - 2026-12-01
+
+### Added
+
+- **Add IED from ICD** (toolbar, beside Instantiate ISD): choose a vendor ICD from disk or from a library folder and add its IED to the project as a new real IED, for a device the specification has no S-IED for (a network switch, a device from outside the frame agreement). The review shows the IED, its communication and the data types it adds before anything changes. The IED is named after the file; another name can be typed in the review, and a name another IED of the project already has is refused until it is changed. Adding the same ICD twice gives two IEDs. Its connections join the project's subnetwork of the same name, whose settings stay as they are. The ICD is recorded as the IED's source file. An ICD's process part (substation, process or line) is not added, and the review says so. Closing the review leaves the project unchanged.
+- **Add IED from ICD** says when to use it, on the button and where its review opens: for a device with no S-IED, such as a network switch; to implement an S-IED with a vendor ICD, the Implementation Manager.
+- **Add IED from ICD** and **Instantiate ISD** are disabled, saying why, while an ICD or an IID is the open document: such a file describes a single IED.
+
 ## [70] - 2026-12-01
 
 ### Added
