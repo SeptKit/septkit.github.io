@@ -7,6 +7,13 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## [UNRELEASED]
 
+## [138] - 2026-12-01
+
+### Added
+
+- Extract as SSD asks which IEDs ride with the Substation, VoltageLevel or Bay before saving: an S-IED serving only that part is included with its communication; an S-IED also serving logical nodes elsewhere (a station HMI, a gateway) is left out: the logical nodes it implements in the file are not allocated to an IED, those only specified on it keep its name; a real IED is included only when ticked, and the file is then saved as an SCD.
+- Once saved, what an SSD, SCD or ASD extract left out is listed, in words: the IEDs not included (their implemented logical nodes not allocated to an IED, the ones only specified on them keeping its name), inputs from an IED not in the file, and what moved or was renamed.
+
 ## [137] - 2026-12-01
 
 ### Fixed
