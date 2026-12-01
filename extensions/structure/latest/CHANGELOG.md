@@ -7,6 +7,16 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## [UNRELEASED]
 
+## [136] - 2026-11-30
+
+### Added
+
+- Copy and Paste in the structure: Copy a Function or an Application (right-click, or Ctrl+C / ⌘C), then Paste it on a parent in the same file (Ctrl+V / ⌘V); a Function pasted on a Function becomes one of its subfunctions. The copy is reviewed before it is written: its name where it lands (numbered when taken, or the one you type), and the links it has to elements outside the copy, kept or dropped by kind. Its LNodes bound to an IED start without an allocation. A copy stays on the clipboard, so you can paste it again.
+
+### Changed
+
+- Context menus group Cut, Copy and Paste together, set apart from the other entries.
+
 ## [134] - 2026-11-30
 
 ### Changed
