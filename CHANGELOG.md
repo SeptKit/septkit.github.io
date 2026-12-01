@@ -7,6 +7,12 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## [UNRELEASED]
 
+## [84] - 2026-12-01
+
+### Added
+
+- The status bar names the "Building SCD" step of an SSD extract saved as an SCD.
+
 ## [83] - 2026-12-01
 
 ### Added
