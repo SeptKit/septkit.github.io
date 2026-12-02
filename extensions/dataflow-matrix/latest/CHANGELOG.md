@@ -7,6 +7,19 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## [UNRELEASED]
 
+## [31] - 2026-12-02
+
+### Added
+
+- Sender and receiver functions filters show where each function sits (Substation, VoltageLevel, Bay, equipment, ...), so same-named functions in different Bays can be filtered separately.
+- Search the sender and receiver filters; Show all, Hide all, Expand all, Collapse all and checkboxes apply only to the search results.
+- LNode details show the function name and its path.
+
+### Changed
+
+- Sender and receiver filter counters count only the options that directly contain LNodes.
+- Long names in the sender and receiver filters are shown in full; scroll sideways in deep trees.
+
 ## [24] - 2026-11-19
 
 ### Changed
