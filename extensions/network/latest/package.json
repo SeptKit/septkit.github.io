@@ -1,6 +1,6 @@
 {
 	"name": "@septkit/ext-network",
-	"version": "24",
+	"version": "25",
 	"displayName": "Communication",
 	"description": "Manage the SCL communication network",
 	"private": true,

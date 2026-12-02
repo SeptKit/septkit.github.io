@@ -7,6 +7,20 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## [UNRELEASED]
 
+## [25] - 2026-12-02
+
+### Added
+
+- In Bulk edit, differing values show "Keep current": they stay unchanged until you remove the chip to clear the field on all selected access points, or type a new value.
+- Bulk edit can clear the IP, Subnet mask and Gateway of all selected access points at once.
+- Before applying a bulk edit, a dot marks each table cell that will change; hover it to see the old and the new value. A changed field also shows what it changes from.
+- The Apply button of Bulk edit names the number of access points, e.g. "Apply to 4 access points".
+
+### Changed
+
+- Bulk edit no longer blocks emptied fields; they clear the value instead.
+- The IP field in Bulk edit can only be kept or cleared; IP addresses are still set per access point in the table.
+
 ## [21] - 2026-11-25
 
 ### Added
