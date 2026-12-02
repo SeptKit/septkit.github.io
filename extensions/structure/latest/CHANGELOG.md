@@ -7,6 +7,21 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## [UNRELEASED]
 
+## [141] - 2026-12-02
+
+### Added
+
+- **Update S-IED from role**: previews what the role's changes add, change or remove in its S-IED, then applies them.
+- Role ISD export and S-IED update errors now show the engine's error code.
+
+## [140] - 2026-12-02
+
+### Added
+
+- Instantiate and Update take a substation template saved as an SSD or as an SCD, from the library or from disk.
+- Instantiating a substation template that carries IEDs shows them in the review beside the substation, with the communication they join. An IED whose name the project already holds is proposed a numbered name (S1_1, then S1_2 for the next instance); you can type another, and a name already taken is refused in words. Inputs of those IEDs from an IED the template does not hold are listed: each stays unbound unless you bind it to the element of the project with the same names.
+- The review header names the template's file type (SSD or SCD).
+
 ## [138] - 2026-12-01
 
 ### Added
