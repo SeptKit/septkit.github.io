@@ -7,6 +7,12 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## [UNRELEASED]
 
+## [142] - 2026-12-02
+
+### Fixed
+
+- Instantiating or updating a template: mapping a bay of the template onto a bay of the project no longer leaves Review saying the preview could not be built, with Next: Confirm greyed out. The element selected in Review stays selected after a choice or a typed value.
+
 ## [141] - 2026-12-02
 
 ### Added
