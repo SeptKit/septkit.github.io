@@ -7,6 +7,12 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## [Unreleased]
 
+## [73] - 2026-12-02
+
+### Fixed
+
+- Adding an IED from an ICD or ISD: the element selected in Review stays selected after a choice or a typed value, and the review no longer says the preview could not be built because of it.
+
 ## [72] - 2026-12-01
 
 ### Added
