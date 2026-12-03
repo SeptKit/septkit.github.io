@@ -1,6 +1,6 @@
 {
 	"name": "@septkit/ext-physical-viewer",
-	"version": "12",
+	"version": "13",
 	"displayName": "Physical Viewer",
 	"description": "Read-only IED physical view of the physical resource data model of an (S-)IED",
 	"private": true,
@@ -68,6 +68,7 @@
 	"dependencies": {
 		"@dialecte/core": "catalog:",
 		"@dialecte/scl": "catalog:",
+		"@lucide/vue": "^1.49.0",
 		"@septkit/shell-lib": "catalog:",
 		"@septkit/ui": "catalog:",
 		"@tailwindcss/vite": "4.2.2",

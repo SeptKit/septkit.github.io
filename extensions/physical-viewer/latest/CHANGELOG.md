@@ -7,6 +7,12 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## [UNRELEASED]
 
+## [13] - 2026-12-03
+
+### Added
+
+- Inspect physical resource LNode details and documentation in a sidebar.
+
 ## [12] - 2026-12-01
 
 ### Added
