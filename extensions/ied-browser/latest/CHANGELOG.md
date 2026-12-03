@@ -7,6 +7,14 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## [Unreleased]
 
+## [74] - 2026-12-03
+
+### Added
+
+- **Add IED from IID** (toolbar, beside Add IED from ICD): choose an IID from disk or from a library folder and add its IED to the project as it is, with the name and identity its IED tool gave it. The review shows the IED, its communication and the data types it adds before anything changes. The IED's connections join the project's subnetwork of the same name, with the addresses of the IID; the project's subnetwork settings stay. The IID is recorded as the IED's source file. Closing the review leaves the project unchanged.
+- **Add IED from IID** lists what it does with the IED's references to other IEDs, in the review's Confirm step: an input or output bound to an IED the project holds keeps its binding; one bound to an IED not in the project is added without its source (or its target), or not added when it has no internal address; a receiver naming an IED not in the project is not added. Also listed: an input added without its internal address, description or data object, a reference kept as it is to an IED not in the project, and a supervision whose control block is not in the project.
+- **Add IED from IID**: when another IED of the project already has the IED's name, the name field starts empty and the review says which name is taken; Confirm waits until another name is typed. No name is proposed or filled in; until one is typed, the tree and the XML preview draw the IED under a placeholder name (the project's first free numbered one), which is not written. An IED already in the project (same identity) is refused. The IID's process part is not added and no LNode is matched; matching is done afterwards in the Implementation Manager.
+
 ## [73] - 2026-12-02
 
 ### Fixed
