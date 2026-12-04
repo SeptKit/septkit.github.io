@@ -7,6 +7,12 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## [UNRELEASED]
 
+## [143] - 2026-12-04
+
+### Added
+
+- Unlock an implemented LNode from Structure after reviewing its affected dataflows.
+
 ## [142] - 2026-12-02
 
 ### Fixed
