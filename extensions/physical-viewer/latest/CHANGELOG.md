@@ -7,6 +7,16 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## [UNRELEASED]
 
+## [15] - 2026-12-07
+
+### Added
+
+- See which COM terminals are shared by physical resources of the same type, marked in the diagram and listed in the details sidebar.
+
+### Changed
+
+- Labels and values in the details sidebar now line up across all sections.
+
 ## [13] - 2026-12-03
 
 ### Added
