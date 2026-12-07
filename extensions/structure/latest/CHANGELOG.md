@@ -5,7 +5,11 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to a simple versioning system, increasing the number by one for each modification.
 
-## [UNRELEASED]
+## [144] - 2026-12-04
+
+### Added
+
+- **Copy to...** on a Function or an Application: copies it into another file of the project. Pick the file and the parent in it, review the copy, then apply. References that name nothing in the other file are dropped; Match and Confirm say which. A Function copy creates no role: its role rows join a role of the other file or stay out. An Application copy creates the role it names when the other file has none, and that role holds only the copied functions.
 
 ## [143] - 2026-12-04
 
