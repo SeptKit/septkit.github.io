@@ -1,6 +1,6 @@
 {
 	"name": "@septkit/ext-library",
-	"version": "48",
+	"version": "49",
 	"displayName": "Library",
 	"description": "Library",
 	"private": true,
