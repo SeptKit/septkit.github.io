@@ -1,6 +1,6 @@
 {
 	"name": "@septkit/ext-validation",
-	"version": "19",
+	"version": "20",
 	"displayName": "Validation",
 	"description": "Validates the active SCL file against an uploaded XSD schema",
 	"private": true,
