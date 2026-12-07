@@ -1,6 +1,6 @@
 {
 	"name": "@septkit/ext-ied-browser",
-	"version": "75",
+	"version": "76",
 	"displayName": "IED Browser",
 	"description": "SeptKit extension - browse and inspect IEDs in an SCL file",
 	"private": true,
@@ -15,7 +15,16 @@
 					"ASD",
 					"SCD"
 				],
-				"entryPoint": "/set-editor.js"
+				"entryPoint": "/set-editor.js",
+				"primarySidebar": "sprinteins.ext-ied-browser.sidebar"
+			}
+		],
+		"primarySidebars": [
+			{
+				"id": "sprinteins.ext-ied-browser.sidebar",
+				"displayName": "Explorer",
+				"icon": "/assets/icon.svg",
+				"entryPoint": "/set-sidebar.js"
 			}
 		],
 		"menus": {
@@ -69,6 +78,7 @@
 	"dependencies": {
 		"@dialecte/core": "catalog:",
 		"@dialecte/scl": "catalog:",
+		"@septkit/event-bus": "workspace:^",
 		"@septkit/merge": "workspace:^",
 		"@septkit/shell-lib": "catalog:",
 		"@septkit/ui": "catalog:",
