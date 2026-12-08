@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to a simple versioning system, increasing the number by one for each modification.
 
+## [146] - 2026-12-08
+
+### Added
+
+- **Update** of a substation template (an SSD, or an SCD carrying IEDs) now brings the template's IED and communication changes along with its topology changes. The update is taken whole: the template's additions and changes are applied together, or you cancel, with no choice per change. What your project holds that the newer template lacks stays, marked left out. An update that would also change another IED, or that needs a choice of value, cannot be confirmed: the review shows why. Each instance's own IEDs are updated, names and matching kept. An IED replaced by a real IED, a real IED, and an IED whose engineering right freezes it are left as they are; the review and Confirm list each with the changes of the template that are not applied. An IED of the template that an instance holds no copy of is not added again, and listed.
+
 ## [144] - 2026-12-04
 
 ### Added
