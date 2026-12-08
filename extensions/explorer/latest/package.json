@@ -1,6 +1,6 @@
 {
 	"name": "@septkit/ext-explorer",
-	"version": "37",
+	"version": "38",
 	"displayName": "Explorer",
 	"description": "SeptKit extension - explorer that draws an outline view of an SCL file",
 	"private": true,
@@ -12,7 +12,8 @@
 				"displayName": "Explorer",
 				"icon": "/assets/icon.svg",
 				"entryPoint": "/set-editor.js",
-				"defaultActive": true
+				"defaultActive": true,
+				"fallback": true
 			}
 		]
 	},

@@ -7,6 +7,12 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## [UNRELEASED]
 
+## [38] - 2026-12-08
+
+### Changed
+
+- The Explorer remains available as the fallback sidebar for editors without a dedicated sidebar.
+
 ## [29] - 2026-11-20
 
 ### Added
