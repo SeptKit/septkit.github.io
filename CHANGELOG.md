@@ -7,6 +7,12 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## [UNRELEASED]
 
+## [87] - 2026-12-08
+
+### Added
+
+- Editors can provide their own sidebar, with the standard Explorer shown when no matching sidebar is available.
+
 ## [84] - 2026-12-01
 
 ### Added
