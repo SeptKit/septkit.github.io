@@ -7,6 +7,13 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## [Unreleased]
 
+## [79] - 2026-12-08
+
+### Changed
+
+- Selecting an element of a group in the Explorer opens the group in the diagram and centers exactly that element, zooming in to at least 100%, instead of centering the whole group.
+- Clicking an element in the diagram selects it in the Explorer, like in Structure. "Show details" no longer changes the Explorer selection.
+
 ## [78] - 2026-12-08
 
 ### Added

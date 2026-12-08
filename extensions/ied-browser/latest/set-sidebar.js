@@ -1,4 +1,4 @@
-import { ag as E, cG as K, d as q, ah as U, ai as G, w as N, b as m, y as z, cH as J, c as y, a as v, ak as g, h as M, I as $, am as P, u as f, au as Q, $ as R, ao as W, e as O, ad as B, av as X, B as _, r as S, F as D, i as Y, a8 as Z, aw as ee, a0 as ae, n as te, ax as ne, cI as se, cJ as le, cK as de, az as oe, bQ as re, cA as ie, cB as ue, cL as ce, cM as pe, cN as ve, b0 as he, cD as fe, cE as me, cF as be } from "./app-CC3PuaPS.js";
+import { ag as E, cG as K, d as q, ah as U, ai as G, w as D, b as m, y as N, cH as J, c as y, a as v, ak as g, h as M, I as $, am as P, u as f, au as Q, $ as R, ao as W, e as O, ad as B, av as X, B as _, r as S, F as z, i as Y, a8 as Z, aw as ee, a0 as ae, n as te, ax as ne, cI as se, cJ as le, cK as de, az as oe, bQ as re, cB as ie, cz as ue, cL as ce, cM as pe, cN as ve, b0 as he, cD as fe, cE as me, cF as be } from "./app-CsOcX3bn.js";
 var xe = [["path", {
   d: "m7 20 5-5 5 5",
   key: "13a0gw"
@@ -52,11 +52,11 @@ function _e(s, r) {
   for (; a.parentId !== void 0; ) t.push(a.parentId), a = s.byId.get(a.parentId);
   return t.reverse();
 }
-function A(s) {
+function H(s) {
   return s.trim().toLowerCase();
 }
 function Ce(s, r) {
-  let a = A(r);
+  let a = H(r);
   if (!a) return {
     items: s.items,
     visibleIds: void 0
@@ -84,7 +84,7 @@ function Ce(s, r) {
   };
 }
 function Le(s, r) {
-  let a = A(r), t = s.toLowerCase(), l = [], n = 0, e = a ? t.indexOf(a) : -1;
+  let a = H(r), t = s.toLowerCase(), l = [], n = 0, e = a ? t.indexOf(a) : -1;
   for (; e !== -1; ) e > n && l.push({
     text: s.slice(n, e),
     match: !1
@@ -97,7 +97,7 @@ function Le(s, r) {
     match: !1
   }), l;
 }
-var Be = { class: "explorer" }, Se = { class: "explorer__controls flex items-center gap-1 bg-base-100" }, De = { class: "input input-sm flex-1" }, Ne = ["disabled", "aria-label"], ze = {
+var Be = { class: "explorer" }, Se = { class: "explorer__controls flex items-center gap-1 bg-base-100" }, ze = { class: "input input-sm flex-1" }, De = ["disabled", "aria-label"], Ne = {
   class: "label empty:hidden",
   role: "status"
 }, Me = {
@@ -131,13 +131,13 @@ var Be = { class: "explorer" }, Se = { class: "explorer__controls flex items-cen
     "update:expanded"
   ], ["update:term"]),
   setup(s, { emit: r }) {
-    let a = s, t = G(s, "term"), l = r, n = z(), e = m(() => $e(a.items)), o = m(() => t.value.trim().length > 0), i = m(() => Ce(e.value, t.value)), p = m(() => o.value ? a.searchLoading ? "Searching..." : i.value.items.length ? "" : "No results" : ""), C = m(() => o.value ? {
+    let a = s, t = G(s, "term"), l = r, n = N(), e = m(() => $e(a.items)), o = m(() => t.value.trim().length > 0), i = m(() => Ce(e.value, t.value)), p = m(() => o.value ? a.searchLoading ? "Searching..." : i.value.items.length ? "" : "No results" : ""), C = m(() => o.value ? {
       scoped: [],
       all: !0
     } : a.expanded), w = m(() => de(a.expanded, e.value.expandableIds)), c = m(() => se(a.expanded, e.value.expandableIds));
-    N(() => a.selected, (d) => {
+    D(() => a.selected, (d) => {
       d === void 0 || !o.value || !e.value.byId.has(d) || i.value.visibleIds?.has(d) || (t.value = "");
-    }), N(t, (d, k) => {
+    }), D(t, (d, k) => {
       if (!k.trim() || d.trim()) return;
       let u = a.selected ?? n.value;
       if (u === void 0 || a.expanded.all) return;
@@ -156,17 +156,17 @@ var Be = { class: "explorer" }, Se = { class: "explorer__controls flex items-cen
     function I(d) {
       d.selectable === !1 && K(d) && b(d.id);
     }
-    function H(d) {
+    function T(d) {
       n.value = d.id, l("select", d);
     }
-    function T(d) {
+    function A(d) {
       o.value || l("update:expanded", d);
     }
     function V() {
       t.value = "";
     }
     return (d, k) => (v(), y("div", Be, [
-      g("div", Se, [g("label", De, [
+      g("div", Se, [g("label", ze, [
         $(f(ke), {
           "aria-hidden": "true",
           size: 14,
@@ -205,18 +205,18 @@ var Be = { class: "explorer" }, Se = { class: "explorer__controls flex items-cen
         key: 1,
         "aria-hidden": "true",
         size: 16
-      }))], 8, Ne)]),
-      g("p", ze, B(p.value), 1),
+      }))], 8, De)]),
+      g("p", Ne, B(p.value), 1),
       !o.value || i.value.items.length ? (v(), y("div", Me, [$(f(ne), {
         items: i.value.items,
         expanded: C.value,
         selected: a.selected ?? n.value,
         "aria-label": a.ariaLabel,
         "row-label": a.rowLabel,
-        onSelect: H,
+        onSelect: T,
         onRowClick: I,
         onContextmenu: k[1] ||= (u) => l("contextmenu", u),
-        "onUpdate:expanded": T
+        "onUpdate:expanded": A
       }, X({
         "node-toggle": _(({ node: u, hasChildren: x, expanded: L }) => [$(f(ee), {
           "aria-hidden": "true",
@@ -225,12 +225,12 @@ var Be = { class: "explorer" }, Se = { class: "explorer__controls flex items-cen
             invisible: !x || o.value,
             "explorer__chevron--open": L
           }]),
-          onClick: ae((Ae) => b(u.id), ["stop"])
+          onClick: ae((He) => b(u.id), ["stop"])
         }, null, 8, ["class", "onClick"])]),
         "node-label": _(({ node: u }) => [S(d.$slots, "node-label", {
           node: u,
           term: t.value
-        }, () => [g("span", Oe, [(v(!0), y(D, null, Y(f(Le)(u.name, t.value), (x, L) => (v(), y(D, { key: L }, [x.match ? (v(), y("mark", Ee, B(x.text), 1)) : (v(), y(D, { key: 1 }, [Z(B(x.text), 1)], 64))], 64))), 128))])], !0)]),
+        }, () => [g("span", Oe, [(v(!0), y(z, null, Y(f(Le)(u.name, t.value), (x, L) => (v(), y(z, { key: L }, [x.match ? (v(), y("mark", Ee, B(x.text), 1)) : (v(), y(z, { key: 1 }, [Z(B(x.text), 1)], 64))], 64))), 128))])], !0)]),
         _: 2
       }, [d.$slots["node-prefix"] ? {
         name: "node-prefix",
@@ -258,14 +258,14 @@ const { document: j, isHydrated: je, hydrate: Fe, clear: F } = re(), Ke = { clas
       fetcher: () => ce(j.value.query),
       initial: [],
       dependsOn: p
-    }), l = m(() => ve(a.value)), n = z(), e = z({ scoped: [], all: !1 }), { post: o, subscribe: i } = ue();
+    }), l = m(() => ve(a.value)), n = N(), e = N({ scoped: [], all: !1 }), { post: o, subscribe: i } = ue();
     i("ied-browser->selected", ({ payload: c }) => {
       const h = w(a.value, c.id);
       h && (n.value = c.id, e.value = {
         ...e.value,
         scoped: [.../* @__PURE__ */ new Set([...e.value.scoped, ...h])]
       });
-    }), N(r, () => {
+    }), D(r, () => {
       n.value = void 0, e.value = { scoped: [], all: !1 };
     });
     function p(c) {
@@ -296,7 +296,7 @@ const { document: j, isHydrated: je, hydrate: Fe, clear: F } = re(), Ke = { clas
     ]));
   }
 });
-function Te(s, r) {
+function Ae(s, r) {
   const a = document.getElementById(s);
   he(a, { detail: `could not find root element: ${s}` });
   const t = (o) => {
@@ -309,5 +309,5 @@ function Te(s, r) {
   };
 }
 export {
-  Te as default
+  Ae as default
 };
