@@ -7,6 +7,13 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## [Unreleased]
 
+## [78] - 2026-12-08
+
+### Added
+
+- **Export process ICD** on a real IED (right-click in the IED Browser): saves `<IED>.icd`, the device type of that IED as a template for the ICD library. The IED is named TEMPLATE so the file can be added to a project several times; its access points are kept without the project's addresses; its data model keeps its values; the part of the substation it implements is written with it. Of its inputs only those with an internal address are kept, without their source; receivers and references to other IEDs are left out. Once saved, what the file changed or left out is listed. The project is not changed.
+- An IED that comes from another project with a restricted engineering right offers no process ICD: the menu entry is disabled and says why.
+
 ## [77] - 2026-12-08
 
 ### Added
