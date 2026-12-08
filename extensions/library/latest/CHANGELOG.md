@@ -7,6 +7,12 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## [UNRELEASED]
 
+## [50] - 2026-12-08
+
+### Fixed
+
+- View and edit nested grouped data type contents, with guidance for required and exclusive selections, including multiple instances.
+
 ## [45] - 2026-11-27
 
 ### Fixed

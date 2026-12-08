@@ -1,7 +1,7 @@
-(function(){try{if(typeof document<`u`){var e=document.createElement(`style`);e.appendChild(document.createTextNode(`.nsd-table__cell[data-v-5ac9989c]{vertical-align:middle;text-align:left;overflow-wrap:anywhere;word-break:break-word;white-space:normal;font-weight:400}.nsd-table__thead th[data-v-5ac9989c]{white-space:nowrap;text-overflow:ellipsis;word-break:normal;overflow-wrap:normal;background:0 0;overflow:hidden}.nsd-table[data-v-5ac9989c] svg{width:1.25rem;height:1.25rem;display:block}.nsd-table__warning[data-v-5ac9989c],.nsd-table__nsdoc-status[data-v-5ac9989c]{cursor:help;display:inline-flex}.fileupload__dropzone--over[data-v-11af98d8]{border-color:oklch(var(--p));background-color:oklch(var(--p) / .05)}.fileupload__dropzone--disabled[data-v-11af98d8]{opacity:.6;cursor:not-allowed;pointer-events:none}.fileupload--scrollable[data-v-11af98d8]{flex-direction:column;gap:1rem;min-height:0;display:flex}.fileupload--scrollable .fileupload__dropzone[data-v-11af98d8]{flex-shrink:0;min-height:4rem;padding:.5rem}.fileupload__selection--scrollable[data-v-11af98d8]{flex-direction:column;flex:1;min-height:0;display:flex;position:relative}.fileupload__files--scrollable[data-v-11af98d8]{flex-direction:column;flex:1;min-height:0;display:flex;overflow-y:auto}.fileupload__files--scrollable>div[data-v-11af98d8]{flex-shrink:0}.fileupload__selection--scrollable.has-more-below[data-v-11af98d8]:after{content:"";pointer-events:none;background:linear-gradient(#0000,#00000024);height:8px;position:absolute;bottom:0;left:0;right:0}.import-nsd-dialog[data-v-5e87dae5]{flex-direction:column;width:min(860px,92vw);max-width:none;height:min(90dvh,720px);max-height:90dvh;display:flex;overflow:hidden}.import-nsd-dialog__close[data-v-5e87dae5]{position:absolute;top:.5rem;right:.5rem}.import-nsd-dialog__body[data-v-5e87dae5]{flex:1;grid-template-rows:minmax(0,3fr) minmax(0,2fr) auto;gap:1rem;min-height:0;display:grid;overflow:hidden}.import-nsd-dialog__body[data-v-5e87dae5]>.import-nsd-dialog__file-input{min-height:0}.import-nsd-dialog__tableArea[data-v-5e87dae5]{flex-direction:column;min-height:0;display:flex}.import-nsd-dialog__tableArea>.nsd-table[data-v-5e87dae5]{min-height:0;overflow:auto}.import-nsd-dialog__tableArea[data-v-5e87dae5]{position:relative}.import-nsd-dialog__tableArea.has-more-below[data-v-5e87dae5]:after{content:"";pointer-events:none;background:linear-gradient(#0000,#00000024);height:8px;position:absolute;bottom:0;left:0;right:0}.import-nsd-dialog__messages[data-v-5e87dae5]{min-height:1.25rem;max-height:4rem;overflow-y:auto}.import-nsd-dialog__footer[data-v-5e87dae5]{flex-shrink:0;justify-content:flex-end;display:flex}.sidebar-nsd[data-v-89b5d511]{flex-direction:column;gap:.5rem;display:flex}.sidebar-nsd__header[data-v-89b5d511]{justify-content:space-between;align-items:center;display:flex}.sidebar-nsd__title[data-v-89b5d511]{font-size:.875rem;font-weight:600}`)),document.head.appendChild(e)}}catch(e){console.error(`vite-plugin-css-injected-by-js`,e)}})();import { Bt as e, Ct as t, Dt as n, Et as r, Ft as i, Gt as a, Ht as o, It as s, Jt as c, Kt as l, Lt as u, Mt as d, O as f, Ot as p, Qt as m, Rt as h, St as g, Tt as _, Ut as v, Vt as y, Wt as b, Xt as x, Yt as S, bt as C, jt as w, kt as T, lt as E, mt as D, ot as O, qt as k, t as A, ut as ee, vt as j, xt as M, yt as N, zt as P } from "./main-BdBili5P.js";
-import { C as te, a as F, c as I, i as L, l as R, o as z, r as ne, s as re, t as ie, w as ae } from "./query-nsd-metadata-DPFLr3hB.js";
+(function(){try{if(typeof document<`u`){var e=document.createElement(`style`);e.appendChild(document.createTextNode(`.nsd-table__cell[data-v-5ac9989c]{vertical-align:middle;text-align:left;overflow-wrap:anywhere;word-break:break-word;white-space:normal;font-weight:400}.nsd-table__thead th[data-v-5ac9989c]{white-space:nowrap;text-overflow:ellipsis;word-break:normal;overflow-wrap:normal;background:0 0;overflow:hidden}.nsd-table[data-v-5ac9989c] svg{width:1.25rem;height:1.25rem;display:block}.nsd-table__warning[data-v-5ac9989c],.nsd-table__nsdoc-status[data-v-5ac9989c]{cursor:help;display:inline-flex}.fileupload__dropzone--over[data-v-11af98d8]{border-color:oklch(var(--p));background-color:oklch(var(--p) / .05)}.fileupload__dropzone--disabled[data-v-11af98d8]{opacity:.6;cursor:not-allowed;pointer-events:none}.fileupload--scrollable[data-v-11af98d8]{flex-direction:column;gap:1rem;min-height:0;display:flex}.fileupload--scrollable .fileupload__dropzone[data-v-11af98d8]{flex-shrink:0;min-height:4rem;padding:.5rem}.fileupload__selection--scrollable[data-v-11af98d8]{flex-direction:column;flex:1;min-height:0;display:flex;position:relative}.fileupload__files--scrollable[data-v-11af98d8]{flex-direction:column;flex:1;min-height:0;display:flex;overflow-y:auto}.fileupload__files--scrollable>div[data-v-11af98d8]{flex-shrink:0}.fileupload__selection--scrollable.has-more-below[data-v-11af98d8]:after{content:"";pointer-events:none;background:linear-gradient(#0000,#00000024);height:8px;position:absolute;bottom:0;left:0;right:0}.import-nsd-dialog[data-v-5e87dae5]{flex-direction:column;width:min(860px,92vw);max-width:none;height:min(90dvh,720px);max-height:90dvh;display:flex;overflow:hidden}.import-nsd-dialog__close[data-v-5e87dae5]{position:absolute;top:.5rem;right:.5rem}.import-nsd-dialog__body[data-v-5e87dae5]{flex:1;grid-template-rows:minmax(0,3fr) minmax(0,2fr) auto;gap:1rem;min-height:0;display:grid;overflow:hidden}.import-nsd-dialog__body[data-v-5e87dae5]>.import-nsd-dialog__file-input{min-height:0}.import-nsd-dialog__tableArea[data-v-5e87dae5]{flex-direction:column;min-height:0;display:flex}.import-nsd-dialog__tableArea>.nsd-table[data-v-5e87dae5]{min-height:0;overflow:auto}.import-nsd-dialog__tableArea[data-v-5e87dae5]{position:relative}.import-nsd-dialog__tableArea.has-more-below[data-v-5e87dae5]:after{content:"";pointer-events:none;background:linear-gradient(#0000,#00000024);height:8px;position:absolute;bottom:0;left:0;right:0}.import-nsd-dialog__messages[data-v-5e87dae5]{min-height:1.25rem;max-height:4rem;overflow-y:auto}.import-nsd-dialog__footer[data-v-5e87dae5]{flex-shrink:0;justify-content:flex-end;display:flex}.sidebar-nsd[data-v-89b5d511]{flex-direction:column;gap:.5rem;display:flex}.sidebar-nsd__header[data-v-89b5d511]{justify-content:space-between;align-items:center;display:flex}.sidebar-nsd__title[data-v-89b5d511]{font-size:.875rem;font-weight:600}`)),document.head.appendChild(e)}}catch(e){console.error(`vite-plugin-css-injected-by-js`,e)}})();import { $t as e, Bt as t, Ct as n, Dt as r, Et as i, Gt as a, Ht as o, It as s, Jt as c, Kt as l, Lt as u, Mt as d, O as f, Ot as p, Rt as m, St as h, Tt as g, Ut as _, Vt as v, Wt as y, Xt as b, Yt as x, Zt as S, bt as C, jt as w, kt as T, lt as E, mt as D, ot as O, qt as k, t as A, ut as ee, vt as j, xt as M, yt as N, zt as te } from "./main-D7Z6YwWY.js";
+import { C as ne, a as P, c as F, i as I, l as L, o as R, r as re, s as ie, t as ae, w as oe } from "./query-nsd-metadata-o_vO84BF.js";
 //#region src/nsd/icons/upload-icon.vue
-var oe = {}, se = {
+var se = {}, ce = {
 	xmlns: "http://www.w3.org/2000/svg",
 	width: "16",
 	height: "16",
@@ -13,15 +13,15 @@ var oe = {}, se = {
 	"stroke-linejoin": "round",
 	class: "lucide lucide-file-input-icon lucide-file-input"
 };
-function ce(e, n) {
-	return w(), t("svg", se, [...n[0] ||= [
+function le(e, t) {
+	return w(), n("svg", ce, [...t[0] ||= [
 		C("path", { d: "M4 11V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.706.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-1" }, null, -1),
 		C("path", { d: "M14 2v5a1 1 0 0 0 1 1h5" }, null, -1),
 		C("path", { d: "M2 15h10" }, null, -1),
 		C("path", { d: "m9 18 3-3-3-3" }, null, -1)
 	]]);
 }
-var le = /* @__PURE__ */ E(oe, [["render", ce]]), ue = {}, de = {
+var ue = /* @__PURE__ */ E(se, [["render", le]]), de = {}, fe = {
 	xmlns: "http://www.w3.org/2000/svg",
 	viewBox: "0 0 24 24",
 	fill: "none",
@@ -32,10 +32,10 @@ var le = /* @__PURE__ */ E(oe, [["render", ce]]), ue = {}, de = {
 	class: "lucide lucide-file",
 	role: "img"
 };
-function fe(e, n) {
-	return w(), t("svg", de, [...n[0] ||= [C("path", { d: "M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" }, null, -1), C("path", { d: "M14 2v5a1 1 0 0 0 1 1h5" }, null, -1)]]);
+function pe(e, t) {
+	return w(), n("svg", fe, [...t[0] ||= [C("path", { d: "M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" }, null, -1), C("path", { d: "M14 2v5a1 1 0 0 0 1 1h5" }, null, -1)]]);
 }
-var pe = /* @__PURE__ */ E(ue, [["render", fe]]), me = {}, he = {
+var me = /* @__PURE__ */ E(de, [["render", pe]]), he = {}, ge = {
 	xmlns: "http://www.w3.org/2000/svg",
 	viewBox: "0 0 24 24",
 	fill: "none",
@@ -46,70 +46,70 @@ var pe = /* @__PURE__ */ E(ue, [["render", fe]]), me = {}, he = {
 	class: "lucide lucide-file-x",
 	role: "img"
 };
-function ge(e, n) {
-	return w(), t("svg", he, [...n[0] ||= [
+function _e(e, t) {
+	return w(), n("svg", ge, [...t[0] ||= [
 		C("path", { d: "M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" }, null, -1),
 		C("path", { d: "M14 2v5a1 1 0 0 0 1 1h5" }, null, -1),
 		C("path", { d: "m14.5 12.5-5 5" }, null, -1),
 		C("path", { d: "m9.5 12.5 5 5" }, null, -1)
 	]]);
 }
-var _e = /* @__PURE__ */ E(me, [["render", ge]]), ve = {}, ye = {
+var ve = /* @__PURE__ */ E(he, [["render", _e]]), ye = {}, be = {
 	xmlns: "http://www.w3.org/2000/svg",
 	viewBox: "0 0 24 24",
 	fill: "currentColor",
 	class: "size-6"
 };
-function be(e, n) {
-	return w(), t("svg", ye, [...n[0] ||= [C("path", {
+function xe(e, t) {
+	return w(), n("svg", be, [...t[0] ||= [C("path", {
 		"fill-rule": "evenodd",
 		d: "M9.401 3.003c1.155-2 4.043-2 5.197 0l7.355 12.748c1.154 2-.29 4.5-2.599 4.5H4.645c-2.309 0-3.752-2.5-2.598-4.5L9.4 3.003ZM12 8.25a.75.75 0 0 1 .75.75v3.75a.75.75 0 0 1-1.5 0V9a.75.75 0 0 1 .75-.75Zm0 8.25a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Z",
 		"clip-rule": "evenodd"
 	}, null, -1)]]);
 }
-var xe = /* @__PURE__ */ E(ve, [["render", be]]), Se = {}, Ce = {
+var Se = /* @__PURE__ */ E(ye, [["render", xe]]), Ce = {}, we = {
 	width: "20",
 	height: "20",
 	viewBox: "0 0 24 24"
 };
-function we(e, n) {
-	return w(), t("svg", Ce, [...n[0] ||= [C("path", {
+function Te(e, t) {
+	return w(), n("svg", we, [...t[0] ||= [C("path", {
 		fill: "currentColor",
 		d: "M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14.5L6.5 12 7.91 10.59 11 13.67l5.59-5.59L18 9.5 11 16.5z"
 	}, null, -1)]]);
 }
-var Te = /* @__PURE__ */ E(Se, [["render", we]]), Ee = { class: "nsd-table text-sm w-full min-w-0" }, De = { class: "border-base-300 rounded-box bg-base-100 overflow-hidden" }, Oe = { class: "table w-full table-fixed" }, ke = {
+var Ee = /* @__PURE__ */ E(Ce, [["render", Te]]), De = { class: "nsd-table text-sm w-full min-w-0" }, Oe = { class: "border-base-300 rounded-box bg-base-100 overflow-hidden" }, ke = { class: "table w-full table-fixed" }, Ae = {
 	key: 0,
 	class: "w-2/12"
-}, Ae = { class: "nsd-table__thead" }, je = {
+}, je = { class: "nsd-table__thead" }, Me = {
 	key: 0,
 	class: "nsd-table__cell p-3.5 font-semibold text-center truncate",
 	title: "Dependency"
-}, Me = { class: "nsd-table__cell p-3.5" }, Ne = { class: "flex items-center gap-3 min-w-0" }, Pe = ["title"], Fe = {
+}, Ne = { class: "nsd-table__cell p-3.5" }, Pe = { class: "flex items-center gap-3 min-w-0" }, Fe = ["title"], Ie = {
 	key: 0,
 	class: "badge badge-primary badge-sm font-semibold whitespace-nowrap"
-}, Ie = {
+}, Le = {
 	class: "nsd-table__warning text-warning",
 	tabindex: "0"
-}, Le = {
+}, Re = {
 	key: 2,
 	class: "badge badge-warning badge-sm font-semibold whitespace-nowrap"
-}, Re = {
+}, ze = {
 	class: "nsd-table__nsdoc-status",
 	tabindex: "0"
-}, ze = { class: "nsd-table__cell p-3.5" }, Be = ["title"], Ve = {
+}, Be = { class: "nsd-table__cell p-3.5" }, Ve = ["title"], He = {
 	key: 0,
 	class: "nsd-table__cell p-3.5 text-center"
-}, He = { class: "inline-flex items-center justify-center" }, Ue = {
+}, Ue = { class: "inline-flex items-center justify-center" }, We = {
 	key: 0,
 	title: "Dependencies satisfied"
-}, We = {
+}, Ge = {
 	class: "nsd-table__warning text-warning",
 	tabindex: "0"
-}, Ge = {
+}, Ke = {
 	key: 2,
 	class: "text-base-content/60"
-}, Ke = { key: 0 }, qe = ["colspan"], Je = /* @__PURE__ */ E(/* @__PURE__ */ r({
+}, qe = { key: 0 }, Je = ["colspan"], Ye = /* @__PURE__ */ E(/* @__PURE__ */ i({
 	__name: "nsd-table",
 	props: {
 		rows: { default: () => [] },
@@ -127,86 +127,86 @@ var Te = /* @__PURE__ */ E(Se, [["render", we]]), Ee = { class: "nsd-table text-
 		},
 		emptyText: { default: "No files selected." }
 	},
-	setup(e) {
-		let n = e, r = N(() => n.showDependencyColumn ? 3 : 2), i = N(() => !!n.emptyText && n.rows.length === 0);
-		function a(e) {
+	setup(t) {
+		let r = t, i = N(() => r.showDependencyColumn ? 3 : 2), a = N(() => !!r.emptyText && r.rows.length === 0);
+		function o(e) {
 			return e.missingDependencyFileName ? `Missing dependency: ${e.missingDependencyFileName} — import this NSD file to resolve` : "Missing dependency — import the required NSD file to resolve";
 		}
-		function o(e) {
+		function s(e) {
 			return e.nsdocStatus === "matched" && e.nsdocFileName ? `NSDoc file: ${e.nsdocFileName}` : "No matching NSDoc loaded";
 		}
-		return (e, s) => (w(), t("div", Ee, [C("div", De, [C("table", Oe, [
+		return (t, c) => (w(), n("div", De, [C("div", Oe, [C("table", ke, [
 			C("colgroup", null, [
-				C("col", { class: x(n.showDependencyColumn ? "w-6/12" : "w-8/12") }, null, 2),
-				C("col", { class: x((n.showDependencyColumn, "w-4/12")) }, null, 2),
-				n.showDependencyColumn ? (w(), t("col", ke)) : g("", !0)
+				C("col", { class: S(r.showDependencyColumn ? "w-6/12" : "w-8/12") }, null, 2),
+				C("col", { class: S((r.showDependencyColumn, "w-4/12")) }, null, 2),
+				r.showDependencyColumn ? (w(), n("col", Ae)) : h("", !0)
 			]),
-			C("thead", Ae, [C("tr", null, [
-				s[0] ||= C("th", {
+			C("thead", je, [C("tr", null, [
+				c[0] ||= C("th", {
 					class: "nsd-table__cell p-3.5 font-semibold truncate",
 					title: "File"
 				}, "File", -1),
-				s[1] ||= C("th", {
+				c[1] ||= C("th", {
 					class: "nsd-table__cell p-3.5 font-semibold truncate",
 					title: "Version/Revision/Release"
 				}, " Version/Revision/Release ", -1),
-				n.showDependencyColumn ? (w(), t("th", je, " Dependency ")) : g("", !0)
+				r.showDependencyColumn ? (w(), n("th", Me, " Dependency ")) : h("", !0)
 			])]),
-			C("tbody", null, [(w(!0), t(j, null, d(n.rows, (e) => (w(), t("tr", { key: e.fileName }, [
-				C("td", Me, [C("div", Ne, [
+			C("tbody", null, [(w(!0), n(j, null, d(r.rows, (t) => (w(), n("tr", { key: t.fileName }, [
+				C("td", Ne, [C("div", Pe, [
 					C("span", {
 						class: "block min-w-0 truncate",
-						title: e.fileName
-					}, m(e.fileName), 9, Pe),
-					e.isNsdoc ? (w(), t("span", Fe, " NSDoc ")) : g("", !0),
-					n.showNsdocStatus && e.isNsdoc && e.nsdocStatus === "unmatched" ? (w(), M(S(O), {
+						title: t.fileName
+					}, e(t.fileName), 9, Fe),
+					t.isNsdoc ? (w(), n("span", Ie, " NSDoc ")) : h("", !0),
+					r.showNsdocStatus && t.isNsdoc && t.nsdocStatus === "unmatched" ? (w(), M(b(O), {
 						key: 1,
 						content: "This NSDoc does not match a loaded NSD"
 					}, {
-						default: u(() => [C("span", Ie, [_(xe, { "aria-label": "Unmatched NSDoc" })])]),
+						default: m(() => [C("span", Le, [g(Se, { "aria-label": "Unmatched NSDoc" })])]),
 						_: 1
-					})) : g("", !0),
-					n.showExtensionLabel && e.isExtension ? (w(), t("span", Le, " Extension ")) : g("", !0),
-					n.showNsdocStatus && !e.isNsdoc && (e.nsdocStatus === "matched" || e.nsdocStatus === "missing") ? (w(), M(S(O), {
+					})) : h("", !0),
+					r.showExtensionLabel && t.isExtension ? (w(), n("span", Re, " Extension ")) : h("", !0),
+					r.showNsdocStatus && !t.isNsdoc && (t.nsdocStatus === "matched" || t.nsdocStatus === "missing") ? (w(), M(b(O), {
 						key: 3,
-						content: o(e)
+						content: s(t)
 					}, {
-						default: u(() => [C("span", Re, [e.nsdocStatus === "matched" ? (w(), M(pe, {
+						default: m(() => [C("span", ze, [t.nsdocStatus === "matched" ? (w(), M(me, {
 							key: 0,
 							class: "text-primary",
 							"aria-label": "NSDoc linked"
-						})) : (w(), M(_e, {
+						})) : (w(), M(ve, {
 							key: 1,
 							class: "text-base-content/40",
 							"aria-label": "No matching NSDoc loaded"
 						}))])]),
 						_: 2
-					}, 1032, ["content"])) : g("", !0)
+					}, 1032, ["content"])) : h("", !0)
 				])]),
-				C("td", ze, [C("span", {
+				C("td", Be, [C("span", {
 					class: "block min-w-0 truncate",
-					title: e.versionRevisionRelease
-				}, m(e.versionRevisionRelease), 9, Be)]),
-				n.showDependencyColumn ? (w(), t("td", Ve, [C("div", He, [e.dependencyStatus === "ok" ? (w(), t("span", Ue, [_(Te, { "aria-label": "Dependencies satisfied" })])) : e.dependencyStatus === "missing" ? (w(), M(S(O), {
+					title: t.versionRevisionRelease
+				}, e(t.versionRevisionRelease), 9, Ve)]),
+				r.showDependencyColumn ? (w(), n("td", He, [C("div", Ue, [t.dependencyStatus === "ok" ? (w(), n("span", We, [g(Ee, { "aria-label": "Dependencies satisfied" })])) : t.dependencyStatus === "missing" ? (w(), M(b(O), {
 					key: 1,
-					content: a(e)
+					content: o(t)
 				}, {
-					default: u(() => [C("span", We, [_(xe, { "aria-label": "Missing Dependency" })])]),
+					default: m(() => [C("span", Ge, [g(Se, { "aria-label": "Missing Dependency" })])]),
 					_: 1
-				}, 8, ["content"])) : (w(), t("span", Ge, "—"))])])) : g("", !0)
-			]))), 128)), i.value ? (w(), t("tr", Ke, [C("td", {
-				colspan: r.value,
+				}, 8, ["content"])) : (w(), n("span", Ke, "—"))])])) : h("", !0)
+			]))), 128)), a.value ? (w(), n("tr", qe, [C("td", {
+				colspan: i.value,
 				class: "p-3.5 text-base-content/60"
-			}, m(n.emptyText), 9, qe)])) : g("", !0)])
+			}, e(r.emptyText), 9, Je)])) : h("", !0)])
 		])])]));
 	}
 }), [["__scopeId", "data-v-5ac9989c"]]);
 //#endregion
 //#region node_modules/.pnpm/@vueuse+shared@14.2.1_vue@3.5.32_typescript@5.8.3_/node_modules/@vueuse/shared/dist/index.js
-function B(t, n) {
-	return e() ? (o(t, n), !0) : !1;
+function z(e, t) {
+	return v() ? (_(e, t), !0) : !1;
 }
-function Ye() {
+function Xe() {
 	let e = /* @__PURE__ */ new Set(), t = (t) => {
 		e.delete(t);
 	};
@@ -214,7 +214,7 @@ function Ye() {
 		on: (n) => {
 			e.add(n);
 			let r = () => t(n);
-			return B(r), { off: r };
+			return z(r), { off: r };
 		},
 		off: t,
 		trigger: (...t) => Promise.all(Array.from(e).map((e) => e(...t))),
@@ -223,10 +223,10 @@ function Ye() {
 		}
 	};
 }
-var V = typeof window < "u" && typeof document < "u";
+var B = typeof window < "u" && typeof document < "u";
 typeof WorkerGlobalScope < "u" && globalThis instanceof WorkerGlobalScope;
-var Xe = (e) => e != null, Ze = Object.prototype.toString, Qe = (e) => Ze.call(e) === "[object Object]", H = () => {}, $e = (e, t) => Object.prototype.hasOwnProperty.call(e, t);
-function et(e, t) {
+var Ze = (e) => e != null, Qe = Object.prototype.toString, $e = (e) => Qe.call(e) === "[object Object]", V = () => {}, et = (e, t) => Object.prototype.hasOwnProperty.call(e, t);
+function tt(e, t) {
 	function n(...n) {
 		return new Promise((r, i) => {
 			Promise.resolve(e(() => t.apply(this, n), {
@@ -238,89 +238,89 @@ function et(e, t) {
 	}
 	return n;
 }
-function tt(e, t = {}) {
-	let n, r, i = H, a = (e) => {
-		clearTimeout(e), i(), i = H;
+function nt(e, t = {}) {
+	let n, r, i = V, a = (e) => {
+		clearTimeout(e), i(), i = V;
 	}, o;
 	return (s) => {
-		let l = c(e), u = c(t.maxWait);
-		return n && a(n), l <= 0 || u !== void 0 && u <= 0 ? (r &&= (a(r), void 0), Promise.resolve(s())) : new Promise((e, c) => {
-			i = t.rejectOnCancel ? c : e, o = s, u && !r && (r = setTimeout(() => {
+		let c = x(e), l = x(t.maxWait);
+		return n && a(n), c <= 0 || l !== void 0 && l <= 0 ? (r &&= (a(r), void 0), Promise.resolve(s())) : new Promise((e, u) => {
+			i = t.rejectOnCancel ? u : e, o = s, l && !r && (r = setTimeout(() => {
 				n && a(n), r = void 0, e(o());
-			}, u)), n = setTimeout(() => {
+			}, l)), n = setTimeout(() => {
 				r && a(r), r = void 0, e(s());
-			}, l);
+			}, c);
 		});
 	};
 }
-function nt(...e) {
-	let t = 0, n, r = !0, i = H, a, o, s, l, u;
-	!y(e[0]) && typeof e[0] == "object" ? {delay: o, trailing: s = !0, leading: l = !0, rejectOnCancel: u = !1} = e[0] : [o, s = !0, l = !0, u = !1] = e;
+function rt(...e) {
+	let t = 0, n, r = !0, i = V, a, s, c, l, u;
+	!o(e[0]) && typeof e[0] == "object" ? {delay: s, trailing: c = !0, leading: l = !0, rejectOnCancel: u = !1} = e[0] : [s, c = !0, l = !0, u = !1] = e;
 	let d = () => {
-		n && (clearTimeout(n), n = void 0, i(), i = H);
+		n && (clearTimeout(n), n = void 0, i(), i = V);
 	};
 	return (e) => {
-		let f = c(o), p = Date.now() - t, m = () => a = e();
-		return d(), f <= 0 ? (t = Date.now(), m()) : (p > f ? (t = Date.now(), (l || !r) && m()) : s && (a = new Promise((e, a) => {
+		let o = x(s), f = Date.now() - t, p = () => a = e();
+		return d(), o <= 0 ? (t = Date.now(), p()) : (f > o ? (t = Date.now(), (l || !r) && p()) : c && (a = new Promise((e, a) => {
 			i = u ? a : e, n = setTimeout(() => {
-				t = Date.now(), r = !0, e(m()), d();
-			}, Math.max(0, f - p));
-		})), !l && !n && (n = setTimeout(() => r = !0, f)), r = !1, a);
+				t = Date.now(), r = !0, e(p()), d();
+			}, Math.max(0, o - f));
+		})), !l && !n && (n = setTimeout(() => r = !0, o)), r = !1, a);
 	};
 }
-function U(e, t = !1, n = "Timeout") {
+function H(e, t = !1, n = "Timeout") {
 	return new Promise((r, i) => {
 		setTimeout(t ? () => i(n) : r, e);
 	});
 }
-function W(e) {
+function U(e) {
 	return Array.isArray(e) ? e : [e];
 }
-function rt(e) {
-	return e || n();
+function it(e) {
+	return e || r();
 }
-function it(e, t = 200, n = {}) {
-	return et(tt(t, n), e);
+function at(e, t = 200, n = {}) {
+	return tt(nt(t, n), e);
 }
-function at(e, t = 200, n = !1, r = !0, i = !1) {
-	return et(nt(t, n, r, i), e);
+function ot(e, t = 200, n = !1, r = !0, i = !1) {
+	return tt(rt(t, n, r, i), e);
 }
-function ot(e, t = !0, n) {
-	rt(n) ? T(e, n) : t ? e() : p(e);
+function st(e, t = !0, n) {
+	it(n) ? T(e, n) : t ? e() : p(e);
 }
-function G(e, t = !1) {
-	function n(n, { flush: r = "sync", deep: a = !1, timeout: o, throwOnTimeout: s } = {}) {
-		let l = null, u = [new Promise((o) => {
-			l = i(e, (e) => {
-				n(e) !== t && (l ? l() : p(() => l?.()), o(e));
+function W(e, t = !1) {
+	function n(n, { flush: r = "sync", deep: i = !1, timeout: a, throwOnTimeout: o } = {}) {
+		let c = null, l = [new Promise((a) => {
+			c = s(e, (e) => {
+				n(e) !== t && (c ? c() : p(() => c?.()), a(e));
 			}, {
 				flush: r,
-				deep: a,
+				deep: i,
 				immediate: !0
 			});
 		})];
-		return o != null && u.push(U(o, s).then(() => c(e)).finally(() => l?.())), Promise.race(u);
+		return a != null && l.push(H(a, o).then(() => x(e)).finally(() => c?.())), Promise.race(l);
 	}
-	function r(r, a) {
-		if (!y(r)) return n((e) => e === r, a);
-		let { flush: o = "sync", deep: s = !1, timeout: l, throwOnTimeout: u } = a ?? {}, d = null, f = [new Promise((n) => {
-			d = i([e, r], ([e, r]) => {
+	function r(r, i) {
+		if (!o(r)) return n((e) => e === r, i);
+		let { flush: a = "sync", deep: c = !1, timeout: l, throwOnTimeout: u } = i ?? {}, d = null, f = [new Promise((n) => {
+			d = s([e, r], ([e, r]) => {
 				t !== (e === r) && (d ? d() : p(() => d?.()), n(e));
 			}, {
-				flush: o,
-				deep: s,
+				flush: a,
+				deep: c,
 				immediate: !0
 			});
 		})];
-		return l != null && f.push(U(l, u).then(() => c(e)).finally(() => (d?.(), c(e)))), Promise.race(f);
+		return l != null && f.push(H(l, u).then(() => x(e)).finally(() => (d?.(), x(e)))), Promise.race(f);
 	}
-	function a(e) {
+	function i(e) {
 		return n((e) => !!e, e);
 	}
-	function o(e) {
+	function a(e) {
 		return r(null, e);
 	}
-	function s(e) {
+	function c(e) {
 		return r(void 0, e);
 	}
 	function l(e) {
@@ -329,7 +329,7 @@ function G(e, t = !1) {
 	function u(e, t) {
 		return n((t) => {
 			let n = Array.from(t);
-			return n.includes(e) || n.includes(c(e));
+			return n.includes(e) || n.includes(x(e));
 		}, t);
 	}
 	function d(e) {
@@ -339,163 +339,163 @@ function G(e, t = !1) {
 		let r = -1;
 		return n(() => (r += 1, r >= e), t);
 	}
-	return Array.isArray(c(e)) ? {
+	return Array.isArray(x(e)) ? {
 		toMatch: n,
 		toContains: u,
 		changed: d,
 		changedTimes: f,
 		get not() {
-			return G(e, !t);
+			return W(e, !t);
 		}
 	} : {
 		toMatch: n,
 		toBe: r,
-		toBeTruthy: a,
-		toBeNull: o,
+		toBeTruthy: i,
+		toBeNull: a,
 		toBeNaN: l,
-		toBeUndefined: s,
+		toBeUndefined: c,
 		changed: d,
 		changedTimes: f,
 		get not() {
-			return G(e, !t);
+			return W(e, !t);
 		}
 	};
 }
-function st(e) {
-	return G(e);
+function ct(e) {
+	return W(e);
 }
-function ct(e, t, n) {
-	return i(e, t, {
+function lt(e, t, n) {
+	return s(e, t, {
 		...n,
 		immediate: !0
 	});
 }
 //#endregion
 //#region node_modules/.pnpm/@vueuse+core@14.2.1_vue@3.5.32_typescript@5.8.3_/node_modules/@vueuse/core/dist/index.js
-function lt(e, t, n) {
+function ut(e, t, n) {
 	let r;
-	r = y(n) ? { evaluating: n } : n || {};
-	let { lazy: i = !1, flush: o = "sync", evaluating: c = void 0, shallow: u = !0, onError: d = globalThis.reportError ?? H } = r, f = l(!i), p = u ? l(t) : a(t), m = 0;
-	return s(async (t) => {
+	r = o(n) ? { evaluating: n } : n || {};
+	let { lazy: i = !1, flush: a = "sync", evaluating: s = void 0, shallow: c = !0, onError: d = globalThis.reportError ?? V } = r, f = k(!i), p = c ? k(t) : l(t), m = 0;
+	return u(async (t) => {
 		if (!f.value) return;
 		m++;
 		let n = m, r = !1;
-		c && Promise.resolve().then(() => {
-			c.value = !0;
+		s && Promise.resolve().then(() => {
+			s.value = !0;
 		});
 		try {
 			let i = await e((e) => {
 				t(() => {
-					c && (c.value = !1), r || e();
+					s && (s.value = !1), r || e();
 				});
 			});
 			n === m && (p.value = i);
 		} catch (e) {
 			d(e);
 		} finally {
-			c && n === m && (c.value = !1), r = !0;
+			s && n === m && (s.value = !1), r = !0;
 		}
-	}, { flush: o }), i ? N(() => (f.value = !0, p.value)) : p;
+	}, { flush: a }), i ? N(() => (f.value = !0, p.value)) : p;
 }
-var K = V ? window : void 0, ut = V ? window.document : void 0;
-V && window.navigator, V && window.location;
-function q(e) {
-	let t = c(e);
+var G = B ? window : void 0, dt = B ? window.document : void 0;
+B && window.navigator, B && window.location;
+function K(e) {
+	let t = x(e);
 	return t?.$el ?? t;
 }
-function J(...e) {
+function q(...e) {
 	let t = (e, t, n, r) => (e.addEventListener(t, n, r), () => e.removeEventListener(t, n, r)), n = N(() => {
-		let t = W(c(e[0])).filter((e) => e != null);
+		let t = U(x(e[0])).filter((e) => e != null);
 		return t.every((e) => typeof e != "string") ? t : void 0;
 	});
-	return ct(() => [
-		n.value?.map((e) => q(e)) ?? [K].filter((e) => e != null),
-		W(c(n.value ? e[1] : e[0])),
-		W(S(n.value ? e[2] : e[1])),
-		c(n.value ? e[3] : e[2])
+	return lt(() => [
+		n.value?.map((e) => K(e)) ?? [G].filter((e) => e != null),
+		U(x(n.value ? e[1] : e[0])),
+		U(b(n.value ? e[2] : e[1])),
+		x(n.value ? e[3] : e[2])
 	], ([e, n, r, i], a, o) => {
 		if (!e?.length || !n?.length || !r?.length) return;
-		let s = Qe(i) ? { ...i } : i, c = e.flatMap((e) => n.flatMap((n) => r.map((r) => t(e, n, r, s))));
+		let s = $e(i) ? { ...i } : i, c = e.flatMap((e) => n.flatMap((n) => r.map((r) => t(e, n, r, s))));
 		o(() => {
 			c.forEach((e) => e());
 		});
 	}, { flush: "post" });
 }
-function dt() {
-	let e = l(!1), t = n();
+function ft() {
+	let e = k(!1), t = r();
 	return t && T(() => {
 		e.value = !0;
 	}, t), e;
 }
 /* @__NO_SIDE_EFFECTS__ */
-function ft(e) {
-	let t = dt();
+function pt(e) {
+	let t = ft();
 	return N(() => (t.value, !!e()));
 }
-function pt(e, t, n = {}) {
-	let { window: r = K, ...a } = n, o, s = /* @__PURE__ */ ft(() => r && "MutationObserver" in r), l = () => {
-		o &&= (o.disconnect(), void 0);
-	}, u = i(N(() => {
-		let t = W(c(e)).map(q).filter(Xe);
+function mt(e, t, n = {}) {
+	let { window: r = G, ...i } = n, a, o = /* @__PURE__ */ pt(() => r && "MutationObserver" in r), c = () => {
+		a &&= (a.disconnect(), void 0);
+	}, l = s(N(() => {
+		let t = U(x(e)).map(K).filter(Ze);
 		return new Set(t);
 	}), (e) => {
-		l(), s.value && e.size && (o = new MutationObserver(t), e.forEach((e) => o.observe(e, a)));
+		c(), o.value && e.size && (a = new MutationObserver(t), e.forEach((e) => a.observe(e, i)));
 	}, {
 		immediate: !0,
 		flush: "post"
-	}), d = () => o?.takeRecords(), f = () => {
-		u(), l();
+	}), u = () => a?.takeRecords(), d = () => {
+		l(), c();
 	};
-	return B(f), {
-		isSupported: s,
-		stop: f,
-		takeRecords: d
+	return z(d), {
+		isSupported: o,
+		stop: d,
+		takeRecords: u
 	};
 }
-function mt(e, t, n) {
-	let { immediate: r = !0, delay: i = 0, onError: o = globalThis.reportError ?? H, onSuccess: s = H, resetOnExecute: u = !0, shallow: d = !0, throwError: f } = n ?? {}, p = d ? l(t) : a(t), m = l(!1), h = l(!1), g = l(void 0), _ = 0;
-	async function v(n = 0, ...r) {
-		let i = _ += 1;
-		u && (p.value = c(t)), g.value = void 0, m.value = !1, h.value = !0, n > 0 && await U(n);
-		let a = typeof e == "function" ? e(...r) : e;
+function ht(e, t, n) {
+	let { immediate: r = !0, delay: i = 0, onError: a = globalThis.reportError ?? V, onSuccess: o = V, resetOnExecute: s = !0, shallow: c = !0, throwError: u } = n ?? {}, d = c ? k(t) : l(t), f = k(!1), p = k(!1), m = k(void 0), h = 0;
+	async function g(n = 0, ...r) {
+		let i = h += 1;
+		s && (d.value = x(t)), m.value = void 0, f.value = !1, p.value = !0, n > 0 && await H(n);
+		let c = typeof e == "function" ? e(...r) : e;
 		try {
-			let e = await a;
-			return i === _ && (p.value = e, m.value = !0), s(e), e;
+			let e = await c;
+			return i === h && (d.value = e, f.value = !0), o(e), e;
 		} catch (e) {
-			if (i === _ && (g.value = e), o(e), f) throw e;
+			if (i === h && (m.value = e), a(e), u) throw e;
 		} finally {
-			i === _ && (h.value = !1);
+			i === h && (p.value = !1);
 		}
 	}
-	r && v(i);
-	let y = {
-		state: p,
-		isReady: m,
-		isLoading: h,
-		error: g,
-		execute: v,
-		executeImmediate: (...e) => v(0, ...e)
+	r && g(i);
+	let _ = {
+		state: d,
+		isReady: f,
+		isLoading: p,
+		error: m,
+		execute: g,
+		executeImmediate: (...e) => g(0, ...e)
 	};
-	function b() {
+	function v() {
 		return new Promise((e, t) => {
-			st(h).toBe(!1).then(() => e(y)).catch(t);
+			ct(p).toBe(!1).then(() => e(_)).catch(t);
 		});
 	}
 	return {
-		...y,
+		..._,
 		then(e, t) {
-			return b().then(e, t);
+			return v().then(e, t);
 		}
 	};
 }
-function ht(e, t = {}) {
-	let n = l(!1), r = l(null), i = 0, a = !0;
-	if (V) {
+function gt(e, t = {}) {
+	let n = k(!1), r = k(null), i = 0, a = !0;
+	if (B) {
 		let o = typeof t == "function" ? { onDrop: t } : t, s = o.multiple ?? !0, c = o.preventDefaultForUnhandled ?? !1, l = (e) => {
 			let t = Array.from(e.dataTransfer?.files ?? []);
 			return t.length === 0 ? null : s ? t : [t[0]];
 		}, u = (e) => {
-			let t = S(o.dataTypes);
+			let t = b(o.dataTypes);
 			return typeof t == "function" ? t(e) : t?.length ? e.length === 0 ? !1 : e.every((e) => t.some((t) => e.includes(t))) : !0;
 		}, d = (e) => {
 			if (o.checkValidity) return o.checkValidity(e);
@@ -530,207 +530,207 @@ function ht(e, t = {}) {
 					break;
 			}
 		};
-		J(e, "dragenter", (e) => p(e, "enter")), J(e, "dragover", (e) => p(e, "over")), J(e, "dragleave", (e) => p(e, "leave")), J(e, "drop", (e) => p(e, "drop"));
+		q(e, "dragenter", (e) => p(e, "enter")), q(e, "dragover", (e) => p(e, "over")), q(e, "dragleave", (e) => p(e, "leave")), q(e, "drop", (e) => p(e, "drop"));
 	}
 	return {
 		files: r,
 		isOverDropZone: n
 	};
 }
-function gt(e, t, n = {}) {
-	let { window: r = K, ...a } = n, o, s = /* @__PURE__ */ ft(() => r && "ResizeObserver" in r), l = () => {
-		o &&= (o.disconnect(), void 0);
-	}, u = i(N(() => {
-		let t = c(e);
-		return Array.isArray(t) ? t.map((e) => q(e)) : [q(t)];
+function _t(e, t, n = {}) {
+	let { window: r = G, ...i } = n, a, o = /* @__PURE__ */ pt(() => r && "ResizeObserver" in r), c = () => {
+		a &&= (a.disconnect(), void 0);
+	}, l = s(N(() => {
+		let t = x(e);
+		return Array.isArray(t) ? t.map((e) => K(e)) : [K(t)];
 	}), (e) => {
-		if (l(), s.value && r) {
-			o = new ResizeObserver(t);
-			for (let t of e) t && o.observe(t, a);
+		if (c(), o.value && r) {
+			a = new ResizeObserver(t);
+			for (let t of e) t && a.observe(t, i);
 		}
 	}, {
 		immediate: !0,
 		flush: "post"
-	}), d = () => {
-		l(), u();
+	}), u = () => {
+		c(), l();
 	};
-	return B(d), {
-		isSupported: s,
-		stop: d
+	return z(u), {
+		isSupported: o,
+		stop: u
 	};
 }
-var _t = {
+var vt = {
 	multiple: !0,
 	accept: "*",
 	reset: !1,
 	directory: !1
 };
-function vt(e) {
+function yt(e) {
 	if (!e) return null;
 	if (e instanceof FileList) return e;
 	let t = new DataTransfer();
 	for (let n of e) t.items.add(n);
 	return t.files;
 }
-function yt(e = {}) {
-	let { document: t = ut } = e, n = a(vt(e.initialFiles)), { on: r, trigger: i } = Ye(), { on: o, trigger: l } = Ye(), u = N(() => {
-		let r = q(e.input) ?? (t ? t.createElement("input") : void 0);
+function bt(e = {}) {
+	let { document: t = dt } = e, n = l(yt(e.initialFiles)), { on: r, trigger: i } = Xe(), { on: o, trigger: s } = Xe(), c = N(() => {
+		let r = K(e.input) ?? (t ? t.createElement("input") : void 0);
 		return r && (r.type = "file", r.onchange = (e) => {
 			n.value = e.target.files, i(n.value);
 		}, r.oncancel = () => {
-			l();
+			s();
 		}), r;
 	}), d = () => {
-		n.value = null, u.value && u.value.value && (u.value.value = "", i(null));
+		n.value = null, c.value && c.value.value && (c.value.value = "", i(null));
 	}, f = (e) => {
-		let t = u.value;
-		t && (t.multiple = c(e.multiple), t.accept = c(e.accept), t.webkitdirectory = c(e.directory), $e(e, "capture") && (t.capture = c(e.capture)));
+		let t = c.value;
+		t && (t.multiple = x(e.multiple), t.accept = x(e.accept), t.webkitdirectory = x(e.directory), et(e, "capture") && (t.capture = x(e.capture)));
 	};
-	return s(() => {
+	return u(() => {
 		f(e);
 	}), {
-		files: b(n),
+		files: a(n),
 		open: (t) => {
-			let n = u.value;
+			let n = c.value;
 			if (!n) return;
 			let r = {
-				..._t,
+				...vt,
 				...e,
 				...t
 			};
-			f(r), c(r.reset) && d(), n.click();
+			f(r), x(r.reset) && d(), n.click();
 		},
 		reset: d,
 		onCancel: o,
 		onChange: r
 	};
 }
-var bt = 1;
-function xt(e, t = {}) {
-	let { throttle: n = 0, idle: r = 200, onStop: i = H, onScroll: a = H, offset: o = {
+var xt = 1;
+function St(e, t = {}) {
+	let { throttle: n = 0, idle: r = 200, onStop: i = V, onScroll: a = V, offset: o = {
 		left: 0,
 		right: 0,
 		top: 0,
 		bottom: 0
-	}, observe: s = { mutation: !1 }, eventListenerOptions: u = {
+	}, observe: s = { mutation: !1 }, eventListenerOptions: c = {
 		capture: !1,
 		passive: !0
-	}, behavior: d = "auto", window: f = K, onError: p = (e) => {
+	}, behavior: l = "auto", window: u = G, onError: d = (e) => {
 		console.error(e);
-	} } = t, m = typeof s == "boolean" ? { mutation: s } : s, h = l(0), g = l(0), _ = N({
+	} } = t, f = typeof s == "boolean" ? { mutation: s } : s, p = k(0), m = k(0), h = N({
 		get() {
-			return h.value;
+			return p.value;
 		},
 		set(e) {
-			b(e, void 0);
+			_(e, void 0);
 		}
-	}), y = N({
+	}), g = N({
 		get() {
-			return g.value;
+			return m.value;
 		},
 		set(e) {
-			b(void 0, e);
+			_(void 0, e);
 		}
 	});
-	function b(t, n) {
+	function _(t, n) {
 		var r, i;
-		if (!f) return;
-		let a = c(e);
+		if (!u) return;
+		let a = x(e);
 		if (!a) return;
-		(r = a instanceof Document ? f.document.body : a) == null || r.scrollTo({
-			top: c(n) ?? y.value,
-			left: c(t) ?? _.value,
-			behavior: c(d)
+		(r = a instanceof Document ? u.document.body : a) == null || r.scrollTo({
+			top: x(n) ?? g.value,
+			left: x(t) ?? h.value,
+			behavior: x(l)
 		});
 		let o = (a == null || (i = a.document) == null ? void 0 : i.documentElement) || a?.documentElement || a;
-		_ != null && (h.value = o.scrollLeft), y != null && (g.value = o.scrollTop);
+		h != null && (p.value = o.scrollLeft), g != null && (m.value = o.scrollTop);
 	}
-	let x = l(!1), S = v({
+	let v = k(!1), b = y({
 		left: !0,
 		right: !1,
 		top: !0,
 		bottom: !1
-	}), C = v({
+	}), S = y({
 		left: !1,
 		right: !1,
 		top: !1,
 		bottom: !1
-	}), w = (e) => {
-		x.value && (x.value = !1, C.left = !1, C.right = !1, C.top = !1, C.bottom = !1, i(e));
-	}, T = it(w, n + r), E = (e) => {
+	}), C = (e) => {
+		v.value && (v.value = !1, S.left = !1, S.right = !1, S.top = !1, S.bottom = !1, i(e));
+	}, w = at(C, n + r), T = (e) => {
 		var t;
-		if (!f) return;
-		let n = (e == null || (t = e.document) == null ? void 0 : t.documentElement) || e?.documentElement || q(e), { display: r, flexDirection: i, direction: a } = f.getComputedStyle(n), s = a === "rtl" ? -1 : 1, c = n.scrollLeft;
-		C.left = c < h.value, C.right = c > h.value;
-		let l = Math.abs(c * s) <= (o.left || 0), u = Math.abs(c * s) + n.clientWidth >= n.scrollWidth - (o.right || 0) - bt;
-		r === "flex" && i === "row-reverse" ? (S.left = u, S.right = l) : (S.left = l, S.right = u), h.value = c;
-		let d = n.scrollTop;
-		e === f.document && !d && (d = f.document.body.scrollTop), C.top = d < g.value, C.bottom = d > g.value;
-		let p = Math.abs(d) <= (o.top || 0), m = Math.abs(d) + n.clientHeight >= n.scrollHeight - (o.bottom || 0) - bt;
-		r === "flex" && i === "column-reverse" ? (S.top = m, S.bottom = p) : (S.top = p, S.bottom = m), g.value = d;
-	}, D = (e) => {
-		f && (E(e.target.documentElement ?? e.target), x.value = !0, T(e), a(e));
+		if (!u) return;
+		let n = (e == null || (t = e.document) == null ? void 0 : t.documentElement) || e?.documentElement || K(e), { display: r, flexDirection: i, direction: a } = u.getComputedStyle(n), s = a === "rtl" ? -1 : 1, c = n.scrollLeft;
+		S.left = c < p.value, S.right = c > p.value;
+		let l = Math.abs(c * s) <= (o.left || 0), d = Math.abs(c * s) + n.clientWidth >= n.scrollWidth - (o.right || 0) - xt;
+		r === "flex" && i === "row-reverse" ? (b.left = d, b.right = l) : (b.left = l, b.right = d), p.value = c;
+		let f = n.scrollTop;
+		e === u.document && !f && (f = u.document.body.scrollTop), S.top = f < m.value, S.bottom = f > m.value;
+		let h = Math.abs(f) <= (o.top || 0), g = Math.abs(f) + n.clientHeight >= n.scrollHeight - (o.bottom || 0) - xt;
+		r === "flex" && i === "column-reverse" ? (b.top = g, b.bottom = h) : (b.top = h, b.bottom = g), m.value = f;
+	}, E = (e) => {
+		u && (T(e.target.documentElement ?? e.target), v.value = !0, w(e), a(e));
 	};
-	return J(e, "scroll", n ? at(D, n, !0, !1) : D, u), ot(() => {
+	return q(e, "scroll", n ? ot(E, n, !0, !1) : E, c), st(() => {
 		try {
-			let t = c(e);
+			let t = x(e);
 			if (!t) return;
-			E(t);
+			T(t);
 		} catch (e) {
-			p(e);
+			d(e);
 		}
-	}), m?.mutation && e != null && e !== f && e !== document && pt(e, () => {
-		let t = c(e);
-		t && E(t);
+	}), f?.mutation && e != null && e !== u && e !== document && mt(e, () => {
+		let t = x(e);
+		t && T(t);
 	}, {
 		attributes: !0,
 		childList: !0,
 		subtree: !0
-	}), J(e, "scrollend", w, u), {
-		x: _,
-		y,
-		isScrolling: x,
-		arrivedState: S,
-		directions: C,
+	}), q(e, "scrollend", C, c), {
+		x: h,
+		y: g,
+		isScrolling: v,
+		arrivedState: b,
+		directions: S,
 		measure() {
-			let t = c(e);
-			f && t && E(t);
+			let t = x(e);
+			u && t && T(t);
 		}
 	};
 }
 //#endregion
 //#region src/nsd/utils/bottom-shadow.ts
-var St = {
+var Ct = {
 	mounted(e) {
-		let t = e.parentElement, n = P();
-		Y.set(e, n), n.run(() => {
-			let { arrivedState: n, measure: r } = xt(e);
-			gt(e, r), pt(e, r, {
+		let n = e.parentElement, r = t();
+		J.set(e, r), r.run(() => {
+			let { arrivedState: t, measure: r } = St(e);
+			_t(e, r), mt(e, r, {
 				childList: !0,
 				subtree: !0,
 				characterData: !0
-			}), s(() => {
-				t?.classList.toggle("has-more-below", !n.bottom);
+			}), u(() => {
+				n?.classList.toggle("has-more-below", !t.bottom);
 			});
 		});
 	},
 	unmounted(e) {
-		Y.get(e)?.stop(), Y.delete(e);
+		J.get(e)?.stop(), J.delete(e);
 	}
-}, Y = /* @__PURE__ */ new WeakMap(), Ct = {
+}, J = /* @__PURE__ */ new WeakMap(), wt = {
 	key: 0,
 	role: "alert",
 	class: "alert alert-error flex items-center justify-between gap-2"
-}, wt = { class: "min-w-0 truncate" }, Tt = { class: "font-semibold text-center" }, Et = {
+}, Tt = { class: "min-w-0 truncate" }, Et = { class: "font-semibold text-center" }, Dt = {
 	key: 0,
 	class: "text-sm text-center opacity-75"
-}, Dt = {
-	key: 0,
-	class: "text-sm font-semibold"
 }, Ot = {
 	key: 0,
+	class: "text-sm font-semibold"
+}, kt = {
+	key: 0,
 	class: "text-sm opacity-60"
-}, kt = ["title"], At = ["disabled", "onClick"], jt = /* @__PURE__ */ E(/* @__PURE__ */ r({
+}, At = ["title"], jt = ["disabled", "onClick"], Mt = /* @__PURE__ */ E(/* @__PURE__ */ i({
 	__name: "file-input",
 	props: {
 		accept: { default: "" },
@@ -759,88 +759,88 @@ var St = {
 		}
 	},
 	emits: ["files-selected", "files-removed"],
-	setup(e, { expose: n, emit: r }) {
-		let i = e, o = r, s = a(null), { open: c, onChange: l } = yt({
-			accept: i.accept,
-			multiple: i.multiple,
+	setup(t, { expose: r, emit: i }) {
+		let a = t, o = i, s = l(null), { open: c, onChange: u } = bt({
+			accept: a.accept,
+			multiple: a.multiple,
 			reset: !0
-		}), { isOverDropZone: u } = ht(s, { onDrop: (e) => {
-			e?.length && b(Array.from(e));
-		} }), f = a([]), p = a(""), v = N(() => i.alwaysShowDropZone || f.value.length === 0);
-		l((e) => {
-			e?.length && b(Array.from(e));
+		}), { isOverDropZone: f } = gt(s, { onDrop: (e) => {
+			e?.length && y(Array.from(e));
+		} }), p = l([]), m = l(""), _ = N(() => a.alwaysShowDropZone || p.value.length === 0);
+		u((e) => {
+			e?.length && y(Array.from(e));
 		});
-		function y(e) {
+		function v(e) {
 			let t = /* @__PURE__ */ new Map();
 			for (let n of e) t.set(`${n.name}|${n.size}|${n.lastModified}`, n);
 			return Array.from(t.values());
 		}
-		function b(e) {
-			i.disabled || (p.value = "", f.value = i.multiple ? y([...f.value, ...e]) : e.slice(0, 1), o("files-selected", e));
+		function y(e) {
+			a.disabled || (m.value = "", p.value = a.multiple ? v([...p.value, ...e]) : e.slice(0, 1), o("files-selected", e));
 		}
-		function T(e) {
-			if (i.disabled) return;
-			let t = f.value[e];
-			t && (f.value = f.value.filter((t, n) => n !== e), o("files-removed", [t]));
+		function x(e) {
+			if (a.disabled) return;
+			let t = p.value[e];
+			t && (p.value = p.value.filter((t, n) => n !== e), o("files-removed", [t]));
+		}
+		function T() {
+			m.value = "";
 		}
 		function E() {
-			p.value = "";
+			p.value = [], m.value = "";
 		}
-		function D() {
-			f.value = [], p.value = "";
-		}
-		function O(e) {
+		function D(e) {
 			let t = new Set(e);
-			f.value = f.value.filter((e) => t.has(e.name));
+			p.value = p.value.filter((e) => t.has(e.name));
 		}
-		return n({
+		return r({
 			open: c,
-			reset: D,
-			retainFiles: O
-		}), (n, r) => (w(), t("div", { class: x(["fileupload w-full flex flex-col gap-4", { "fileupload--scrollable": e.scrollableSelectedFiles }]) }, [
-			p.value ? (w(), t("div", Ct, [C("span", wt, m(p.value), 1), C("button", {
+			reset: E,
+			retainFiles: D
+		}), (r, i) => (w(), n("div", { class: S(["fileupload w-full flex flex-col gap-4", { "fileupload--scrollable": t.scrollableSelectedFiles }]) }, [
+			m.value ? (w(), n("div", wt, [C("span", Tt, e(m.value), 1), C("button", {
 				class: "btn btn-ghost btn-xs btn-circle",
 				"aria-label": "Hide error",
 				type: "button",
-				onClick: E
-			}, [_(ae, { class: "w-4 h-4" })])])) : g("", !0),
-			v.value ? (w(), t("div", {
+				onClick: T
+			}, [g(oe, { class: "w-4 h-4" })])])) : h("", !0),
+			_.value ? (w(), n("div", {
 				key: 1,
 				ref_key: "dropZoneRef",
 				ref: s,
-				class: x(["fileupload__dropzone w-full min-h-28 flex flex-col items-center justify-center gap-1 p-4 rounded-box border-2 border-dashed border-base-300 cursor-pointer select-none transition-colors hover:border-primary hover:bg-primary/5", {
-					"fileupload__dropzone--over": S(u),
-					"fileupload__dropzone--disabled": e.disabled
+				class: S(["fileupload__dropzone w-full min-h-28 flex flex-col items-center justify-center gap-1 p-4 rounded-box border-2 border-dashed border-base-300 cursor-pointer select-none transition-colors hover:border-primary hover:bg-primary/5", {
+					"fileupload__dropzone--over": b(f),
+					"fileupload__dropzone--disabled": t.disabled
 				}]),
-				onClick: r[0] ||= (e) => S(c)()
-			}, [C("span", Tt, m(e.dropZoneText), 1), e.helpText ? (w(), t("span", Et, m(e.helpText), 1)) : g("", !0)], 2)) : g("", !0),
-			e.showSelectedFilesList && (f.value.length > 0 || e.selectedFilesLabel) ? (w(), t("div", {
+				onClick: i[0] ||= (e) => b(c)()
+			}, [C("span", Et, e(t.dropZoneText), 1), t.helpText ? (w(), n("span", Dt, e(t.helpText), 1)) : h("", !0)], 2)) : h("", !0),
+			t.showSelectedFilesList && (p.value.length > 0 || t.selectedFilesLabel) ? (w(), n("div", {
 				key: 2,
-				class: x(["fileupload__selection flex flex-col gap-2", { "fileupload__selection--scrollable": e.scrollableSelectedFiles }])
-			}, [e.selectedFilesLabel ? (w(), t("p", Dt, m(e.selectedFilesLabel), 1)) : g("", !0), h((w(), t("div", { class: x(["fileupload__files flex flex-col gap-2", { "fileupload__files--scrollable": e.scrollableSelectedFiles }]) }, [f.value.length === 0 ? (w(), t("p", Ot, "No files selected.")) : g("", !0), (w(!0), t(j, null, d(f.value, (n, r) => (w(), t("div", {
-				key: `${n.name}-${n.size}-${n.lastModified}`,
+				class: S(["fileupload__selection flex flex-col gap-2", { "fileupload__selection--scrollable": t.scrollableSelectedFiles }])
+			}, [t.selectedFilesLabel ? (w(), n("p", Ot, e(t.selectedFilesLabel), 1)) : h("", !0), te((w(), n("div", { class: S(["fileupload__files flex flex-col gap-2", { "fileupload__files--scrollable": t.scrollableSelectedFiles }]) }, [p.value.length === 0 ? (w(), n("p", kt, "No files selected.")) : h("", !0), (w(!0), n(j, null, d(p.value, (r, i) => (w(), n("div", {
+				key: `${r.name}-${r.size}-${r.lastModified}`,
 				class: "flex items-center justify-between gap-2"
 			}, [C("span", {
 				class: "flex-1 min-w-0 truncate text-sm",
-				title: n.name
-			}, m(n.name), 9, kt), C("button", {
+				title: r.name
+			}, e(r.name), 9, At), C("button", {
 				type: "button",
 				class: "btn btn-ghost btn-sm btn-square",
 				title: "Remove file",
-				disabled: e.disabled,
-				onClick: (e) => T(r)
-			}, [_(te, { class: "w-5 h-5" })], 8, At)]))), 128))], 2)), [[S(St)]])], 2)) : g("", !0)
+				disabled: t.disabled,
+				onClick: (e) => x(i)
+			}, [g(ne, { class: "w-5 h-5" })], 8, jt)]))), 128))], 2)), [[b(Ct)]])], 2)) : h("", !0)
 		], 2));
 	}
 }), [["__scopeId", "data-v-11af98d8"]]);
 //#endregion
 //#region src/nsd/import/nsd-import.service.ts
-async function Mt(e, t) {
+async function Nt(e, t) {
 	let n = /* @__PURE__ */ new Set();
 	try {
 		for (let r of t) {
 			n.add(r.documentId);
-			let t = await It(e, r);
+			let t = await Lt(e, r);
 			if (t.status === "retained" && n.delete(r.documentId), t.status !== "success") return {
 				completedIds: n,
 				status: "failed",
@@ -859,21 +859,21 @@ async function Mt(e, t) {
 		};
 	}
 }
-function X(e, t, n, r, i) {
-	return `${L(e)}|${t}|${n.toUpperCase()}|${r}|${i}`;
+function Y(e, t, n, r, i) {
+	return `${I(e)}|${t}|${n.toUpperCase()}|${r}|${i}`;
 }
-async function Nt(e, t) {
+async function Pt(e, t) {
 	let n = /* @__PURE__ */ new Map(), r = await e.getDocuments();
 	for (let i of r) if (!t.has(i.id)) try {
-		let t = await F(e.openDocument(i.id));
-		n.set(X(t.id, t.version, t.revision, t.release, t.isNsdoc), i.id);
+		let t = await P(e.openDocument(i.id));
+		n.set(Y(t.id, t.version, t.revision, t.release, t.isNsdoc), i.id);
 	} catch {}
 	return n;
 }
-async function Pt(e, t, n, r, i) {
-	let a = await e.importFile(t, { configKey: n }), o = await F(e.openDocument(a.documentId)), s = X(o.id, o.version, o.revision, o.release, o.isNsdoc), c, l, u = r.get(s);
+async function Ft(e, t, n, r, i) {
+	let a = await e.importFile(t, { configKey: n }), o = await P(e.openDocument(a.documentId)), s = Y(o.id, o.version, o.revision, o.release, o.isNsdoc), c, l, u = r.get(s);
 	u && (r.delete(s), c = u);
-	let d = i.find((e) => X(e.meta.id, e.meta.version, e.meta.revision, e.meta.release, e.meta.isNsdoc) === s);
+	let d = i.find((e) => Y(e.meta.id, e.meta.version, e.meta.revision, e.meta.release, e.meta.isNsdoc) === s);
 	return d && (await e.removeDocument(d.documentId), l = d.documentId), {
 		staged: {
 			documentId: a.documentId,
@@ -884,7 +884,7 @@ async function Pt(e, t, n, r, i) {
 		replacedStagedId: l
 	};
 }
-async function Ft(e, t) {
+async function It(e, t) {
 	let n = /* @__PURE__ */ new Set(), r = [];
 	for (let i of t) try {
 		await e.removeDocument(i.documentId), n.add(i.documentId);
@@ -899,16 +899,16 @@ async function Ft(e, t) {
 		failures: r
 	};
 }
-async function It(e, t) {
+async function Lt(e, t) {
 	let n = t.replacedExistingId;
 	if (!n) return { status: "success" };
 	try {
 		return await e.removeDocument(n), { status: "success" };
 	} catch (r) {
-		return Lt(e, t.fileName, n, r);
+		return Rt(e, t.fileName, n, r);
 	}
 }
-async function Lt(e, t, n, r) {
+async function Rt(e, t, n, r) {
 	try {
 		if (await e.getDocument(n)) return {
 			status: "retained",
@@ -927,19 +927,19 @@ async function Lt(e, t, n, r) {
 }
 //#endregion
 //#region src/nsd/import/nsd-import-staged.ts
-var Z = /* @__PURE__ */ new Set();
-function Rt(e) {
-	Z.add(e);
-}
-function Q(e) {
-	Z.delete(e);
-}
+var X = /* @__PURE__ */ new Set();
 function zt(e) {
-	return Z.has(e);
+	X.add(e);
+}
+function Z(e) {
+	X.delete(e);
+}
+function Bt(e) {
+	return X.has(e);
 }
 //#endregion
 //#region src/nsd/import/nsd-dependency.service.ts
-function $(e) {
+function Q(e) {
 	return {
 		id: e.id,
 		version: e.version,
@@ -947,32 +947,32 @@ function $(e) {
 		release: e.release
 	};
 }
-function Bt(e, t) {
-	return X(e.id, e.version, e.revision, e.release, !1) === X(t.id, t.version, t.revision, t.release, !1);
+function Vt(e, t) {
+	return Y(e.id, e.version, e.revision, e.release, !1) === Y(t.id, t.version, t.revision, t.release, !1);
 }
-function Vt(e, t, n, r) {
-	let i = ie(e, t), a = Ut(t.dependencies, n, r);
+function Ht(e, t, n, r) {
+	let i = ae(e, t), a = Wt(t.dependencies, n, r);
 	return a ? {
 		...i,
 		dependencyStatus: "missing",
-		missingDependencyFileName: ne(a)
+		missingDependencyFileName: re(a)
 	} : {
 		...i,
 		dependencyStatus: "ok"
 	};
 }
-function Ht(e) {
-	let t = e.filter((e) => !e.meta.isNsdoc), n = e.filter((e) => e.meta.isNsdoc), r = t.map((e) => $(e.meta));
+function Ut(e) {
+	let t = e.filter((e) => !e.meta.isNsdoc), n = e.filter((e) => e.meta.isNsdoc), r = t.map((e) => Q(e.meta));
 	return e.map((e) => {
-		let i = Vt(e.fileName, e.meta, [], r), a = $(e.meta);
+		let i = Ht(e.fileName, e.meta, [], r), a = Q(e.meta);
 		if (e.meta.isNsdoc) {
-			let e = t.some((e) => Bt(a, $(e.meta)));
+			let e = t.some((e) => Vt(a, Q(e.meta)));
 			return {
 				...i,
 				nsdocStatus: e ? "matched" : "unmatched"
 			};
 		}
-		let o = n.find((e) => Bt(a, $(e.meta)));
+		let o = n.find((e) => Vt(a, Q(e.meta)));
 		return {
 			...i,
 			nsdocStatus: o ? "matched" : "missing",
@@ -980,35 +980,35 @@ function Ht(e) {
 		};
 	});
 }
-function Ut(e, t, n) {
+function Wt(e, t, n) {
 	for (let r of e) {
 		if (!r.id) continue;
-		let e = L(r.id), i = r.revision?.toUpperCase(), a = (t) => L(t.id) === e && t.version === r.version && t.revision === i && t.release === r.release;
+		let e = I(r.id), i = r.revision?.toUpperCase(), a = (t) => I(t.id) === e && t.version === r.version && t.revision === i && t.release === r.release;
 		if (!t.some(a) && !n.some(a)) return r;
 	}
 	return null;
 }
-async function Wt(e) {
+async function Gt(e) {
 	if (e.length === 0) return [];
-	let t = await z(), n = await t.getDocuments(), r = new Set(e.map((e) => e.documentId)), i = [];
+	let t = await R(), n = await t.getDocuments(), r = new Set(e.map((e) => e.documentId)), i = [];
 	for (let e of n) if (!r.has(e.id)) try {
-		let n = await F(t.openDocument(e.id));
-		i.push($(n));
+		let n = await P(t.openDocument(e.id));
+		i.push(Q(n));
 	} catch {}
-	let a = e.map((e) => $(e.meta));
-	return e.map((e) => Vt(e.fileName, e.meta, a, i));
+	let a = e.map((e) => Q(e.meta));
+	return e.map((e) => Ht(e.fileName, e.meta, a, i));
 }
 //#endregion
 //#region src/nsd/import/nsd-import.store.ts
-function Gt() {
-	let e = a([]), t = a([]), n = lt(() => Wt(e.value), [], { onError: (e) => {
+function Kt() {
+	let e = l([]), t = l([]), n = ut(() => Gt(e.value), [], { onError: (e) => {
 		t.value = [e instanceof Error ? e.message : String(e)];
 	} });
 	async function r(n) {
-		let r = await z(), i = await Nt(r, new Set(e.value.map((e) => e.documentId))), a = n.filter((e) => e.name.toLowerCase().endsWith(".nsd")), o = n.filter((e) => e.name.toLowerCase().endsWith(".nsdoc")), s = [], c = /* @__PURE__ */ new Set(), l = async (n, a) => {
+		let r = await R(), i = await Pt(r, new Set(e.value.map((e) => e.documentId))), a = n.filter((e) => e.name.toLowerCase().endsWith(".nsd")), o = n.filter((e) => e.name.toLowerCase().endsWith(".nsdoc")), s = [], c = /* @__PURE__ */ new Set(), l = async (n, a) => {
 			try {
-				let t = [...e.value, ...s], o = await Pt(r, n, a, i, t);
-				Rt(o.staged.documentId), o.replacedStagedId && (Q(o.replacedStagedId), c.add(o.replacedStagedId));
+				let t = [...e.value, ...s], o = await Ft(r, n, a, i, t);
+				zt(o.staged.documentId), o.replacedStagedId && (Z(o.replacedStagedId), c.add(o.replacedStagedId));
 				let l = t.find((e) => e.documentId === o.replacedStagedId);
 				s.push({
 					...o.staged,
@@ -1020,30 +1020,30 @@ function Gt() {
 		};
 		for (let e of a) await l(e, "nsd");
 		for (let e of o) await l(e, "nsdoc");
-		e.value = [...e.value.filter((e) => !c.has(e.documentId)), ...s.filter((e) => !c.has(e.documentId))], I();
+		e.value = [...e.value.filter((e) => !c.has(e.documentId)), ...s.filter((e) => !c.has(e.documentId))], F();
 	}
 	async function i(t) {
-		let n = await z(), r = new Set(t.map((e) => e.name)), i = e.value.filter((e) => r.has(e.fileName));
-		for (let e of i) await n.removeDocument(e.documentId), Q(e.documentId);
-		e.value = e.value.filter((e) => !r.has(e.fileName)), I();
+		let n = await R(), r = new Set(t.map((e) => e.name)), i = e.value.filter((e) => r.has(e.fileName));
+		for (let e of i) await n.removeDocument(e.documentId), Z(e.documentId);
+		e.value = e.value.filter((e) => !r.has(e.fileName)), F();
 	}
-	async function o() {
-		let { removedIds: t, failures: n } = await Ft(await z(), k(e.value));
-		for (let e of t) Q(e);
-		if (e.value = e.value.filter((e) => !t.has(e.documentId)), I(), n.length > 0) {
+	async function a() {
+		let { removedIds: t, failures: n } = await It(await R(), c(e.value));
+		for (let e of t) Z(e);
+		if (e.value = e.value.filter((e) => !t.has(e.documentId)), F(), n.length > 0) {
 			let e = n.map((e) => e.document.fileName).join(", "), t = n[0].error;
 			throw Error(`Could not discard staged files (${e}); closing the dialog again retries. ${t instanceof Error ? t.message : String(t)}`);
 		}
 	}
-	async function s() {
-		let t = await Mt(await z(), e.value);
+	async function o() {
+		let t = await Nt(await R(), e.value);
 		if (t.completedIds.size > 0) {
-			for (let e of t.completedIds) Q(e);
-			e.value = e.value.filter((e) => !t.completedIds.has(e.documentId)), I();
+			for (let e of t.completedIds) Z(e);
+			e.value = e.value.filter((e) => !t.completedIds.has(e.documentId)), F();
 		}
 		if (t.status === "failed") throw t.error;
 	}
-	function c() {
+	function s() {
 		t.value = [];
 	}
 	return {
@@ -1052,169 +1052,169 @@ function Gt() {
 		fileRows: n,
 		stageFiles: r,
 		removeFiles: i,
-		clearAll: o,
-		commitStagedDocuments: s,
-		clearErrors: c,
-		supportedExtensions: R.supportedFileExtensions
+		clearAll: a,
+		commitStagedDocuments: o,
+		clearErrors: s,
+		supportedExtensions: L.supportedFileExtensions
 	};
 }
 //#endregion
 //#region src/nsd/import/import-nsd-dialog.vue?vue&type=script&setup=true&lang.ts
-var Kt = { class: "modal-box import-nsd-dialog bg-base-100" }, qt = ["disabled"], Jt = { class: "import-nsd-dialog__body" }, Yt = { class: "import-nsd-dialog__tableArea" }, Xt = { class: "import-nsd-dialog__messages" }, Zt = {
+var qt = { class: "modal-box import-nsd-dialog bg-base-100" }, Jt = ["disabled"], Yt = { class: "import-nsd-dialog__body" }, Xt = { class: "import-nsd-dialog__tableArea" }, Zt = { class: "import-nsd-dialog__messages" }, Qt = {
 	key: 0,
 	class: "text-sm"
-}, Qt = {
+}, $t = {
 	key: 1,
 	class: "text-sm alert alert-error alert-soft flex flex-col items-start gap-2"
-}, $t = { class: "import-nsd-dialog__footer gap-2 mt-4" }, en = ["disabled"], tn = ["disabled"], nn = /* @__PURE__ */ E(/* @__PURE__ */ r({
+}, en = { class: "import-nsd-dialog__footer gap-2 mt-4" }, tn = ["disabled"], nn = ["disabled"], rn = /* @__PURE__ */ E(/* @__PURE__ */ i({
 	__name: "import-nsd-dialog",
-	setup(e, { expose: n }) {
-		n({
-			open: te,
-			close: F
+	setup(t, { expose: r }) {
+		r({
+			open: ne,
+			close: P
 		});
-		let { stagedDocuments: r, errors: i, fileRows: o, stageFiles: s, removeFiles: c, clearAll: l, commitStagedDocuments: u, clearErrors: f, supportedExtensions: p } = Gt(), v = a(null), y = a(null), b = a(!1), x = a(0), T = a(!1), E = N(() => b.value || x.value > 0 || T.value), D = Promise.resolve(), O = null, k = !1, A = null;
-		async function ee(e) {
-			f();
-			let t = e.filter((e) => p.some((t) => e.name.toLowerCase().endsWith(t)));
+		let { stagedDocuments: i, errors: a, fileRows: o, stageFiles: s, removeFiles: c, clearAll: u, commitStagedDocuments: f, clearErrors: p, supportedExtensions: m } = Kt(), _ = l(null), v = l(null), y = l(!1), x = l(0), S = l(!1), T = N(() => y.value || x.value > 0 || S.value), E = Promise.resolve(), D = null, O = !1, k = null;
+		async function A(e) {
+			p();
+			let t = e.filter((e) => m.some((t) => e.name.toLowerCase().endsWith(t)));
 			if (!t.length) {
-				i.value = [`Unsupported file type. Supported: ${p.join(", ")}`];
+				a.value = [`Unsupported file type. Supported: ${m.join(", ")}`];
 				return;
 			}
-			await P(() => s(t));
+			await M(() => s(t));
 		}
-		async function M(e) {
-			await P(() => c(e));
+		async function ee(e) {
+			await M(() => c(e));
 		}
-		function P(e) {
-			return x.value++, D = D.then(e).catch((e) => {
-				i.value.push(e instanceof Error ? e.message : String(e));
+		function M(e) {
+			return x.value++, E = E.then(e).catch((e) => {
+				a.value.push(e instanceof Error ? e.message : String(e));
 			}).finally(() => {
 				x.value--;
-			}), D;
+			}), E;
 		}
-		async function te() {
-			f(), O && await O, A &&= (i.value.push(A), null), v.value?.showModal();
+		async function ne() {
+			p(), D && await D, k &&= (a.value.push(k), null), _.value?.showModal();
 		}
-		function F() {
-			b.value || v.value?.open && (k = !0, R(), v.value.close());
+		function P() {
+			y.value || _.value?.open && (O = !0, L(), _.value.close());
 		}
-		function I(e) {
-			if (b.value) {
+		function F(e) {
+			if (y.value) {
 				e.preventDefault();
 				return;
 			}
 		}
-		function L() {
-			if (y.value?.reset(), k) {
-				k = !1;
+		function I() {
+			if (v.value?.reset(), O) {
+				O = !1;
 				return;
 			}
-			b.value || R();
+			y.value || L();
 		}
-		function R() {
-			return O || (T.value = !0, O = (async () => {
+		function L() {
+			return D || (S.value = !0, D = (async () => {
 				try {
-					await D, await l();
+					await E, await u();
 				} catch (e) {
-					A = e instanceof Error ? e.message : String(e);
+					k = e instanceof Error ? e.message : String(e);
 				} finally {
-					T.value = !1, O = null;
+					S.value = !1, D = null;
 				}
-			})(), O);
+			})(), D);
 		}
-		async function z() {
-			if (!E.value) {
-				if (f(), r.value.length === 0) {
-					i.value.push("Select at least one file.");
+		async function R() {
+			if (!T.value) {
+				if (p(), i.value.length === 0) {
+					a.value.push("Select at least one file.");
 					return;
 				}
-				b.value = !0;
+				y.value = !0;
 				try {
-					await u(), v.value?.close();
+					await f(), _.value?.close();
 				} catch (e) {
-					y.value?.retainFiles(r.value.map((e) => e.fileName)), i.value.push(`Import stopped. Completed files remain in the library; files needing retry stay staged for retry or cancellation. ${e instanceof Error ? e.message : String(e)}`);
+					v.value?.retainFiles(i.value.map((e) => e.fileName)), a.value.push(`Import stopped. Completed files remain in the library; files needing retry stay staged for retry or cancellation. ${e instanceof Error ? e.message : String(e)}`);
 				} finally {
-					b.value = !1;
+					y.value = !1;
 				}
 			}
 		}
-		return (e, n) => (w(), t("dialog", {
+		return (t, r) => (w(), n("dialog", {
 			ref_key: "dialogElement",
-			ref: v,
+			ref: _,
 			class: "modal",
-			onCancel: I,
-			onClose: L
-		}, [C("div", Kt, [
+			onCancel: F,
+			onClose: I
+		}, [C("div", qt, [
 			C("button", {
 				class: "btn btn-sm btn-circle btn-ghost import-nsd-dialog__close",
 				type: "button",
-				disabled: b.value,
+				disabled: y.value,
 				"aria-label": "Close",
-				onClick: F
-			}, " ✕ ", 8, qt),
-			n[1] ||= C("h3", { class: "text-lg font-bold mb-4" }, "Import File", -1),
-			C("div", Jt, [
-				_(jt, {
+				onClick: P
+			}, " ✕ ", 8, Jt),
+			r[1] ||= C("h3", { class: "text-lg font-bold mb-4" }, "Import File", -1),
+			C("div", Yt, [
+				g(Mt, {
 					ref_key: "fileInput",
-					ref: y,
+					ref: v,
 					class: "import-nsd-dialog__file-input",
-					accept: S(p).join(","),
+					accept: b(m).join(","),
 					multiple: !0,
 					alwaysShowDropZone: !0,
 					selectedFilesLabel: "Selected files",
 					scrollableSelectedFiles: !0,
-					disabled: b.value || T.value,
-					onFilesSelected: ee,
-					onFilesRemoved: M
+					disabled: y.value || S.value,
+					onFilesSelected: A,
+					onFilesRemoved: ee
 				}, null, 8, ["accept", "disabled"]),
-				C("div", Yt, [n[0] ||= C("h4", { class: "text-sm font-semibold mb-2" }, "Import details", -1), h(_(Je, {
-					rows: S(o),
+				C("div", Xt, [r[0] ||= C("h4", { class: "text-sm font-semibold mb-2" }, "Import details", -1), te(g(Ye, {
+					rows: b(o),
 					showDependencyColumn: !0,
 					showFileKindLabel: !0,
 					emptyText: "No files selected."
-				}, null, 8, ["rows"]), [[S(St)]])]),
-				C("div", Xt, [b.value ? (w(), t("p", Zt, "Importing...")) : g("", !0), S(i).length ? (w(), t("div", Qt, [(w(!0), t(j, null, d(S(i), (e, n) => (w(), t("span", { key: n }, m(e), 1))), 128))])) : g("", !0)])
+				}, null, 8, ["rows"]), [[b(Ct)]])]),
+				C("div", Zt, [y.value ? (w(), n("p", Qt, "Importing...")) : h("", !0), b(a).length ? (w(), n("div", $t, [(w(!0), n(j, null, d(b(a), (t, r) => (w(), n("span", { key: r }, e(t), 1))), 128))])) : h("", !0)])
 			]),
-			C("div", $t, [C("button", {
+			C("div", en, [C("button", {
 				class: "btn",
 				type: "button",
-				disabled: b.value,
-				onClick: F
-			}, "Cancel", 8, en), C("button", {
+				disabled: y.value,
+				onClick: P
+			}, "Cancel", 8, tn), C("button", {
 				class: "btn btn-primary",
 				type: "button",
-				disabled: E.value,
-				onClick: z
-			}, " Import ", 8, tn)])
+				disabled: T.value,
+				onClick: R
+			}, " Import ", 8, nn)])
 		])], 544));
 	}
 }), [["__scopeId", "data-v-5e87dae5"]]);
 //#endregion
 //#region src/nsd/utils/use-nsd-live-data.ts
-function rn(e, t) {
-	let n = a(""), { state: r, isLoading: o, execute: s } = mt(e, t, { onError: (e) => {
+function an(e, t) {
+	let n = l(""), { state: r, isLoading: i, execute: a } = ht(e, t, { onError: (e) => {
 		n.value = e instanceof Error ? e.message : String(e);
-	} }), c = it(s, 50);
-	return i(re, () => void c()), {
+	} }), o = at(a, 50);
+	return s(ie, () => void o()), {
 		state: r,
-		isLoading: o,
+		isLoading: i,
 		error: n
 	};
 }
 //#endregion
 //#region src/nsd/library/nsd-library.store.ts
-var an = new Intl.Collator(void 0, {
+var $ = new Intl.Collator(void 0, {
 	numeric: !0,
 	sensitivity: "base"
 });
 function on(e, t) {
-	return an.compare(t.meta.version, e.meta.version) || an.compare(t.meta.revision, e.meta.revision) || an.compare(t.meta.release, e.meta.release) || e.fileName.localeCompare(t.fileName);
+	return $.compare(t.meta.version, e.meta.version) || $.compare(t.meta.revision, e.meta.revision) || $.compare(t.meta.release, e.meta.release) || e.fileName.localeCompare(t.fileName);
 }
 async function sn() {
-	let e = await z(), t = await e.getDocuments(), n = [], r = [];
-	for (let i of t) if (!zt(i.id)) try {
-		let t = await F(e.openDocument(i.id));
+	let e = await R(), t = await e.getDocuments(), n = [], r = [];
+	for (let i of t) if (!Bt(i.id)) try {
+		let t = await P(e.openDocument(i.id));
 		n.push({
 			fileName: i.name,
 			meta: t
@@ -1227,10 +1227,10 @@ async function sn() {
 			versionRevisionRelease: "-"
 		});
 	}
-	return [...Ht(n.sort(on)), ...r.sort((e, t) => e.fileName.localeCompare(t.fileName))];
+	return [...Ut(n.sort(on)), ...r.sort((e, t) => e.fileName.localeCompare(t.fileName))];
 }
 function cn() {
-	let { state: e, error: t } = rn(sn, []);
+	let { state: e, error: t } = an(sn, []);
 	return {
 		rows: e,
 		error: t
@@ -1241,15 +1241,15 @@ function cn() {
 var ln = { class: "sidebar-nsd" }, un = {
 	key: 0,
 	class: "text-(--color-error)"
-}, dn = /* @__PURE__ */ E(/* @__PURE__ */ r({
+}, dn = /* @__PURE__ */ E(/* @__PURE__ */ i({
 	__name: "sidebar-nsd-table",
-	setup(e) {
-		let { rows: n, error: r } = cn();
-		return (e, i) => (w(), t("section", ln, [
-			i[0] ||= C("header", { class: "sidebar-nsd__header" }, [C("div", { class: "sidebar-nsd__title" }, "Loaded NSD files")], -1),
-			S(r) ? (w(), t("p", un, m(S(r)), 1)) : g("", !0),
-			_(Je, {
-				rows: S(n),
+	setup(t) {
+		let { rows: r, error: i } = cn();
+		return (t, a) => (w(), n("section", ln, [
+			a[0] ||= C("header", { class: "sidebar-nsd__header" }, [C("div", { class: "sidebar-nsd__title" }, "Loaded NSD files")], -1),
+			b(i) ? (w(), n("p", un, e(b(i)), 1)) : h("", !0),
+			g(Ye, {
+				rows: b(r),
 				showDependencyColumn: !0,
 				showExtensionLabel: !1,
 				showNsdocStatus: !0,
@@ -1257,24 +1257,24 @@ var ln = { class: "sidebar-nsd" }, un = {
 			}, null, 8, ["rows"])
 		]));
 	}
-}), [["__scopeId", "data-v-89b5d511"]]), fn = { class: "overflow-auto h-full nsd-sidebar p-4" }, pn = /* @__PURE__ */ r({
+}), [["__scopeId", "data-v-89b5d511"]]), fn = { class: "overflow-auto h-full nsd-sidebar p-4" }, pn = /* @__PURE__ */ i({
 	__name: "primary-sidebar",
 	setup(e) {
-		let n = a(null);
+		let t = l(null);
 		function r() {
-			n.value?.open();
+			t.value?.open();
 		}
-		return (e, i) => (w(), t("div", fn, [
+		return (e, i) => (w(), n("div", fn, [
 			C("button", {
 				class: "btn mb-4 w-full overflow-hidden text-ellipsis whitespace-nowrap",
 				onClick: r,
 				title: "Import NSD files"
-			}, [_(le, { class: "shrink-0" }), i[0] ||= C("span", { class: "overflow-hidden text-ellipsis whitespace-nowrap" }, "Import NSD files", -1)]),
-			_(nn, {
+			}, [g(ue, { class: "shrink-0" }), i[0] ||= C("span", { class: "overflow-hidden text-ellipsis whitespace-nowrap" }, "Import NSD files", -1)]),
+			g(rn, {
 				ref_key: "importDialog",
-				ref: n
+				ref: t
 			}, null, 512),
-			_(dn)
+			g(dn)
 		]));
 	}
 });
