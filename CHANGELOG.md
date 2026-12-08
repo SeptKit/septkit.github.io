@@ -7,6 +7,12 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## [UNRELEASED]
 
+## [88] - 2026-12-08
+
+### Fixed
+
+- The Explorer is the first entry in the activity bar again.
+
 ## [87] - 2026-12-08
 
 ### Added
