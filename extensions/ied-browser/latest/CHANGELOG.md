@@ -7,17 +7,11 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## [Unreleased]
 
-## [76] - 2026-12-07
-
-### Changed
-
-- Internal: the diagram's highlight and centering on a revealed element now come from the shared UI library (no functional change).
-
-## [75] - 2026-12-04
+## [77] - 2026-12-08
 
 ### Added
 
-- **Explorer** in the sidebar of the IED Browser lists every IED with its access points, servers, logical devices, logical nodes and data; selecting an element opens its IED in the diagram and highlights it there, and selecting a node in the diagram highlights it in the Explorer.
+- **Explorer** in the sidebar of the IED Browser lists every IED with its access points, servers, logical devices, logical nodes and data; selecting an element opens its IED in the diagram and highlights it there, "show details" of a node, will highlight that node in the explorer
 
 ## [74] - 2026-12-03
 
