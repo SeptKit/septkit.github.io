@@ -7,6 +7,12 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## [UNRELEASED]
 
+## [89] - 2026-12-08
+
+### Added
+
+- The status bar says "Building ICD" while a process ICD export builds its file.
+
 ## [88] - 2026-12-08
 
 ### Fixed
