@@ -5,6 +5,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to a simple versioning system, increasing the number by one for each modification.
 
+## [Unreleased]
+
+## [147] - 2026-12-08
+
+### Changed
+
+- Selecting an element of a group in the Explorer opens the group in the diagram, centers exactly that element, zooms in to at least 100% and puts the focus on it, instead of centering the whole group.
+
 ## [146] - 2026-12-08
 
 ### Added
