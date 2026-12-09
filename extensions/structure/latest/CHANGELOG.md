@@ -7,6 +7,19 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## [Unreleased]
 
+## [148] - 2026-12-09
+
+### Added
+
+- AllocationRole, Function and SubFunction cards show two status icons at their right edge: the LNode implementation level (None, Partial, Full) and the implementation type (S-IED, Real IED, Mixed, Not assigned to (S-)IED). Hover an icon to read it; the level names how many of the card's LNodes are assigned. A card without LNodes shows only the type.
+- **Implement by S-IED** is disabled for an AllocationRole that already has an LNode assigned to an IED, in the context menu and in the update S-IED dialog, with the reason shown.
+- Legend button in the diagram controls: opens a panel that explains the element icons of the loaded file and the implementation level and type icons.
+
+### Changed
+
+- Pasting a copy: the review lists the pasted element once, with what it holds, the Enter shortcut shows Cmd on a Mac, the stepper marks the current step, the review opens on the pasted element, and Done says the copy stays copied for another paste.
+- Moving an element (cut and paste): the review opens on the moved element, and the stepper and key hints read as for a copy.
+
 ## [147] - 2026-12-08
 
 ### Changed
