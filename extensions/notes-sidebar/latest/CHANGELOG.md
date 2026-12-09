@@ -7,6 +7,16 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## [UNRELEASED]
 
+## [26] - 2026-12-09
+
+### Added
+
+- Search notes by their text; matching words are highlighted and a single match expands its full text
+
+### Changed
+
+- Sidebar heading reads "Notes" instead of "All Notes", since the list can now be filtered
+
 ## [11] - 2026-10-30
 
 ### Added
