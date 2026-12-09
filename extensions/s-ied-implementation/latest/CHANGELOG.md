@@ -7,6 +7,12 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## [UNRELEASED]
 
+## [78] - 2026-12-09
+
+### Added
+
+- View AllocationRoles, S-IEDs, and integrated IEDs together in the Candidates tab, and upload `.icd` or `.iid` files from the toolbar.
+
 ## [72] - 2026-11-25
 
 ### Fixed
