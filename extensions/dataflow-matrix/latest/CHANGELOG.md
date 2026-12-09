@@ -7,6 +7,20 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## [UNRELEASED]
 
+## [33] - 2026-12-09
+
+### Added
+
+- Implementation mode shows LN0s as senders and receivers.
+- Cells with dataflows received in another LN than the one implementing the specified receiver are highlighted in orange; a legend entry explains the highlight.
+- Dataflow details of such a dataflow name the LN holding the ExtRef and the LNode hosting the linked SourceRef.
+
+### Changed
+
+- Implementation mode places each implemented dataflow from the LN its ExtRef references to the LN holding the ExtRef.
+- Dataflow details show the ExtRef's intAddr, or "no intAddr", instead of its UUID; hover the ExtRef to see the UUID.
+- The matrix corner reads "Receiving" instead of "Subscribing".
+
 ## [31] - 2026-12-02
 
 ### Added
