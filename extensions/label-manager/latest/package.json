@@ -1,6 +1,6 @@
 {
 	"name": "@septkit/ext-label-manager",
-	"version": "55",
+	"version": "56",
 	"displayName": "Label Manager",
 	"description": "Extension for managing labels",
 	"private": true,
