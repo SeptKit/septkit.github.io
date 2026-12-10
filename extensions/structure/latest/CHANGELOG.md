@@ -7,6 +7,12 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## [Unreleased]
 
+## [149] - 2026-12-10
+
+### Changed
+
+- The notes of an element are kept together in its one text, so a file with several notes on one element stays valid. Older files are converted the first time you add, edit, resolve or remove a note on that element; opening a file changes nothing.
+
 ## [148] - 2026-12-09
 
 ### Added
