@@ -1,17 +1,17 @@
-import { ag as E, cG as K, d as q, ah as U, ai as G, w as D, b as m, y as N, cH as J, c as y, a as v, ak as g, h as M, I as $, am as P, u as f, au as Q, $ as R, ao as W, e as O, ad as B, av as X, B as _, r as S, F as z, i as Y, a8 as Z, aw as ee, a0 as ae, n as te, ax as ne, cI as se, cJ as le, cK as de, az as oe, bQ as re, cB as ie, cz as ue, cL as ce, cM as pe, cN as ve, b0 as he, cD as fe, cE as me, cF as be } from "./app-CsOcX3bn.js";
+import { ag as U, cN as T, d as q, ah as E, ai as A, w as z, b as m, y as D, cO as G, c as y, a as v, ak as g, h as M, I as $, am as H, u as f, au as Q, $ as X, ao as J, e as O, ad as S, av as W, B as _, r as B, F as N, i as Y, a8 as Z, aw as ee, a0 as ae, n as te, ax as ne, cP as se, cQ as le, cR as de, az as oe, bX as re, cI as ie, cG as ue, cS as ce, cT as pe, cU as ve, b0 as he, cK as fe, cL as me, cM as be } from "./app-DJXJRqYa.js";
 var xe = [["path", {
   d: "m7 20 5-5 5 5",
   key: "13a0gw"
 }], ["path", {
   d: "m7 4 5 5 5-5",
   key: "1kwcof"
-}]], ye = E("chevrons-down-up", xe), ge = [["path", {
+}]], ye = U("chevrons-down-up", xe), ge = [["path", {
   d: "m7 15 5 5 5-5",
   key: "1hf1tw"
 }], ["path", {
   d: "m7 9 5-5 5 5",
   key: "sgt6xg"
-}]], we = E("chevrons-up-down", ge), Ie = [["path", {
+}]], we = U("chevrons-up-down", ge), Ie = [["path", {
   d: "m21 21-4.34-4.34",
   key: "14j7rj"
 }], ["circle", {
@@ -19,7 +19,7 @@ var xe = [["path", {
   cy: "11",
   r: "8",
   key: "4ej97u"
-}]], ke = E("search", Ie);
+}]], ke = U("search", Ie);
 function $e(s) {
   let r = [], a = /* @__PURE__ */ new Map(), t = [], l = [];
   for (let n = s.length - 1; n >= 0; n--) l.push({
@@ -29,7 +29,7 @@ function $e(s) {
   });
   for (; l.length; ) {
     let n = l.pop(), { node: e } = n;
-    if (r.push(n), a.set(e.id, n), K(e) && (t.push(e.id), e.children)) for (let o = e.children.length - 1; o >= 0; o--) {
+    if (r.push(n), a.set(e.id, n), T(e) && (t.push(e.id), e.children)) for (let o = e.children.length - 1; o >= 0; o--) {
       let i = e.children[o];
       l.push({
         node: i,
@@ -52,11 +52,11 @@ function _e(s, r) {
   for (; a.parentId !== void 0; ) t.push(a.parentId), a = s.byId.get(a.parentId);
   return t.reverse();
 }
-function H(s) {
+function F(s) {
   return s.trim().toLowerCase();
 }
 function Ce(s, r) {
-  let a = H(r);
+  let a = F(r);
   if (!a) return {
     items: s.items,
     visibleIds: void 0
@@ -84,7 +84,7 @@ function Ce(s, r) {
   };
 }
 function Le(s, r) {
-  let a = H(r), t = s.toLowerCase(), l = [], n = 0, e = a ? t.indexOf(a) : -1;
+  let a = F(r), t = s.toLowerCase(), l = [], n = 0, e = a ? t.indexOf(a) : -1;
   for (; e !== -1; ) e > n && l.push({
     text: s.slice(n, e),
     match: !1
@@ -97,18 +97,18 @@ function Le(s, r) {
     match: !1
   }), l;
 }
-var Be = { class: "explorer" }, Se = { class: "explorer__controls flex items-center gap-1 bg-base-100" }, ze = { class: "input input-sm flex-1" }, De = ["disabled", "aria-label"], Ne = {
+var Se = { class: "explorer" }, Be = { class: "explorer__controls flex items-center gap-1 bg-base-100" }, Ne = { class: "input input-sm flex-1" }, ze = ["disabled", "aria-label"], De = {
   class: "label empty:hidden",
   role: "status"
 }, Me = {
   key: 0,
   class: "explorer__viewport"
-}, Oe = { class: "pl-2 truncate" }, Ee = {
+}, Oe = { class: "pl-2 truncate" }, Ue = {
   key: 0,
   class: "rounded-sm bg-warning/40 text-inherit"
 }, Ve = /* @__PURE__ */ q({
   __name: "explorer",
-  props: /* @__PURE__ */ U({
+  props: /* @__PURE__ */ E({
     items: {},
     expanded: { default: () => ({
       scoped: [],
@@ -125,24 +125,24 @@ var Be = { class: "explorer" }, Se = { class: "explorer__controls flex items-cen
     term: { default: "" },
     termModifiers: {}
   }),
-  emits: /* @__PURE__ */ U([
+  emits: /* @__PURE__ */ E([
     "select",
     "contextmenu",
     "update:expanded"
   ], ["update:term"]),
   setup(s, { emit: r }) {
-    let a = s, t = G(s, "term"), l = r, n = N(), e = m(() => $e(a.items)), o = m(() => t.value.trim().length > 0), i = m(() => Ce(e.value, t.value)), p = m(() => o.value ? a.searchLoading ? "Searching..." : i.value.items.length ? "" : "No results" : ""), C = m(() => o.value ? {
+    let a = s, t = A(s, "term"), l = r, n = D(), e = m(() => $e(a.items)), o = m(() => t.value.trim().length > 0), i = m(() => Ce(e.value, t.value)), p = m(() => o.value ? a.searchLoading ? "Searching..." : i.value.items.length ? "" : "No results" : ""), C = m(() => o.value ? {
       scoped: [],
       all: !0
     } : a.expanded), w = m(() => de(a.expanded, e.value.expandableIds)), c = m(() => se(a.expanded, e.value.expandableIds));
-    D(() => a.selected, (d) => {
+    z(() => a.selected, (d) => {
       d === void 0 || !o.value || !e.value.byId.has(d) || i.value.visibleIds?.has(d) || (t.value = "");
-    }), D(t, (d, k) => {
+    }), z(t, (d, k) => {
       if (!k.trim() || d.trim()) return;
       let u = a.selected ?? n.value;
       if (u === void 0 || a.expanded.all) return;
       let x = _e(e.value, u);
-      x !== void 0 && l("update:expanded", J(a.expanded, x));
+      x !== void 0 && l("update:expanded", G(a.expanded, x));
     });
     function h() {
       l("update:expanded", {
@@ -154,32 +154,32 @@ var Be = { class: "explorer" }, Se = { class: "explorer__controls flex items-cen
       l("update:expanded", le(w.value, d));
     }
     function I(d) {
-      d.selectable === !1 && K(d) && b(d.id);
+      d.selectable === !1 && T(d) && b(d.id);
     }
-    function T(d) {
+    function P(d) {
       n.value = d.id, l("select", d);
     }
-    function A(d) {
+    function R(d) {
       o.value || l("update:expanded", d);
     }
     function V() {
       t.value = "";
     }
-    return (d, k) => (v(), y("div", Be, [
-      g("div", Se, [g("label", ze, [
+    return (d, k) => (v(), y("div", Se, [
+      g("div", Be, [g("label", Ne, [
         $(f(ke), {
           "aria-hidden": "true",
           size: 14,
           class: "opacity-50"
         }),
-        P(g("input", {
+        H(g("input", {
           "onUpdate:modelValue": k[0] ||= (u) => t.value = u,
           type: "text",
           class: "grow",
           placeholder: "Search by name",
           "aria-label": "Search by name",
           "data-testid": "explorer-search",
-          onKeydown: R(V, ["esc"])
+          onKeydown: X(V, ["esc"])
         }, null, 544), [[Q, t.value]]),
         t.value ? (v(), y("button", {
           key: 0,
@@ -187,7 +187,7 @@ var Be = { class: "explorer" }, Se = { class: "explorer__controls flex items-cen
           class: "btn btn-ghost btn-circle btn-xs",
           "aria-label": "Clear search",
           onClick: V
-        }, [$(f(W), {
+        }, [$(f(J), {
           "aria-hidden": "true",
           size: 14
         })])) : M("", !0)
@@ -205,19 +205,19 @@ var Be = { class: "explorer" }, Se = { class: "explorer__controls flex items-cen
         key: 1,
         "aria-hidden": "true",
         size: 16
-      }))], 8, De)]),
-      g("p", Ne, B(p.value), 1),
+      }))], 8, ze)]),
+      g("p", De, S(p.value), 1),
       !o.value || i.value.items.length ? (v(), y("div", Me, [$(f(ne), {
         items: i.value.items,
         expanded: C.value,
         selected: a.selected ?? n.value,
         "aria-label": a.ariaLabel,
         "row-label": a.rowLabel,
-        onSelect: T,
+        onSelect: P,
         onRowClick: I,
         onContextmenu: k[1] ||= (u) => l("contextmenu", u),
-        "onUpdate:expanded": A
-      }, X({
+        "onUpdate:expanded": R
+      }, W({
         "node-toggle": _(({ node: u, hasChildren: x, expanded: L }) => [$(f(ee), {
           "aria-hidden": "true",
           size: 16,
@@ -225,20 +225,20 @@ var Be = { class: "explorer" }, Se = { class: "explorer__controls flex items-cen
             invisible: !x || o.value,
             "explorer__chevron--open": L
           }]),
-          onClick: ae((He) => b(u.id), ["stop"])
+          onClick: ae((Fe) => b(u.id), ["stop"])
         }, null, 8, ["class", "onClick"])]),
-        "node-label": _(({ node: u }) => [S(d.$slots, "node-label", {
+        "node-label": _(({ node: u }) => [B(d.$slots, "node-label", {
           node: u,
           term: t.value
-        }, () => [g("span", Oe, [(v(!0), y(z, null, Y(f(Le)(u.name, t.value), (x, L) => (v(), y(z, { key: L }, [x.match ? (v(), y("mark", Ee, B(x.text), 1)) : (v(), y(z, { key: 1 }, [Z(B(x.text), 1)], 64))], 64))), 128))])], !0)]),
+        }, () => [g("span", Oe, [(v(!0), y(N, null, Y(f(Le)(u.name, t.value), (x, L) => (v(), y(N, { key: L }, [x.match ? (v(), y("mark", Ue, S(x.text), 1)) : (v(), y(N, { key: 1 }, [Z(S(x.text), 1)], 64))], 64))), 128))])], !0)]),
         _: 2
       }, [d.$slots["node-prefix"] ? {
         name: "node-prefix",
-        fn: _(({ node: u }) => [S(d.$slots, "node-prefix", { node: u }, void 0, !0)]),
+        fn: _(({ node: u }) => [B(d.$slots, "node-prefix", { node: u }, void 0, !0)]),
         key: "0"
       } : void 0, d.$slots["node-suffix"] ? {
         name: "node-suffix",
-        fn: _(({ node: u }) => [S(d.$slots, "node-suffix", { node: u }, void 0, !0)]),
+        fn: _(({ node: u }) => [B(d.$slots, "node-suffix", { node: u }, void 0, !0)]),
         key: "1"
       } : void 0]), 1032, [
         "items",
@@ -249,8 +249,8 @@ var Be = { class: "explorer" }, Se = { class: "explorer__controls flex items-cen
       ])])) : M("", !0)
     ]));
   }
-}), Ue = /* @__PURE__ */ oe(Ve, [["__scopeId", "data-v-3296f33f"]]);
-const { document: j, isHydrated: je, hydrate: Fe, clear: F } = re(), Ke = { class: "h-full overflow-hidden p-2" }, qe = /* @__PURE__ */ q({
+}), Ee = /* @__PURE__ */ oe(Ve, [["__scopeId", "data-v-3296f33f"]]);
+const { document: j, isHydrated: je, hydrate: Ke, clear: K } = re(), Te = { class: "h-full overflow-hidden p-2" }, qe = /* @__PURE__ */ q({
   __name: "ied-explorer",
   setup(s) {
     const r = m(() => je.value ? j.value : void 0), { state: a, isLoading: t } = ie({
@@ -258,14 +258,14 @@ const { document: j, isHydrated: je, hydrate: Fe, clear: F } = re(), Ke = { clas
       fetcher: () => ce(j.value.query),
       initial: [],
       dependsOn: p
-    }), l = m(() => ve(a.value)), n = N(), e = N({ scoped: [], all: !1 }), { post: o, subscribe: i } = ue();
+    }), l = m(() => ve(a.value)), n = D(), e = D({ scoped: [], all: !1 }), { post: o, subscribe: i } = ue();
     i("ied-browser->selected", ({ payload: c }) => {
       const h = w(a.value, c.id);
       h && (n.value = c.id, e.value = {
         ...e.value,
         scoped: [.../* @__PURE__ */ new Set([...e.value.scoped, ...h])]
       });
-    }), D(r, () => {
+    }), z(r, () => {
       n.value = void 0, e.value = { scoped: [], all: !1 };
     });
     function p(c) {
@@ -283,8 +283,8 @@ const { document: j, isHydrated: je, hydrate: Fe, clear: F } = re(), Ke = { clas
           return [b.id, ...I];
       }
     }
-    return (c, h) => (v(), y("article", Ke, [
-      f(a).length ? (v(), O(f(Ue), {
+    return (c, h) => (v(), y("article", Te, [
+      f(a).length ? (v(), O(f(Ee), {
         key: 0,
         items: f(a),
         expanded: e.value,
@@ -296,18 +296,18 @@ const { document: j, isHydrated: je, hydrate: Fe, clear: F } = re(), Ke = { clas
     ]));
   }
 });
-function Ae(s, r) {
+function Re(s, r) {
   const a = document.getElementById(s);
   he(a, { detail: `could not find root element: ${s}` });
   const t = (o) => {
-    o ? Fe(r.project.openDocument(o)) : F();
+    o ? Ke(r.project.openDocument(o)) : K();
   };
   t(r.activeDocumentId.value);
   const l = r.activeDocumentId.subscribe(t), n = fe(), e = me(qe);
   return e.use(n), e.mount(`#${s}`), () => {
-    l(), e.unmount(), be(n), F();
+    l(), e.unmount(), be(n), K();
   };
 }
 export {
-  Ae as default
+  Re as default
 };
