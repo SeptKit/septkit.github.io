@@ -7,6 +7,18 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## [Unreleased]
 
+## [150] - 2026-12-10
+
+### Changed
+
+- Update now changes only the template instances at or under the element you start from: a Substation, Voltage Level or Bay updates the instances it holds, a Function or SubFunction the instance it belongs to. Other instances of the template stay as they are.
+- When the element you start from holds no instance of the template, or is not one, the review says so and changes nothing. Use Instantiate to place the template there.
+- Update > Project started below the level the template describes, for example from a Bay of a Voltage Level template, updates only what the template puts under that element, not the level itself. To update the level, start from it.
+
+### Added
+
+- An Application has Update > Application: it updates that Application and the Functions it composes from a newer ASD.
+
 ## [149] - 2026-12-10
 
 ### Changed
