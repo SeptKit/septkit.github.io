@@ -7,6 +7,12 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## Unreleased
 
+## [104] - 2026-12-11
+
+### Added
+
+- Select IED LNs and LN0s that are not mapped to a specification LNode in the implementation view, and create implemented dataflows between them, including LN0 as subscriber
+
 ## [95] - 2026-11-20
 
 ### Added
