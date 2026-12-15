@@ -7,6 +7,12 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## [UNRELEASED]
 
+## [80] - 2026-12-14
+
+### Added
+
+- Choose an ICD or IED for a Candidate in the Implementation view and open its data model for mapping.
+
 ## [78] - 2026-12-09
 
 ### Added
