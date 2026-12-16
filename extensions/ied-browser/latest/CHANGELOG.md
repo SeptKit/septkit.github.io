@@ -5,10 +5,11 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to a simple versioning system, increasing the number by one for each modification.
 
-## [Unreleased]
+## [82] - 2026-12-16
 
 ### Added
 
+- **Update from a new IID version** on a real IED (right-click in the IED Browser): load the new IID from a file or a library folder and review every difference to the IED. No difference is decided for you: each one waits for your decision, and you cannot confirm before all are decided, so an edit made in SET is never overwritten silently. Only the changes you accept are written. A change that reaches another IED names that IED and is applied only when you accept it knowingly. A file that is not an IID of this IED (an ICD, an SCD, an IID of another IED or another device, or one that names the IED under another name) is refused with the reason, before anything is compared. An IID made from another version of the project, or naming none, is flagged in the review before you decide. The IED's owner and engineering right are never taken from the IID.
 - The review of an update from a new ICD version tells, before you confirm, what the update costs: an LNode that keeps its assignment but whose logical node no longer gives what its specification uses, the inputs removed together with an element, and the values a removal takes with it. A data set entry or a supervision the new device version forces out says why on its line of the removed elements, shows in the review where it was, and asks nothing unless it also changes another IED, which you must then accept knowingly.
 
 ## [81] - 2026-12-16
