@@ -7,6 +7,12 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## [UNRELEASED]
 
+## [93] - 2026-12-16
+
+### Added
+
+- The address bar follows the project, document, editor, step and sidebar you choose, so you can copy your current location and use Back and Forward to return to earlier ones.
+
 ## [91] - 2026-12-10
 
 ### Added
