@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to a simple versioning system, increasing the number by one for each modification.
 
+## [Unreleased]
+
+### Added
+
+- The review of an update from a new ICD version tells, before you confirm, what the update costs: an LNode that keeps its assignment but whose logical node no longer gives what its specification uses, the inputs removed together with an element, and the values a removal takes with it. A data set entry or a supervision the new device version forces out says why on its line of the removed elements, shows in the review where it was, and asks nothing unless it also changes another IED, which you must then accept knowingly.
+
 ## [81] - 2026-12-16
 
 ### Fixed
