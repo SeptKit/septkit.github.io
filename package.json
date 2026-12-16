@@ -1,7 +1,7 @@
 {
 	"name": "@septkit/shell",
 	"displayName": "Shell",
-	"version": "93",
+	"version": "94",
 	"private": true,
 	"type": "module",
 	"scripts": {

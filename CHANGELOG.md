@@ -5,13 +5,19 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to a simple versioning system, increasing the number by one for each modification.
 
-## [UNRELEASED]
+## [94] - 2026-12-16
+
+### Added
+
+- A link can carry the position inside the open editor (for example its selected element), so editors that support it can return to that position when the link is opened; changing the project, document, editor or step drops it.
+- A link to something an editor cannot show (for example a missing element) shows the same "Link Not Opened" message, and you can keep working from there without seeing it again.
 
 ## [93] - 2026-12-16
 
 ### Added
 
 - The address bar follows the project, document, editor, step and sidebar you choose, so you can copy your current location and use Back and Forward to return to earlier ones.
+- A link to something an editor cannot show (for example a missing element) shows the same "Link Not Opened" message, and you can keep working from there without seeing it again.
 
 ## [91] - 2026-12-10
 
