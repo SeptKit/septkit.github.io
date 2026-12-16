@@ -7,6 +7,12 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## [Unreleased]
 
+## [152] - 2026-12-16
+
+### Added
+
+- The page address now names the selected element (any element shown in Structure), so reloading the page or opening a shared link selects, highlights and shows that element again; a link to an element that no longer exists shows a "Link Not Opened" message and selects nothing.
+
 ## [150] - 2026-12-10
 
 ### Changed
