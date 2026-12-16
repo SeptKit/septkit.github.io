@@ -3277,8 +3277,8 @@ var { assign: Io } = Object, K = "https://dialecte.github.io/core", Lo = /* @__P
 		code: "D5004",
 		message: "Failed to import the file",
 		explanation: {
-			when: "Importing a file failed after it was parsed (a hook threw, the store refused the records); nothing of the file remains.",
-			fix: "Read `cause` and `detail`; an import hook must not read the store or throw on data it can report as a diagnostic.",
+			when: "Importing a file failed after it was parsed (a hook threw, the store refused the records), or while it was parsed, when the import session changed what core keeps of a record (`meta.reason` `session-replacement-changes-record`, `meta.field` the id, tag name, namespace, parent or children); nothing of the file remains.",
+			fix: "Read `cause` and `detail`; an import hook must not read the store or throw on data it can report as a diagnostic; a record `beforeImportRecord` hands back, or changes in place, keeps the id, tag name, namespace, parent and children of the one handed.",
 			docs: `${K}/api/project#import`
 		}
 	},
@@ -3315,6 +3315,15 @@ var { assign: Io } = Object, K = "https://dialecte.github.io/core", Lo = /* @__P
 		explanation: {
 			when: "Two extension modules merged under one key define a method of the same name.",
 			fix: "Rename your method, or put your module under a key of its own.",
+			docs: `${K}/guide/extensions/#registering-extensions`
+		}
+	},
+	EXTENSION_NAME_RESERVED: {
+		code: "D6002",
+		message: "Extension module key names a Query or Transaction member",
+		explanation: {
+			when: "An extension module is registered under a key that a query or a transaction already uses for one of its own members (for example `store`, `kind`, `getRecord` or `any`).",
+			fix: "Register the module under another key.",
 			docs: `${K}/guide/extensions/#registering-extensions`
 		}
 	},
@@ -7538,8 +7547,8 @@ var ld = { class: "validation-panel mt-4" }, ud = ["disabled"], dd = {
 		code: "D5004",
 		message: "Failed to import the file",
 		explanation: {
-			when: "Importing a file failed after it was parsed (a hook threw, the store refused the records); nothing of the file remains.",
-			fix: "Read `cause` and `detail`; an import hook must not read the store or throw on data it can report as a diagnostic.",
+			when: "Importing a file failed after it was parsed (a hook threw, the store refused the records), or while it was parsed, when the import session changed what core keeps of a record (`meta.reason` `session-replacement-changes-record`, `meta.field` the id, tag name, namespace, parent or children); nothing of the file remains.",
+			fix: "Read `cause` and `detail`; an import hook must not read the store or throw on data it can report as a diagnostic; a record `beforeImportRecord` hands back, or changes in place, keeps the id, tag name, namespace, parent and children of the one handed.",
 			docs: `${$}/api/project#import`
 		}
 	},
@@ -7576,6 +7585,15 @@ var ld = { class: "validation-panel mt-4" }, ud = ["disabled"], dd = {
 		explanation: {
 			when: "Two extension modules merged under one key define a method of the same name.",
 			fix: "Rename your method, or put your module under a key of its own.",
+			docs: `${$}/guide/extensions/#registering-extensions`
+		}
+	},
+	EXTENSION_NAME_RESERVED: {
+		code: "D6002",
+		message: "Extension module key names a Query or Transaction member",
+		explanation: {
+			when: "An extension module is registered under a key that a query or a transaction already uses for one of its own members (for example `store`, `kind`, `getRecord` or `any`).",
+			fix: "Register the module under another key.",
 			docs: `${$}/guide/extensions/#registering-extensions`
 		}
 	},
