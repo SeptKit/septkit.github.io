@@ -7,6 +7,12 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## [UNRELEASED]
 
+## [91] - 2026-12-10
+
+### Added
+
+- A link can open a local project and document with a chosen editor, step and sidebar; the editor bar marks that step; links that cannot be opened show a clear message.
+
 ## [89] - 2026-12-08
 
 ### Added
