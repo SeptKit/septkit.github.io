@@ -5,7 +5,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to a simple versioning system, increasing the number by one for each modification.
 
-## [Unreleased]
+## [81] - 2026-12-16
+
+### Fixed
+
+- Add IED from IID, when the IED of the IID is named like an IED of the project: the review now shows the IED row that waits for another name, so the name can be typed in its detail and Show goes to it. Before, Show did nothing and the detail said "No editable fields", so the add could only be closed.
+
+### Added
+
+- **Update from a new ICD version** on an IED placed from an ICD (right-click in the IED Browser): load the new ICD from a file or a library folder and review what it adds, removes or changes in the IED; the IED name, its settings and data sets are kept, and only the changes you accept are written. A change that reaches another IED waits for your decision and names that IED. An IED without a link to its ICD (for example one integrated in the Implementation Manager) is refused: place it again from its ICD to update it later.
+- **Update from another ICD version** on the IED of an open ICD (right-click in the IED Browser): pick another version of the same ICD and review what it adds, removes or changes; only the changes you accept are applied, and cancelling leaves the ICD unchanged. A file that is not another version of the open ICD is refused with the reason.
 
 ## [79] - 2026-12-08
 

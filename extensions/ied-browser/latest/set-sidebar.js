@@ -1,4 +1,4 @@
-import { ag as U, cN as T, d as q, ah as E, ai as A, w as z, b as m, y as D, cO as G, c as y, a as v, ak as g, h as M, I as $, am as H, u as f, au as Q, $ as X, ao as J, e as O, ad as S, av as W, B as _, r as B, F as N, i as Y, a8 as Z, aw as ee, a0 as ae, n as te, ax as ne, cP as se, cQ as le, cR as de, az as oe, bX as re, cI as ie, cG as ue, cS as ce, cT as pe, cU as ve, b0 as he, cK as fe, cL as me, cM as be } from "./app-DJXJRqYa.js";
+import { ag as U, cN as T, d as q, ah as E, ai as A, w as z, b as m, y as D, cO as G, c as y, a as v, ak as g, h as M, I as k, am as H, u as f, au as Q, $ as X, ao as J, e as O, ad as S, av as W, B as _, r as B, F as N, i as Y, a8 as Z, aw as ee, a0 as ae, n as te, ax as ne, cP as se, cQ as le, cR as de, az as oe, bX as re, cI as ie, cG as ue, cS as ce, cT as pe, cU as ve, b0 as he, cK as fe, cL as me, cM as be } from "./app-D5FVHSpS.js";
 var xe = [["path", {
   d: "m7 20 5-5 5 5",
   key: "13a0gw"
@@ -19,8 +19,8 @@ var xe = [["path", {
   cy: "11",
   r: "8",
   key: "4ej97u"
-}]], ke = U("search", Ie);
-function $e(s) {
+}]], $e = U("search", Ie);
+function ke(s) {
   let r = [], a = /* @__PURE__ */ new Map(), t = [], l = [];
   for (let n = s.length - 1; n >= 0; n--) l.push({
     node: s[n],
@@ -131,14 +131,14 @@ var Se = { class: "explorer" }, Be = { class: "explorer__controls flex items-cen
     "update:expanded"
   ], ["update:term"]),
   setup(s, { emit: r }) {
-    let a = s, t = A(s, "term"), l = r, n = D(), e = m(() => $e(a.items)), o = m(() => t.value.trim().length > 0), i = m(() => Ce(e.value, t.value)), p = m(() => o.value ? a.searchLoading ? "Searching..." : i.value.items.length ? "" : "No results" : ""), C = m(() => o.value ? {
+    let a = s, t = A(s, "term"), l = r, n = D(), e = m(() => ke(a.items)), o = m(() => t.value.trim().length > 0), i = m(() => Ce(e.value, t.value)), p = m(() => o.value ? a.searchLoading ? "Searching..." : i.value.items.length ? "" : "No results" : ""), C = m(() => o.value ? {
       scoped: [],
       all: !0
     } : a.expanded), w = m(() => de(a.expanded, e.value.expandableIds)), c = m(() => se(a.expanded, e.value.expandableIds));
     z(() => a.selected, (d) => {
       d === void 0 || !o.value || !e.value.byId.has(d) || i.value.visibleIds?.has(d) || (t.value = "");
-    }), z(t, (d, k) => {
-      if (!k.trim() || d.trim()) return;
+    }), z(t, (d, $) => {
+      if (!$.trim() || d.trim()) return;
       let u = a.selected ?? n.value;
       if (u === void 0 || a.expanded.all) return;
       let x = _e(e.value, u);
@@ -165,15 +165,15 @@ var Se = { class: "explorer" }, Be = { class: "explorer__controls flex items-cen
     function V() {
       t.value = "";
     }
-    return (d, k) => (v(), y("div", Se, [
+    return (d, $) => (v(), y("div", Se, [
       g("div", Be, [g("label", Ne, [
-        $(f(ke), {
+        k(f($e), {
           "aria-hidden": "true",
           size: 14,
           class: "opacity-50"
         }),
         H(g("input", {
-          "onUpdate:modelValue": k[0] ||= (u) => t.value = u,
+          "onUpdate:modelValue": $[0] ||= (u) => t.value = u,
           type: "text",
           class: "grow",
           placeholder: "Search by name",
@@ -187,7 +187,7 @@ var Se = { class: "explorer" }, Be = { class: "explorer__controls flex items-cen
           class: "btn btn-ghost btn-circle btn-xs",
           "aria-label": "Clear search",
           onClick: V
-        }, [$(f(J), {
+        }, [k(f(J), {
           "aria-hidden": "true",
           size: 14
         })])) : M("", !0)
@@ -207,7 +207,7 @@ var Se = { class: "explorer" }, Be = { class: "explorer__controls flex items-cen
         size: 16
       }))], 8, ze)]),
       g("p", De, S(p.value), 1),
-      !o.value || i.value.items.length ? (v(), y("div", Me, [$(f(ne), {
+      !o.value || i.value.items.length ? (v(), y("div", Me, [k(f(ne), {
         items: i.value.items,
         expanded: C.value,
         selected: a.selected ?? n.value,
@@ -215,10 +215,10 @@ var Se = { class: "explorer" }, Be = { class: "explorer__controls flex items-cen
         "row-label": a.rowLabel,
         onSelect: P,
         onRowClick: I,
-        onContextmenu: k[1] ||= (u) => l("contextmenu", u),
+        onContextmenu: $[1] ||= (u) => l("contextmenu", u),
         "onUpdate:expanded": R
       }, W({
-        "node-toggle": _(({ node: u, hasChildren: x, expanded: L }) => [$(f(ee), {
+        "node-toggle": _(({ node: u, hasChildren: x, expanded: L }) => [k(f(ee), {
           "aria-hidden": "true",
           size: 16,
           class: te(["explorer__chevron shrink-0", {
