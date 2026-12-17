@@ -7,6 +7,19 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## [UNRELEASED]
 
+## [36] - 2026-12-17
+
+### Added
+
+- Specification mode shows each dataflow's implementation state (Spec + Impl or Spec only) and supervision state, with the same legends and filters as implementation mode.
+- Dataflow details show the implementation state in both modes; Spec + Impl dataflows show the same ExtRef, control block and supervision details in both modes.
+
+### Changed
+
+- Implementation mode shows only dataflows wired by ExtRefs; specified-only dataflows appear in specification mode only.
+- The implementation-state filter offers only the states of the current mode.
+- Specification mode uses the same cell layout as implementation mode.
+
 ## [33] - 2026-12-09
 
 ### Added
