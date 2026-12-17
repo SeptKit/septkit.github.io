@@ -68383,7 +68383,7 @@ async function Wv(e) {
 	}
 }
 //#endregion
-//#region node_modules/.pnpm/@septkit+shell-lib@0.0.50_libxml2-wasm@0.7.2_vitest@4.1.4/node_modules/@septkit/shell-lib/dist/index.js
+//#region node_modules/.pnpm/@septkit+shell-lib@0.0.51_libxml2-wasm@0.7.2_vitest@4.1.4/node_modules/@septkit/shell-lib/dist/index.js
 var Gv = "https://dialecte.github.io/core", due = /* @__PURE__ */ new Set([
 	"throwDialecteError",
 	"createDialecteError",

@@ -1,6 +1,6 @@
 {
 	"name": "@septkit/ext-library",
-	"version": "52",
+	"version": "53",
 	"displayName": "Library",
 	"description": "Library",
 	"private": true,
@@ -34,13 +34,31 @@
 		],
 		"menus": {
 			"set.step.concept": [
-				{ "editor": "sprinteins.ext-library.data-type-templates", "group": "20_editors@140", "when": { "role": "expert" } }
+				{
+					"editor": "sprinteins.ext-library.data-type-templates",
+					"group": "20_editors@140",
+					"when": {
+						"role": "expert"
+					}
+				}
 			],
 			"set.step.implementation": [
-				{ "editor": "sprinteins.ext-library.data-type-templates", "group": "20_editors@140", "when": { "role": "expert" } }
+				{
+					"editor": "sprinteins.ext-library.data-type-templates",
+					"group": "20_editors@140",
+					"when": {
+						"role": "expert"
+					}
+				}
 			],
 			"set.step.update": [
-				{ "editor": "sprinteins.ext-library.data-type-templates", "group": "20_editors@140", "when": { "role": "expert" } }
+				{
+					"editor": "sprinteins.ext-library.data-type-templates",
+					"group": "20_editors@140",
+					"when": {
+						"role": "expert"
+					}
+				}
 			]
 		}
 	},
@@ -64,6 +82,7 @@
 		"@dialecte/core": "catalog:",
 		"@dialecte/nsd": "catalog:",
 		"@dialecte/scl": "catalog:",
+		"@septkit/nsd": "workspace:^",
 		"@septkit/shell-lib": "catalog:",
 		"@septkit/ui": "catalog:",
 		"@tailwindcss/vite": "4.2.2",
