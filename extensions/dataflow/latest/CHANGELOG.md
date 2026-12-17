@@ -7,6 +7,16 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## Unreleased
 
+## [106] - 2026-12-15
+
+### Added
+
+- Select LN classes from the NSD files loaded in the Library as Preferred LNode of placeholders, together with their data objects and data attributes
+
+### Fixed
+
+- List each LN class only once in the Preferred LNode selection of placeholders, and offer the data objects and data attributes of all LNodeTypes of that class
+
 ## [104] - 2026-12-11
 
 ### Added

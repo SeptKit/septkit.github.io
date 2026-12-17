@@ -1,6 +1,6 @@
 {
 	"name": "@septkit/ext-dataflow",
-	"version": "105",
+	"version": "106",
 	"displayName": "Dataflow",
 	"description": "extension for SET Platform that provides dataflow capabilities between Logic-Nodes",
 	"private": true,
@@ -73,9 +73,11 @@
 	},
 	"dependencies": {
 		"@dialecte/core": "catalog:",
+		"@dialecte/nsd": "catalog:",
 		"@dialecte/scl": "catalog:",
 		"@lucide/vue": "^1.27.0",
 		"@septkit/fileio": "catalog:",
+		"@septkit/nsd": "workspace:^",
 		"@septkit/shell-lib": "catalog:",
 		"@septkit/ui": "catalog:",
 		"@tailwindcss/vite": "4.2.2",
