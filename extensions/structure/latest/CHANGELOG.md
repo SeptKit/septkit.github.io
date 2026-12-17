@@ -7,6 +7,12 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## [Unreleased]
 
+## [153] - 2026-12-16
+
+### Changed
+
+- Instantiate and Update with a function or application template file that holds several functions or applications now refuse it and name them, and change nothing. Before, the first one was taken and the others ignored without a word. Split the file, one function per file. A file holding only an equipment function is told as not handled yet.
+
 ## [152] - 2026-12-16
 
 ### Added
