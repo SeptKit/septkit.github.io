@@ -7,6 +7,12 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## [UNRELEASED]
 
+## [82] - 2026-12-17
+
+### Fixed
+
+- Record uploaded IID files as IID, not ICD, when applying or re-applying an implementation.
+
 ## [80] - 2026-12-14
 
 ### Added
