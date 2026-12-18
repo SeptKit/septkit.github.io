@@ -7,6 +7,12 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## [UNRELEASED]
 
+## [54] - 2026-12-18
+
+### Fixed
+
+- Define and edit enumeration values when selecting parameterized data types.
+
 ## [50] - 2026-12-08
 
 ### Fixed

@@ -1,4 +1,4 @@
-(function(){try{if(typeof document<`u`){var e=document.createElement(`style`);e.appendChild(document.createTextNode(`.lnode-type-list-layout[data-v-61ca118a]{border:1px solid var(--color-base-300,#e5e7eb);border-radius:.5rem;flex-direction:column;height:100%;display:flex;overflow:hidden}.lnode-type-list-layout__header[data-v-61ca118a]{border-bottom:1px solid var(--color-base-300,#e5e7eb);padding:.75rem}.lnode-type-list-layout__list[data-v-61ca118a]{flex:1;min-height:0;overflow-y:auto}.lnode-type-list-header[data-v-73c437e5]{align-items:center;gap:.5rem;display:flex}.lnode-type-list-header__search[data-v-73c437e5]{flex:1;min-width:0}.lnode-type-list-header__sort[data-v-73c437e5]{white-space:nowrap}ul[data-v-9a863e39]{margin:0;padding:0;list-style:none}li[data-v-9a863e39]{cursor:pointer;border-bottom:1px solid var(--color-base-300,#e5e7eb);justify-content:space-between;align-items:center;padding:.5rem .75rem;display:flex}li[data-v-9a863e39]:nth-child(2n){background:var(--color-base-200,#f5f5f5)}li.selected[data-v-9a863e39]{background:var(--color-primary,#2563eb);color:var(--color-primary-content,#fff)}span[data-v-9a863e39]{text-overflow:ellipsis;white-space:nowrap;overflow:hidden}button[data-v-9a863e39]{visibility:hidden}button[data-v-9a863e39]:not(:disabled){color:var(--color-error)}li:hover button[data-v-9a863e39]{visibility:visible}li.empty[data-v-9a863e39]{text-align:center;opacity:.6;cursor:default;background:0 0;border:none;padding:1rem;display:block}.ln-class-dialog[data-v-d934baab]{flex-direction:column;gap:.75rem;max-height:80vh;display:flex}.ln-class-dialog__close[data-v-d934baab]{position:absolute;top:.5rem;right:.5rem}.ln-class-dialog__title[data-v-d934baab]{font-weight:600}.ln-class-dialog__search[data-v-d934baab],.ln-class-dialog__name-input[data-v-d934baab]{width:100%}.ln-class-dialog__list[data-v-d934baab]{border:1px solid var(--color-base-300,#e5e7eb);border-radius:.25rem;flex:1;min-height:8rem;max-height:40vh;margin:0;padding:0;list-style:none;overflow-y:auto}.ln-class-dialog__row[data-v-d934baab]{cursor:pointer;border-bottom:1px solid var(--color-base-300,#e5e7eb);flex-direction:column;padding:.4rem .6rem;display:flex}.ln-class-dialog__row--selected[data-v-d934baab]{background:var(--color-primary,#2563eb);color:var(--color-primary-content,#fff)}.ln-class-dialog__namespace[data-v-d934baab]{opacity:.7;font-size:.75rem}.ln-class-dialog__extended-by[data-v-d934baab]{opacity:.7;font-size:.7rem;font-style:italic}.ln-class-dialog__empty[data-v-d934baab]{text-align:center;opacity:.6;padding:1rem}.ln-class-dialog__actions[data-v-d934baab]{justify-content:flex-end;display:flex}.lnode-type-list__error[data-v-672646e2]{color:var(--color-error,#dc2626);margin-top:.5rem;font-size:.75rem}.add-do-dialog[data-v-18ed898f]{flex-direction:column;gap:.75rem;max-height:80vh;display:flex}.add-do-dialog__close[data-v-18ed898f]{position:absolute;top:.5rem;right:.5rem}.add-do-dialog__title[data-v-18ed898f]{font-weight:600}.add-do-dialog__search[data-v-18ed898f],.add-do-dialog__name[data-v-18ed898f]{width:100%}.add-do-dialog__list[data-v-18ed898f]{border:1px solid var(--color-base-300,#e5e7eb);border-radius:.25rem;min-height:8rem;max-height:40vh;margin:0;padding:0;list-style:none;overflow-y:auto}.add-do-dialog__row[data-v-18ed898f]{cursor:pointer;border-bottom:1px solid var(--color-base-300,#e5e7eb);grid-template-columns:minmax(3rem,max-content) 1fr max-content;gap:.75rem;padding:.4rem .6rem;display:grid}.add-do-dialog__row--selected[data-v-18ed898f]{background:var(--color-primary,#2563eb);color:var(--color-primary-content,#fff)}.add-do-dialog__description[data-v-18ed898f]{text-overflow:ellipsis;white-space:nowrap;opacity:.75;font-size:.75rem;overflow:hidden}.add-do-dialog__namespace[data-v-18ed898f]{opacity:.7;font-size:.75rem}.add-do-dialog__empty[data-v-18ed898f]{text-align:center;opacity:.6;padding:1rem}.add-do-dialog__error[data-v-18ed898f]{color:var(--color-error,#dc2626);font-size:.75rem}.add-do-dialog__actions[data-v-18ed898f]{justify-content:flex-end;display:flex}.enum-editor[data-v-fb6c3661]{flex-direction:column;gap:.75rem;display:flex}.enum-editor__close[data-v-fb6c3661]{position:absolute;top:.5rem;right:.5rem}.enum-editor__title[data-v-fb6c3661]{font-weight:600}.enum-editor__list[data-v-fb6c3661]{flex-direction:column;gap:.3rem;max-height:50vh;margin:0;padding:0;list-style:none;display:flex;overflow-y:auto}.enum-editor__row[data-v-fb6c3661]{align-items:center;gap:.4rem;display:flex}.enum-editor__ord[data-v-fb6c3661]{width:4rem}.enum-editor__value[data-v-fb6c3661]{flex:1}.enum-editor__actions[data-v-fb6c3661]{justify-content:space-between;display:flex}.lnode-type-details-header[data-v-243850ba]{flex-direction:column;gap:.5rem;display:flex}.lnode-type-details-header__row[data-v-243850ba]{flex-wrap:wrap;align-items:center;gap:.5rem;display:flex}.lnode-type-details-header__title-group[data-v-243850ba]{flex:1;align-items:baseline;gap:.5rem;min-width:0;display:flex}.lnode-type-details-header__title[data-v-243850ba]{text-overflow:ellipsis;white-space:nowrap;font-weight:600;overflow:hidden}.lnode-type-details-header__namespace[data-v-243850ba]{opacity:.7;white-space:nowrap;text-overflow:ellipsis;min-width:0;font-size:.75rem;overflow:hidden}.lnode-type-details-header__errors[data-v-243850ba]{color:var(--color-error,#dc2626);white-space:nowrap;cursor:pointer;background:0 0;border:none;padding:0;font-size:.75rem;font-weight:600}.lnode-type-details-header__errors[data-v-243850ba]:hover,.lnode-type-details-header__errors[data-v-243850ba]:focus-visible{text-decoration:underline}.lnode-type-details-header__errors[data-v-243850ba]:disabled{cursor:not-allowed}.lnode-type-details-header__search[data-v-243850ba]{flex:1;min-width:8rem}.lnode-type-details-header__pending-choice[data-v-243850ba]{color:var(--color-warning,#b45309);font-size:.75rem}.info-popup__close[data-v-612a6466]{position:absolute;top:.5rem;right:.5rem}.info-popup__title[data-v-612a6466]{margin-bottom:.75rem;font-weight:600}.info-popup__grid[data-v-612a6466]{grid-template-columns:max-content 1fr;gap:.3rem .75rem;font-size:.85rem;display:grid}.info-popup__grid dt[data-v-612a6466]{text-align:right;font-weight:600}.info-popup__grid dd[data-v-612a6466]{margin:0}.info-popup__condition-description[data-v-612a6466],.info-popup__meta[data-v-612a6466]{opacity:.75}.lnode-type-details-layout[data-v-ce2d87fb]{border:1px solid var(--color-base-300,#e5e7eb);border-radius:.5rem;flex-direction:column;height:100%;display:flex;overflow:hidden}.lnode-type-details-layout__header[data-v-ce2d87fb]{border-bottom:1px solid var(--color-base-300,#e5e7eb);padding:.75rem}.lnode-type-details-layout__body[data-v-ce2d87fb]{flex:1;min-height:0;display:flex}.lnode-type-details-layout__tree[data-v-ce2d87fb]{flex:1;min-width:0;overflow-y:auto}.lnode-type-details-layout__references[data-v-ce2d87fb]:empty{display:none}.reference-panel[data-v-4531446f]{border-left:1px solid var(--color-base-300,#e5e7eb);flex-direction:column;width:18rem;height:100%;display:flex}.reference-panel__header[data-v-4531446f]{border-bottom:1px solid var(--color-base-300,#e5e7eb);justify-content:space-between;align-items:center;padding:.5rem .75rem;font-size:.85rem;font-weight:600;display:flex}.reference-panel__list[data-v-4531446f]{flex:1;margin:0;padding:0;list-style:none;overflow-y:auto}.reference-panel__list li[data-v-4531446f]{border-bottom:1px solid var(--color-base-300,#e5e7eb);align-items:center;gap:.4rem;padding:.35rem .75rem;font-size:.8rem;display:flex}.reference-panel__path[data-v-4531446f]{text-overflow:ellipsis;white-space:nowrap;overflow:hidden}.reference-panel__empty[data-v-4531446f]{opacity:.6}.tree-node__row[data-v-8fe1ed3e]{border-bottom:1px solid var(--color-base-300,#e5e7eb);flex-wrap:wrap;align-items:center;gap:.4rem;padding:.35rem .5rem;display:flex}.tree-node__group-heading[data-v-8fe1ed3e]{background:var(--color-base-200,#f3f4f6);flex-wrap:nowrap;font-weight:600}.tree-node__group-heading input[data-v-8fe1ed3e]{flex-shrink:0}.tree-node__group-label[data-v-8fe1ed3e]{text-overflow:ellipsis;white-space:nowrap;min-width:0;overflow:hidden}.tree-node__minimum-warning[data-v-8fe1ed3e]{color:var(--color-error,#dc2626);cursor:help;align-items:center;display:inline-flex}.tree-node__hint[data-v-8fe1ed3e]{opacity:.7;font-size:.75rem}.tree-node__row[data-v-933d6c57]{border-bottom:1px solid var(--color-base-300,#e5e7eb);flex-wrap:wrap;align-items:center;gap:.4rem;padding:.35rem .5rem;display:flex}.tree-node__group-heading[data-v-933d6c57]{background:var(--color-base-200,#f3f4f6);flex-wrap:nowrap;font-weight:600}.tree-node__group-heading input[data-v-933d6c57]{flex-shrink:0}.tree-node__group-label[data-v-933d6c57]{text-overflow:ellipsis;white-space:nowrap;min-width:0;overflow:hidden}.tree-node__hint[data-v-933d6c57]{opacity:.7;font-size:.75rem}.tree-node__minimum-warning[data-v-933d6c57]{color:var(--color-error,#dc2626);align-items:center;display:inline-flex}.tree-node__row--pending-choice[data-v-933d6c57]{outline:2px solid var(--color-warning,#f59e0b);outline-offset:-2px;background:color-mix(in srgb, var(--color-warning,#f59e0b) 12%, transparent)}.tree-node__row[data-v-571db180]{border-bottom:1px solid var(--color-base-300,#e5e7eb);background:var(--color-base-200,#f3f4f6);align-items:center;gap:.4rem;padding:.35rem .5rem;display:flex}.tree-node__group-heading[data-v-571db180]{flex:1;align-items:center;gap:.4rem;min-width:0;font-weight:600;display:flex}.tree-node__group-heading input[data-v-571db180]{flex-shrink:0}.tree-node__group-label[data-v-571db180]{text-overflow:ellipsis;white-space:nowrap;min-width:0;overflow:hidden}.tree-node__explanation[data-v-571db180]{border-bottom:1px solid var(--color-base-300,#e5e7eb);flex-wrap:wrap;align-items:center;gap:.4rem;padding:.35rem .5rem;display:flex}.tree-node__hint[data-v-571db180]{opacity:.7;font-size:.75rem}.tree-node__row[data-v-11b0eeb0]{border-bottom:1px solid var(--color-base-300,#e5e7eb);align-items:center;gap:.4rem;padding:.35rem .5rem;display:flex}.tree-node__expander--leaf[data-v-11b0eeb0]{cursor:default;width:1rem}.tree-node__name[data-v-11b0eeb0]{text-overflow:ellipsis;white-space:nowrap;overflow:hidden}.tree-node__atleastone-select[data-v-11b0eeb0]{max-width:16rem}.tree-node__minimum-warning[data-v-11b0eeb0]{color:var(--color-error,#dc2626);cursor:help;align-items:center;display:inline-flex}.tree-node__member-names[data-v-11b0eeb0]{opacity:.7;text-overflow:ellipsis;white-space:nowrap;font-size:.75rem;overflow:hidden}.tree-node__row[data-v-14242367]{border-bottom:1px solid var(--color-base-300,#e5e7eb);align-items:center;gap:.4rem;padding:.35rem .5rem;display:flex}.tree-node__expander--leaf[data-v-14242367]{cursor:default;width:1rem}.tree-node__name[data-v-14242367]{text-overflow:ellipsis;white-space:nowrap;overflow:hidden}.tree-node__atmostone-select[data-v-14242367]{max-width:16rem}.tree-node__row--pending-choice[data-v-14242367]{outline:2px solid var(--color-warning,#f59e0b);outline-offset:-2px;background:color-mix(in srgb, var(--color-warning,#f59e0b) 12%, transparent)}.tree-node__row[data-v-17f2b7ea]{border-bottom:1px solid var(--color-base-300,#e5e7eb);align-items:center;gap:.4rem;padding:.35rem .5rem;display:flex}.tree-node__row[data-v-17f2b7ea]:hover{background:var(--color-base-200,#f5f5f5)}.tree-node__row--contains-errors[data-v-17f2b7ea]{box-shadow:inset 3px 0 var(--color-error,#dc2626)}.tree-node__error-indicator[data-v-17f2b7ea]{color:var(--color-error,#dc2626);cursor:pointer;background:0 0;border:none;border-radius:.2rem;flex-shrink:0;align-items:center;gap:.2rem;padding:.1rem .25rem;font-size:.75rem;display:inline-flex}.tree-node__error-indicator[data-v-17f2b7ea]:disabled{cursor:not-allowed}.tree-node__expander[data-v-17f2b7ea]{cursor:pointer;background:0 0;border:none;width:1rem;padding:0;font-size:.7rem}.tree-node__expander--leaf[data-v-17f2b7ea]{cursor:default}.tree-node__name[data-v-17f2b7ea]{text-overflow:ellipsis;white-space:nowrap;overflow:hidden}.tree-node__info[data-v-17f2b7ea]{visibility:hidden;cursor:pointer;opacity:.7;background:0 0;border:none;font-size:.75rem}.tree-node__row:hover .tree-node__info[data-v-17f2b7ea]{visibility:visible}.tree-node__cdc[data-v-17f2b7ea]{opacity:.6;font-size:.75rem}.tree-node__enum[data-v-17f2b7ea]{margin-left:auto}.tree-node__setting-fc[data-v-17f2b7ea]{width:auto}.tree-node__instance-count[data-v-17f2b7ea]{align-items:center;gap:.25rem;font-size:.75rem;display:inline-flex}.tree-node__instance-count-input[data-v-17f2b7ea]{width:3.5rem}.tree-node__enum-val[data-v-17f2b7ea]{border-bottom:1px solid var(--color-base-300,#e5e7eb);opacity:.9;align-items:center;gap:.4rem;padding:.25rem .5rem;display:flex}.tree-node__enum-ord[data-v-17f2b7ea]{font-variant-numeric:tabular-nums}.lnode-type-tree__warning[data-v-9d6c1a77]{color:var(--color-warning,#b45309);padding:.4rem .75rem;font-size:.75rem}.lnode-type-tree__group-header[data-v-9d6c1a77]{border-top:1px solid var(--color-base-300,#e5e7eb);border-bottom:1px solid var(--color-base-300,#e5e7eb);background:var(--color-base-200,#f3f4f6);padding:.35rem .75rem;font-size:.75rem;font-weight:600}.lnode-type-tree__empty[data-v-9d6c1a77]{text-align:center;opacity:.6;padding:1rem}.lnode-type-details__error[data-v-965d0c60]{color:var(--color-error,#dc2626);margin-top:.5rem;font-size:.75rem}.lnode-type-details__placeholder[data-v-965d0c60]{text-align:center;opacity:.6;padding:2rem}main[data-v-c82fcc52]{grid-template-columns:minmax(16rem,1fr) 2fr;gap:1rem;height:100%;padding:1rem;display:grid;overflow:hidden}.pane[data-v-c82fcc52]{min-height:0;overflow:hidden}p[data-v-c82fcc52]{text-align:center;opacity:.6;grid-column:1/-1;align-self:center}`)),document.head.appendChild(e)}}catch(e){console.error(`vite-plugin-css-injected-by-js`,e)}})();import { $t as e, A as t, At as n, Bt as r, Dt as i, Et as a, Ft as o, Gt as s, H as c, Ht as l, It as u, Kt as d, L as f, Mt as p, Nt as m, Ot as h, Rt as g, St as _, Tt as v, Ut as y, V as b, Vt as x, Wt as S, Y as C, _ as w, _t as T, an as E, bt as D, c as O, dt as k, et as A, f as j, ft as ee, gt as M, ht as N, in as te, jt as ne, kt as P, mt as re, on as F, rn as I, sn as ie, st as L, t as ae, tn as oe, tt as se, vt as ce, wt as le, x as ue, xt as de, yt as fe, z as pe, zt as R } from "./main-Ch1_uT8y.js";
+(function(){try{if(typeof document<`u`){var e=document.createElement(`style`);e.appendChild(document.createTextNode(`.lnode-type-list-layout[data-v-61ca118a]{border:1px solid var(--color-base-300,#e5e7eb);border-radius:.5rem;flex-direction:column;height:100%;display:flex;overflow:hidden}.lnode-type-list-layout__header[data-v-61ca118a]{border-bottom:1px solid var(--color-base-300,#e5e7eb);padding:.75rem}.lnode-type-list-layout__list[data-v-61ca118a]{flex:1;min-height:0;overflow-y:auto}.lnode-type-list-header[data-v-73c437e5]{align-items:center;gap:.5rem;display:flex}.lnode-type-list-header__search[data-v-73c437e5]{flex:1;min-width:0}.lnode-type-list-header__sort[data-v-73c437e5]{white-space:nowrap}ul[data-v-9a863e39]{margin:0;padding:0;list-style:none}li[data-v-9a863e39]{cursor:pointer;border-bottom:1px solid var(--color-base-300,#e5e7eb);justify-content:space-between;align-items:center;padding:.5rem .75rem;display:flex}li[data-v-9a863e39]:nth-child(2n){background:var(--color-base-200,#f5f5f5)}li.selected[data-v-9a863e39]{background:var(--color-primary,#2563eb);color:var(--color-primary-content,#fff)}span[data-v-9a863e39]{text-overflow:ellipsis;white-space:nowrap;overflow:hidden}button[data-v-9a863e39]{visibility:hidden}button[data-v-9a863e39]:not(:disabled){color:var(--color-error)}li:hover button[data-v-9a863e39]{visibility:visible}li.empty[data-v-9a863e39]{text-align:center;opacity:.6;cursor:default;background:0 0;border:none;padding:1rem;display:block}.ln-class-dialog[data-v-d934baab]{flex-direction:column;gap:.75rem;max-height:80vh;display:flex}.ln-class-dialog__close[data-v-d934baab]{position:absolute;top:.5rem;right:.5rem}.ln-class-dialog__title[data-v-d934baab]{font-weight:600}.ln-class-dialog__search[data-v-d934baab],.ln-class-dialog__name-input[data-v-d934baab]{width:100%}.ln-class-dialog__list[data-v-d934baab]{border:1px solid var(--color-base-300,#e5e7eb);border-radius:.25rem;flex:1;min-height:8rem;max-height:40vh;margin:0;padding:0;list-style:none;overflow-y:auto}.ln-class-dialog__row[data-v-d934baab]{cursor:pointer;border-bottom:1px solid var(--color-base-300,#e5e7eb);flex-direction:column;padding:.4rem .6rem;display:flex}.ln-class-dialog__row--selected[data-v-d934baab]{background:var(--color-primary,#2563eb);color:var(--color-primary-content,#fff)}.ln-class-dialog__namespace[data-v-d934baab]{opacity:.7;font-size:.75rem}.ln-class-dialog__extended-by[data-v-d934baab]{opacity:.7;font-size:.7rem;font-style:italic}.ln-class-dialog__empty[data-v-d934baab]{text-align:center;opacity:.6;padding:1rem}.ln-class-dialog__actions[data-v-d934baab]{justify-content:flex-end;display:flex}.lnode-type-list__error[data-v-672646e2]{color:var(--color-error,#dc2626);margin-top:.5rem;font-size:.75rem}.add-do-dialog[data-v-18ed898f]{flex-direction:column;gap:.75rem;max-height:80vh;display:flex}.add-do-dialog__close[data-v-18ed898f]{position:absolute;top:.5rem;right:.5rem}.add-do-dialog__title[data-v-18ed898f]{font-weight:600}.add-do-dialog__search[data-v-18ed898f],.add-do-dialog__name[data-v-18ed898f]{width:100%}.add-do-dialog__list[data-v-18ed898f]{border:1px solid var(--color-base-300,#e5e7eb);border-radius:.25rem;min-height:8rem;max-height:40vh;margin:0;padding:0;list-style:none;overflow-y:auto}.add-do-dialog__row[data-v-18ed898f]{cursor:pointer;border-bottom:1px solid var(--color-base-300,#e5e7eb);grid-template-columns:minmax(3rem,max-content) 1fr max-content;gap:.75rem;padding:.4rem .6rem;display:grid}.add-do-dialog__row--selected[data-v-18ed898f]{background:var(--color-primary,#2563eb);color:var(--color-primary-content,#fff)}.add-do-dialog__description[data-v-18ed898f]{text-overflow:ellipsis;white-space:nowrap;opacity:.75;font-size:.75rem;overflow:hidden}.add-do-dialog__namespace[data-v-18ed898f]{opacity:.7;font-size:.75rem}.add-do-dialog__empty[data-v-18ed898f]{text-align:center;opacity:.6;padding:1rem}.add-do-dialog__error[data-v-18ed898f]{color:var(--color-error,#dc2626);font-size:.75rem}.add-do-dialog__actions[data-v-18ed898f]{justify-content:flex-end;display:flex}.enum-editor[data-v-71cc66d9]{flex-direction:column;gap:.75rem;display:flex}.enum-editor__close[data-v-71cc66d9]{position:absolute;top:.5rem;right:.5rem}.enum-editor__title[data-v-71cc66d9]{font-weight:600}.enum-editor__list[data-v-71cc66d9]{flex-direction:column;gap:.3rem;max-height:50vh;margin:0;padding:0;list-style:none;display:flex;overflow-y:auto}.enum-editor__row[data-v-71cc66d9]{align-items:center;gap:.4rem;display:flex}.enum-editor__ord[data-v-71cc66d9]{width:4rem;min-width:0}.enum-editor__value[data-v-71cc66d9]{flex:1;min-width:0}.enum-editor__remove[data-v-71cc66d9]{flex-shrink:0}.enum-editor__remove-icon[data-v-71cc66d9]{width:1rem;height:1rem}.enum-editor__error[data-v-71cc66d9]{color:var(--color-error,#dc2626)}.enum-editor__actions[data-v-71cc66d9]{justify-content:space-between;display:flex}.lnode-type-details-header[data-v-243850ba]{flex-direction:column;gap:.5rem;display:flex}.lnode-type-details-header__row[data-v-243850ba]{flex-wrap:wrap;align-items:center;gap:.5rem;display:flex}.lnode-type-details-header__title-group[data-v-243850ba]{flex:1;align-items:baseline;gap:.5rem;min-width:0;display:flex}.lnode-type-details-header__title[data-v-243850ba]{text-overflow:ellipsis;white-space:nowrap;font-weight:600;overflow:hidden}.lnode-type-details-header__namespace[data-v-243850ba]{opacity:.7;white-space:nowrap;text-overflow:ellipsis;min-width:0;font-size:.75rem;overflow:hidden}.lnode-type-details-header__errors[data-v-243850ba]{color:var(--color-error,#dc2626);white-space:nowrap;cursor:pointer;background:0 0;border:none;padding:0;font-size:.75rem;font-weight:600}.lnode-type-details-header__errors[data-v-243850ba]:hover,.lnode-type-details-header__errors[data-v-243850ba]:focus-visible{text-decoration:underline}.lnode-type-details-header__errors[data-v-243850ba]:disabled{cursor:not-allowed}.lnode-type-details-header__search[data-v-243850ba]{flex:1;min-width:8rem}.lnode-type-details-header__pending-choice[data-v-243850ba]{color:var(--color-warning,#b45309);font-size:.75rem}.info-popup__close[data-v-612a6466]{position:absolute;top:.5rem;right:.5rem}.info-popup__title[data-v-612a6466]{margin-bottom:.75rem;font-weight:600}.info-popup__grid[data-v-612a6466]{grid-template-columns:max-content 1fr;gap:.3rem .75rem;font-size:.85rem;display:grid}.info-popup__grid dt[data-v-612a6466]{text-align:right;font-weight:600}.info-popup__grid dd[data-v-612a6466]{margin:0}.info-popup__condition-description[data-v-612a6466],.info-popup__meta[data-v-612a6466]{opacity:.75}.lnode-type-details-layout[data-v-ce2d87fb]{border:1px solid var(--color-base-300,#e5e7eb);border-radius:.5rem;flex-direction:column;height:100%;display:flex;overflow:hidden}.lnode-type-details-layout__header[data-v-ce2d87fb]{border-bottom:1px solid var(--color-base-300,#e5e7eb);padding:.75rem}.lnode-type-details-layout__body[data-v-ce2d87fb]{flex:1;min-height:0;display:flex}.lnode-type-details-layout__tree[data-v-ce2d87fb]{flex:1;min-width:0;overflow-y:auto}.lnode-type-details-layout__references[data-v-ce2d87fb]:empty{display:none}.reference-panel[data-v-4531446f]{border-left:1px solid var(--color-base-300,#e5e7eb);flex-direction:column;width:18rem;height:100%;display:flex}.reference-panel__header[data-v-4531446f]{border-bottom:1px solid var(--color-base-300,#e5e7eb);justify-content:space-between;align-items:center;padding:.5rem .75rem;font-size:.85rem;font-weight:600;display:flex}.reference-panel__list[data-v-4531446f]{flex:1;margin:0;padding:0;list-style:none;overflow-y:auto}.reference-panel__list li[data-v-4531446f]{border-bottom:1px solid var(--color-base-300,#e5e7eb);align-items:center;gap:.4rem;padding:.35rem .75rem;font-size:.8rem;display:flex}.reference-panel__path[data-v-4531446f]{text-overflow:ellipsis;white-space:nowrap;overflow:hidden}.reference-panel__empty[data-v-4531446f]{opacity:.6}.tree-node__row[data-v-8fe1ed3e]{border-bottom:1px solid var(--color-base-300,#e5e7eb);flex-wrap:wrap;align-items:center;gap:.4rem;padding:.35rem .5rem;display:flex}.tree-node__group-heading[data-v-8fe1ed3e]{background:var(--color-base-200,#f3f4f6);flex-wrap:nowrap;font-weight:600}.tree-node__group-heading input[data-v-8fe1ed3e]{flex-shrink:0}.tree-node__group-label[data-v-8fe1ed3e]{text-overflow:ellipsis;white-space:nowrap;min-width:0;overflow:hidden}.tree-node__minimum-warning[data-v-8fe1ed3e]{color:var(--color-error,#dc2626);cursor:help;align-items:center;display:inline-flex}.tree-node__hint[data-v-8fe1ed3e]{opacity:.7;font-size:.75rem}.tree-node__row[data-v-933d6c57]{border-bottom:1px solid var(--color-base-300,#e5e7eb);flex-wrap:wrap;align-items:center;gap:.4rem;padding:.35rem .5rem;display:flex}.tree-node__group-heading[data-v-933d6c57]{background:var(--color-base-200,#f3f4f6);flex-wrap:nowrap;font-weight:600}.tree-node__group-heading input[data-v-933d6c57]{flex-shrink:0}.tree-node__group-label[data-v-933d6c57]{text-overflow:ellipsis;white-space:nowrap;min-width:0;overflow:hidden}.tree-node__hint[data-v-933d6c57]{opacity:.7;font-size:.75rem}.tree-node__minimum-warning[data-v-933d6c57]{color:var(--color-error,#dc2626);align-items:center;display:inline-flex}.tree-node__row--pending-choice[data-v-933d6c57]{outline:2px solid var(--color-warning,#f59e0b);outline-offset:-2px;background:color-mix(in srgb, var(--color-warning,#f59e0b) 12%, transparent)}.tree-node__row[data-v-571db180]{border-bottom:1px solid var(--color-base-300,#e5e7eb);background:var(--color-base-200,#f3f4f6);align-items:center;gap:.4rem;padding:.35rem .5rem;display:flex}.tree-node__group-heading[data-v-571db180]{flex:1;align-items:center;gap:.4rem;min-width:0;font-weight:600;display:flex}.tree-node__group-heading input[data-v-571db180]{flex-shrink:0}.tree-node__group-label[data-v-571db180]{text-overflow:ellipsis;white-space:nowrap;min-width:0;overflow:hidden}.tree-node__explanation[data-v-571db180]{border-bottom:1px solid var(--color-base-300,#e5e7eb);flex-wrap:wrap;align-items:center;gap:.4rem;padding:.35rem .5rem;display:flex}.tree-node__hint[data-v-571db180]{opacity:.7;font-size:.75rem}.tree-node__row[data-v-11b0eeb0]{border-bottom:1px solid var(--color-base-300,#e5e7eb);align-items:center;gap:.4rem;padding:.35rem .5rem;display:flex}.tree-node__expander--leaf[data-v-11b0eeb0]{cursor:default;width:1rem}.tree-node__name[data-v-11b0eeb0]{text-overflow:ellipsis;white-space:nowrap;overflow:hidden}.tree-node__atleastone-select[data-v-11b0eeb0]{max-width:16rem}.tree-node__minimum-warning[data-v-11b0eeb0]{color:var(--color-error,#dc2626);cursor:help;align-items:center;display:inline-flex}.tree-node__member-names[data-v-11b0eeb0]{opacity:.7;text-overflow:ellipsis;white-space:nowrap;font-size:.75rem;overflow:hidden}.tree-node__row[data-v-14242367]{border-bottom:1px solid var(--color-base-300,#e5e7eb);align-items:center;gap:.4rem;padding:.35rem .5rem;display:flex}.tree-node__expander--leaf[data-v-14242367]{cursor:default;width:1rem}.tree-node__name[data-v-14242367]{text-overflow:ellipsis;white-space:nowrap;overflow:hidden}.tree-node__atmostone-select[data-v-14242367]{max-width:16rem}.tree-node__row--pending-choice[data-v-14242367]{outline:2px solid var(--color-warning,#f59e0b);outline-offset:-2px;background:color-mix(in srgb, var(--color-warning,#f59e0b) 12%, transparent)}.tree-node__row[data-v-b059b111]{border-bottom:1px solid var(--color-base-300,#e5e7eb);align-items:center;gap:.4rem;padding:.35rem .5rem;display:flex}.tree-node__row[data-v-b059b111]:hover{background:var(--color-base-200,#f5f5f5)}.tree-node__row--contains-errors[data-v-b059b111]{box-shadow:inset 3px 0 var(--color-error,#dc2626)}.tree-node__error-indicator[data-v-b059b111]{color:var(--color-error,#dc2626);cursor:pointer;background:0 0;border:none;border-radius:.2rem;flex-shrink:0;align-items:center;gap:.2rem;padding:.1rem .25rem;font-size:.75rem;display:inline-flex}.tree-node__error-indicator[data-v-b059b111]:disabled{cursor:not-allowed}.tree-node__expander[data-v-b059b111]{cursor:pointer;background:0 0;border:none;width:1rem;padding:0;font-size:.7rem}.tree-node__expander--leaf[data-v-b059b111]{cursor:default}.tree-node__name[data-v-b059b111]{text-overflow:ellipsis;white-space:nowrap;overflow:hidden}.tree-node__info[data-v-b059b111]{visibility:hidden;cursor:pointer;opacity:.7;background:0 0;border:none;font-size:.75rem}.tree-node__row:hover .tree-node__info[data-v-b059b111]{visibility:visible}.tree-node__cdc[data-v-b059b111]{opacity:.6;font-size:.75rem}.tree-node__enum[data-v-b059b111]{margin-left:auto}.tree-node__setting-fc[data-v-b059b111]{width:auto}.tree-node__instance-count[data-v-b059b111]{align-items:center;gap:.25rem;font-size:.75rem;display:inline-flex}.tree-node__instance-count-input[data-v-b059b111]{width:3.5rem}.tree-node__enum-val[data-v-b059b111]{border-bottom:1px solid var(--color-base-300,#e5e7eb);opacity:.9;align-items:center;gap:.4rem;padding:.25rem .5rem;display:flex}.tree-node__enum-ord[data-v-b059b111]{font-variant-numeric:tabular-nums}.lnode-type-tree__warning[data-v-9d6c1a77]{color:var(--color-warning,#b45309);padding:.4rem .75rem;font-size:.75rem}.lnode-type-tree__group-header[data-v-9d6c1a77]{border-top:1px solid var(--color-base-300,#e5e7eb);border-bottom:1px solid var(--color-base-300,#e5e7eb);background:var(--color-base-200,#f3f4f6);padding:.35rem .75rem;font-size:.75rem;font-weight:600}.lnode-type-tree__empty[data-v-9d6c1a77]{text-align:center;opacity:.6;padding:1rem}.lnode-type-details__error[data-v-0d69aac2]{color:var(--color-error,#dc2626);margin-top:.5rem;font-size:.75rem}.lnode-type-details__placeholder[data-v-0d69aac2]{text-align:center;opacity:.6;padding:2rem}main[data-v-c82fcc52]{grid-template-columns:minmax(16rem,1fr) 2fr;gap:1rem;height:100%;padding:1rem;display:grid;overflow:hidden}.pane[data-v-c82fcc52]{min-height:0;overflow:hidden}p[data-v-c82fcc52]{text-align:center;opacity:.6;grid-column:1/-1;align-self:center}`)),document.head.appendChild(e)}}catch(e){console.error(`vite-plugin-css-injected-by-js`,e)}})();import { $t as e, A as t, At as n, Bt as r, Dt as i, Et as a, Ft as o, Gt as s, H as c, Ht as l, It as u, Kt as d, L as f, Mt as p, Nt as m, Ot as h, Rt as g, St as _, Tt as v, Ut as y, V as b, Vt as x, Wt as S, Y as C, _ as w, _t as T, an as E, bt as D, c as O, dt as k, et as A, f as j, ft as ee, gt as M, ht as N, in as te, jt as ne, kt as P, mt as re, on as F, rn as I, sn as ie, st as L, t as ae, tn as oe, tt as se, vt as ce, wt as le, x as ue, xt as de, yt as fe, z as pe, zt as R } from "./main-Ch1_uT8y.js";
 import { C as me, D as he, E as ge, S as _e, T as ve, a as ye, b as be, c as xe, d as Se, g as z, h as Ce, i as we, l as Te, m as Ee, p as De, s as Oe, t as ke, v as B, w as Ae, x as je, y as Me } from "./dist-DrcQcydV.js";
 //#region src/data-type-templates/lnode-type-list/layout.vue
 var Ne = {}, Pe = { class: "lnode-type-list-layout" }, Fe = { class: "lnode-type-list-layout__header" }, Ie = { class: "lnode-type-list-layout__list" };
@@ -75642,10 +75642,20 @@ var { document: hH, isHydrated: gH, hydrate: _H, clear: vH } = N({ extensions: {
 //#endregion
 //#region src/data-type-templates/draft/draft.ts
 function bH(e) {
-	let t = e.existing ? MU(e.existing) : void 0, n = e.structure.members.map(function(e) {
-		return mU(e, [], t);
+	let t = e.map((e) => e.value.trim()), n = e.map((e) => e.ord);
+	if (!e.length) return "Add at least one value.";
+	if (!e.some((e) => e.selected !== !1)) return "Select at least one value in the tree or add a new value.";
+	if (t.some((e) => !e)) return "Enter a name for each value.";
+	if (e.some(({ value: e }) => e.length > 127 || !/^[\u0020-\u00ff]+$/.test(e))) return "Each name must contain at most 127 Latin-1 characters.";
+	if (new Set(t).size !== t.length) return "Each value name must be unique.";
+	if (n.some((e) => !Number.isInteger(e) || e < -2147483648 || e > 2147483647)) return "Each ordinal must be a whole number between -2147483648 and 2147483647.";
+	if (new Set(n).size !== n.length) return "Each ordinal must be unique.";
+}
+function xH(e) {
+	let t = e.existing ? NU(e.existing) : void 0, n = e.structure.members.map(function(e) {
+		return hU(e, [], t);
 	});
-	return t && FU(n, t), AU(n, e.selectorLockedPaths ?? /* @__PURE__ */ new Set()), {
+	return t && IU(n, t), jU(n, e.selectorLockedPaths ?? /* @__PURE__ */ new Set()), {
 		baseName: e.baseName,
 		lnClass: e.structure.lnClass,
 		namespace: e.structure.namespace,
@@ -75655,18 +75665,18 @@ function bH(e) {
 		warnings: e.existing?.warnings ?? []
 	};
 }
-function xH(e) {
+function SH(e) {
 	let t = e.namespace.lnNs, n = /* @__PURE__ */ new Set();
 	for (let r of e.nodes) r.kind !== "DO" || r.isCustom || r.memberLnNs && r.memberLnNs !== t && n.add(r.memberLnNs);
 	return [...n];
 }
-function SH(e) {
+function CH(e) {
 	let t = [];
-	for (let n of e.nodes) if (kU(n)) for (let r of nU(n)) t.push({
+	for (let n of e.nodes) if (AU(n)) for (let r of rU(n)) t.push({
 		name: r,
-		type: uU(n, {
+		type: dU(n, {
 			lnNs: n.name === "NamPlt" ? e.namespace.lnNs : void 0,
-			dataNs: CH(n, e.namespace.lnNs)
+			dataNs: wH(n, e.namespace.lnNs)
 		})
 	});
 	return {
@@ -75675,119 +75685,119 @@ function SH(e) {
 		dos: t
 	};
 }
-function CH(e, t) {
+function wH(e, t) {
 	if (e.isCustom) return "Custom";
 	if (e.memberLnNs && e.memberLnNs !== t) return e.memberLnNs;
 }
-function wH(e, t, n) {
+function TH(e, t, n) {
 	if (!n) {
-		let n = structuredClone(oe(e)), r = DH(n, t, !1);
+		let n = structuredClone(oe(e)), r = OH(n, t, !1);
 		if (r) return r;
-		let i = TH(n, e, t);
+		let i = EH(n, e, t);
 		if (typeof i == "string") return i;
-		let a = MH(n.nodes, e.nodes);
+		let a = NH(n.nodes, e.nodes);
 		if (a) return a.blockedReason ?? `${a.name} is locked and cannot be changed.`;
-		let o = DH(e, t, !1);
+		let o = OH(e, t, !1);
 		for (let t of i) {
 			let n = $(e.nodes, t);
-			n && EH(e, n);
+			n && DH(e, n);
 		}
 		return o;
 	}
-	let r = AH(e, t, !1);
+	let r = jH(e, t, !1);
 	return r.pending ? `${r.pending.choice.memberKeys[0]} requires a nested choice before it can be selected.` : r.error;
 }
-function TH(e, t, n) {
+function EH(e, t, n) {
 	let r = [], i = n.split(".");
 	for (let n = i.length - 1; n > 0; n--) {
 		let a = i.slice(0, n).join("."), o = $(e.nodes, a), s = $(t.nodes, a);
 		if (!o || !s || Q(s) === "unchecked" || Q(o) !== "unchecked" || o.presCond !== "AllOrNonePerGroup" && o.presCond !== "AllOnlyOneGroup") continue;
-		let c = o.presCond === "AllOnlyOneGroup" ? HH(e, o, !1) : zH(e, o).find((e) => e.key !== o.key && e.toggleLocked && Q(e) !== "unchecked");
+		let c = o.presCond === "AllOnlyOneGroup" ? UH(e, o, !1) : BH(e, o).find((e) => e.key !== o.key && e.toggleLocked && Q(e) !== "unchecked");
 		if (c) return c.blockedReason ?? `${c.name} is locked and cannot be changed.`;
-		EH(e, o), r.push(a);
+		DH(e, o), r.push(a);
 	}
 	return r;
 }
-function EH(e, t) {
-	t.enabled = !1, t.presCond === "AllOrNonePerGroup" ? BH(e, t) : t.presCond === "AllOnlyOneGroup" ? UH(e, t) : t.presCond === "AllAtLeastOneGroup" && KH(e, t);
+function DH(e, t) {
+	t.enabled = !1, t.presCond === "AllOrNonePerGroup" ? VH(e, t) : t.presCond === "AllOnlyOneGroup" ? WH(e, t) : t.presCond === "AllAtLeastOneGroup" && qH(e, t);
 }
-function DH(e, t, n) {
+function OH(e, t, n) {
 	let r = $(e.nodes, t);
 	if (!r || r.toggleLocked) return;
-	let i = n && bU(r);
-	if (i && !r.children.some(CU)) return `${r.name} has no selectable descendants.`;
-	if (i && !xU(e, r)) return `${r.name} cannot be selected automatically; nested choices or locked attributes require attention.`;
-	let a = (n ? void 0 : LH(r.children)) ?? (n ? IH(e, r) : void 0) ?? HH(e, r, n) ?? (n ? GH(e, r) : void 0);
+	let i = n && xU(r);
+	if (i && !r.children.some(wU)) return `${r.name} has no selectable descendants.`;
+	if (i && !SU(e, r)) return `${r.name} cannot be selected automatically; nested choices or locked attributes require attention.`;
+	let a = (n ? void 0 : RH(r.children)) ?? (n ? LH(e, r) : void 0) ?? UH(e, r, n) ?? (n ? KH(e, r) : void 0);
 	if (a) return a.blockedReason ?? `${a.name} is locked and cannot be changed.`;
-	r.enabled = n, OU(r, n), n ? (yU(r), i && wU(r), TU(e, t), RH(e, r)) : EU(r), BH(e, r), UH(e, r), KH(e, r);
-}
-function OH(e, t) {
-	let n = $(e.nodes, t);
-	if (n && Q(n) === "checked") return wH(e, t, !1);
-	if (!n) return;
-	let r = AH(e, t, !0);
-	return r.pending ? `${r.pending.choice.memberKeys[0]} requires a nested choice before it can be selected.` : r.error;
+	r.enabled = n, kU(r, n), n ? (bU(r), i && TU(r), EU(e, t), zH(e, r)) : DU(r), VH(e, r), WH(e, r), qH(e, r);
 }
 function kH(e, t) {
 	let n = $(e.nodes, t);
+	if (n && Q(n) === "checked") return TH(e, t, !1);
+	if (!n) return;
+	let r = jH(e, t, !0);
+	return r.pending ? `${r.pending.choice.memberKeys[0]} requires a nested choice before it can be selected.` : r.error;
+}
+function AH(e, t) {
+	let n = $(e.nodes, t);
 	if (!n || n.toggleLocked) return;
-	let r = Q(n), i = r !== "checked", a = r === "unchecked" && bU(n);
-	if (a && !n.children.some(CU)) return `${n.name} has no selectable descendants.`;
-	if (a && !xU(e, n)) return `${n.name} cannot be selected automatically; nested choices or locked attributes require attention.`;
-	let o = (i ? void 0 : LH(n.children)) ?? (i ? IH(e, n) : void 0) ?? HH(e, n, i) ?? (i ? GH(e, n) : void 0);
+	let r = Q(n), i = r !== "checked", a = r === "unchecked" && xU(n);
+	if (a && !n.children.some(wU)) return `${n.name} has no selectable descendants.`;
+	if (a && !SU(e, n)) return `${n.name} cannot be selected automatically; nested choices or locked attributes require attention.`;
+	let o = (i ? void 0 : RH(n.children)) ?? (i ? LH(e, n) : void 0) ?? UH(e, n, i) ?? (i ? KH(e, n) : void 0);
 	if (o) return o.blockedReason ?? `${o.name} is locked and cannot be changed.`;
 	if (r === "unchecked") {
-		n.enabled = !0, yU(n), a && wU(n), TU(e, t), RH(e, n), BH(e, n), UH(e, n), KH(e, n);
+		n.enabled = !0, bU(n), a && TU(n), EU(e, t), zH(e, n), VH(e, n), WH(e, n), qH(e, n);
 		return;
 	}
 	if (r === "intermediate") {
-		wU(n), TU(e, t), RH(e, n), BH(e, n), UH(e, n), KH(e, n);
+		TU(n), EU(e, t), zH(e, n), VH(e, n), WH(e, n), qH(e, n);
 		return;
 	}
-	n.enabled = !1, EU(n), BH(e, n), UH(e, n), KH(e, n);
+	n.enabled = !1, DU(n), VH(e, n), WH(e, n), qH(e, n);
 }
-function AH(e, t, n) {
-	let r = oe(e), i = structuredClone(r), a = n ? kH(i, t) : DH(i, t, !0);
+function jH(e, t, n) {
+	let r = oe(e), i = structuredClone(r), a = n ? AH(i, t) : OH(i, t, !0);
 	if (a) return { error: a };
-	let o = PH(i.nodes, r.nodes);
+	let o = FH(i.nodes, r.nodes);
 	if (o) return { pending: {
 		preview: i,
 		choice: o
 	} };
-	let s = MH(i.nodes, r.nodes);
-	return s ? { error: s.blockedReason ?? `${s.name} is locked and cannot be changed.` } : { error: n ? kH(e, t) : DH(e, t, !0) };
+	let s = NH(i.nodes, r.nodes);
+	return s ? { error: s.blockedReason ?? `${s.name} is locked and cannot be changed.` } : { error: n ? AH(e, t) : OH(e, t, !0) };
 }
-function jH(e, t, n) {
+function MH(e, t, n) {
 	if (!t.choice.memberKeys.includes(n)) return { error: "Choose one of the pending alternatives." };
 	let r = structuredClone(oe(t.preview)), i = $(r.nodes, n);
 	if (!i || Q(i) === "unchecked") return { error: "The pending alternative is no longer available." };
 	let a = t.choice.memberKeys.map((e) => $(r.nodes, e));
 	if (a.some((e) => !e)) return { error: "The pending alternatives are no longer available." };
-	for (let e of a) e && ((t.choice.condition === "AtMostOne" ? e.key === i.key : e.presCondArgs === i.presCondArgs) || (e.enabled = !1, OU(e, !1), EU(e)));
-	let o = PH(r.nodes, e.nodes);
+	for (let e of a) e && ((t.choice.condition === "AtMostOne" ? e.key === i.key : e.presCondArgs === i.presCondArgs) || (e.enabled = !1, kU(e, !1), DU(e)));
+	let o = FH(r.nodes, e.nodes);
 	if (o) return { pending: {
 		preview: r,
 		choice: o
 	} };
-	let s = MH(r.nodes, e.nodes);
+	let s = NH(r.nodes, e.nodes);
 	return s ? { error: s.blockedReason ?? `${s.name} is locked and cannot be changed.` } : { draft: r };
 }
-function MH(e, t) {
+function NH(e, t) {
 	for (let n of e) {
 		let e = t.find((e) => e.key === n.key);
 		if (!e) continue;
-		if ((e.blockedReason || e.toggleLocked && e.presCond !== "M" && e.presCond !== "Mmulti") && NH(e) !== NH(n)) return e;
-		let r = MH(n.children, e.children);
+		if ((e.blockedReason || e.toggleLocked && e.presCond !== "M" && e.presCond !== "Mmulti") && PH(e) !== PH(n)) return e;
+		let r = NH(n.children, e.children);
 		if (r) return r;
 	}
 }
-function NH(e) {
+function PH(e) {
 	let t = structuredClone(oe(e));
-	return jU([t], function(e) {
+	return MU([t], function(e) {
 		for (let t of e.enumVals) t.selected = t.selected !== !1;
 	}), JSON.stringify(t);
 }
-function PH(e, t) {
+function FH(e, t) {
 	for (let n of ["AtMostOne", "AllOnlyOneGroup"]) {
 		let r = e.filter((e) => e.presCond === n), i = r.filter((e) => Q(e) !== "unchecked");
 		if (new Set(i.map((e) => n === "AtMostOne" ? e.key : e.presCondArgs)).size > 1) {
@@ -75800,50 +75810,50 @@ function PH(e, t) {
 		}
 	}
 	for (let n of e) {
-		let e = PH(n.children, t.find((e) => e.key === n.key)?.children ?? []);
+		let e = FH(n.children, t.find((e) => e.key === n.key)?.children ?? []);
 		if (e) return e;
 	}
 }
-function FH(e, t) {
+function IH(e, t) {
 	if (t.presCond !== "AtMostOne") return [];
 	let n = t.key.split(".").slice(0, -1).join(".");
 	return (n ? $(e.nodes, n)?.children ?? [] : e.nodes).filter((e) => e.presCond === "AtMostOne");
 }
-function IH(e, t) {
-	for (let n of FH(e, t)) {
+function LH(e, t) {
+	for (let n of IH(e, t)) {
 		if (n.key === t.key || Q(n) === "unchecked") continue;
 		if (n.toggleLocked) return n;
-		let e = LH(n.children);
+		let e = RH(n.children);
 		if (e) return e;
 	}
 }
-function LH(e) {
+function RH(e) {
 	for (let t of e) {
 		if (Q(t) !== "checked") continue;
 		if (t.blockedReason) return t;
-		let e = LH(t.children);
+		let e = RH(t.children);
 		if (e) return e;
 	}
 }
-function RH(e, t) {
-	for (let n of FH(e, t)) n.key === t.key || Q(n) === "unchecked" || (n.enabled = !1, OU(n, !1), EU(n));
-}
 function zH(e, t) {
+	for (let n of IH(e, t)) n.key === t.key || Q(n) === "unchecked" || (n.enabled = !1, kU(n, !1), DU(n));
+}
+function BH(e, t) {
 	if (t.presCond !== "AllOrNonePerGroup" || !t.presCondArgs) return [];
 	let n = t.key.split(".").slice(0, -1).join(".");
 	return (n ? $(e.nodes, n)?.children ?? [] : e.nodes).filter((e) => e.presCond === "AllOrNonePerGroup" && e.presCondArgs === t.presCondArgs);
 }
-function BH(e, t) {
-	let n = t.enabled;
-	for (let r of zH(e, t)) r.key === t.key || r.toggleLocked || (n ? wU(r) : (r.enabled = !1, OU(r, !1), EU(r)));
-}
 function VH(e, t) {
+	let n = t.enabled;
+	for (let r of BH(e, t)) r.key === t.key || r.toggleLocked || (n ? TU(r) : (r.enabled = !1, kU(r, !1), DU(r)));
+}
+function HH(e, t) {
 	if (t.presCond !== "AllOnlyOneGroup" || !t.presCondArgs) return [];
 	let n = t.key.split(".").slice(0, -1).join(".");
 	return (n ? $(e.nodes, n)?.children ?? [] : e.nodes).filter((e) => e.presCond === "AllOnlyOneGroup");
 }
-function HH(e, t, n) {
-	for (let r of VH(e, t)) {
+function UH(e, t, n) {
+	for (let r of HH(e, t)) {
 		if (r.key === t.key) continue;
 		let e = Q(r) !== "unchecked", i = r.presCondArgs === t.presCondArgs;
 		if (n && i) {
@@ -75852,52 +75862,52 @@ function HH(e, t, n) {
 		}
 		if (!e || !n && !i) continue;
 		if (r.toggleLocked) return r;
-		let a = LH(r.children);
+		let a = RH(r.children);
 		if (a) return a;
 	}
 }
-function UH(e, t) {
+function WH(e, t) {
 	let n = t.enabled;
-	for (let r of VH(e, t)) {
+	for (let r of HH(e, t)) {
 		if (r.key === t.key || r.toggleLocked) continue;
 		let e = r.presCondArgs === t.presCondArgs;
 		if (e && n) {
-			wU(r);
+			TU(r);
 			continue;
 		}
 		if (e && !n) {
-			r.enabled = !1, OU(r, !1), EU(r);
+			r.enabled = !1, kU(r, !1), DU(r);
 			continue;
 		}
-		!e && n && (r.enabled = !1, OU(r, !1), EU(r));
+		!e && n && (r.enabled = !1, kU(r, !1), DU(r));
 	}
 }
-function WH(e, t) {
+function GH(e, t) {
 	if (t.presCond !== "AllAtLeastOneGroup" || !t.presCondArgs) return [];
 	let n = t.key.split(".").slice(0, -1).join(".");
 	return (n ? $(e.nodes, n)?.children ?? [] : e.nodes).filter((e) => e.presCond === "AllAtLeastOneGroup");
 }
-function GH(e, t) {
-	return WH(e, t).find((e) => e.key !== t.key && e.presCondArgs === t.presCondArgs && e.toggleLocked && Q(e) === "unchecked");
-}
 function KH(e, t) {
+	return GH(e, t).find((e) => e.key !== t.key && e.presCondArgs === t.presCondArgs && e.toggleLocked && Q(e) === "unchecked");
+}
+function qH(e, t) {
 	let n = t.enabled;
-	for (let r of WH(e, t)) r.key === t.key || r.toggleLocked || r.presCondArgs !== t.presCondArgs || (n ? wU(r) : (r.enabled = !1, OU(r, !1), EU(r)));
+	for (let r of GH(e, t)) r.key === t.key || r.toggleLocked || r.presCondArgs !== t.presCondArgs || (n ? TU(r) : (r.enabled = !1, kU(r, !1), DU(r)));
 }
 function Q(e) {
-	if (e.enumVals.length) return DU(e);
+	if (e.enumVals.length) return OU(e);
 	if (!e.children.length) return e.bType === "Struct" ? "unchecked" : e.enabled ? "checked" : "unchecked";
 	let t = e.children.map((e) => Q(e));
 	return t.every((e) => e === "checked") ? "checked" : t.some((e) => e !== "unchecked") ? "intermediate" : "unchecked";
 }
-function qH(e) {
+function JH(e) {
 	let t = [];
-	return YH(e.nodes, "", t), t;
+	return XH(e.nodes, "", t), t;
 }
-function JH(e, t = !0) {
+function YH(e, t = !0) {
 	return t && (Q(e) !== "unchecked" || e.presCond === "M" || e.presCond === "Mmulti");
 }
-function YH(e, t, n) {
+function XH(e, t, n) {
 	let r = [];
 	for (let t of e) t.presCond === "AtLeastOne" && t.presCondArgs && !r.includes(t.presCondArgs) && r.push(t.presCondArgs);
 	for (let i of r) {
@@ -75921,101 +75931,103 @@ function YH(e, t, n) {
 			});
 		}
 	}
-	for (let t of e) t.children.length && JH(t) && YH(t.children, t.key, n);
+	for (let t of e) t.children.length && YH(t) && XH(t.children, t.key, n);
 }
-function XH(e, t, n, r) {
+function ZH(e, t, n, r) {
 	let i = $(e.nodes, t);
 	if (!i || i.blockedReason) return i?.blockedReason;
 	let a = i.enumVals.find((e) => e.ord === n);
 	if (!a) return;
-	let o = !r && a.selected !== !1 && i.enumVals.filter((e) => e.selected !== !1).length === 1, s = [];
+	let o = !r && a.selected !== !1 && i.enumVals.filter((e) => e.selected !== !1).length === 1;
+	if (o && (i.presCond === "M" || i.presCond === "Mmulti")) return `${i.name} requires at least one selected value.`;
+	let s = [];
 	if (o) {
-		let r = HH(e, i, !1);
+		let r = UH(e, i, !1);
 		if (r) return r.blockedReason ?? `${r.name} is locked and cannot be changed.`;
 		if (i.presCond === "AllOrNonePerGroup" || i.presCond === "AllAtLeastOneGroup") {
-			let t = (i.presCond === "AllOrNonePerGroup" ? zH(e, i) : WH(e, i).filter((e) => e.presCondArgs === i.presCondArgs)).find((e) => e.key !== i.key && e.toggleLocked && Q(e) !== "unchecked");
+			let t = (i.presCond === "AllOrNonePerGroup" ? BH(e, i) : GH(e, i).filter((e) => e.presCondArgs === i.presCondArgs)).find((e) => e.key !== i.key && e.toggleLocked && Q(e) !== "unchecked");
 			if (t) return t.blockedReason ?? `${t.name} is locked and cannot be changed.`;
 		}
 		let a = structuredClone(oe(e)), o = $(a.nodes, t), c = o?.enumVals.find((e) => e.ord === n);
 		if (!o || !c) return "The enum value is no longer available.";
-		c.selected = !1, o.enabled = !1, (i.presCond === "AllOrNonePerGroup" || i.presCond === "AllOnlyOneGroup" || i.presCond === "AllAtLeastOneGroup") && EH(a, o);
-		let l = TH(a, e, t);
+		c.selected = !1, o.enabled = !1, (i.presCond === "AllOrNonePerGroup" || i.presCond === "AllOnlyOneGroup" || i.presCond === "AllAtLeastOneGroup") && DH(a, o);
+		let l = EH(a, e, t);
 		if (typeof l == "string") return l;
 		s = l;
-		let u = MH(a.nodes, e.nodes);
+		let u = NH(a.nodes, e.nodes);
 		if (u) return u.blockedReason ?? `${u.name} is locked and cannot be changed.`;
 	}
-	a.selected = r, i.enabled = i.enumVals.some((e) => e.selected !== !1), o && (i.presCond === "AllOrNonePerGroup" || i.presCond === "AllOnlyOneGroup" || i.presCond === "AllAtLeastOneGroup") && EH(e, i);
+	a.selected = r, i.enabled = i.enumVals.some((e) => e.selected !== !1), o && (i.presCond === "AllOrNonePerGroup" || i.presCond === "AllOnlyOneGroup" || i.presCond === "AllAtLeastOneGroup") && DH(e, i);
 	for (let t of s) {
 		let n = $(e.nodes, t);
 		if (!n) return "The group member is no longer available.";
-		EH(e, n);
+		DH(e, n);
 	}
 }
-function ZH(e, t, n) {
+function QH(e, t, n) {
 	let r = $(e.nodes, t);
 	if (r) {
-		QH(r, n);
-		for (let t of zH(e, r)) QH(t, n);
+		$H(r, n);
+		for (let t of BH(e, r)) $H(t, n);
 	}
 }
-function QH(e, t) {
-	jU([e], function(e) {
+function $H(e, t) {
+	MU([e], function(e) {
 		e.fcOptions?.includes(t) && (e.fc = t, e.descId = e.fcVariantDescIds?.[t] ?? e.descId);
 	});
 }
-function $H(e) {
+function eU(e) {
 	for (let t of e.children) {
 		if (t.fcOptions?.length) return t;
-		let e = $H(t);
+		let e = eU(t);
 		if (e) return e;
 	}
 }
-function eU(e) {
-	return e.fcOptions?.length ? e : $H(e);
-}
 function tU(e) {
+	return e.fcOptions?.length ? e : eU(e);
+}
+function nU(e) {
 	if (e === "Mmulti") return 1;
 	if (e === "Omulti") return 0;
 }
-function nU(e) {
+function rU(e) {
 	return e.instanceCount === void 0 ? [e.name] : Array.from({ length: e.instanceCount }, (t, n) => `${e.name}${n + 1}`);
 }
-function rU(e) {
+function iU(e) {
 	return e.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 }
-function iU(e, t, n) {
-	if (!e || tU(n) === void 0 || e.has(t)) return;
-	let r = RegExp(`^${rU(t)}(\\d+)$`), i = [...e.entries()].filter(([e]) => r.test(e)).sort((e, t) => Number(r.exec(e[0])[1]) - Number(r.exec(t[0])[1]));
+function aU(e, t, n) {
+	if (!e || nU(n) === void 0 || e.has(t)) return;
+	let r = RegExp(`^${iU(t)}(\\d+)$`), i = [...e.entries()].filter(([e]) => r.test(e)).sort((e, t) => Number(r.exec(e[0])[1]) - Number(r.exec(t[0])[1]));
 	if (i.length) {
 		for (let [, e] of i) e.matched = !0;
-		return aU(e, i[0][0], t), i.length;
+		return oU(e, i[0][0], t), i.length;
 	}
 }
-function aU(e, t, n) {
+function oU(e, t, n) {
 	let r = e.get(t);
 	if (r) {
 		e.set(n, {
 			...r,
 			matched: !1
 		});
-		for (let i of r.childKeys) aU(e, i, `${n}.${i.slice(t.length + 1)}`);
+		for (let i of r.childKeys) oU(e, i, `${n}.${i.slice(t.length + 1)}`);
 	}
 }
-function oU(e, t, n) {
+function sU(e, t, n) {
 	let r = $(e.nodes, t);
 	if (!r) return {};
-	let i = tU(r.presCond);
+	let i = nU(r.presCond);
 	if (i === void 0) return {};
 	let a = Math.max(i, n);
-	if (a === 0) return r.instanceCount = a, { error: wH(e, t, !1) };
+	if (a === 0) return r.instanceCount = a, { error: TH(e, t, !1) };
 	if (Q(r) === "unchecked") {
-		let n = AH(e, t, !1);
+		let n = jH(e, t, !1);
 		if (n.pending || n.error) return n;
 	}
 	return r.instanceCount = a, {};
 }
-function sU(e, t) {
+function cU(e, t) {
 	let n = {
 		key: t.name,
 		kind: "DO",
@@ -76027,10 +76039,10 @@ function sU(e, t) {
 		enabled: !0,
 		toggleLocked: !1,
 		children: t.cdcMembers.map(function(e) {
-			return mU(e, [t.name], void 0, !0);
+			return hU(e, [t.name], void 0, !0);
 		})
 	};
-	return (t.enumName || t.enumLiterals) && vU(n, t.enumName, t.enumLiterals), yU(n), e.nodes.push(n), n;
+	return (t.enumName || t.enumLiterals) && yU(n, t.enumName, t.enumLiterals), bU(n), e.nodes.push(n), n;
 }
 function $(e, t) {
 	for (let n of e) {
@@ -76039,15 +76051,15 @@ function $(e, t) {
 		if (e) return e;
 	}
 }
-function cU(e) {
+function lU(e) {
 	let t = [e.desc ?? ""];
-	return jU(e.nodes, function(e) {
-		if (!kU(e)) return;
+	return MU(e.nodes, function(e) {
+		if (!AU(e)) return;
 		let n = e.enumVals.filter((e) => e.selected !== !1).map((e) => `${e.ord}=${e.value}`).join(",");
 		t.push(`${e.key}|${e.fc ?? ""}|${e.instanceCount ?? ""}|${n}`);
 	}), t.sort().join("\n");
 }
-function lU(e, t) {
+function uU(e, t) {
 	return /^[A-Z][0-9A-Za-z]*$/.test(e) ? e.length > 12 ? {
 		valid: !1,
 		reason: "Name must be at most 12 characters"
@@ -76059,29 +76071,29 @@ function lU(e, t) {
 		reason: "Name must start with an uppercase letter and contain only letters or digits (A-Z, a-z, 0-9)"
 	};
 }
-function uU(e, t) {
+function dU(e, t) {
 	let n = [], r = [];
-	for (let t of e.children) if (kU(t)) {
+	for (let t of e.children) if (AU(t)) {
 		if (t.kind === "DA") {
-			for (let e of nU(t)) n.push({
-				...dU(t),
+			for (let e of rU(t)) n.push({
+				...fU(t),
 				name: e
 			});
 			continue;
 		}
-		if (t.kind === "SDO") for (let e of nU(t)) r.push({
+		if (t.kind === "SDO") for (let e of rU(t)) r.push({
 			name: e,
-			type: uU(t, {})
+			type: dU(t, {})
 		});
 	}
-	return pU(n, "lnNs", t.lnNs), pU(n, "dataNs", t.dataNs), {
+	return mU(n, "lnNs", t.lnNs), mU(n, "dataNs", t.dataNs), {
 		baseName: `${e.cdc ?? "DO"}.${e.name}`,
 		cdc: e.cdc ?? "",
 		das: n,
 		sdos: r
 	};
 }
-function dU(e) {
+function fU(e) {
 	let t = e.bType ?? "VisString255", n = {
 		name: e.name,
 		bType: t,
@@ -76095,21 +76107,21 @@ function dU(e) {
 			ord: e.ord,
 			value: e.value
 		}))
-	}), t === "Struct" && (n.daType = fU(e)), n;
+	}), t === "Struct" && (n.daType = pU(e)), n;
 }
-function fU(e) {
+function pU(e) {
 	return {
 		baseName: e.structName ?? e.key,
-		bdas: e.children.filter((e) => kU(e) && (e.kind === "BDA" || e.kind === "DA")).flatMap(function(e) {
-			return nU(e).map((t) => ({
-				...dU(e),
+		bdas: e.children.filter((e) => AU(e) && (e.kind === "BDA" || e.kind === "DA")).flatMap(function(e) {
+			return rU(e).map((t) => ({
+				...fU(e),
 				fc: void 0,
 				name: t
 			}));
 		})
 	};
 }
-function pU(e, t, n) {
+function mU(e, t, n) {
 	if (!n) return;
 	let r = e.find((e) => e.name === t);
 	if (r) {
@@ -76123,8 +76135,8 @@ function pU(e, t, n) {
 		vals: [{ value: n }]
 	});
 }
-function mU(e, t, n, r = !1, i = !0) {
-	let a = [...t, e.name], o = a.join("."), s = iU(n, o, e.presCond), c = n?.get(o), l = e.presCond === "M", u = e.presCond === "Mmulti", d = l || u, f = e.presCond === "F" || e.presCond === "na", p = f ? !1 : n ? !!c : d && i, m = c?.fc ?? e.fc, h = e.fcVariantDescIds && m ? e.fcVariantDescIds[m] ?? e.descId : e.descId, g = {
+function hU(e, t, n, r = !1, i = !0) {
+	let a = [...t, e.name], o = a.join("."), s = aU(n, o, e.presCond), c = n?.get(o), l = e.presCond === "M", u = e.presCond === "Mmulti", d = l || u, f = e.presCond === "F" || e.presCond === "na", p = f ? !1 : n ? !!c : d && i, m = c?.fc ?? e.fc, h = e.fcVariantDescIds && m ? e.fcVariantDescIds[m] ?? e.descId : e.descId, g = {
 		key: o,
 		kind: e.kind,
 		name: e.name,
@@ -76136,28 +76148,28 @@ function mU(e, t, n, r = !1, i = !0) {
 		fc: m,
 		fcOptions: e.fcOptions,
 		fcVariantDescIds: e.fcVariantDescIds,
-		bType: hU(e),
+		bType: gU(e),
 		structName: e.typeKind === "CONSTRUCTED" ? e.type : void 0,
 		enumName: e.enumName,
-		enumVals: gU(e, c),
+		enumVals: _U(e, c),
 		vals: c?.vals,
 		valKind: c?.valKind,
 		memberLnNs: e.kind === "DO" ? e.namespace?.lnNs : void 0,
 		isCustom: !1,
 		enabled: p,
 		toggleLocked: d || f,
-		instanceCount: s ?? tU(e.presCond),
+		instanceCount: s ?? nU(e.presCond),
 		children: e.children.map(function(e) {
-			return mU(e, a, n, r, p);
+			return hU(e, a, n, r, p);
 		})
 	};
-	return g.enabled || OU(g, !1), c && (c.matched = !0), g;
+	return g.enabled || kU(g, !1), c && (c.matched = !0), g;
 }
-function hU(e) {
+function gU(e) {
 	if (!(e.kind === "DO" || e.kind === "SDO")) return e.typeKind === "ENUMERATED" ? "Enum" : e.typeKind === "CONSTRUCTED" ? "Struct" : e.type;
 }
-function gU(e, t) {
-	let n = _U(e), r = t?.enumVals;
+function _U(e, t) {
+	let n = vU(e), r = t?.enumVals;
 	if (!r) return n;
 	let i = new Set(r.map((e) => e.value)), a = n.map((e) => ({
 		...e,
@@ -76169,7 +76181,7 @@ function gU(e, t) {
 	});
 	return a;
 }
-function _U(e) {
+function vU(e) {
 	return e.enumLiterals?.length ? e.enumLiterals.map(function(e) {
 		return {
 			ord: Number(e.literalVal),
@@ -76178,15 +76190,15 @@ function _U(e) {
 		};
 	}) : [];
 }
-function vU(e, t, n) {
-	jU(e.children, function(e) {
+function yU(e, t, n) {
+	MU(e.children, function(e) {
 		e.bType !== "Enum" || e.enumVals.length || (e.enumName = e.enumName ?? t, e.enumVals = n ? [...n] : e.enumVals);
 	});
 }
-function yU(e) {
-	for (let t of e.children) (t.presCond === "M" || t.presCond === "Mmulti") && (t.enabled = !0, OU(t, !0), wU(t));
-}
 function bU(e) {
+	for (let t of e.children) (t.presCond === "M" || t.presCond === "Mmulti") && (t.enabled = !0, kU(t, !0), TU(t));
+}
+function xU(e) {
 	return Q(e) !== "unchecked" || !e.children.length ? !1 : e.presCond === "AtMostOne" || [
 		"AtLeastOne",
 		"AllOrNonePerGroup",
@@ -76194,65 +76206,65 @@ function bU(e) {
 		"AllAtLeastOneGroup"
 	].includes(e.presCond) && e.presCondArgs ? !0 : !e.children.some((e) => e.presCond === "M" || e.presCond === "Mmulti");
 }
-function xU(e, t) {
-	if (!t.children.every((e) => SU(e)) || t.presCond === "AllOrNonePerGroup" && zH(e, t).some((e) => e.key !== t.key && !SU(e, !0)) || t.presCond === "AllAtLeastOneGroup" && WH(e, t).some((e) => e.key !== t.key && e.presCondArgs === t.presCondArgs && !SU(e, !0)) || t.presCond === "AllOnlyOneGroup" && VH(e, t).some((e) => e.key !== t.key && e.presCondArgs === t.presCondArgs && (e.bType === "Struct" && !e.children.length || e.bType === "Enum" && !e.enumVals.length || !e.children.every((e) => SU(e, !0))))) return !1;
+function SU(e, t) {
+	if (!t.children.every((e) => CU(e)) || t.presCond === "AllOrNonePerGroup" && BH(e, t).some((e) => e.key !== t.key && !CU(e, !0)) || t.presCond === "AllAtLeastOneGroup" && GH(e, t).some((e) => e.key !== t.key && e.presCondArgs === t.presCondArgs && !CU(e, !0)) || t.presCond === "AllOnlyOneGroup" && HH(e, t).some((e) => e.key !== t.key && e.presCondArgs === t.presCondArgs && (e.bType === "Struct" && !e.children.length || e.bType === "Enum" && !e.enumVals.length || !e.children.every((e) => CU(e, !0))))) return !1;
 	let n = t.key.split(".");
 	for (let t = n.length - 1; t > 0; t--) {
 		let r = $(e.nodes, n.slice(0, t).join("."));
-		if (!r || r.children.some((e) => (e.presCond === "M" || e.presCond === "Mmulti") && !SU(e))) return !1;
+		if (!r || r.children.some((e) => (e.presCond === "M" || e.presCond === "Mmulti") && !CU(e))) return !1;
 	}
 	return !0;
 }
-function SU(e, t = !1) {
-	return e.presCond === "F" || e.presCond === "na" ? !0 : e.presCond === "AtMostOne" || e.presCond === "AllOnlyOneGroup" ? (e.bType !== "Struct" || e.children.length > 0) && (e.bType !== "Enum" || e.enumVals.length > 0) && e.children.every((e) => SU(e, !0)) : (t || !e.blockedReason) && (t || !e.toggleLocked || e.presCond === "M" || e.presCond === "Mmulti") && (e.bType !== "Struct" || e.children.length > 0) && (e.bType !== "Enum" || e.enumVals.length > 0) && e.children.every((e) => SU(e, t));
-}
-function CU(e) {
-	return e.presCond === "F" || e.presCond === "na" ? !1 : e.enumVals.length ? !0 : e.children.length ? e.children.some(CU) : e.bType !== "Struct" && e.bType !== "Enum";
+function CU(e, t = !1) {
+	return e.presCond === "F" || e.presCond === "na" ? !0 : e.presCond === "AtMostOne" || e.presCond === "AllOnlyOneGroup" ? (e.bType !== "Struct" || e.children.length > 0) && (e.bType !== "Enum" || e.enumVals.length > 0) && e.children.every((e) => CU(e, !0)) : (t || !e.blockedReason) && (t || !e.toggleLocked || e.presCond === "M" || e.presCond === "Mmulti") && (e.bType !== "Struct" || e.children.length > 0) && (e.bType !== "Enum" || e.enumVals.length > 0) && e.children.every((e) => CU(e, t));
 }
 function wU(e) {
+	return e.presCond === "F" || e.presCond === "na" ? !1 : e.enumVals.length ? !0 : e.children.length ? e.children.some(wU) : e.bType !== "Struct" && e.bType !== "Enum";
+}
+function TU(e) {
 	if (!(e.presCond === "F" || e.presCond === "na")) {
-		e.enabled = !0, OU(e, !0);
-		for (let t of e.children) wU(t);
+		e.enabled = !0, kU(e, !0);
+		for (let t of e.children) TU(t);
 	}
 }
-function TU(e, t) {
+function EU(e, t) {
 	let n = t.split(".");
 	for (let t = n.length - 1; t > 0; t--) {
 		let r = $(e.nodes, n.slice(0, t).join("."));
 		if (!r) return;
-		yU(r);
+		bU(r);
 	}
 }
-function EU(e) {
-	for (let t of e.children) t.enabled = !1, OU(t, !1), EU(t);
-}
 function DU(e) {
+	for (let t of e.children) t.enabled = !1, kU(t, !1), DU(t);
+}
+function OU(e) {
 	let t = e.enumVals.filter((e) => e.selected !== !1).length;
 	return t === e.enumVals.length ? "checked" : t > 0 ? "intermediate" : "unchecked";
 }
-function OU(e, t) {
+function kU(e, t) {
 	for (let n of e.enumVals) n.selected = t;
 }
-function kU(e) {
+function AU(e) {
 	return Q(e) !== "unchecked";
 }
-function AU(e, t) {
-	jU(e, function(e) {
+function jU(e, t) {
+	MU(e, function(e) {
 		t.has(e.key) && (e.toggleLocked = !0, e.blockedReason = `This ${e.kind} is selected as a ${e.kind === "DO" || e.kind === "SDO" ? "DOS" : "DAS"} and cannot be unselected or modified`);
 	});
 }
-function jU(e, t) {
-	for (let n of e) t(n), jU(n.children, t);
+function MU(e, t) {
+	for (let n of e) t(n), MU(n.children, t);
 }
-function MU(e) {
+function NU(e) {
 	let t = /* @__PURE__ */ new Map();
-	for (let n of e.dos) NU(t, [n.name], "DO", n.type);
+	for (let n of e.dos) PU(t, [n.name], "DO", n.type);
 	return t;
 }
-function NU(e, t, n, r) {
+function PU(e, t, n, r) {
 	let i = t.join("."), a = [];
-	for (let n of r.das) a.push([...t, n.name].join(".")), PU(e, [...t, n.name], "DA", n);
-	for (let n of r.sdos) a.push([...t, n.name].join(".")), NU(e, [...t, n.name], "SDO", n.type);
+	for (let n of r.das) a.push([...t, n.name].join(".")), FU(e, [...t, n.name], "DA", n);
+	for (let n of r.sdos) a.push([...t, n.name].join(".")), PU(e, [...t, n.name], "SDO", n.type);
 	e.set(i, {
 		kind: n,
 		name: t[t.length - 1] ?? "",
@@ -76261,9 +76273,9 @@ function NU(e, t, n, r) {
 		childKeys: a
 	});
 }
-function PU(e, t, n, r) {
+function FU(e, t, n, r) {
 	let i = t.join("."), a = [];
-	if (r.daType) for (let n of r.daType.bdas) a.push([...t, n.name].join(".")), PU(e, [...t, n.name], "BDA", n);
+	if (r.daType) for (let n of r.daType.bdas) a.push([...t, n.name].join(".")), FU(e, [...t, n.name], "BDA", n);
 	e.set(i, {
 		kind: n,
 		name: t[t.length - 1] ?? "",
@@ -76279,13 +76291,13 @@ function PU(e, t, n, r) {
 		childKeys: a
 	});
 }
-function FU(e, t) {
+function IU(e, t) {
 	let n = [...t.entries()].filter(function([e, t]) {
 		return !t.matched && t.kind === "DO" && !e.includes(".");
 	});
-	for (let [r, i] of n) e.push(IU(r, i, t));
+	for (let [r, i] of n) e.push(LU(r, i, t));
 }
-function IU(e, t, n) {
+function LU(e, t, n) {
 	return t.matched = !0, {
 		key: e,
 		kind: t.kind,
@@ -76302,218 +76314,352 @@ function IU(e, t, n) {
 		toggleLocked: !1,
 		children: t.childKeys.map(function(e) {
 			let t = n.get(e);
-			return t ? IU(e, t, n) : void 0;
+			return t ? LU(e, t, n) : void 0;
 		}).filter((e) => !!e)
 	};
 }
 //#endregion
 //#region src/data-type-templates/data-type-templates.store.ts
-var LU = "This type is exclusively used by IED LN instances and cannot be modified.", RU = ce("data-type-templates", function() {
-	let t = e([]), n = e(), r = e(), i = e(), o = e(), s = e([]), c = e(!1), l = e(!1), u = e(), d = e(), f = e(""), p = e(!0), m = e(""), h = e("all"), g = e(""), _ = e(!1), v = e(), y = e(!1), b = a(function() {
-		return r.value ? !!i.value || cU(r.value) !== g.value : !1;
-	}), x = a(function() {
-		return !r.value || !l.value ? [] : qH(r.value);
+var RU = "This type is exclusively used by IED LN instances and cannot be modified.", zU = ce("data-type-templates", function() {
+	let t = e([]), n = e(), r = e(), i = e(), o = e(), s = e(), c = e([]), l = e(!1), u = e(!1), d = e(), f = e(), p = e(""), m = e(!0), h = e(""), g = e("all"), _ = e(""), v = e(!1), y = e(), b = e(!1), x = a(function() {
+		return r.value ? !!(i.value || o.value) || lU(r.value) !== _.value : !1;
 	}), S = a(function() {
-		if (x.value.length) return "Some groups have invalid selections. Check the groups marked with a warning icon.";
+		return !r.value || !u.value ? [] : JH(r.value);
 	}), C = a(function() {
-		let e = f.value.trim().toLowerCase(), n = t.value.filter(function(t) {
+		if (S.value.length) return "Some groups have invalid selections. Check the groups marked with a warning icon.";
+	}), w = a(function() {
+		let e = p.value.trim().toLowerCase(), n = t.value.filter(function(t) {
 			return e ? t.id.toLowerCase().includes(e) || t.lnClass.toLowerCase().includes(e) : !0;
-		}), r = p.value ? 1 : -1;
+		}), r = m.value ? 1 : -1;
 		return n.sort(function(e, t) {
 			return e.id.localeCompare(t.id) * r;
 		});
 	});
-	async function w() {
+	async function T() {
 		t.value = await yH.findLnodeTypes(hH.value);
 	}
-	async function T(e) {
-		i.value = void 0, o.value = void 0, n.value = e, l.value = !1, d.value = void 0, await le(e), await ce(e), u.value = await yH.isExclusiveIedType(hH.value, e) ? LU : void 0;
+	async function E(e) {
+		i.value = void 0, o.value = void 0, s.value = void 0, n.value = e, u.value = !1, f.value = void 0, await _e(e), await ge(e), d.value = await yH.isExclusiveIedType(hH.value, e) ? RU : void 0;
 	}
-	async function E(e, t) {
-		r.value = bH({
+	async function D(e, t) {
+		r.value = xH({
 			structure: await Oe({
 				lnClass: e.lnClass,
 				documentId: e.documentId
 			}),
 			baseName: t
-		}), i.value = void 0, o.value = void 0, g.value = "", n.value = void 0, s.value = [], l.value = !0, u.value = void 0;
+		}), i.value = void 0, o.value = void 0, s.value = void 0, _.value = "", n.value = void 0, c.value = [], u.value = !0, d.value = void 0;
 	}
-	async function D() {
+	async function O() {
 		let e = n.value;
 		if (!(!e || !r.value)) {
 			if (await yH.isExclusiveIedType(hH.value, e)) {
-				u.value = LU;
+				d.value = RU;
 				return;
 			}
-			l.value = !0;
+			u.value = !0;
 		}
 	}
-	function O(e, t) {
-		if (!r.value || !l.value) return;
+	function k(e, t) {
+		if (!r.value || !u.value) return;
+		if (o.value) {
+			f.value = "Complete or cancel the enumeration before editing.";
+			return;
+		}
 		if (i.value) {
 			if (!t) {
-				d.value = "Choose an alternative or cancel the pending choice.";
+				f.value = "Choose an alternative or cancel the pending choice.";
 				return;
 			}
-			let n = jH(r.value, i.value, e);
-			if (d.value = n.error, n.draft) {
-				if (r.value = n.draft, i.value = void 0, o.value) {
-					let e = o.value;
-					o.value = void 0;
-					let t = oU(r.value, e.key, e.count);
-					i.value = t.pending, d.value = t.error;
+			let n = MH(r.value, i.value, e);
+			if (f.value = n.error, n.draft) {
+				if (r.value = n.draft, i.value = void 0, s.value) {
+					let e = s.value;
+					s.value = void 0;
+					let t = sU(r.value, e.key, e.count);
+					i.value = t.pending, f.value = t.error;
 				}
 			} else n.pending && (i.value = n.pending);
 			return;
 		}
 		let n = $(r.value.nodes, e);
 		if (n?.toggleLocked) {
-			d.value = n.blockedReason ?? `${n.name} is locked and cannot be changed.`;
+			f.value = n.blockedReason ?? `${n.name} is locked and cannot be changed.`;
 			return;
 		}
 		if (t) {
-			let t = AH(r.value, e, !1);
-			i.value = t.pending, d.value = t.error;
+			if (n && ee(n, !1)) return;
+			let t = jH(r.value, e, !1);
+			i.value = t.pending, f.value = M(e, !1, t.error);
 			return;
 		}
-		d.value = wH(r.value, e, !1);
+		f.value = TH(r.value, e, !1);
 	}
-	function k(e) {
-		if (!r.value || !l.value || A()) return;
+	function A(e) {
+		if (!r.value || !u.value || j()) return;
 		let t = $(r.value.nodes, e);
 		if (t?.toggleLocked) {
-			d.value = t.blockedReason ?? `${t.name} is locked and cannot be changed.`;
+			f.value = t.blockedReason ?? `${t.name} is locked and cannot be changed.`;
 			return;
 		}
 		if (t && Q(t) !== "checked") {
-			let t = AH(r.value, e, !0);
-			i.value = t.pending, d.value = t.error;
+			if (ee(t, !0)) return;
+			let n = jH(r.value, e, !0);
+			i.value = n.pending, f.value = M(e, !0, n.error);
 			return;
 		}
-		d.value = OH(r.value, e);
-	}
-	function A() {
-		return i.value ? (d.value = "Choose an alternative or cancel the pending choice.", !0) : !1;
+		f.value = kH(r.value, e);
 	}
 	function j() {
-		i.value = void 0, o.value = void 0, d.value = void 0;
+		return o.value ? (f.value = "Complete or cancel the enumeration before editing.", !0) : i.value ? (f.value = "Choose an alternative or cancel the pending choice.", !0) : !1;
 	}
-	function ee(e, t, n) {
-		!r.value || !l.value || A() || (d.value = XH(r.value, e, t, n));
+	function ee(e, t) {
+		return (e.kind === "DO" || e.kind === "SDO") && e.children.some((t) => (t.presCond === "M" || t.presCond === "Mmulti") && N(t, e.key)) ? (o.value = {
+			key: e.key,
+			branch: t
+		}, f.value = void 0, !0) : !1;
 	}
-	function M(e, t) {
-		!r.value || !l.value || A() || ZH(r.value, e, t);
+	function M(e, t, n) {
+		let i = r.value && $(r.value.nodes, e);
+		if (n && i && (i.kind === "DO" || i.kind === "SDO") && N(i, i.key)) {
+			o.value = {
+				key: e,
+				branch: t
+			};
+			return;
+		}
+		return n;
 	}
 	function N(e, t) {
-		if (!r.value || !l.value || A()) return;
-		let n = oU(r.value, e, t);
-		i.value = n.pending, d.value = n.error, o.value = n.pending ? {
+		return e.presCond === "F" || e.presCond === "na" || e.key !== t && (e.kind === "DO" || e.kind === "SDO") ? !1 : e.bType === "Enum" && e.enumName === "EnumDA" && !e.enumVals.length || e.children.some((e) => N(e, t));
+	}
+	function te(e) {
+		if (!r.value || !o.value) return;
+		let t = bH(e);
+		if (t) {
+			f.value = t;
+			return;
+		}
+		let { key: n, branch: a } = o.value, s = structuredClone(oe(r.value)), c = $(s.nodes, n);
+		if (!c) {
+			f.value = "The selected member is no longer available.", o.value = void 0;
+			return;
+		}
+		let l = (t) => {
+			t.presCond === "F" || t.presCond === "na" || t.key !== c.key && (t.kind === "DO" || t.kind === "SDO") || (t.bType === "Enum" && t.enumName === "EnumDA" && !t.enumVals.length && (t.enumVals = e.map((e) => ({
+				...e,
+				selected: t.enabled
+			}))), t.children.forEach(l));
+		};
+		l(c);
+		let u = jH(s, n, a);
+		if (o.value = void 0, f.value = u.error, u.pending) i.value = u.pending;
+		else if (!u.error) {
+			let e = NH(s.nodes, oe(r.value).nodes);
+			if (e) {
+				f.value = e.blockedReason ?? `${e.name} is locked and cannot be changed.`;
+				return;
+			}
+			r.value = s;
+		}
+	}
+	function ne() {
+		o.value = void 0, f.value = void 0;
+	}
+	function P() {
+		i.value = void 0, s.value = void 0, f.value = void 0;
+	}
+	function re(e, t, n) {
+		!r.value || !u.value || j() || (f.value = ZH(r.value, e, t, n));
+	}
+	function F(e, t) {
+		!r.value || !u.value || j() || QH(r.value, e, t);
+	}
+	function I(e, t) {
+		if (!r.value || !u.value || j()) return;
+		let n = sU(r.value, e, t);
+		i.value = n.pending, f.value = n.error, s.value = n.pending ? {
 			key: e,
 			count: t
 		} : void 0;
 	}
-	function te(e) {
-		!r.value || !l.value || A() || sU(r.value, e);
+	function ie(e) {
+		!r.value || !u.value || j() || cU(r.value, e);
 	}
-	function ne(e, t) {
-		if (!r.value || !l.value || A()) return;
-		let n = $(r.value.nodes, e);
-		!n || n.toggleLocked || (n.enumVals = t);
+	function L(e, t) {
+		let n = t.split("."), r;
+		for (; n.length > 1 && !r;) {
+			n.pop();
+			let t = $(e.nodes, n.join("."));
+			(t?.kind === "DO" || t?.kind === "SDO") && (r = t);
+		}
+		if (!r) return;
+		let i = [], a = (e) => {
+			e !== r && (e.kind === "DO" || e.kind === "SDO") || (e.bType === "Enum" && e.enumName === "EnumDA" && i.push(e), e.children.forEach(a));
+		};
+		return a(r), i;
 	}
-	async function P(e) {
+	function ae(e) {
+		if (!r.value) return;
+		let t = $(r.value.nodes, e);
+		if (!t) {
+			f.value = "The selected enumeration is no longer available.";
+			return;
+		}
+		let n = t.enumVals.map((e) => ({ ...e }));
+		if (t.enumName !== "EnumDA") return n;
+		let i = L(r.value, e);
+		if (!i) {
+			f.value = "The enumeration owner could not be found.";
+			return;
+		}
+		for (let e of i) for (let t of e.enumVals) {
+			let e = n.find((e) => e.ord === t.ord);
+			if (e && e.value !== t.value) {
+				f.value = `Ordinal ${t.ord} has different names in related enumerations.`;
+				return;
+			}
+			e || n.push({
+				...t,
+				selected: !1
+			});
+		}
+		return f.value = void 0, n;
+	}
+	function se(e, t, n) {
+		if (!r.value || !u.value || j()) return;
+		let i = $(r.value.nodes, e);
+		if (!(!i || i.blockedReason || i.toggleLocked && i.enumName !== "EnumDA")) {
+			if (i.enumName === "EnumDA") {
+				let i = bH(t);
+				if (i) {
+					f.value = i;
+					return;
+				}
+				let a = structuredClone(oe(r.value)), o = L(a, e);
+				if (!o) {
+					f.value = "The enumeration owner could not be found.";
+					return;
+				}
+				for (let i of o) {
+					i.enumVals = t.map((t, r) => {
+						let a = i.enumVals.find((e) => e.ord === n[r]);
+						return {
+							...t,
+							selected: i.key === e ? t.selected : n[r] === void 0 ? i.enabled : !!(a && a.selected !== !1)
+						};
+					});
+					let a = $(r.value.nodes, i.key);
+					if ((i.presCond === "M" || i.presCond === "Mmulti") && a?.enumVals.some((e) => e.selected !== !1) && !i.enumVals.some((e) => e.selected !== !1)) {
+						f.value = `${i.name} requires at least one selected value.`;
+						return;
+					}
+				}
+				let s = NH(a.nodes, oe(r.value).nodes);
+				if (s) {
+					f.value = s.blockedReason ?? `${s.name} is locked and cannot be changed.`;
+					return;
+				}
+				r.value = a, f.value = void 0;
+				return;
+			}
+			i.enumVals = t;
+		}
+	}
+	async function ce(e) {
 		let t = r.value;
 		if (!t) return !1;
-		if (i.value) return d.value = "Complete or cancel the pending choice before saving.", !1;
-		if (S.value) return d.value = S.value, !1;
-		d.value = void 0;
+		if (i.value || o.value) return f.value = "Complete or cancel the pending choice before saving.", !1;
+		if (C.value) return f.value = C.value, !1;
+		f.value = void 0;
 		try {
 			let n = await yH.saveDraft(hH.value, {
 				baseName: t.baseName,
-				payload: SH(t),
+				payload: CH(t),
 				sourceLnodeTypeId: t.sourceLnodeTypeId,
 				forceNewVersion: e?.forceNewVersion
 			});
-			return await w(), await T(n.id), !0;
+			return await T(), await E(n.id), !0;
 		} catch (e) {
-			return d.value = e instanceof Error ? e.message : String(e), !1;
+			return f.value = e instanceof Error ? e.message : String(e), !1;
 		}
 	}
-	async function re() {
-		await P({ forceNewVersion: !0 });
+	async function le() {
+		await ce({ forceNewVersion: !0 });
 	}
-	async function F(e) {
-		if (y.value) {
+	async function ue(e) {
+		if (b.value) {
 			await e();
 			return;
 		}
-		if (l.value && b.value) {
-			v.value = e, _.value = !0;
+		if (u.value && x.value) {
+			y.value = e, v.value = !0;
 			return;
 		}
 		await e();
 	}
-	function I() {
-		_.value = !1, v.value = void 0;
+	function de() {
+		v.value = !1, y.value = void 0;
 	}
-	async function ie() {
-		let e = v.value;
-		v.value = void 0, _.value = !1, y.value = !0;
+	async function fe() {
+		let e = y.value;
+		y.value = void 0, v.value = !1, b.value = !0;
 		try {
-			await ae(), e && await e();
+			await R(), e && await e();
 		} finally {
-			y.value = !1;
+			b.value = !1;
 		}
 	}
-	async function L() {
-		let e = v.value;
-		if (v.value = void 0, _.value = !1, !(!await P() || !e)) {
-			y.value = !0;
+	async function pe() {
+		let e = y.value;
+		if (y.value = void 0, v.value = !1, !(!await ce() || !e)) {
+			b.value = !0;
 			try {
 				await e();
 			} finally {
-				y.value = !1;
+				b.value = !1;
 			}
 		}
 	}
-	async function ae() {
+	async function R() {
 		let e = n.value;
-		if (l.value) {
-			if (d.value = void 0, i.value = void 0, o.value = void 0, !e) {
-				r.value = void 0, s.value = [], l.value = !1;
+		if (u.value) {
+			if (f.value = void 0, i.value = void 0, o.value = void 0, s.value = void 0, !e) {
+				r.value = void 0, c.value = [], u.value = !1;
 				return;
 			}
-			await le(e), l.value = !1;
+			await _e(e), u.value = !1;
 		}
 	}
-	async function oe() {
-		await F(ae);
+	async function me() {
+		await ue(R);
 	}
-	async function se(e) {
-		d.value = void 0;
+	async function he(e) {
+		f.value = void 0;
 		try {
-			await yH.remove(hH.value, e), n.value === e && (n.value = void 0, r.value = void 0, s.value = []), await w();
+			await yH.remove(hH.value, e), n.value === e && (n.value = void 0, r.value = void 0, c.value = []), await T();
 		} catch (e) {
-			d.value = e instanceof Error ? e.message : String(e);
+			f.value = e instanceof Error ? e.message : String(e);
 		}
 	}
-	async function ce(e) {
-		s.value = await yH.findReferencingLnodes(hH.value, e);
+	async function ge(e) {
+		c.value = await yH.findReferencingLnodes(hH.value, e);
 	}
-	async function le(e) {
+	async function _e(e) {
 		let t = await yH.readExistingLnodeType(hH.value, e);
 		if (!t) {
 			r.value = void 0;
 			return;
 		}
 		let n = await yH.listSelectorLockedPaths(hH.value, e);
-		r.value = bH({
-			structure: await ue(t.lnClass),
+		r.value = xH({
+			structure: await ve(t.lnClass),
 			baseName: ot(e).baseName,
 			existing: t,
 			selectorLockedPaths: n
-		}), g.value = cU(r.value);
+		}), _.value = lU(r.value);
 	}
-	async function ue(e) {
+	async function ve(e) {
 		let t = (await xe()).find(function(t) {
 			return t.lnClass === e;
 		});
@@ -76535,52 +76681,56 @@ var LU = "This type is exclusively used by IED LN instances and cannot be modifi
 	}
 	return {
 		lnodeTypes: t,
-		filteredLnodeTypes: C,
+		filteredLnodeTypes: w,
 		selectedLnodeTypeId: n,
 		draft: r,
 		pendingChoice: i,
-		references: s,
-		referencePanelOpen: c,
-		isEditing: l,
-		editBlockedReason: u,
-		error: d,
-		hasChange: b,
-		selectionIssues: x,
-		saveBlockedReason: S,
-		listSearch: f,
-		listSortAscending: p,
-		treeSearch: m,
-		treeFilter: h,
-		refreshLnodeTypes: w,
-		selectLnodeType: T,
-		startCreate: E,
-		requestEdit: D,
-		toggle: O,
-		toggleBranch: k,
-		cancelPendingChoice: j,
-		toggleEnumVal: ee,
-		setSettingFc: M,
-		setNodeInstanceCount: N,
-		addCustomDataObject: te,
-		updateEnumVals: ne,
-		save: P,
-		createNewLnodeTypeVersion: re,
-		removeLnodeType: se,
-		cancelEdit: ae,
-		requestCancelEdit: oe,
-		runWithUnsavedGuard: F,
-		keepEditingAfterUnsavedPrompt: I,
-		continueAfterDiscard: ie,
-		continueAfterSave: L,
-		unsavedChangesDialogOpen: _
+		pendingEnum: o,
+		references: c,
+		referencePanelOpen: l,
+		isEditing: u,
+		editBlockedReason: d,
+		error: f,
+		hasChange: x,
+		selectionIssues: S,
+		saveBlockedReason: C,
+		listSearch: p,
+		listSortAscending: m,
+		treeSearch: h,
+		treeFilter: g,
+		refreshLnodeTypes: T,
+		selectLnodeType: E,
+		startCreate: D,
+		requestEdit: O,
+		toggle: k,
+		toggleBranch: A,
+		cancelPendingChoice: P,
+		completeEnumSelection: te,
+		cancelEnumSelection: ne,
+		toggleEnumVal: re,
+		setSettingFc: F,
+		setNodeInstanceCount: I,
+		addCustomDataObject: ie,
+		enumValuesForEditing: ae,
+		updateEnumVals: se,
+		save: ce,
+		createNewLnodeTypeVersion: le,
+		removeLnodeType: he,
+		cancelEdit: R,
+		requestCancelEdit: me,
+		runWithUnsavedGuard: ue,
+		keepEditingAfterUnsavedPrompt: de,
+		continueAfterDiscard: fe,
+		continueAfterSave: pe,
+		unsavedChangesDialogOpen: v
 	};
-}), zU = {
+}), BU = {
 	key: 0,
 	class: "lnode-type-list__error"
-}, BU = /* @__PURE__ */ M(/* @__PURE__ */ m({
+}, VU = /* @__PURE__ */ M(/* @__PURE__ */ m({
 	__name: "lnode-type-list",
 	setup(t) {
-		let r = RU(), { filteredLnodeTypes: i, selectedLnodeTypeId: a, listSearch: o, listSortAscending: c, error: l } = D(r);
+		let r = zU(), { filteredLnodeTypes: i, selectedLnodeTypeId: a, listSearch: o, listSortAscending: c, error: l } = D(r);
 		re({
 			document: hH,
 			fetcher: async function() {
@@ -76617,7 +76767,7 @@ var LU = "This type is exclusively used by IED LN instances and cannot be modifi
 					onSearch: t[0] ||= (e) => o.value = e,
 					onSort: t[1] ||= (e) => c.value = e,
 					onNew: m
-				}, null, 8, ["search", "ascending"]), I(l) ? (g(), n("p", zU, F(I(l)), 1)) : P("", !0)]),
+				}, null, 8, ["search", "ascending"]), I(l) ? (g(), n("p", BU, F(I(l)), 1)) : P("", !0)]),
 				list: s(() => [p(Ke, {
 					"l-node-types": I(i),
 					"selected-id": I(a),
@@ -76639,16 +76789,16 @@ var LU = "This type is exclusively used by IED LN instances and cannot be modifi
 			}, null, 512)
 		], 64));
 	}
-}), [["__scopeId", "data-v-672646e2"]]), VU = { class: "modal-box add-do-dialog" }, HU = { class: "add-do-dialog__list" }, UU = ["onClick"], WU = {
+}), [["__scopeId", "data-v-672646e2"]]), HU = { class: "modal-box add-do-dialog" }, UU = { class: "add-do-dialog__list" }, WU = ["onClick"], GU = {
 	key: 0,
 	class: "add-do-dialog__description"
-}, GU = { class: "add-do-dialog__namespace" }, KU = {
+}, KU = { class: "add-do-dialog__namespace" }, qU = {
 	key: 0,
 	class: "add-do-dialog__empty"
-}, qU = {
+}, JU = {
 	key: 0,
 	class: "add-do-dialog__error"
-}, JU = { class: "add-do-dialog__actions" }, YU = ["disabled"], XU = /* @__PURE__ */ M(/* @__PURE__ */ m({
+}, YU = { class: "add-do-dialog__actions" }, XU = ["disabled"], ZU = /* @__PURE__ */ M(/* @__PURE__ */ m({
 	__name: "add-do-dialog",
 	props: {
 		cdcs: { default: () => [] },
@@ -76693,7 +76843,7 @@ var LU = "This type is exclusively used by IED LN instances and cannot be modifi
 			ref_key: "dialogElement",
 			ref: l,
 			class: "modal"
-		}, [i("div", VU, [
+		}, [i("div", HU, [
 			i("button", {
 				class: "btn btn-sm btn-circle btn-ghost add-do-dialog__close",
 				onClick: S
@@ -76705,75 +76855,91 @@ var LU = "This type is exclusively used by IED LN instances and cannot be modifi
 				type: "search",
 				placeholder: "Search CDC..."
 			}, null, 512), [[_, u.value]]),
-			i("ul", HU, [(g(!0), n(v, null, R(h.value, (e) => (g(), n("li", {
+			i("ul", UU, [(g(!0), n(v, null, R(h.value, (e) => (g(), n("li", {
 				key: e.name,
 				class: te(["add-do-dialog__row", { "add-do-dialog__row--selected": e === m.value }]),
 				onClick: (t) => m.value = e
 			}, [
 				i("span", null, F(e.name), 1),
-				w(e) ? (g(), n("span", WU, F(w(e)), 1)) : P("", !0),
-				i("span", GU, "[" + F(e.namespace.label) + "]", 1)
-			], 10, UU))), 128)), h.value.length ? P("", !0) : (g(), n("li", KU, "No CDCs found."))]),
+				w(e) ? (g(), n("span", GU, F(w(e)), 1)) : P("", !0),
+				i("span", KU, "[" + F(e.namespace.label) + "]", 1)
+			], 10, WU))), 128)), h.value.length ? P("", !0) : (g(), n("li", qU, "No CDCs found."))]),
 			d(i("input", {
 				"onUpdate:modelValue": t[1] ||= (e) => f.value = e,
 				class: "input input-sm add-do-dialog__name",
 				type: "text",
 				placeholder: "DO name"
 			}, null, 512), [[_, f.value]]),
-			f.value.trim() && y.value.reason ? (g(), n("p", qU, F(y.value.reason), 1)) : P("", !0),
-			i("div", JU, [i("button", {
+			f.value.trim() && y.value.reason ? (g(), n("p", JU, F(y.value.reason), 1)) : P("", !0),
+			i("div", YU, [i("button", {
 				class: "btn btn-sm btn-primary",
 				disabled: !b.value,
 				onClick: C
-			}, "Add", 8, YU)])
+			}, "Add", 8, XU)])
 		])], 512));
 	}
-}), [["__scopeId", "data-v-18ed898f"]]), ZU = { class: "modal-box enum-editor" }, QU = { class: "enum-editor__title" }, $U = { class: "enum-editor__list" }, eW = ["onUpdate:modelValue"], tW = ["onUpdate:modelValue"], nW = ["onClick"], rW = ["onClick"], iW = ["onClick"], aW = /* @__PURE__ */ M(/* @__PURE__ */ m({
+}), [["__scopeId", "data-v-18ed898f"]]), QU = { class: "modal-box enum-editor" }, $U = { class: "enum-editor__title" }, eW = { key: 0 }, tW = { class: "enum-editor__list" }, nW = ["onUpdate:modelValue"], rW = ["onUpdate:modelValue"], iW = ["onClick"], aW = {
+	key: 1,
+	class: "enum-editor__error",
+	role: "alert"
+}, oW = /* @__PURE__ */ M(/* @__PURE__ */ m({
 	__name: "enum-editor",
-	emits: ["save"],
+	emits: ["save", "cancel"],
 	setup(t, { expose: r, emit: a }) {
 		let o = a;
 		r({
-			open: f,
-			close: m
+			open: h,
+			close: b
 		});
-		let s = e(), c = e(""), l = e(""), u = e([]);
-		function f(e) {
-			c.value = e.key, l.value = e.title, u.value = e.vals.map((e) => ({ ...e })), s.value?.showModal();
+		let s = e(), c = e(""), l = e(""), u = e([]), f = e(!1), m = e("");
+		y(u, () => {
+			m.value = "";
+		}, { deep: !0 });
+		function h(e) {
+			c.value = e.key, l.value = e.title, u.value = e.vals.map((e) => ({
+				...e,
+				previousOrd: e.ord
+			})), f.value = e.requireValues ?? !1, m.value = "", s.value?.showModal();
 		}
-		function m() {
+		function b() {
 			s.value?.close();
 		}
-		function h() {
-			let e = u.value.reduce((e, t) => Math.max(e, t.ord), -1) + 1;
+		function x() {
+			o("cancel"), b();
+		}
+		function S() {
 			u.value.push({
-				ord: e,
+				ord: 0,
 				value: ""
 			});
 		}
-		function y(e) {
+		function C(e) {
 			u.value.splice(e, 1);
 		}
-		function b(e, t) {
-			let n = e + t;
-			if (n < 0 || n >= u.value.length) return;
-			let [r] = u.value.splice(e, 1);
-			u.value.splice(n, 0, r);
-		}
-		function x() {
-			o("save", c.value, u.value.filter((e) => e.value.trim().length)), m();
+		function w() {
+			if (f.value) {
+				let e = bH(u.value);
+				if (e) {
+					m.value = e;
+					return;
+				}
+			}
+			let e = u.value.filter((e) => e.value.trim().length);
+			o("save", c.value, e.map(({ previousOrd: e, ...t }) => t), e.map((e) => e.previousOrd)), b();
 		}
 		return (e, t) => (g(), n("dialog", {
 			ref_key: "dialogElement",
 			ref: s,
-			class: "modal"
-		}, [i("div", ZU, [
+			class: "modal enum-editor-dialog",
+			onCancel: le(x, ["prevent"])
+		}, [i("div", QU, [
 			i("button", {
 				class: "btn btn-sm btn-circle btn-ghost enum-editor__close",
-				onClick: m
+				onClick: x
 			}, [p(he)]),
-			i("h3", QU, "EnumType — " + F(l.value), 1),
-			i("ul", $U, [(g(!0), n(v, null, R(u.value, (e, t) => (g(), n("li", {
+			i("h3", $U, "EnumType — " + F(l.value), 1),
+			f.value ? (g(), n("p", eW, " Define the allowed values for " + F(l.value) + ", not its current value. Add at least one value. Use unique names (up to 127 Latin-1 characters) and unique whole-number ordinals. For example, 0: Off and 1: On. These are examples; use values suited to your application. ", 1)) : P("", !0),
+			i("ul", tW, [(g(!0), n(v, null, R(u.value, (e, t) => (g(), n("li", {
 				key: t,
 				class: "enum-editor__row"
 			}, [
@@ -76782,7 +76948,7 @@ var LU = "This type is exclusively used by IED LN instances and cannot be modifi
 					class: "input input-xs enum-editor__ord",
 					type: "number",
 					title: "Ordinal"
-				}, null, 8, eW), [[
+				}, null, 8, nW), [[
 					_,
 					e.ord,
 					void 0,
@@ -76793,46 +76959,40 @@ var LU = "This type is exclusively used by IED LN instances and cannot be modifi
 					class: "input input-xs enum-editor__value",
 					type: "text",
 					placeholder: "Value"
-				}, null, 8, tW), [[_, e.value]]),
+				}, null, 8, rW), [[_, e.value]]),
 				i("button", {
-					class: "btn btn-xs btn-ghost",
-					title: "Move up",
-					onClick: (e) => b(t, -1)
-				}, "↑", 8, nW),
-				i("button", {
-					class: "btn btn-xs btn-ghost",
-					title: "Move down",
-					onClick: (e) => b(t, 1)
-				}, "↓", 8, rW),
-				i("button", {
-					class: "btn btn-xs btn-ghost",
+					class: "btn btn-xs enum-editor__remove",
 					title: "Remove",
-					onClick: (e) => y(t)
-				}, [p(ge)], 8, iW)
+					"aria-label": "Remove value",
+					onClick: (e) => C(t)
+				}, [p(ge, { class: "enum-editor__remove-icon" })], 8, iW)
 			]))), 128))]),
+			m.value ? (g(), n("p", aW, F(m.value), 1)) : P("", !0),
 			i("div", { class: "enum-editor__actions" }, [i("button", {
 				class: "btn btn-sm",
-				onClick: h
+				title: "Add value",
+				onClick: S
 			}, "Add value"), i("button", {
 				class: "btn btn-sm btn-primary",
-				onClick: x
+				title: "Apply",
+				onClick: w
 			}, "Apply")])
-		])], 512));
+		])], 544));
 	}
-}), [["__scopeId", "data-v-fb6c3661"]]), oW = { class: "lnode-type-details-header" }, sW = { class: "lnode-type-details-header__row" }, cW = { class: "lnode-type-details-header__title-group" }, lW = { class: "lnode-type-details-header__title" }, uW = {
+}), [["__scopeId", "data-v-71cc66d9"]]), sW = { class: "lnode-type-details-header" }, cW = { class: "lnode-type-details-header__row" }, lW = { class: "lnode-type-details-header__title-group" }, uW = { class: "lnode-type-details-header__title" }, dW = {
 	key: 0,
 	class: "lnode-type-details-header__namespace",
 	"data-testid": "dtt-namespace-info"
-}, dW = ["disabled"], fW = { class: "lnode-type-details-header__row" }, pW = ["value", "disabled"], mW = { class: "join lnode-type-details-header__filters" }, hW = [
+}, fW = ["disabled"], pW = { class: "lnode-type-details-header__row" }, mW = ["value", "disabled"], hW = { class: "join lnode-type-details-header__filters" }, gW = [
 	"disabled",
 	"data-testid",
 	"onClick"
-], gW = ["disabled"], _W = ["disabled", "title"], vW = ["disabled"], yW = ["disabled"], bW = {
+], _W = ["disabled"], vW = ["disabled", "title"], yW = ["disabled"], bW = ["disabled"], xW = {
 	key: 0,
 	class: "lnode-type-details-header__row lnode-type-details-header__pending-choice",
 	role: "status",
 	"data-testid": "dtt-pending-choice"
-}, xW = /* @__PURE__ */ M(/* @__PURE__ */ m({
+}, SW = /* @__PURE__ */ M(/* @__PURE__ */ m({
 	__name: "header",
 	props: {
 		title: { default: "" },
@@ -76889,9 +77049,9 @@ var LU = "This type is exclusively used by IED LN instances and cannot be modifi
 		function f(e) {
 			o("search", e.target.value);
 		}
-		return (e, t) => (g(), n("div", oW, [
-			i("div", sW, [
-				i("span", cW, [i("span", lW, F(r.title), 1), r.namespaceInfo ? (g(), n("span", uW, F(r.namespaceInfo), 1)) : P("", !0)]),
+		return (e, t) => (g(), n("div", sW, [
+			i("div", cW, [
+				i("span", lW, [i("span", uW, F(r.title), 1), r.namespaceInfo ? (g(), n("span", dW, F(r.namespaceInfo), 1)) : P("", !0)]),
 				r.isEditing && r.selectionIssueCount > 0 ? (g(), n("button", {
 					key: 0,
 					class: "lnode-type-details-header__errors",
@@ -76899,7 +77059,7 @@ var LU = "This type is exclusively used by IED LN instances and cannot be modifi
 					title: "Check the error icons in the tree for details. Click to go to the first error.",
 					"data-testid": "dtt-selection-errors",
 					onClick: t[0] ||= (e) => o("reveal-error")
-				}, " Errors (" + F(r.selectionIssueCount) + ") ", 9, dW)) : P("", !0),
+				}, " Errors (" + F(r.selectionIssueCount) + ") ", 9, fW)) : P("", !0),
 				r.hasSelection ? (g(), n("button", {
 					key: 1,
 					class: "btn btn-xs btn-ghost",
@@ -76907,7 +77067,7 @@ var LU = "This type is exclusively used by IED LN instances and cannot be modifi
 					onClick: t[1] ||= (e) => o("toggle-references")
 				}, " References (" + F(r.referenceCount) + ") ", 1)) : P("", !0)
 			]),
-			i("div", fW, [
+			i("div", pW, [
 				i("input", {
 					class: "input input-sm lnode-type-details-header__search",
 					type: "search",
@@ -76916,21 +77076,21 @@ var LU = "This type is exclusively used by IED LN instances and cannot be modifi
 					disabled: s.value,
 					"data-testid": "dtt-tree-search",
 					onInput: f
-				}, null, 40, pW),
-				i("div", mW, [(g(), n(v, null, R(u, (e) => i("button", {
+				}, null, 40, mW),
+				i("div", hW, [(g(), n(v, null, R(u, (e) => i("button", {
 					key: e,
 					class: te(["btn btn-sm join-item", { "btn-active": r.filter === e }]),
 					disabled: s.value,
 					"data-testid": `dtt-filter-${e}`,
 					onClick: (t) => o("filter", e)
-				}, F(d[e]), 11, hW)), 64))]),
+				}, F(d[e]), 11, gW)), 64))]),
 				r.isEditing ? (g(), n("button", {
 					key: 0,
 					class: "btn btn-sm",
 					"data-testid": "dtt-add-do-btn",
 					disabled: s.value,
 					onClick: t[2] ||= (e) => o("add-do")
-				}, " Add DO ", 8, gW)) : P("", !0),
+				}, " Add DO ", 8, _W)) : P("", !0),
 				!r.isEditing && r.hasSelection ? (g(), n("button", {
 					key: 1,
 					class: "btn btn-sm",
@@ -76938,7 +77098,7 @@ var LU = "This type is exclusively used by IED LN instances and cannot be modifi
 					title: r.editBlockedReason,
 					"data-testid": "dtt-edit-btn",
 					onClick: t[3] ||= (e) => o("edit")
-				}, " Edit ", 8, _W)) : P("", !0),
+				}, " Edit ", 8, vW)) : P("", !0),
 				r.isEditing ? (g(), n("button", {
 					key: 2,
 					class: "btn btn-sm btn-ghost",
@@ -76951,34 +77111,34 @@ var LU = "This type is exclusively used by IED LN instances and cannot be modifi
 					disabled: !r.hasChange && !r.isNew || r.selectionIssueCount > 0 || s.value,
 					"data-testid": "dtt-save-btn",
 					onClick: t[5] ||= (e) => o("save")
-				}, F(r.isNew ? "Save" : "Finish Editing"), 9, vW)) : P("", !0),
+				}, F(r.isNew ? "Save" : "Finish Editing"), 9, yW)) : P("", !0),
 				r.isEditing && !r.isNew ? (g(), n("button", {
 					key: 4,
 					class: "btn btn-sm btn-outline",
 					disabled: !r.hasChange || r.selectionIssueCount > 0 || s.value,
 					"data-testid": "dtt-new-version-btn",
 					onClick: t[6] ||= (e) => o("new-version")
-				}, " New Version ", 8, yW)) : P("", !0)
+				}, " New Version ", 8, bW)) : P("", !0)
 			]),
-			r.pendingChoice ? (g(), n("div", bW, [t[8] ||= i("span", null, "Complete the pending choice in the highlighted tree row, or cancel the choice.", -1), i("button", {
+			r.pendingChoice ? (g(), n("div", xW, [t[8] ||= i("span", null, "Complete the pending choice in the highlighted tree row, or cancel the choice.", -1), i("button", {
 				class: "btn btn-xs",
 				onClick: t[7] ||= (e) => o("cancel-choice")
 			}, "Cancel choice")])) : P("", !0)
 		]));
 	}
-}), [["__scopeId", "data-v-243850ba"]]), SW = {
+}), [["__scopeId", "data-v-243850ba"]]), CW = {
 	key: 0,
 	class: "modal-box info-popup"
-}, CW = { class: "info-popup__title" }, wW = { class: "info-popup__grid" }, TW = {
+}, wW = { class: "info-popup__title" }, TW = { class: "info-popup__grid" }, EW = {
 	key: 0,
 	class: "info-popup__condition-description"
-}, EW = { "data-testid": "dtt-node-type-default-label" }, DW = { "data-testid": "dtt-node-type-default-value" }, OW = {
+}, DW = { "data-testid": "dtt-node-type-default-label" }, OW = { "data-testid": "dtt-node-type-default-value" }, kW = {
 	key: 0,
 	class: "info-popup__meta"
-}, kW = {
+}, AW = {
 	key: 1,
 	class: "info-popup__meta"
-}, AW = /* @__PURE__ */ M(/* @__PURE__ */ m({
+}, jW = /* @__PURE__ */ M(/* @__PURE__ */ m({
 	__name: "info-popup",
 	props: { info: { default: void 0 } },
 	setup(t, { expose: r }) {
@@ -76998,61 +77158,61 @@ var LU = "This type is exclusively used by IED LN instances and cannot be modifi
 			ref_key: "dialogElement",
 			ref: o,
 			class: "modal"
-		}, [a.info ? (g(), n("div", SW, [
+		}, [a.info ? (g(), n("div", CW, [
 			i("button", {
 				class: "btn btn-sm btn-circle btn-ghost info-popup__close",
 				onClick: c
 			}, [p(he)]),
-			i("h3", CW, F(a.info.name), 1),
-			i("dl", wW, [
+			i("h3", wW, F(a.info.name), 1),
+			i("dl", TW, [
 				t[4] ||= i("dt", null, "Condition:", -1),
-				i("dd", null, [ne(F(a.info.condition) + " ", 1), a.info.conditionDescription ? (g(), n("span", TW, " — " + F(a.info.conditionDescription), 1)) : P("", !0)]),
+				i("dd", null, [ne(F(a.info.condition) + " ", 1), a.info.conditionDescription ? (g(), n("span", EW, " — " + F(a.info.conditionDescription), 1)) : P("", !0)]),
 				a.info.type ? (g(), n(v, { key: 0 }, [t[0] ||= i("dt", null, "Type:", -1), i("dd", null, F(a.info.type), 1)], 64)) : P("", !0),
-				a.info.values?.length ? (g(!0), n(v, { key: 1 }, R(a.info.values, (e, t) => (g(), n(v, { key: t }, [i("dt", EW, F(e.label) + ":", 1), i("dd", DW, F(e.value), 1)], 64))), 128)) : P("", !0),
+				a.info.values?.length ? (g(!0), n(v, { key: 1 }, R(a.info.values, (e, t) => (g(), n(v, { key: t }, [i("dt", DW, F(e.label) + ":", 1), i("dd", OW, F(e.value), 1)], 64))), 128)) : P("", !0),
 				a.info.inheritedFrom ? (g(), n(v, { key: 2 }, [t[1] ||= i("dt", null, "Inherited:", -1), i("dd", null, F(a.info.inheritedFrom), 1)], 64)) : P("", !0),
 				a.info.cdc ? (g(), n(v, { key: 3 }, [t[2] ||= i("dt", null, "CDC:", -1), i("dd", null, [
 					ne(F(a.info.cdc) + " ", 1),
-					a.info.cdcTitle ? (g(), n("span", OW, " - " + F(a.info.cdcTitle), 1)) : P("", !0),
-					a.info.cdcCategory ? (g(), n("span", kW, " (" + F(a.info.cdcCategory) + ") ", 1)) : P("", !0)
+					a.info.cdcTitle ? (g(), n("span", kW, " - " + F(a.info.cdcTitle), 1)) : P("", !0),
+					a.info.cdcCategory ? (g(), n("span", AW, " (" + F(a.info.cdcCategory) + ") ", 1)) : P("", !0)
 				])], 64)) : P("", !0),
 				a.info.description ? (g(), n(v, { key: 4 }, [t[3] ||= i("dt", null, "Description:", -1), i("dd", null, F(a.info.description), 1)], 64)) : P("", !0)
 			])
 		])) : P("", !0)], 512));
 	}
-}), [["__scopeId", "data-v-612a6466"]]), jW = {}, MW = { class: "lnode-type-details-layout" }, NW = { class: "lnode-type-details-layout__header" }, PW = { class: "lnode-type-details-layout__body" }, FW = { class: "lnode-type-details-layout__tree" }, IW = { class: "lnode-type-details-layout__references" };
-function LW(e, t) {
-	return g(), n("section", MW, [i("header", NW, [r(e.$slots, "header", {}, void 0, !0)]), i("div", PW, [i("div", FW, [r(e.$slots, "tree", {}, void 0, !0)]), i("aside", IW, [r(e.$slots, "references", {}, void 0, !0)])])]);
+}), [["__scopeId", "data-v-612a6466"]]), MW = {}, NW = { class: "lnode-type-details-layout" }, PW = { class: "lnode-type-details-layout__header" }, FW = { class: "lnode-type-details-layout__body" }, IW = { class: "lnode-type-details-layout__tree" }, LW = { class: "lnode-type-details-layout__references" };
+function RW(e, t) {
+	return g(), n("section", NW, [i("header", PW, [r(e.$slots, "header", {}, void 0, !0)]), i("div", FW, [i("div", IW, [r(e.$slots, "tree", {}, void 0, !0)]), i("aside", LW, [r(e.$slots, "references", {}, void 0, !0)])])]);
 }
-var RW = /* @__PURE__ */ M(jW, [["render", LW], ["__scopeId", "data-v-ce2d87fb"]]), zW = {
+var zW = /* @__PURE__ */ M(MW, [["render", RW], ["__scopeId", "data-v-ce2d87fb"]]), BW = {
 	class: "reference-panel",
 	"data-testid": "dtt-reference-panel"
-}, BW = { class: "reference-panel__header" }, VW = { class: "reference-panel__list" }, HW = ["title"], UW = {
+}, VW = { class: "reference-panel__header" }, HW = { class: "reference-panel__list" }, UW = ["title"], WW = {
 	key: 0,
 	class: "reference-panel__empty"
-}, WW = /* @__PURE__ */ M(/* @__PURE__ */ m({
+}, GW = /* @__PURE__ */ M(/* @__PURE__ */ m({
 	__name: "reference-panel",
 	props: { references: { default: () => [] } },
 	emits: ["collapse"],
 	setup(e, { emit: t }) {
 		let r = e, a = t;
-		return (e, t) => (g(), n("div", zW, [i("div", BW, [i("span", null, "References (" + F(r.references.length) + ")", 1), i("button", {
+		return (e, t) => (g(), n("div", BW, [i("div", VW, [i("span", null, "References (" + F(r.references.length) + ")", 1), i("button", {
 			class: "btn btn-xs btn-ghost",
 			onClick: t[0] ||= (e) => a("collapse")
-		}, "collapse")]), i("ul", VW, [(g(!0), n(v, null, R(r.references, (e) => (g(), n("li", {
+		}, "collapse")]), i("ul", HW, [(g(!0), n(v, null, R(r.references, (e) => (g(), n("li", {
 			key: e.recordId,
 			"data-testid": "dtt-reference-item"
 		}, [i("span", { class: te(["badge badge-xs", e.isLocked ? "badge-error" : "badge-success"]) }, F(e.isLocked ? "locked" : "unlocked"), 3), i("span", {
 			class: "reference-panel__path",
 			title: e.path
-		}, [ne(F(e.path) + " ", 1), e.iedName ? (g(), n(v, { key: 0 }, [ne(" (" + F(e.iedName) + ")", 1)], 64)) : P("", !0)], 8, HW)]))), 128)), r.references.length ? P("", !0) : (g(), n("li", UW, "No references."))])]));
+		}, [ne(F(e.path) + " ", 1), e.iedName ? (g(), n(v, { key: 0 }, [ne(" (" + F(e.iedName) + ")", 1)], 64)) : P("", !0)], 8, UW)]))), 128)), r.references.length ? P("", !0) : (g(), n("li", WW, "No references."))])]));
 	}
 }), [["__scopeId", "data-v-4531446f"]]);
 //#endregion
 //#region src/data-type-templates/lnode-type-details/type-default-values.ts
-function GW(e) {
-	return Q(e) !== "unchecked" && !!(e.vals?.length || e.children.some(GW));
+function KW(e) {
+	return Q(e) !== "unchecked" && !!(e.vals?.length || e.children.some(KW));
 }
-function KW(e, t = {}) {
+function qW(e, t = {}) {
 	return e.map((e) => {
 		let n = [`valKind: ${t.valKind ?? "Set"}`];
 		return e.sGroup && n.push(t.fc === "SG" ? `setting group ${e.sGroup}` : `sGroup: ${e.sGroup}`), {
@@ -77061,15 +77221,15 @@ function KW(e, t = {}) {
 		};
 	});
 }
-function qW(e) {
-	return e.kind !== "DA" && e.kind !== "BDA" || Q(e) === "unchecked" ? [] : KW(e.vals ?? [], {
+function JW(e) {
+	return e.kind !== "DA" && e.kind !== "BDA" || Q(e) === "unchecked" ? [] : qW(e.vals ?? [], {
 		fc: e.fc,
 		valKind: e.valKind
 	});
 }
 //#endregion
 //#region src/data-type-templates/lnode-type-details/triangle-alert-icon.vue
-var JW = {}, YW = {
+var YW = {}, XW = {
 	xmlns: "http://www.w3.org/2000/svg",
 	width: "14",
 	height: "14",
@@ -77082,28 +77242,28 @@ var JW = {}, YW = {
 	class: "lucide lucide-triangle-alert",
 	"aria-hidden": "true"
 };
-function XW(e, t) {
-	return g(), n("svg", YW, [...t[0] ||= [
+function ZW(e, t) {
+	return g(), n("svg", XW, [...t[0] ||= [
 		i("path", { d: "m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 20h16a2 2 0 0 0 1.73-2" }, null, -1),
 		i("path", { d: "M12 9v4" }, null, -1),
 		i("path", { d: "M12 17h.01" }, null, -1)
 	]]);
 }
-var ZW = /* @__PURE__ */ M(JW, [["render", XW]]), QW = { "data-testid": "dtt-allatleastonegroup-group" }, $W = ["title", "aria-label"], eG = {
+var QW = /* @__PURE__ */ M(YW, [["render", ZW]]), $W = { "data-testid": "dtt-allatleastonegroup-group" }, eG = ["title", "aria-label"], tG = {
 	key: 1,
 	class: "badge badge-xs badge-warning badge-soft",
 	title: "A Val is defined here or on a child node.",
 	"aria-label": "A Val is defined here or on a child node.",
 	"data-testid": "dtt-node-value-marker"
-}, tG = {
+}, nG = {
 	key: 2,
 	"data-testid": "dtt-allatleastonegroup-readonly"
-}, nG = ["aria-label"], rG = [
+}, rG = ["aria-label"], iG = [
 	"checked",
 	"disabled",
 	"aria-label",
 	"onChange"
-], iG = ["title"], aG = /* @__PURE__ */ M(/* @__PURE__ */ m({
+], aG = ["title"], oG = /* @__PURE__ */ M(/* @__PURE__ */ m({
 	__name: "all-at-least-one-group-row",
 	props: {
 		groups: {},
@@ -77143,8 +77303,8 @@ var ZW = /* @__PURE__ */ M(JW, [["render", XW]]), QW = { "data-testid": "dtt-all
 			let n = t.target;
 			m(e.members[0], n.checked), await o(), n.checked = l(e);
 		}
-		let _ = a(() => s.groups.some((e) => e.members.some(GW)));
-		return (e, t) => (g(), n("div", QW, [i("div", {
+		let _ = a(() => s.groups.some((e) => e.members.some(KW)));
+		return (e, t) => (g(), n("div", $W, [i("div", {
 			class: "tree-node__row",
 			style: E({ paddingLeft: `${.5 + s.depth * 1.25}rem` })
 		}, [
@@ -77161,9 +77321,9 @@ var ZW = /* @__PURE__ */ M(JW, [["render", XW]]), QW = { "data-testid": "dtt-all
 				title: s.minimumIssue.message,
 				"aria-label": s.minimumIssue.message,
 				"data-testid": "dtt-minimum-warning"
-			}, [p(ZW)], 8, $W)) : P("", !0),
-			_.value ? (g(), n("span", eG, " Val ")) : P("", !0),
-			s.isEditing ? P("", !0) : (g(), n("span", tG, F(f.value), 1))
+			}, [p(QW)], 8, eG)) : P("", !0),
+			_.value ? (g(), n("span", tG, " Val ")) : P("", !0),
+			s.isEditing ? P("", !0) : (g(), n("span", nG, F(f.value), 1))
 		], 4), (g(!0), n(v, null, R(d.value, (t) => (g(), n("div", {
 			key: t.args,
 			role: "group",
@@ -77181,28 +77341,28 @@ var ZW = /* @__PURE__ */ M(JW, [["render", XW]]), QW = { "data-testid": "dtt-all
 			"aria-label": `Group: ${u(t)}`,
 			"data-testid": "dtt-presence-group-toggle",
 			onChange: (e) => h(t, e)
-		}, null, 40, rG)) : P("", !0), i("span", {
+		}, null, 40, iG)) : P("", !0), i("span", {
 			class: "tree-node__group-label",
 			title: u(t)
-		}, " Group: " + F(u(t)), 9, iG)], 4), r(e.$slots, "default", { members: t.members }, void 0, !0)], 8, nG))), 128))]));
+		}, " Group: " + F(u(t)), 9, aG)], 4), r(e.$slots, "default", { members: t.members }, void 0, !0)], 8, rG))), 128))]));
 	}
-}), [["__scopeId", "data-v-8fe1ed3e"]]), oG = ["role"], sG = ["title", "aria-label"], cG = {
+}), [["__scopeId", "data-v-8fe1ed3e"]]), sG = ["role"], cG = ["title", "aria-label"], lG = {
 	key: 1,
 	class: "badge badge-xs badge-warning badge-soft",
 	title: "A Val is defined here or on a child node.",
 	"aria-label": "A Val is defined here or on a child node.",
 	"data-testid": "dtt-node-value-marker"
-}, lG = {
+}, uG = {
 	key: 2,
 	"data-testid": "dtt-allonlyonegroup-readonly"
-}, uG = ["aria-label"], dG = [
+}, dG = ["aria-label"], fG = [
 	"name",
 	"value",
 	"checked",
 	"disabled",
 	"aria-label",
 	"onChange"
-], fG = ["title"], pG = /* @__PURE__ */ M(/* @__PURE__ */ m({
+], pG = ["title"], mG = /* @__PURE__ */ M(/* @__PURE__ */ m({
 	__name: "all-only-one-group-row",
 	props: {
 		groups: {},
@@ -77243,7 +77403,7 @@ var ZW = /* @__PURE__ */ M(JW, [["render", XW]]), QW = { "data-testid": "dtt-all
 			await o();
 			for (let e of f.value) e.checked = !c.choicePending && e.value === h.value?.members[0].key;
 		}
-		let C = a(() => c.groups.some((e) => e.members.some(GW)));
+		let C = a(() => c.groups.some((e) => e.members.some(KW)));
 		return (e, t) => (g(), n("div", {
 			role: c.isEditing ? "radiogroup" : "group",
 			"aria-label": "Select one group",
@@ -77260,9 +77420,9 @@ var ZW = /* @__PURE__ */ M(JW, [["render", XW]]), QW = { "data-testid": "dtt-all
 				title: c.minimumIssue.message,
 				"aria-label": c.minimumIssue.message,
 				"data-testid": "dtt-minimum-warning"
-			}, [p(ZW)], 8, sG)) : P("", !0),
-			C.value ? (g(), n("span", cG, " Val ")) : P("", !0),
-			c.isEditing ? P("", !0) : (g(), n("span", lG, F(b.value), 1))
+			}, [p(QW)], 8, cG)) : P("", !0),
+			C.value ? (g(), n("span", lG, " Val ")) : P("", !0),
+			c.isEditing ? P("", !0) : (g(), n("span", uG, F(b.value), 1))
 		], 6), (g(!0), n(v, null, R(_.value, (t) => (g(), n("div", {
 			key: t.args,
 			role: "group",
@@ -77285,26 +77445,26 @@ var ZW = /* @__PURE__ */ M(JW, [["render", XW]]), QW = { "data-testid": "dtt-all
 			"aria-label": `Group: ${y(t)}`,
 			"data-testid": "dtt-allonlyonegroup-radio",
 			onChange: (e) => S(t.args)
-		}, null, 40, dG)) : P("", !0), i("span", {
+		}, null, 40, fG)) : P("", !0), i("span", {
 			class: "tree-node__group-label",
 			title: y(t)
-		}, " Group: " + F(y(t)), 9, fG)], 4), r(e.$slots, "default", { members: t.members }, void 0, !0)], 8, uG))), 128))], 8, oG));
+		}, " Group: " + F(y(t)), 9, pG)], 4), r(e.$slots, "default", { members: t.members }, void 0, !0)], 8, dG))), 128))], 8, sG));
 	}
-}), [["__scopeId", "data-v-933d6c57"]]), mG = { key: 0 }, hG = ["aria-label"], gG = { class: "tree-node__group-heading" }, _G = [
+}), [["__scopeId", "data-v-933d6c57"]]), hG = { key: 0 }, gG = ["aria-label"], _G = { class: "tree-node__group-heading" }, vG = [
 	"checked",
 	"disabled",
 	"aria-label"
-], vG = ["title"], yG = {
+], yG = ["title"], bG = {
 	key: 0,
 	class: "badge badge-xs badge-warning badge-soft",
 	title: "A Val is defined here or on a child node.",
 	"aria-label": "A Val is defined here or on a child node.",
 	"data-testid": "dtt-node-value-marker"
-}, bG = ["value", "disabled"], xG = ["value"], SG = {
+}, xG = ["value", "disabled"], SG = ["value"], CG = {
 	key: 2,
 	class: "badge badge-xs badge-ghost tree-node__setting-fc",
 	"data-testid": "dtt-allornonepergroup-setting-fc-readonly"
-}, CG = /* @__PURE__ */ M(/* @__PURE__ */ m({
+}, wG = /* @__PURE__ */ M(/* @__PURE__ */ m({
 	__name: "all-or-none-per-group-row",
 	props: {
 		members: {},
@@ -77345,14 +77505,14 @@ var ZW = /* @__PURE__ */ M(JW, [["render", XW]]), QW = { "data-testid": "dtt-all
 		}
 		let b = a(() => {
 			let e = c.members[0];
-			return e ? eU(e) : void 0;
+			return e ? tU(e) : void 0;
 		});
 		function x(e) {
 			let t = c.members[0];
 			t && l("set-fc", t.key, e.target.value);
 		}
-		let C = a(() => c.members.some(GW));
-		return (e, t) => c.isEditing || !m.value ? (g(), n("div", mG, [c.showExplanation ? (g(), n("div", {
+		let C = a(() => c.members.some(KW));
+		return (e, t) => c.isEditing || !m.value ? (g(), n("div", hG, [c.showExplanation ? (g(), n("div", {
 			key: 0,
 			class: "tree-node__explanation",
 			style: E({ paddingLeft: `${.5 + c.depth * 1.25}rem` }),
@@ -77365,7 +77525,7 @@ var ZW = /* @__PURE__ */ M(JW, [["render", XW]]), QW = { "data-testid": "dtt-all
 			class: "tree-node__row",
 			style: E({ paddingLeft: `${.5 + (c.depth + 1) * 1.25}rem` })
 		}, [
-			i("label", gG, [c.isEditing ? (g(), n("input", {
+			i("label", _G, [c.isEditing ? (g(), n("input", {
 				key: 0,
 				ref_key: "checkboxEl",
 				ref: u,
@@ -77376,12 +77536,12 @@ var ZW = /* @__PURE__ */ M(JW, [["render", XW]]), QW = { "data-testid": "dtt-all
 				"aria-label": `Group: ${h.value}`,
 				"data-testid": "dtt-allornonepergroup-toggle",
 				onChange: y
-			}, null, 40, _G)) : P("", !0), i("span", {
+			}, null, 40, vG)) : P("", !0), i("span", {
 				class: "tree-node__group-label",
 				title: h.value,
 				"data-testid": "dtt-allornonepergroup-label"
-			}, " Group: " + F(h.value), 9, vG)]),
-			C.value ? (g(), n("span", yG, " Val ")) : P("", !0),
+			}, " Group: " + F(h.value), 9, yG)]),
+			C.value ? (g(), n("span", bG, " Val ")) : P("", !0),
 			c.isEditing && b.value ? (g(), n("select", {
 				key: 1,
 				class: "select select-xs tree-node__setting-fc",
@@ -77392,27 +77552,27 @@ var ZW = /* @__PURE__ */ M(JW, [["render", XW]]), QW = { "data-testid": "dtt-all
 			}, [(g(!0), n(v, null, R(b.value?.fcOptions, (e) => (g(), n("option", {
 				key: e,
 				value: e
-			}, F(e), 9, xG))), 128))], 40, bG)) : !c.isEditing && b.value ? (g(), n("span", SG, F(b.value?.fc), 1)) : P("", !0)
-		], 4), r(e.$slots, "default", {}, void 0, !0)], 8, hG)])) : P("", !0);
+			}, F(e), 9, SG))), 128))], 40, xG)) : !c.isEditing && b.value ? (g(), n("span", CG, F(b.value?.fc), 1)) : P("", !0)
+		], 4), r(e.$slots, "default", {}, void 0, !0)], 8, gG)])) : P("", !0);
 	}
-}), [["__scopeId", "data-v-571db180"]]), wG = {
+}), [["__scopeId", "data-v-571db180"]]), TG = {
 	class: "badge badge-xs badge-warning",
 	"data-testid": "dtt-node-condition-badge"
-}, TG = ["title", "aria-label"], EG = {
+}, EG = ["title", "aria-label"], DG = {
 	key: 1,
 	class: "tree-node__member-names",
 	"data-testid": "dtt-atleastone-member-names"
-}, DG = {
+}, OG = {
 	key: 2,
 	class: "badge badge-xs badge-warning badge-soft",
 	title: "A Val is defined here or on a child node.",
 	"aria-label": "A Val is defined here or on a child node.",
 	"data-testid": "dtt-node-value-marker"
-}, OG = {
+}, kG = {
 	key: 4,
 	class: "tree-node__name",
 	"data-testid": "dtt-atleastone-readonly"
-}, kG = /* @__PURE__ */ M(/* @__PURE__ */ m({
+}, AG = /* @__PURE__ */ M(/* @__PURE__ */ m({
 	__name: "at-least-one-group-row",
 	props: {
 		members: {},
@@ -77451,23 +77611,23 @@ var ZW = /* @__PURE__ */ M(JW, [["render", XW]]), QW = { "data-testid": "dtt-all
 				}
 			}
 		}
-		let f = a(() => r.members.some(GW));
+		let f = a(() => r.members.some(KW));
 		return (e, t) => (g(), n("div", {
 			class: "tree-node__row",
 			style: E({ paddingLeft: `${.5 + r.depth * 1.25}rem` }),
 			"data-testid": "dtt-atleastone-group"
 		}, [
 			t[0] ||= i("span", { class: "tree-node__expander tree-node__expander--leaf" }, null, -1),
-			i("span", wG, " AtLeastOne(" + F(r.args) + ") ", 1),
+			i("span", TG, " AtLeastOne(" + F(r.args) + ") ", 1),
 			r.minimumIssue ? (g(), n("span", {
 				key: 0,
 				class: "tree-node__minimum-warning",
 				title: r.minimumIssue.message,
 				"aria-label": r.minimumIssue.message,
 				"data-testid": "dtt-minimum-warning"
-			}, [p(ZW)], 8, TG)) : P("", !0),
-			r.isEditing ? (g(), n("span", EG, F(r.members.map((e) => e.name).join(", ")), 1)) : P("", !0),
-			f.value ? (g(), n("span", DG, " Val ")) : P("", !0),
+			}, [p(QW)], 8, EG)) : P("", !0),
+			r.isEditing ? (g(), n("span", DG, F(r.members.map((e) => e.name).join(", ")), 1)) : P("", !0),
+			f.value ? (g(), n("span", OG, " Val ")) : P("", !0),
 			r.isEditing ? (g(), h(I(k), {
 				key: 3,
 				class: "tree-node__atleastone-select",
@@ -77475,20 +77635,20 @@ var ZW = /* @__PURE__ */ M(JW, [["render", XW]]), QW = { "data-testid": "dtt-all
 				"model-value": c.value,
 				options: l.value,
 				"onUpdate:modelValue": d
-			}, null, 8, ["model-value", "options"])) : (g(), n("span", OG, F(u.value), 1))
+			}, null, 8, ["model-value", "options"])) : (g(), n("span", kG, F(u.value), 1))
 		], 4));
 	}
-}), [["__scopeId", "data-v-11b0eeb0"]]), AG = {
+}), [["__scopeId", "data-v-11b0eeb0"]]), jG = {
 	key: 0,
 	class: "badge badge-xs badge-warning badge-soft",
 	title: "A Val is defined here or on a child node.",
 	"aria-label": "A Val is defined here or on a child node.",
 	"data-testid": "dtt-node-value-marker"
-}, jG = {
+}, MG = {
 	key: 2,
 	class: "tree-node__name",
 	"data-testid": "dtt-atmostone-readonly"
-}, MG = /* @__PURE__ */ M(/* @__PURE__ */ m({
+}, NG = /* @__PURE__ */ M(/* @__PURE__ */ m({
 	__name: "at-most-one-group-row",
 	props: {
 		members: {},
@@ -77528,7 +77688,7 @@ var ZW = /* @__PURE__ */ M(JW, [["render", XW]]), QW = { "data-testid": "dtt-all
 				t && p(t, !0);
 			}
 		}
-		let _ = a(() => r.members.some(GW));
+		let _ = a(() => r.members.some(KW));
 		return (e, t) => (g(), n("div", {
 			class: te(["tree-node__row", { "tree-node__row--pending-choice": r.choicePending }]),
 			style: E({ paddingLeft: `${.5 + r.depth * 1.25}rem` }),
@@ -77539,7 +77699,7 @@ var ZW = /* @__PURE__ */ M(JW, [["render", XW]]), QW = { "data-testid": "dtt-all
 				class: "badge badge-xs badge-warning",
 				"data-testid": "dtt-node-condition-badge"
 			}, " AtMostOne ", -1),
-			_.value ? (g(), n("span", AG, " Val ")) : P("", !0),
+			_.value ? (g(), n("span", jG, " Val ")) : P("", !0),
 			r.isEditing ? (g(), h(I(ee), {
 				key: 1,
 				class: "tree-node__atmostone-select",
@@ -77553,13 +77713,13 @@ var ZW = /* @__PURE__ */ M(JW, [["render", XW]]), QW = { "data-testid": "dtt-all
 				"model-value",
 				"disabled",
 				"options"
-			])) : (g(), n("span", jG, F(f.value), 1))
+			])) : (g(), n("span", MG, F(f.value), 1))
 		], 6));
 	}
 }), [["__scopeId", "data-v-14242367"]]);
 //#endregion
 //#region src/data-type-templates/lnode-type-details/cdc-groups.ts
-function NG(e, t) {
+function PG(e, t) {
 	let n = /* @__PURE__ */ new Map();
 	for (let r of e) {
 		let e = t[r.cdc ?? ""]?.categoryLabel ?? "Other", i = n.get(e) ?? [];
@@ -77578,7 +77738,7 @@ function NG(e, t) {
 }
 //#endregion
 //#region src/data-type-templates/lnode-type-details/all-at-least-one-groups.ts
-function PG(e) {
+function FG(e) {
 	let t = [], n = !1;
 	for (let r of e) {
 		if (r.presCond !== "AllAtLeastOneGroup" || !r.presCondArgs) {
@@ -77605,7 +77765,7 @@ function PG(e) {
 }
 //#endregion
 //#region src/data-type-templates/lnode-type-details/all-only-one-groups.ts
-function FG(e) {
+function IG(e) {
 	let t = [], n = !1;
 	for (let r of e) {
 		if (r.presCond !== "AllOnlyOneGroup" || !r.presCondArgs) {
@@ -77632,7 +77792,7 @@ function FG(e) {
 }
 //#endregion
 //#region src/data-type-templates/lnode-type-details/all-or-none-per-group-groups.ts
-function IG(e) {
+function LG(e) {
 	let t = [], n = /* @__PURE__ */ new Set();
 	for (let r of e) {
 		if (r.presCond !== "AllOrNonePerGroup" || !r.presCondArgs) {
@@ -77655,7 +77815,7 @@ function IG(e) {
 }
 //#endregion
 //#region src/data-type-templates/lnode-type-details/at-least-one-groups.ts
-function LG(e) {
+function RG(e) {
 	let t = [], n = /* @__PURE__ */ new Set();
 	for (let r of e) {
 		if (r.presCond !== "AtLeastOne" || !r.presCondArgs) {
@@ -77678,7 +77838,7 @@ function LG(e) {
 }
 //#endregion
 //#region src/data-type-templates/lnode-type-details/at-most-one-groups.ts
-function RG(e) {
+function zG(e) {
 	let t = [], n = !1;
 	for (let r of e) {
 		if (r.presCond !== "AtMostOne") {
@@ -77700,7 +77860,7 @@ function RG(e) {
 }
 //#endregion
 //#region src/data-type-templates/lnode-type-details/presence-groups.ts
-function zG(e) {
+function BG(e) {
 	function t(e) {
 		let t = /* @__PURE__ */ new Map(), n = /* @__PURE__ */ new Set();
 		for (let r of e) if (r.type !== "node") {
@@ -77713,20 +77873,20 @@ function zG(e) {
 		};
 	}
 	let n = [
-		t(RG(e)),
-		t(IG(e)),
-		t(FG(e).map((e) => e.type === "node" ? e : {
+		t(zG(e)),
+		t(LG(e)),
+		t(IG(e).map((e) => e.type === "node" ? e : {
 			type: "allOnlyOneGroup",
 			groups: e.groups,
 			members: e.groups.flatMap((e) => e.members)
 		})),
-		t(PG(e).map((e) => e.type === "node" ? e : {
+		t(FG(e).map((e) => e.type === "node" ? e : {
 			type: "allAtLeastOneGroup",
 			groups: e.groups,
 			members: e.groups.flatMap((e) => e.members)
 		}))
 	], r = [];
-	for (let t of LG(e)) {
+	for (let t of RG(e)) {
 		if (t.type !== "node") {
 			r.push(t);
 			continue;
@@ -77739,71 +77899,71 @@ function zG(e) {
 }
 //#endregion
 //#region src/nsd/icons/info-icon.vue
-var BG = {}, VG = {
+var VG = {}, HG = {
 	viewBox: "0 0 64 64",
 	width: "1em",
 	height: "1em",
 	"aria-hidden": "true",
 	focusable: "false"
 };
-function HG(e, t) {
-	return g(), n("svg", VG, [...t[0] ||= [i("path", {
+function UG(e, t) {
+	return g(), n("svg", HG, [...t[0] ||= [i("path", {
 		fill: "currentColor",
 		d: "M32 4C16.536 4 4 16.536 4 32s12.536 28 28 28 28-12.536 28-28S47.464 4 32 4zm0 4c13.255 0 24 10.745 24 24S45.255 56 32 56 8 45.255 8 32 18.745 8 32 8zm0 10a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm-2 12v16h4V30h-4z"
 	}, null, -1)]]);
 }
-var UG = /* @__PURE__ */ M(BG, [["render", HG]]), WG = { class: "tree-node" }, GG = ["title"], KG = ["checked", "disabled"], qG = {
+var WG = /* @__PURE__ */ M(VG, [["render", UG]]), GG = { class: "tree-node" }, KG = ["title"], qG = ["checked", "disabled"], JG = {
 	key: 1,
 	class: "tree-node__expander tree-node__expander--leaf"
-}, JG = { class: "tree-node__name" }, YG = [
+}, YG = { class: "tree-node__name" }, XG = [
 	"title",
 	"aria-label",
 	"disabled"
-], XG = {
+], ZG = {
 	key: 3,
 	class: "tree-node__cdc",
 	"data-testid": "dtt-node-cdc"
-}, ZG = {
+}, QG = {
 	key: 4,
 	class: "badge badge-xs badge-warning badge-soft",
 	title: "A Val is defined here or on a child node.",
 	"aria-label": "A Val is defined here or on a child node.",
 	"data-testid": "dtt-node-value-marker"
-}, QG = {
+}, $G = {
 	key: 5,
 	class: "badge badge-xs badge-accent"
-}, $G = {
+}, eK = {
 	key: 6,
 	class: "badge badge-xs badge-warning",
 	"data-testid": "dtt-node-condition-badge"
-}, eK = {
+}, tK = {
 	key: 7,
 	class: "badge badge-xs badge-ghost",
 	"data-testid": "dtt-node-base-ns"
-}, tK = {
+}, nK = {
 	key: 8,
 	class: "badge badge-xs badge-ghost",
 	"data-testid": "dtt-node-member-ns"
-}, nK = ["value", "disabled"], rK = ["value"], iK = {
+}, rK = ["value", "disabled"], iK = ["value"], aK = {
 	key: 10,
 	class: "badge badge-xs badge-ghost tree-node__setting-fc",
 	"data-testid": "dtt-setting-fc-readonly"
-}, aK = {
+}, oK = {
 	key: 11,
 	class: "tree-node__instance-count"
-}, oK = [
+}, sK = [
 	"min",
 	"value",
 	"disabled"
-], sK = { "data-testid": "dtt-instance-count-unit" }, cK = {
+], cK = { "data-testid": "dtt-instance-count-unit" }, lK = {
 	key: 12,
 	class: "badge badge-xs badge-ghost",
 	"data-testid": "dtt-instance-count-readonly"
-}, lK = ["disabled"], uK = [
+}, uK = ["disabled"], dK = [
 	"checked",
 	"disabled",
 	"onChange"
-], dK = { class: "badge badge-xs badge-ghost tree-node__enum-ord" }, fK = { class: "tree-node__name" }, pK = /* @__PURE__ */ M(/* @__PURE__ */ m({
+], fK = { class: "badge badge-xs badge-ghost tree-node__enum-ord" }, pK = { class: "tree-node__name" }, mK = /* @__PURE__ */ M(/* @__PURE__ */ m({
 	__name: "tree-node",
 	props: {
 		node: {},
@@ -77842,7 +78002,7 @@ var UG = /* @__PURE__ */ M(BG, [["render", HG]]), WG = { class: "tree-node" }, G
 		"set-instance-count"
 	],
 	setup(t, { emit: r }) {
-		let c = t, l = r, u = e(), d = a(() => JH(c.node, c.parentIncluded)), f = a(() => c.selectionIssues ?? (d.value ? qH({ nodes: [c.node] }) : [])), m = a(() => c.isEditing ? f.value.filter((e) => e.parentKey === c.node.key || e.parentKey.startsWith(`${c.node.key}.`)).length : 0), _ = a(() => `Contains ${m.value} ${m.value === 1 ? "error" : "errors"}`);
+		let c = t, l = r, u = e(), d = a(() => YH(c.node, c.parentIncluded)), f = a(() => c.selectionIssues ?? (d.value ? JH({ nodes: [c.node] }) : [])), m = a(() => c.isEditing ? f.value.filter((e) => e.parentKey === c.node.key || e.parentKey.startsWith(`${c.node.key}.`)).length : 0), _ = a(() => `Contains ${m.value} ${m.value === 1 ? "error" : "errors"}`);
 		S(function() {
 			u.value && (u.value.indeterminate = Q(c.node) === "intermediate");
 		});
@@ -77867,7 +78027,7 @@ var UG = /* @__PURE__ */ M(BG, [["render", HG]]), WG = { class: "tree-node" }, G
 			return e.children.filter((e) => c.visibleKeys.has(e.key));
 		}
 		function T(e) {
-			return zG(w(e));
+			return BG(w(e));
 		}
 		function D(e) {
 			return c.isEditing ? e.enumVals : e.enumVals.filter((e) => e.selected !== !1);
@@ -77894,7 +78054,7 @@ var UG = /* @__PURE__ */ M(BG, [["render", HG]]), WG = { class: "tree-node" }, G
 			return !!(e.memberLnNs && c.lnNs && e.memberLnNs !== c.lnNs);
 		}
 		function N(e) {
-			if (e.kind === "DO") return eU(e);
+			if (e.kind === "DO") return tU(e);
 		}
 		function ne(e, t) {
 			l("set-fc", e.key, t.target.value);
@@ -77915,7 +78075,7 @@ var UG = /* @__PURE__ */ M(BG, [["render", HG]]), WG = { class: "tree-node" }, G
 		}
 		return (e, t) => {
 			let r = x("TreeNode", !0);
-			return g(), n("div", WG, [i("div", {
+			return g(), n("div", GG, [i("div", {
 				class: te(["tree-node__row", { "tree-node__row--contains-errors": m.value > 0 }]),
 				style: E({ paddingLeft: `${.5 + c.depth * 1.25}rem` }),
 				title: c.node.blockedReason,
@@ -77930,13 +78090,13 @@ var UG = /* @__PURE__ */ M(BG, [["render", HG]]), WG = { class: "tree-node" }, G
 					disabled: !c.isEditing || c.selectionDisabled || c.node.toggleLocked,
 					"data-testid": "dtt-node-toggle",
 					onChange: y
-				}, null, 40, KG),
+				}, null, 40, qG),
 				k(c.node) ? (g(), n("button", {
 					key: 0,
 					class: "tree-node__expander",
 					onClick: t[0] ||= (e) => l("expand", c.node.key)
-				}, F(c.expandedKeys.has(c.node.key) ? "▼" : "▶"), 1)) : (g(), n("span", qG)),
-				i("span", JG, F(c.node.name), 1),
+				}, F(c.expandedKeys.has(c.node.key) ? "▼" : "▶"), 1)) : (g(), n("span", JG)),
+				i("span", YG, F(c.node.name), 1),
 				m.value ? (g(), n("button", {
 					key: 2,
 					class: "tree-node__error-indicator",
@@ -77945,13 +78105,13 @@ var UG = /* @__PURE__ */ M(BG, [["render", HG]]), WG = { class: "tree-node" }, G
 					disabled: !!c.pendingChoice,
 					"data-testid": "dtt-descendant-errors",
 					onClick: t[1] ||= le((e) => l("reveal-error", c.node.key), ["stop"])
-				}, [p(ZW), i("span", null, F(m.value), 1)], 8, YG)) : P("", !0),
-				c.node.cdc ? (g(), n("span", XG, F(c.node.cdc), 1)) : P("", !0),
-				I(GW)(c.node) ? (g(), n("span", ZG, " Val ")) : P("", !0),
-				c.node.isCustom ? (g(), n("span", QG, "custom")) : P("", !0),
-				C(c.node) ? (g(), n("span", $G, F(c.node.presCond), 1)) : P("", !0),
-				c.node.name === "NamPlt" && c.lnNs ? (g(), n("span", eK, F(c.lnNs), 1)) : P("", !0),
-				M(c.node) ? (g(), n("span", tK, F(c.node.memberLnNs), 1)) : P("", !0),
+				}, [p(QW), i("span", null, F(m.value), 1)], 8, XG)) : P("", !0),
+				c.node.cdc ? (g(), n("span", ZG, F(c.node.cdc), 1)) : P("", !0),
+				I(KW)(c.node) ? (g(), n("span", QG, " Val ")) : P("", !0),
+				c.node.isCustom ? (g(), n("span", $G, "custom")) : P("", !0),
+				C(c.node) ? (g(), n("span", eK, F(c.node.presCond), 1)) : P("", !0),
+				c.node.name === "NamPlt" && c.lnNs ? (g(), n("span", tK, F(c.lnNs), 1)) : P("", !0),
+				M(c.node) ? (g(), n("span", nK, F(c.node.memberLnNs), 1)) : P("", !0),
 				c.isEditing && N(c.node) ? (g(), n("select", {
 					key: 9,
 					class: "select select-xs tree-node__setting-fc",
@@ -77962,8 +78122,8 @@ var UG = /* @__PURE__ */ M(BG, [["render", HG]]), WG = { class: "tree-node" }, G
 				}, [(g(!0), n(v, null, R(N(c.node)?.fcOptions, (e) => (g(), n("option", {
 					key: e,
 					value: e
-				}, F(e), 9, rK))), 128))], 40, nK)) : !c.isEditing && N(c.node) ? (g(), n("span", iK, F(N(c.node)?.fc), 1)) : P("", !0),
-				c.isEditing && ie(c.node) !== void 0 ? (g(), n("label", aK, [i("input", {
+				}, F(e), 9, iK))), 128))], 40, rK)) : !c.isEditing && N(c.node) ? (g(), n("span", aK, F(N(c.node)?.fc), 1)) : P("", !0),
+				c.isEditing && ie(c.node) !== void 0 ? (g(), n("label", oK, [i("input", {
 					type: "number",
 					class: "input input-xs tree-node__instance-count-input",
 					"data-testid": "dtt-instance-count",
@@ -77971,19 +78131,19 @@ var UG = /* @__PURE__ */ M(BG, [["render", HG]]), WG = { class: "tree-node" }, G
 					value: c.node.instanceCount,
 					disabled: c.selectionDisabled || c.groupMember,
 					onChange: t[3] ||= (e) => ae(c.node, e)
-				}, null, 40, oK), i("span", sK, F(L(c.node.instanceCount)), 1)])) : !c.isEditing && ie(c.node) !== void 0 ? (g(), n("span", cK, F(c.node.instanceCount) + " " + F(L(c.node.instanceCount)), 1)) : P("", !0),
+				}, null, 40, sK), i("span", cK, F(L(c.node.instanceCount)), 1)])) : !c.isEditing && ie(c.node) !== void 0 ? (g(), n("span", lK, F(c.node.instanceCount) + " " + F(L(c.node.instanceCount)), 1)) : P("", !0),
 				c.isEditing && c.node.bType === "Enum" && c.node.enabled ? (g(), n("button", {
 					key: 13,
 					class: "btn btn-xs btn-ghost tree-node__enum",
-					disabled: c.selectionDisabled || c.node.toggleLocked || A(),
+					disabled: c.selectionDisabled || !!c.node.blockedReason || c.node.toggleLocked && c.node.enumName !== "EnumDA" || A(),
 					onClick: t[4] ||= (e) => l("edit-enum", c.node.key)
-				}, " enum ", 8, lK)) : P("", !0),
+				}, " enum ", 8, uK)) : P("", !0),
 				i("button", {
 					class: "tree-node__info",
 					title: "Details",
 					onClick: t[5] ||= (e) => l("info", c.node.key)
-				}, [p(UG)])
-			], 14, GG), c.expandedKeys.has(c.node.key) ? (g(), n(v, { key: 0 }, [(g(!0), n(v, null, R(T(c.node), (e) => (g(), n(v, { key: e.type === "node" ? e.node.key : e.type === "atLeastOneGroup" ? `alo:${e.args}` : e.type === "atMostOneGroup" ? `amo:${e.members[0]?.key}` : e.type === "allOrNonePerGroupGroup" ? `aonp:${e.args}` : e.type === "allOnlyOneGroup" ? `aoo:${e.members[0]?.key}` : `aalo:${e.members[0]?.key}` }, [e.type === "node" ? (g(), h(r, {
+				}, [p(WG)])
+			], 14, KG), c.expandedKeys.has(c.node.key) ? (g(), n(v, { key: 0 }, [(g(!0), n(v, null, R(T(c.node), (e) => (g(), n(v, { key: e.type === "node" ? e.node.key : e.type === "atLeastOneGroup" ? `alo:${e.args}` : e.type === "atMostOneGroup" ? `amo:${e.members[0]?.key}` : e.type === "allOrNonePerGroupGroup" ? `aonp:${e.args}` : e.type === "allOnlyOneGroup" ? `aoo:${e.members[0]?.key}` : `aalo:${e.members[0]?.key}` }, [e.type === "node" ? (g(), h(r, {
 				key: 0,
 				node: e.node,
 				depth: c.depth + 1,
@@ -78015,7 +78175,7 @@ var UG = /* @__PURE__ */ M(BG, [["render", HG]]), WG = { class: "tree-node" }, G
 				"parent-included",
 				"pending-choice",
 				"ln-ns"
-			])) : e.type === "atLeastOneGroup" ? (g(), h(kG, {
+			])) : e.type === "atLeastOneGroup" ? (g(), h(AG, {
 				key: 1,
 				members: e.members,
 				args: e.args,
@@ -78035,7 +78195,7 @@ var UG = /* @__PURE__ */ M(BG, [["render", HG]]), WG = { class: "tree-node" }, G
 				"minimum-issue",
 				"data-error-parent",
 				"data-error-args"
-			])) : e.type === "atMostOneGroup" ? (g(), h(MG, {
+			])) : e.type === "atMostOneGroup" ? (g(), h(NG, {
 				key: 2,
 				members: e.members,
 				depth: c.depth + 1,
@@ -78047,7 +78207,7 @@ var UG = /* @__PURE__ */ M(BG, [["render", HG]]), WG = { class: "tree-node" }, G
 				"depth",
 				"is-editing",
 				"choice-pending"
-			])) : e.type === "allOrNonePerGroupGroup" ? (g(), h(CG, {
+			])) : e.type === "allOrNonePerGroupGroup" ? (g(), h(wG, {
 				key: 3,
 				members: e.members,
 				"show-explanation": e.args === w(c.node).find((e) => e.presCond === "AllOrNonePerGroup" && e.presCondArgs && (c.isEditing || I(Q)(e) !== "unchecked"))?.presCondArgs,
@@ -78099,7 +78259,7 @@ var UG = /* @__PURE__ */ M(BG, [["render", HG]]), WG = { class: "tree-node" }, G
 				"depth",
 				"is-editing",
 				"disabled"
-			])) : e.type === "allOnlyOneGroup" ? (g(), h(pG, {
+			])) : e.type === "allOnlyOneGroup" ? (g(), h(mG, {
 				key: 4,
 				groups: e.groups,
 				depth: c.depth + 1,
@@ -78154,7 +78314,7 @@ var UG = /* @__PURE__ */ M(BG, [["render", HG]]), WG = { class: "tree-node" }, G
 				"data-error-parent",
 				"disabled",
 				"choice-pending"
-			])) : (g(), h(aG, {
+			])) : (g(), h(oG, {
 				key: 5,
 				groups: e.groups,
 				depth: c.depth + 1,
@@ -78254,19 +78414,19 @@ var UG = /* @__PURE__ */ M(BG, [["render", HG]]), WG = { class: "tree-node" }, G
 					disabled: !c.isEditing || A() || !!c.node.blockedReason,
 					"data-testid": "dtt-enum-val-toggle",
 					onChange: (t) => ee(c.node, e.ord, t)
-				}, null, 40, uK),
-				i("span", dK, F(e.ord), 1),
-				i("span", fK, F(e.value), 1)
+				}, null, 40, dK),
+				i("span", fK, F(e.ord), 1),
+				i("span", pK, F(e.value), 1)
 			], 4))), 128)) : P("", !0)], 64)) : P("", !0)]);
 		};
 	}
-}), [["__scopeId", "data-v-17f2b7ea"]]), mK = {
+}), [["__scopeId", "data-v-b059b111"]]), hK = {
 	key: 0,
 	class: "lnode-type-tree__group-header"
-}, hK = {
+}, gK = {
 	key: 0,
 	class: "lnode-type-tree__empty"
-}, gK = /* @__PURE__ */ M(/* @__PURE__ */ m({
+}, _K = /* @__PURE__ */ M(/* @__PURE__ */ m({
 	__name: "tree",
 	props: {
 		nodes: { default: () => [] },
@@ -78300,7 +78460,7 @@ var UG = /* @__PURE__ */ M(BG, [["render", HG]]), WG = { class: "tree-node" }, G
 	setup(t, { expose: r, emit: i }) {
 		let c = t, l = i;
 		r({ revealFirstError: S });
-		let u = e(), d = e(/* @__PURE__ */ new Set()), f = a(() => c.selectionIssues ?? qH({ nodes: c.nodes })), p = a(function() {
+		let u = e(), d = e(/* @__PURE__ */ new Set()), f = a(() => c.selectionIssues ?? JH({ nodes: c.nodes })), p = a(function() {
 			let e = /* @__PURE__ */ new Set();
 			for (let t of c.nodes) C(t, e, !0);
 			return e;
@@ -78314,10 +78474,10 @@ var UG = /* @__PURE__ */ M(BG, [["render", HG]]), WG = { class: "tree-node" }, G
 		}), _ = a(function() {
 			return c.nodes.filter((e) => p.value.has(e.key));
 		}), y = a(function() {
-			return NG(_.value, c.cdcMetadataByName);
+			return PG(_.value, c.cdcMetadataByName);
 		});
 		function b(e) {
-			return zG(e);
+			return BG(e);
 		}
 		function x(e) {
 			let t = new Set(d.value);
@@ -78390,7 +78550,7 @@ var UG = /* @__PURE__ */ M(BG, [["render", HG]]), WG = { class: "tree-node" }, G
 			(g(!0), n(v, null, R(y.value, (e) => (g(), n("div", {
 				key: e.key,
 				class: "lnode-type-tree__group"
-			}, [e.showHeader ? (g(), n("div", mK, F(e.label), 1)) : P("", !0), (g(!0), n(v, null, R(b(e.nodes), (r) => (g(), n(v, { key: r.type === "node" ? r.node.key : r.type === "atLeastOneGroup" ? `alo:${r.args}` : r.type === "atMostOneGroup" ? `amo:${r.members[0]?.key}` : r.type === "allOrNonePerGroupGroup" ? `aonp:${r.args}` : r.type === "allOnlyOneGroup" ? `aoo:${r.members[0]?.key}` : `aalo:${r.members[0]?.key}` }, [r.type === "node" ? (g(), h(pK, {
+			}, [e.showHeader ? (g(), n("div", hK, F(e.label), 1)) : P("", !0), (g(!0), n(v, null, R(b(e.nodes), (r) => (g(), n(v, { key: r.type === "node" ? r.node.key : r.type === "atLeastOneGroup" ? `alo:${r.args}` : r.type === "atMostOneGroup" ? `amo:${r.members[0]?.key}` : r.type === "allOrNonePerGroupGroup" ? `aonp:${r.args}` : r.type === "allOnlyOneGroup" ? `aoo:${r.members[0]?.key}` : `aalo:${r.members[0]?.key}` }, [r.type === "node" ? (g(), h(mK, {
 				key: 0,
 				node: r.node,
 				"visible-keys": p.value,
@@ -78418,7 +78578,7 @@ var UG = /* @__PURE__ */ M(BG, [["render", HG]]), WG = { class: "tree-node" }, G
 				"selection-disabled",
 				"pending-choice",
 				"ln-ns"
-			])) : r.type === "atLeastOneGroup" ? (g(), h(kG, {
+			])) : r.type === "atLeastOneGroup" ? (g(), h(AG, {
 				key: 1,
 				members: r.members,
 				args: r.args,
@@ -78435,7 +78595,7 @@ var UG = /* @__PURE__ */ M(BG, [["render", HG]]), WG = { class: "tree-node" }, G
 				"data-error-args",
 				"minimum-issue",
 				"is-editing"
-			])) : r.type === "atMostOneGroup" ? (g(), h(MG, {
+			])) : r.type === "atMostOneGroup" ? (g(), h(NG, {
 				key: 2,
 				members: r.members,
 				"is-editing": c.isEditing,
@@ -78447,7 +78607,7 @@ var UG = /* @__PURE__ */ M(BG, [["render", HG]]), WG = { class: "tree-node" }, G
 				"is-editing",
 				"disabled",
 				"choice-pending"
-			])) : r.type === "allOrNonePerGroupGroup" ? (g(), h(CG, {
+			])) : r.type === "allOrNonePerGroupGroup" ? (g(), h(wG, {
 				key: 3,
 				members: r.members,
 				"show-explanation": r.args === e.nodes.find((e) => e.presCond === "AllOrNonePerGroup" && e.presCondArgs && (c.isEditing || I(Q)(e) !== "unchecked"))?.presCondArgs,
@@ -78457,7 +78617,7 @@ var UG = /* @__PURE__ */ M(BG, [["render", HG]]), WG = { class: "tree-node" }, G
 				onToggleBranch: t[18] ||= (e) => l("toggle-branch", e),
 				onSetFc: t[19] ||= (e, t) => l("set-fc", e, t)
 			}, {
-				default: s(() => [(g(!0), n(v, null, R(r.members, (e) => (g(), h(pK, {
+				default: s(() => [(g(!0), n(v, null, R(r.members, (e) => (g(), h(mK, {
 					key: e.key,
 					node: e,
 					depth: 2,
@@ -78494,7 +78654,7 @@ var UG = /* @__PURE__ */ M(BG, [["render", HG]]), WG = { class: "tree-node" }, G
 				"show-explanation",
 				"is-editing",
 				"disabled"
-			])) : r.type === "allOnlyOneGroup" ? (g(), h(pG, {
+			])) : r.type === "allOnlyOneGroup" ? (g(), h(mG, {
 				key: 4,
 				groups: r.groups,
 				"data-error-parent": "",
@@ -78505,7 +78665,7 @@ var UG = /* @__PURE__ */ M(BG, [["render", HG]]), WG = { class: "tree-node" }, G
 				"choice-pending": c.pendingChoice?.parentKey === "" && c.pendingChoice?.condition === "AllOnlyOneGroup",
 				onToggle: t[27] ||= (e, t) => l("toggle", e, t)
 			}, {
-				default: s(({ members: e }) => [(g(!0), n(v, null, R(e, (e) => (g(), h(pK, {
+				default: s(({ members: e }) => [(g(!0), n(v, null, R(e, (e) => (g(), h(mK, {
 					key: e.key,
 					node: e,
 					depth: 2,
@@ -78543,7 +78703,7 @@ var UG = /* @__PURE__ */ M(BG, [["render", HG]]), WG = { class: "tree-node" }, G
 				"is-editing",
 				"disabled",
 				"choice-pending"
-			])) : (g(), h(aG, {
+			])) : (g(), h(oG, {
 				key: 5,
 				groups: r.groups,
 				"data-error-parent": "",
@@ -78554,7 +78714,7 @@ var UG = /* @__PURE__ */ M(BG, [["render", HG]]), WG = { class: "tree-node" }, G
 				onToggle: t[35] ||= (e, t) => l("toggle", e, t),
 				onToggleBranch: t[36] ||= (e) => l("toggle-branch", e)
 			}, {
-				default: s(({ members: e }) => [(g(!0), n(v, null, R(e, (e) => (g(), h(pK, {
+				default: s(({ members: e }) => [(g(!0), n(v, null, R(e, (e) => (g(), h(mK, {
 					key: e.key,
 					node: e,
 					depth: 2,
@@ -78591,7 +78751,7 @@ var UG = /* @__PURE__ */ M(BG, [["render", HG]]), WG = { class: "tree-node" }, G
 				"minimum-issue",
 				"is-editing",
 				"disabled"
-			])), r.type !== "node" && r.type !== "allAtLeastOneGroup" && r.type !== "allOnlyOneGroup" && r.type !== "allOrNonePerGroupGroup" ? (g(!0), n(v, { key: 6 }, R(r.members, (e) => (g(), h(pK, {
+			])), r.type !== "node" && r.type !== "allAtLeastOneGroup" && r.type !== "allOnlyOneGroup" && r.type !== "allOrNonePerGroupGroup" ? (g(!0), n(v, { key: 6 }, R(r.members, (e) => (g(), h(mK, {
 				key: e.key,
 				node: e,
 				depth: 1,
@@ -78622,118 +78782,133 @@ var UG = /* @__PURE__ */ M(BG, [["render", HG]]), WG = { class: "tree-node" }, G
 				"pending-choice",
 				"ln-ns"
 			]))), 128)) : P("", !0)], 64))), 128))]))), 128)),
-			_.value.length ? P("", !0) : (g(), n("p", hK, "No elements to show."))
+			_.value.length ? P("", !0) : (g(), n("p", gK, "No elements to show."))
 		], 512));
 	}
-}), [["__scopeId", "data-v-9d6c1a77"]]), _K = {
+}), [["__scopeId", "data-v-9d6c1a77"]]), vK = {
 	key: 0,
 	class: "lnode-type-details__error"
-}, vK = {
+}, yK = {
 	key: 1,
 	class: "lnode-type-details__placeholder"
-}, yK = /* @__PURE__ */ M(/* @__PURE__ */ m({
+}, bK = /* @__PURE__ */ M(/* @__PURE__ */ m({
 	__name: "lnode-type-details",
 	setup(t) {
-		let r = RU(), i = e(), { draft: o, pendingChoice: c, references: l, referencePanelOpen: d, isEditing: f, editBlockedReason: m, error: _, hasChange: b, selectionIssues: x, treeSearch: S, treeFilter: C, selectedLnodeTypeId: w } = D(r), T = a(function() {
+		let r = zU(), i = e(), { draft: o, pendingChoice: c, pendingEnum: l, references: d, referencePanelOpen: f, isEditing: m, editBlockedReason: _, error: b, hasChange: x, selectionIssues: S, treeSearch: C, treeFilter: w, selectedLnodeTypeId: T } = D(r), E = a(function() {
 			return !!o.value && !o.value?.sourceLnodeTypeId;
-		}), E = a(function() {
-			return o.value ? T.value ? `${o.value.baseName} (new ${o.value.lnClass} draft)` : w.value ?? "" : "Select an LNodeType";
 		}), O = a(function() {
-			if (!o.value) return;
-			let e = o.value.namespace.lnNs, t = xH(o.value), n = T.value ? e : `${o.value.lnClass} · ${e}`;
-			return t.length ? `${n}, ${t.join(", ")}` : n;
+			return o.value ? E.value ? `${o.value.baseName} (new ${o.value.lnClass} draft)` : T.value ?? "" : "Select an LNodeType";
 		}), k = a(function() {
-			return !f.value && !!w.value;
-		}), A = e([]), j = a(function() {
-			return Object.fromEntries(A.value.map(function(e) {
+			if (!o.value) return;
+			let e = o.value.namespace.lnNs, t = SH(o.value), n = E.value ? e : `${o.value.lnClass} · ${e}`;
+			return t.length ? `${n}, ${t.join(", ")}` : n;
+		}), A = a(function() {
+			return !m.value && !!T.value;
+		}), j = e([]), ee = a(function() {
+			return Object.fromEntries(j.value.map(function(e) {
 				return [e.name, e];
 			}));
 		});
 		u(function() {
-			re();
+			ie();
 		}), y(Te, function() {
-			re();
+			ie();
 		});
-		let ee = e(), M = e();
-		async function N(e) {
+		let M = e(), N = e();
+		async function te(e) {
 			let t = o.value ? $(o.value.nodes, e) : void 0;
 			if (!t) return;
 			let n = await Se(t.presCond);
-			M.value = {
+			N.value = {
 				name: t.name,
 				condition: t.presCond,
 				conditionDescription: n?.description,
 				type: t.bType ?? (t.kind === "DO" || t.kind === "SDO" ? "structure" : void 0),
 				inheritedFrom: t.inheritedFrom,
-				values: qW(t),
+				values: JW(t),
 				cdc: t.cdc,
-				cdcTitle: t.cdc ? j.value[t.cdc]?.title : void 0,
-				cdcCategory: t.cdc ? j.value[t.cdc]?.categoryLabel : void 0,
+				cdcTitle: t.cdc ? ee.value[t.cdc]?.title : void 0,
+				cdcCategory: t.cdc ? ee.value[t.cdc]?.categoryLabel : void 0,
 				description: await ke(t.descId)
-			}, ee.value?.open();
+			}, M.value?.open();
 		}
-		let te = e();
-		async function ne() {
-			await re(), te.value?.open();
-		}
+		let ne = e();
 		async function re() {
-			A.value = await ye();
+			await ie(), ne.value?.open();
 		}
-		function ie(e) {
-			return o.value ? lU(e, o.value) : { valid: !1 };
+		async function ie() {
+			j.value = await ye();
 		}
-		async function L(e) {
+		function L(e) {
+			return o.value ? uU(e, o.value) : { valid: !1 };
+		}
+		async function ae(e) {
 			let t = await we({ cdc: e.cdc.name });
 			r.addCustomDataObject({
 				name: e.name,
 				cdc: e.cdc.name,
 				cdcMembers: t
-			}), e.cdc.enumParameterized && ce(e.name);
+			}), e.cdc.enumParameterized && le(e.name);
 		}
-		let ae = e();
-		function oe(e) {
+		let oe = e();
+		y(l, (e) => {
+			e && oe.value?.open({
+				key: e.key,
+				title: e.key,
+				vals: [],
+				requireValues: !0
+			});
+		});
+		function se(e) {
 			let t = o.value ? $(o.value.nodes, e) : void 0;
-			t && ae.value?.open({
+			if (!t) return;
+			let n = r.enumValuesForEditing(e);
+			n && oe.value?.open({
 				key: e,
 				title: t.enumName ?? t.key,
-				vals: t.enumVals
+				vals: n,
+				requireValues: t.enumName === "EnumDA"
 			});
 		}
-		function se(e, t) {
-			r.updateEnumVals(e, t);
+		function ce(e, t, n) {
+			if (l.value) {
+				r.completeEnumSelection(t);
+				return;
+			}
+			r.updateEnumVals(e, t, n);
 		}
-		function ce(e) {
+		function le(e) {
 			let t = (o.value ? $(o.value.nodes, e) : void 0)?.children.find((e) => e.bType === "Enum" && e.enabled);
-			t && oe(t.key);
+			t && se(t.key);
 		}
-		function le() {
-			S.value = "", C.value = "all";
+		function ue() {
+			C.value = "", w.value = "all";
 		}
 		return (e, t) => (g(), n(v, null, [
-			p(RW, null, {
-				header: s(() => [p(xW, {
-					title: E.value,
-					"namespace-info": O.value,
-					search: I(S),
-					filter: I(C),
-					"is-editing": I(f),
-					"is-new": T.value,
-					"has-change": I(b),
-					"has-selection": !!I(w),
-					"edit-blocked-reason": I(m),
-					"selection-issue-count": I(x).length,
-					"reference-count": I(l).length,
+			p(zW, null, {
+				header: s(() => [p(SW, {
+					title: O.value,
+					"namespace-info": k.value,
+					search: I(C),
+					filter: I(w),
+					"is-editing": I(m),
+					"is-new": E.value,
+					"has-change": I(x),
+					"has-selection": !!I(T),
+					"edit-blocked-reason": I(_),
+					"selection-issue-count": I(S).length,
+					"reference-count": I(d).length,
 					"pending-choice": I(c)?.choice,
 					onCancelChoice: I(r).cancelPendingChoice,
 					onRevealError: t[0] ||= (e) => i.value?.revealFirstError(),
-					onSearch: t[1] ||= (e) => S.value = e,
-					onFilter: t[2] ||= (e) => C.value = e,
+					onSearch: t[1] ||= (e) => C.value = e,
+					onFilter: t[2] ||= (e) => w.value = e,
 					onEdit: I(r).requestEdit,
 					onSave: t[3] ||= () => I(r).save(),
 					onCancel: I(r).requestCancelEdit,
 					onNewVersion: I(r).createNewLnodeTypeVersion,
-					onAddDo: ne,
-					onToggleReferences: t[4] ||= (e) => d.value = !I(d)
+					onAddDo: re,
+					onToggleReferences: t[4] ||= (e) => f.value = !I(f)
 				}, null, 8, [
 					"title",
 					"namespace-info",
@@ -78751,28 +78926,28 @@ var UG = /* @__PURE__ */ M(BG, [["render", HG]]), WG = { class: "tree-node" }, G
 					"onEdit",
 					"onCancel",
 					"onNewVersion"
-				]), I(_) ? (g(), n("p", _K, F(I(_)), 1)) : P("", !0)]),
-				tree: s(() => [I(o) ? (g(), h(gK, {
+				]), I(b) ? (g(), n("p", vK, F(I(b)), 1)) : P("", !0)]),
+				tree: s(() => [I(o) ? (g(), h(_K, {
 					key: 0,
 					ref_key: "tree",
 					ref: i,
 					nodes: I(o).nodes,
-					search: I(S),
-					filter: I(C),
-					"only-enabled": k.value,
-					"is-editing": I(f),
+					search: I(C),
+					filter: I(w),
+					"only-enabled": A.value,
+					"is-editing": I(m),
 					"ln-ns": I(o).namespace.lnNs || void 0,
 					warnings: I(o).warnings,
-					"cdc-metadata-by-name": j.value,
+					"cdc-metadata-by-name": ee.value,
 					"pending-choice": I(c)?.choice,
-					"selection-issues": I(x),
-					onRevealError: le,
-					onError: t[5] ||= (e) => _.value = e,
+					"selection-issues": I(S),
+					onRevealError: ue,
+					onError: t[5] ||= (e) => b.value = e,
 					onToggle: I(r).toggle,
 					onToggleBranch: I(r).toggleBranch,
 					onToggleEnumVal: I(r).toggleEnumVal,
-					onInfo: N,
-					onEditEnum: oe,
+					onInfo: te,
+					onEditEnum: se,
 					onSetFc: I(r).setSettingFc,
 					onSetInstanceCount: I(r).setNodeInstanceCount
 				}, null, 8, [
@@ -78791,34 +78966,35 @@ var UG = /* @__PURE__ */ M(BG, [["render", HG]]), WG = { class: "tree-node" }, G
 					"onToggleEnumVal",
 					"onSetFc",
 					"onSetInstanceCount"
-				])) : (g(), n("p", vK, " Select an LNodeType from the list or create a new one. "))]),
-				references: s(() => [I(d) && I(w) ? (g(), h(WW, {
+				])) : (g(), n("p", yK, " Select an LNodeType from the list or create a new one. "))]),
+				references: s(() => [I(f) && I(T) ? (g(), h(GW, {
 					key: 0,
-					references: I(l),
-					onCollapse: t[6] ||= (e) => d.value = !1
+					references: I(d),
+					onCollapse: t[6] ||= (e) => f.value = !1
 				}, null, 8, ["references"])) : P("", !0)]),
 				_: 1
 			}),
-			p(AW, {
+			p(jW, {
 				ref_key: "infoPopup",
-				ref: ee,
-				info: M.value
+				ref: M,
+				info: N.value
 			}, null, 8, ["info"]),
-			p(XU, {
+			p(ZU, {
 				ref_key: "addDoDialog",
-				ref: te,
-				cdcs: A.value,
-				"validate-name": ie,
-				onCreate: L
+				ref: ne,
+				cdcs: j.value,
+				"validate-name": L,
+				onCreate: ae
 			}, null, 8, ["cdcs"]),
-			p(aW, {
+			p(oW, {
 				ref_key: "enumEditor",
-				ref: ae,
-				onSave: se
-			}, null, 512)
+				ref: oe,
+				onSave: ce,
+				onCancel: I(r).cancelEnumSelection
+			}, null, 8, ["onCancel"])
 		], 64));
 	}
-}), [["__scopeId", "data-v-965d0c60"]]), bK = { class: "modal-box" }, xK = { class: "modal-action" }, SK = /* @__PURE__ */ m({
+}), [["__scopeId", "data-v-0d69aac2"]]), xK = { class: "modal-box" }, SK = { class: "modal-action" }, CK = /* @__PURE__ */ m({
 	__name: "unsaved-changes-dialog",
 	props: { open: {
 		type: Boolean,
@@ -78843,10 +79019,10 @@ var UG = /* @__PURE__ */ M(BG, [["render", HG]]), WG = { class: "tree-node" }, G
 			class: "modal",
 			"data-testid": "dtt-unsaved-dialog",
 			onClose: t[3] ||= (e) => o("keep-editing")
-		}, [i("div", bK, [
+		}, [i("div", xK, [
 			t[4] ||= i("h3", { class: "font-bold text-lg" }, "Unsaved changes", -1),
 			t[5] ||= i("p", { class: "py-4" }, "Save changes before continuing?", -1),
-			i("div", xK, [
+			i("div", SK, [
 				i("button", {
 					class: "btn",
 					"data-testid": "dtt-unsaved-keep",
@@ -78868,14 +79044,14 @@ var UG = /* @__PURE__ */ M(BG, [["render", HG]]), WG = { class: "tree-node" }, G
 			class: "modal-backdrop"
 		}, [i("button", null, "close")], -1)], 544));
 	}
-}), CK = { "data-testid": "dtt-root" }, wK = {
+}), wK = { "data-testid": "dtt-root" }, TK = {
 	key: 1,
 	"data-testid": "dtt-no-file"
-}, TK = /* @__PURE__ */ M(/* @__PURE__ */ m({
+}, EK = /* @__PURE__ */ M(/* @__PURE__ */ m({
 	__name: "data-type-templates",
 	setup(e) {
-		let t = RU(), { unsavedChangesDialogOpen: r } = D(t);
-		return (e, i) => (g(), n("main", CK, [I(gH) ? (g(), n(v, { key: 0 }, [p(BU, { class: "pane" }), p(yK, { class: "pane" })], 64)) : (g(), n("p", wK, "No SCL file is open.")), p(SK, {
+		let t = zU(), { unsavedChangesDialogOpen: r } = D(t);
+		return (e, i) => (g(), n("main", wK, [I(gH) ? (g(), n(v, { key: 0 }, [p(VU, { class: "pane" }), p(bK, { class: "pane" })], 64)) : (g(), n("p", TK, "No SCL file is open.")), p(CK, {
 			open: I(r),
 			onKeepEditing: I(t).keepEditingAfterUnsavedPrompt,
 			onDiscardAndContinue: I(t).continueAfterDiscard,
@@ -78890,16 +79066,16 @@ var UG = /* @__PURE__ */ M(BG, [["render", HG]]), WG = { class: "tree-node" }, G
 }), [["__scopeId", "data-v-c82fcc52"]]);
 //#endregion
 //#region set-editor.ts
-function EK(e, t) {
+function DK(e, t) {
 	L(document.getElementById(e), { detail: `could not find root element: ${e}` });
 	let n = ae(t), r = (e) => {
 		gH.value && e === hH.value.documentId || (e ? _H(t.project.openDocument(e)) : vH());
 	};
 	r(t.activeDocumentId.value);
-	let i = t.activeDocumentId.subscribe(r), a = T(), o = de(TK);
+	let i = t.activeDocumentId.subscribe(r), a = T(), o = de(EK);
 	return o.use(a), o.mount(`#${e}`), () => {
 		i(), o.unmount(), fe(a), n(), vH();
 	};
 }
 //#endregion
-export { EK as default };
+export { DK as default };
