@@ -7,6 +7,12 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## [Unreleased]
 
+## [154] - 2026-12-17
+
+### Changed
+
+- Instantiate and Update with an SSD or SCD file that holds several substations now refuse it, name them and change nothing: a substation template holds one, with TEMPLATE at its top. Before, the first one read was placed and the others ignored without a word. A file with one named substation places it whole. A file with several bays or voltage levels under its TEMPLATE levels is refused the same way for now: placing them together comes with the next engine update.
+
 ## [153] - 2026-12-16
 
 ### Changed
