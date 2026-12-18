@@ -7,6 +7,10 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## [UNRELEASED]
 
+### Fixed
+
+- Notes added in Structure show up in the sidebar again, and older notes of the same element no longer disappear
+
 ## [26] - 2026-12-09
 
 ### Added
