@@ -1,6 +1,6 @@
 {
 	"name": "@septkit/ext-scl-file-versioning",
-	"version": "28",
+	"version": "29",
 	"displayName": "Version",
 	"description": "SeptKit extension that displays the version information of an SCL file",
 	"private": true,
