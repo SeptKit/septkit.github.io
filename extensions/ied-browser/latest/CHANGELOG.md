@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to a simple versioning system, increasing the number by one for each modification.
 
+## [Unreleased]
+
+### Fixed
+
+- The IED list of the IED Browser: an IED added while you were typing its name in the list (for example right after Add IED from ICD) now appears in it. Before, the list could keep saying "No IEDs found" for an IED the project already held, until the browser was reloaded. A slower, older refresh of the list can no longer overwrite a newer one either.
+
 ## [82] - 2026-12-16
 
 ### Added
