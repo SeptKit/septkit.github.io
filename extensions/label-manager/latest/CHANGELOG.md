@@ -7,6 +7,12 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## [UNRELEASED]
 
+## [59] - 2026-12-21
+
+### Changed
+
+- Labels refresh after undo and redo; the selected label remains open when it still exists.
+
 ## [52] - 2026-11-30
 
 ### Changed
