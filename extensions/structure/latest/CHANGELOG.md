@@ -7,8 +7,12 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## [Unreleased]
 
+## [156] - 2026-12-21
+
 ### Changed
 
+- An IED copied in the IED Browser is that view's: the Structure shows no chip for it and Esc there leaves it copied.
+- A Function or Application you paste can be renamed in the review: select it and type its name. A name already taken where it lands is numbered on apply, and the review says so under the field.
 - When pasting a copy, the inputs and controls of the copy that name logical nodes outside it start dropped (the input stays, connected to nothing); terminals and function references still start kept. Each choice stays changeable in the Match step.
 
 ## [154] - 2026-12-17
