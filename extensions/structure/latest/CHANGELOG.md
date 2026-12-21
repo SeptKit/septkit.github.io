@@ -7,6 +7,10 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## [Unreleased]
 
+### Changed
+
+- When pasting a copy, the inputs and controls of the copy that name logical nodes outside it start dropped (the input stays, connected to nothing); terminals and function references still start kept. Each choice stays changeable in the Match step.
+
 ## [154] - 2026-12-17
 
 ### Changed
