@@ -1,0 +1,1 @@
+import{t as e}from"../align-start-vertical-DbqwQijU.js";export{e as default};

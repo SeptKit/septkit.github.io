@@ -1,0 +1,1 @@
+import{t as e}from"../user-star-BGFnsgx4.js";export{e as default};

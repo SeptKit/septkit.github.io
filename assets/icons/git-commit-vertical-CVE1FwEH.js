@@ -1,0 +1,1 @@
+import{t as e}from"../git-commit-vertical-C68li4Tq.js";export{e as default};

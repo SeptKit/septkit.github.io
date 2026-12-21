@@ -1,0 +1,1 @@
+import{t as e}from"../sticky-note-check-DcB9A-oz.js";export{e as default};

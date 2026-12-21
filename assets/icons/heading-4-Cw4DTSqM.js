@@ -1,0 +1,1 @@
+import{t as e}from"../heading-4-DKhTY2H2.js";export{e as default};

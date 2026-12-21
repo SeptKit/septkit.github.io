@@ -1,0 +1,1 @@
+import{t as e}from"../badge-check-DplR12BG.js";export{e as default};

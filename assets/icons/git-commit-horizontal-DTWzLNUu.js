@@ -1,0 +1,1 @@
+import{t as e}from"../git-commit-horizontal-CserLtZw.js";export{e as default};

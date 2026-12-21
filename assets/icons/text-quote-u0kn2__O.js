@@ -1,0 +1,1 @@
+import{t as e}from"../text-quote-C8GqBeUw.js";export{e as default};

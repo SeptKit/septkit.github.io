@@ -1,0 +1,1 @@
+import{t as e}from"../layout-template-Ca3dfWx_.js";export{e as default};

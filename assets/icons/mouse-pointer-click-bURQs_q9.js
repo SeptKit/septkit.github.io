@@ -1,0 +1,1 @@
+import{t as e}from"../mouse-pointer-click-CYfQl6Zt.js";export{e as default};

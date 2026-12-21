@@ -1,0 +1,1 @@
+import{t as e}from"../brain-cog-BiQki_04.js";export{e as default};

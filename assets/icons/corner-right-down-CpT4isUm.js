@@ -1,0 +1,1 @@
+import{t as e}from"../corner-right-down-C44-psJE.js";export{e as default};

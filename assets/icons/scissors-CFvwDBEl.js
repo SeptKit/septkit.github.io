@@ -1,0 +1,1 @@
+import{t as e}from"../scissors-DRB-_FEQ.js";export{e as default};

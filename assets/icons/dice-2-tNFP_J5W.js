@@ -1,0 +1,1 @@
+import{t as e}from"../dice-2-D-6SPAGq.js";export{e as default};

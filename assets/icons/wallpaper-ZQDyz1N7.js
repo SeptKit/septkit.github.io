@@ -1,0 +1,1 @@
+import{t as e}from"../wallpaper-CpFKUEXo.js";export{e as default};

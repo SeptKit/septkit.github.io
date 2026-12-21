@@ -1,0 +1,1 @@
+import{t as e}from"./createLucideIcon-Bo25O7gA.js";var t=[[`rect`,{width:`12`,height:`20`,x:`6`,y:`2`,rx:`2`,key:`1oxtiu`}]],n=e(`rectangle-vertical`,t);export{t as n,n as t};

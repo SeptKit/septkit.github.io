@@ -1,0 +1,1 @@
+import{t as e}from"../vegan-Dqsda7w-.js";export{e as default};

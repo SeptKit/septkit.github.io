@@ -1,0 +1,1 @@
+import{t as e}from"../washing-machine-D2EA0FRU.js";export{e as default};

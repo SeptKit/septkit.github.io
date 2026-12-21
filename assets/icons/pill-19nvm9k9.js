@@ -1,1 +1,0 @@
-import{t as e}from"../pill-PJhmDyP2.js";export{e as default};

@@ -1,0 +1,1 @@
+import{t as e}from"../clock-2-BKp3fodc.js";export{e as default};

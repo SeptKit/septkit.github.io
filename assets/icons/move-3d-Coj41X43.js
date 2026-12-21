@@ -1,0 +1,1 @@
+import{t as e}from"../move-3d-BINftsTi.js";export{e as default};

@@ -1,0 +1,1 @@
+import{t as e}from"../badge-alert-BWaP0Wp6.js";export{e as default};

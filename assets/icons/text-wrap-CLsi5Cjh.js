@@ -1,0 +1,1 @@
+import{t as e}from"../text-wrap-CqNd1pAa.js";export{e as default};

@@ -1,0 +1,1 @@
+import{t as e}from"../saudi-riyal-Dryp7Az8.js";export{e as default};

@@ -1,0 +1,1 @@
+import{t as e}from"../hand-fist-D-Lema18.js";export{e as default};

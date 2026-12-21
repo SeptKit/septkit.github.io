@@ -1,0 +1,1 @@
+import{t as e}from"../briefcase-d5zccBE4.js";export{e as default};

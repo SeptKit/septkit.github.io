@@ -1,0 +1,1 @@
+import{t as e}from"../align-end-vertical-DfGoAn5M.js";export{e as default};

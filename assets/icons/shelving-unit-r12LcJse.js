@@ -1,0 +1,1 @@
+import{t as e}from"../shelving-unit-BGlpsiah.js";export{e as default};

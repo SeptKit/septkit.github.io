@@ -1,0 +1,1 @@
+import{t as e}from"../text-initial-R5ezE6E1.js";export{e as default};

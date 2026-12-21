@@ -1,0 +1,1 @@
+import{t as e}from"../pilcrow-right-CRaCkYuo.js";export{e as default};

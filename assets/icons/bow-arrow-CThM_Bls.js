@@ -1,0 +1,1 @@
+import{t as e}from"../bow-arrow-CkIgl8T2.js";export{e as default};

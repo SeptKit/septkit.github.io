@@ -1,0 +1,1 @@
+import{t as e}from"../ligature-Cu1UAjNS.js";export{e as default};

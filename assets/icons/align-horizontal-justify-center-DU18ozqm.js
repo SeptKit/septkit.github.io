@@ -1,0 +1,1 @@
+import{t as e}from"../align-horizontal-justify-center-X_gymLM9.js";export{e as default};

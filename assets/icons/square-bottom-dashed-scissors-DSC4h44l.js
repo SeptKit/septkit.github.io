@@ -1,0 +1,1 @@
+import{t as e}from"../square-bottom-dashed-scissors-1MCk-2XG.js";export{e as default};

@@ -1,0 +1,1 @@
+import{t as e}from"../bold-BSHj6QTc.js";export{e as default};

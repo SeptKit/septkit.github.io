@@ -1,1 +1,0 @@
-import{t as e}from"../clipboard-paste-DcVLmc-l.js";export{e as default};

@@ -1,0 +1,1 @@
+import{t as e}from"../chess-pawn-e87PtXYB.js";export{e as default};

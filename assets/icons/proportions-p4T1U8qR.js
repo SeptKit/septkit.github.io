@@ -1,0 +1,1 @@
+import{t as e}from"../proportions-c_IckGf-.js";export{e as default};

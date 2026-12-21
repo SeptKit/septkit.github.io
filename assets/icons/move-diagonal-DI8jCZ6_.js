@@ -1,0 +1,1 @@
+import{t as e}from"../move-diagonal-1vGXmtai.js";export{e as default};

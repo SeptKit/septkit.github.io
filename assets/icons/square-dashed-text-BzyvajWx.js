@@ -1,0 +1,1 @@
+import{t as e}from"../square-dashed-text-DuqynR4_.js";export{e as default};

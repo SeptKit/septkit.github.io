@@ -1,0 +1,1 @@
+import{t as e}from"../stretch-horizontal-DQjIf_sx.js";export{e as default};

@@ -1,0 +1,1 @@
+import{t as e}from"../bird-DHIAC4cf.js";export{e as default};

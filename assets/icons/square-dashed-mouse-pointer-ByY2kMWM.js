@@ -1,0 +1,1 @@
+import{t as e}from"../square-dashed-mouse-pointer-XvFBVNox.js";export{e as default};

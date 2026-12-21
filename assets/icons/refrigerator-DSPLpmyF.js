@@ -1,0 +1,1 @@
+import{t as e}from"../refrigerator-BHSK6D4G.js";export{e as default};

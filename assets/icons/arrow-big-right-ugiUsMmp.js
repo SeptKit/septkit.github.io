@@ -1,0 +1,1 @@
+import{t as e}from"../arrow-big-right-Fl3yjuiN.js";export{e as default};

@@ -1,0 +1,1 @@
+import{t as e}from"../calendar-minus-2-DIzDB_XN.js";export{e as default};

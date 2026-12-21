@@ -1,0 +1,1 @@
+import{t as e}from"../text-align-start-BWx6VyMH.js";export{e as default};

@@ -1,0 +1,1 @@
+import{t as e}from"../octagon-alert-C08P8Qh5.js";export{e as default};

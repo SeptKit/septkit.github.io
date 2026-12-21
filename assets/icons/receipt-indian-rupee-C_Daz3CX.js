@@ -1,0 +1,1 @@
+import{t as e}from"../receipt-indian-rupee-BydtT2nJ.js";export{e as default};

@@ -1,0 +1,1 @@
+import{t as e}from"../battery-medium-B7Hd0oSm.js";export{e as default};

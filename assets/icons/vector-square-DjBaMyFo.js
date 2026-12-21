@@ -1,0 +1,1 @@
+import{t as e}from"../vector-square-Depj8U90.js";export{e as default};

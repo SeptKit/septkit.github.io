@@ -1,0 +1,1 @@
+import{t as e}from"../octagon-minus-B-Y3E4FA.js";export{e as default};

@@ -1,0 +1,1 @@
+import{t as e}from"../inbox-Cov3OP0l.js";export{e as default};

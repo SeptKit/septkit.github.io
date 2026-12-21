@@ -1,0 +1,1 @@
+import{t as e}from"../badge-japanese-yen-9LMVNze1.js";export{e as default};

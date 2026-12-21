@@ -1,0 +1,1 @@
+import{t as e}from"../minimize-2-BVwBWPAL.js";export{e as default};

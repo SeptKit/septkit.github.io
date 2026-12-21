@@ -1,0 +1,1 @@
+import{t as e}from"../pentagon-CTr_ds8k.js";export{e as default};

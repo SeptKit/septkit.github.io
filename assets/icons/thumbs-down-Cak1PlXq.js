@@ -1,0 +1,1 @@
+import{t as e}from"../thumbs-down-BjeRVfpD.js";export{e as default};

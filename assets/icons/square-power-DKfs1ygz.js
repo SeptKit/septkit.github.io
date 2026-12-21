@@ -1,0 +1,1 @@
+import{t as e}from"../square-power-BrombWhW.js";export{e as default};

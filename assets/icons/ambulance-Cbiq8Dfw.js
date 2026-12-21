@@ -1,0 +1,1 @@
+import{t as e}from"../ambulance-BYGrLKjL.js";export{e as default};

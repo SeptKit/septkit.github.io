@@ -1,0 +1,1 @@
+import{t as e}from"../shirt-DX8Bh3_h.js";export{e as default};

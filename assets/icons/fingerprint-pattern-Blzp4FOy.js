@@ -1,0 +1,1 @@
+import{t as e}from"../fingerprint-pattern-BMG-Z0Yy.js";export{e as default};

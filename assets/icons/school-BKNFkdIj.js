@@ -1,0 +1,1 @@
+import{t as e}from"../school-Bn9ZScAV.js";export{e as default};

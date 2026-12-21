@@ -1,0 +1,1 @@
+import{t as e}from"../battery-full-CjiFjG4l.js";export{e as default};

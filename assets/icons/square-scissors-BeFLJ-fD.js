@@ -1,0 +1,1 @@
+import{t as e}from"../square-scissors-Blp58GIj.js";export{e as default};

@@ -1,0 +1,1 @@
+import{t as e}from"../badge-indian-rupee-CDSHkkoj.js";export{e as default};

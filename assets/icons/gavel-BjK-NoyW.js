@@ -1,0 +1,1 @@
+import{t as e}from"../gavel-CT_1H82w.js";export{e as default};

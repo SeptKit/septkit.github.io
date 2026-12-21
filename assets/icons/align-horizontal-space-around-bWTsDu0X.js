@@ -1,0 +1,1 @@
+import{t as e}from"../align-horizontal-space-around-C7zlohBv.js";export{e as default};

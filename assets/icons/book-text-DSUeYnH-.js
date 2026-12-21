@@ -1,0 +1,1 @@
+import{t as e}from"../book-text-BH4k-b1q.js";export{e as default};

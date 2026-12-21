@@ -1,0 +1,1 @@
+import{t as e}from"../scroll-text-fKw0utaB.js";export{e as default};

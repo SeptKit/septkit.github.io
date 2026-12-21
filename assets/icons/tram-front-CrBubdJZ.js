@@ -1,0 +1,1 @@
+import{t as e}from"../tram-front-DJyiF2NW.js";export{e as default};

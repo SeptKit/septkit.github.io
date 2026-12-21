@@ -1,0 +1,1 @@
+import{t as e}from"../dice-5-BJaznoz4.js";export{e as default};

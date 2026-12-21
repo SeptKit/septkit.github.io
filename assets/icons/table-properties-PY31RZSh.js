@@ -1,0 +1,1 @@
+import{t as e}from"../table-properties-DfQqF4BS.js";export{e as default};

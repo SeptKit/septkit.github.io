@@ -1,0 +1,1 @@
+import{t as e}from"../building-DF4bfIbW.js";export{e as default};

@@ -1,0 +1,1 @@
+import{t as e}from"../message-square-text-DAMO6cSt.js";export{e as default};

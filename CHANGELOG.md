@@ -5,6 +5,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to a simple versioning system, increasing the number by one for each modification.
 
+## [UNRELEASED]
+
+## [97] - 2026-12-21
+
+### Added
+
+- Undo and redo edits in the active SCL document from the Shell, with availability and result feedback.
+
 ## [94] - 2026-12-16
 
 ### Added

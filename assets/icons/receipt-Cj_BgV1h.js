@@ -1,0 +1,1 @@
+import{t as e}from"../receipt-DmVBVjQo.js";export{e as default};

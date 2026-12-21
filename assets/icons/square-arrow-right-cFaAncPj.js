@@ -1,0 +1,1 @@
+import{t as e}from"../square-arrow-right-DLfTLjvl.js";export{e as default};

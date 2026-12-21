@@ -1,0 +1,1 @@
+import{t as e}from"../receipt-swiss-franc-CxYElajW.js";export{e as default};

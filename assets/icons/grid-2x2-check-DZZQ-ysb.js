@@ -1,0 +1,1 @@
+import{t as e}from"../grid-2x2-check-C3cp7xp1.js";export{e as default};

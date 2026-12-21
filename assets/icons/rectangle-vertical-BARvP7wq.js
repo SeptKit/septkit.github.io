@@ -1,0 +1,1 @@
+import{t as e}from"../rectangle-vertical-CkAAowBi.js";export{e as default};

@@ -1,0 +1,1 @@
+import{t as e}from"../chess-queen-8BFjN1jv.js";export{e as default};

@@ -1,0 +1,1 @@
+import{t as e}from"../rectangle-goggles-B7CrRJT-.js";export{e as default};

@@ -1,0 +1,1 @@
+import{t as e}from"../mail-xfD_mIjd.js";export{e as default};

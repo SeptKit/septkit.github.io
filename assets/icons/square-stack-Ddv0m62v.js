@@ -1,0 +1,1 @@
+import{t as e}from"../square-stack-C3_zs47_.js";export{e as default};

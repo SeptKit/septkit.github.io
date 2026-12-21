@@ -1,0 +1,1 @@
+import{t as e}from"../badge-percent-lkQFXZMi.js";export{e as default};

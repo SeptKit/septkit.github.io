@@ -1,0 +1,1 @@
+import{t as e}from"../paperclip-B0vyskQj.js";export{e as default};

@@ -1,0 +1,1 @@
+import{t as e}from"../monitor-smartphone-BBJ0nBZ_.js";export{e as default};

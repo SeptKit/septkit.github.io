@@ -1,0 +1,1 @@
+import{t as e}from"../clipboard-pen-GrurT0E9.js";export{e as default};

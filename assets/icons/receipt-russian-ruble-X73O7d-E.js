@@ -1,0 +1,1 @@
+import{t as e}from"../receipt-russian-ruble-BOZ-9cr6.js";export{e as default};

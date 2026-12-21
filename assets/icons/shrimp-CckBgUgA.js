@@ -1,0 +1,1 @@
+import{t as e}from"../shrimp-DurnZtFA.js";export{e as default};

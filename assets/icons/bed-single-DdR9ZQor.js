@@ -1,0 +1,1 @@
+import{t as e}from"../bed-single-Bvni8iLZ.js";export{e as default};

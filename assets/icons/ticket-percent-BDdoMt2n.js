@@ -1,0 +1,1 @@
+import{t as e}from"../ticket-percent-DlI1AZoK.js";export{e as default};

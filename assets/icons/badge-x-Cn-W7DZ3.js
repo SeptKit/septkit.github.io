@@ -1,1 +1,0 @@
-import{t as e}from"../badge-x-oLRVNaVA.js";export{e as default};

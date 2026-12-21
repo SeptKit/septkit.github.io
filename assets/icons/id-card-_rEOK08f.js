@@ -1,0 +1,1 @@
+import{t as e}from"../id-card-DPkGULGf.js";export{e as default};

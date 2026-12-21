@@ -1,0 +1,1 @@
+import{t as e}from"../fishing-hook-Cw2Q6YCo.js";export{e as default};

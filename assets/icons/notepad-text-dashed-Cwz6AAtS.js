@@ -1,0 +1,1 @@
+import{t as e}from"../notepad-text-dashed-COfTDUcd.js";export{e as default};

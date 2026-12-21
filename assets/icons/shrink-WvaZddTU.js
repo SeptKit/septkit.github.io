@@ -1,0 +1,1 @@
+import{t as e}from"../shrink-B8rYgtCd.js";export{e as default};

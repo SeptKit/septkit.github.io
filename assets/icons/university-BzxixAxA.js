@@ -1,0 +1,1 @@
+import{t as e}from"../university-CTPbcG3-.js";export{e as default};

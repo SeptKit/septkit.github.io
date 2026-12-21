@@ -1,0 +1,1 @@
+import{t as e}from"../triangle-1CLuSd_i.js";export{e as default};

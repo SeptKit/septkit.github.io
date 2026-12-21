@@ -1,0 +1,1 @@
+import{t as e}from"../mouse-pointer-2-off-D5DIYDI3.js";export{e as default};

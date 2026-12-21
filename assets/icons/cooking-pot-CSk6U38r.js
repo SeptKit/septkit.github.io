@@ -1,0 +1,1 @@
+import{t as e}from"../cooking-pot-TYa3qEia.js";export{e as default};

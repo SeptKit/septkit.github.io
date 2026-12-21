@@ -1,0 +1,1 @@
+import{t as e}from"../chart-no-axes-column-BeXWKkjd.js";export{e as default};

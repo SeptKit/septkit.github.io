@@ -1,0 +1,1 @@
+import{t as e}from"../square-arrow-up-left-Dmd26jvh.js";export{e as default};

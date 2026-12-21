@@ -1,0 +1,1 @@
+import{t as e}from"../square-function-DJS8ajIC.js";export{e as default};

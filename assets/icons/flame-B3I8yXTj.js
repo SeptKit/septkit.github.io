@@ -1,0 +1,1 @@
+import{t as e}from"../flame-BF2T56lM.js";export{e as default};

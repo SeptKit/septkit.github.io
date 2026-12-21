@@ -1,0 +1,1 @@
+import{t as e}from"../footprints-C06dCK8L.js";export{e as default};

@@ -1,0 +1,1 @@
+import{t as e}from"../heading-2-DcICVY43.js";export{e as default};

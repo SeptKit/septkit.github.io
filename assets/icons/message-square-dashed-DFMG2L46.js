@@ -1,0 +1,1 @@
+import{t as e}from"../message-square-dashed-BUV2Ue5_.js";export{e as default};

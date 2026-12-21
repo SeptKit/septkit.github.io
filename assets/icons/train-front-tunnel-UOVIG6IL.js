@@ -1,0 +1,1 @@
+import{t as e}from"../train-front-tunnel-BAbDb4_0.js";export{e as default};

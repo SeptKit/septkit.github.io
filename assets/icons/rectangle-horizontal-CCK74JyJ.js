@@ -1,0 +1,1 @@
+import{t as e}from"../rectangle-horizontal-D9wWh2lD.js";export{e as default};

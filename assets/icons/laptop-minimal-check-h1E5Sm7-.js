@@ -1,0 +1,1 @@
+import{t as e}from"../laptop-minimal-check-wttVnn12.js";export{e as default};

@@ -1,0 +1,1 @@
+import{t as e}from"../goal-C6v3H_ea.js";export{e as default};

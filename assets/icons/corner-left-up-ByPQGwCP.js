@@ -1,0 +1,1 @@
+import{t as e}from"../corner-left-up-Cb6XRbaz.js";export{e as default};

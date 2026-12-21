@@ -1,0 +1,1 @@
+import{t as e}from"../columns-3-cog-C_0hb8Cp.js";export{e as default};

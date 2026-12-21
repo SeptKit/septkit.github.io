@@ -1,0 +1,1 @@
+import{t as e}from"../origami-ByK-NbmL.js";export{e as default};

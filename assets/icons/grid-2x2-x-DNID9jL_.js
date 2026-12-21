@@ -1,0 +1,1 @@
+import{t as e}from"../grid-2x2-x-BP1v_g4e.js";export{e as default};

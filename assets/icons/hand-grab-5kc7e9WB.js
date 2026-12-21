@@ -1,0 +1,1 @@
+import{t as e}from"../hand-grab-BCN0wasm.js";export{e as default};

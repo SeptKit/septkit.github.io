@@ -1,0 +1,1 @@
+import{t as e}from"../lamp-ceiling-BsEObtMw.js";export{e as default};

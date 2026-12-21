@@ -1,0 +1,1 @@
+import{t as e}from"../square-stop-CU_9yj7-.js";export{e as default};

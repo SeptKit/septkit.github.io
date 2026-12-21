@@ -1,0 +1,1 @@
+import{t as e}from"../webcam-BL0E4v2g.js";export{e as default};

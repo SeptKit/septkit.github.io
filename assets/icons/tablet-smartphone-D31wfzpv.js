@@ -1,0 +1,1 @@
+import{t as e}from"../tablet-smartphone-BBM8hK6G.js";export{e as default};

@@ -1,0 +1,1 @@
+import{t as e}from"../transgender-DGc0-YxZ.js";export{e as default};

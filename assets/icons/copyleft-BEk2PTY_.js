@@ -1,0 +1,1 @@
+import{t as e}from"../copyleft-BntrBeXG.js";export{e as default};

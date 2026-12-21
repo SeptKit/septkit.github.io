@@ -1,0 +1,1 @@
+import{t as e}from"../minimize-CRTYRgxP.js";export{e as default};

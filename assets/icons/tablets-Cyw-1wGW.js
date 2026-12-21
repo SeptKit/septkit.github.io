@@ -1,0 +1,1 @@
+import{t as e}from"../tablets-CiQaF-Lp.js";export{e as default};

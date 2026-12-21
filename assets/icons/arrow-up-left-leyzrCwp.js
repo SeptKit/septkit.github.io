@@ -1,0 +1,1 @@
+import{t as e}from"../arrow-up-left-CpoBDv6b.js";export{e as default};

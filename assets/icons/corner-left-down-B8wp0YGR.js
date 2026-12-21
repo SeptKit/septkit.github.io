@@ -1,0 +1,1 @@
+import{t as e}from"../corner-left-down-Di1rfePk.js";export{e as default};

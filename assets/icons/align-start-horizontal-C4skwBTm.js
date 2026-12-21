@@ -1,0 +1,1 @@
+import{t as e}from"../align-start-horizontal-DNj_YPZE.js";export{e as default};

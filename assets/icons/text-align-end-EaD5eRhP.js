@@ -1,0 +1,1 @@
+import{t as e}from"../text-align-end-COQV4efQ.js";export{e as default};

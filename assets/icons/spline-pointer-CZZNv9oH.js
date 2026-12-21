@@ -1,0 +1,1 @@
+import{t as e}from"../spline-pointer-DTMhpyrL.js";export{e as default};

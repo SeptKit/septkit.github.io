@@ -1,0 +1,1 @@
+import{t as e}from"../sticky-note-x-CMXnctHB.js";export{e as default};

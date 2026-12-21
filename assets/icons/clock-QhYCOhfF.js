@@ -1,0 +1,1 @@
+import{t as e}from"../clock-DjLwnK-N.js";export{e as default};

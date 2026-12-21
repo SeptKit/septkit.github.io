@@ -1,0 +1,1 @@
+import{t as e}from"../notepad-text-D62wCPn_.js";export{e as default};

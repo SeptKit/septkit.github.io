@@ -1,0 +1,1 @@
+import{t as e}from"../square-minus-BrgiMU8s.js";export{e as default};

@@ -1,0 +1,1 @@
+import{t as e}from"../chess-bishop-Ci8D9aXf.js";export{e as default};

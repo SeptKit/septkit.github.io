@@ -1,0 +1,1 @@
+import{t as e}from"../chess-king-CIwI9LcY.js";export{e as default};

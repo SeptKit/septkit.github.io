@@ -1,0 +1,1 @@
+import{t as e}from"../square-pen-DFTv-Uuq.js";export{e as default};

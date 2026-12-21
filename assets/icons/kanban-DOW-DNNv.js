@@ -1,0 +1,1 @@
+import{t as e}from"../kanban-BtbZJ91_.js";export{e as default};

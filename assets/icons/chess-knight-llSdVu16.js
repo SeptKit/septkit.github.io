@@ -1,0 +1,1 @@
+import{t as e}from"../chess-knight-CdSMbPcH.js";export{e as default};

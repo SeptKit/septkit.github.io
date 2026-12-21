@@ -1,0 +1,1 @@
+import{t as e}from"../russian-ruble-41KWxtLz.js";export{e as default};

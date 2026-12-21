@@ -1,0 +1,1 @@
+import{t as e}from"../copyright-B8t3u7F3.js";export{e as default};

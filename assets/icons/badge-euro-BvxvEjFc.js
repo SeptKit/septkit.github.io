@@ -1,0 +1,1 @@
+import{t as e}from"../badge-euro-CKhiHojg.js";export{e as default};

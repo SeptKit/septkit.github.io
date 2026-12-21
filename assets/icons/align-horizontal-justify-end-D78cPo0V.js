@@ -1,0 +1,1 @@
+import{t as e}from"../align-horizontal-justify-end-BVIAaRA5.js";export{e as default};

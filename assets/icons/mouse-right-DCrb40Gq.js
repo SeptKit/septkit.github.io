@@ -1,0 +1,1 @@
+import{t as e}from"../mouse-right-BCq3UDO-.js";export{e as default};

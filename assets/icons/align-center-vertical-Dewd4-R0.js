@@ -1,0 +1,1 @@
+import{t as e}from"../align-center-vertical-C9RVLUpZ.js";export{e as default};

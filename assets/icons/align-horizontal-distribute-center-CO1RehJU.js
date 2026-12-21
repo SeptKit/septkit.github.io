@@ -1,0 +1,1 @@
+import{t as e}from"../align-horizontal-distribute-center-BLp1R8Bh.js";export{e as default};

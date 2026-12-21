@@ -1,0 +1,1 @@
+import{t as e}from"../file-text-BKUlKWtS.js";export{e as default};

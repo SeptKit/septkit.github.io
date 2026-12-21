@@ -1,0 +1,1 @@
+import{t as e}from"../clipboard-clock-DTrgUOwS.js";export{e as default};

@@ -1,0 +1,1 @@
+import{t as e}from"../italic-BZmVk0id.js";export{e as default};

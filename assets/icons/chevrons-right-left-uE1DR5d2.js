@@ -1,0 +1,1 @@
+import{t as e}from"../chevrons-right-left-ClsfRRCP.js";export{e as default};

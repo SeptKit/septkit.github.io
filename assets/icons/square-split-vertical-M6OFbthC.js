@@ -1,0 +1,1 @@
+import{t as e}from"../square-split-vertical-CqVmVcaG.js";export{e as default};

@@ -1,0 +1,1 @@
+import{t as e}from"../chevrons-left-right-CqlSl39Z.js";export{e as default};

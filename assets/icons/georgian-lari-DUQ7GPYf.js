@@ -1,0 +1,1 @@
+import{t as e}from"../georgian-lari-BlXFHqgG.js";export{e as default};

@@ -1,0 +1,1 @@
+import{t as e}from"../dice-1-ZBKFVmGK.js";export{e as default};

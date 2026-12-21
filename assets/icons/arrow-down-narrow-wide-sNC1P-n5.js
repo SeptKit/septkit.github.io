@@ -1,0 +1,1 @@
+import{t as e}from"../arrow-down-narrow-wide-BKU2vhEF.js";export{e as default};

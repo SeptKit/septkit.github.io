@@ -1,0 +1,1 @@
+import{t as e}from"../table-columns-split-Cwftc6r_.js";export{e as default};

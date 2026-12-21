@@ -1,0 +1,1 @@
+import{t as e}from"../sticky-note-plus-CY-OVp_9.js";export{e as default};

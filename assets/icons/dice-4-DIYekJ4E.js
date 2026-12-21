@@ -1,0 +1,1 @@
+import{t as e}from"../dice-4-CXHGuyH1.js";export{e as default};

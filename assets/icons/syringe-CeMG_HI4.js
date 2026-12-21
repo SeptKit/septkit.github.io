@@ -1,0 +1,1 @@
+import{t as e}from"../syringe-JcNuMbMa.js";export{e as default};

@@ -1,0 +1,1 @@
+import{t as e}from"../chess-rook-Cu_FWXrm.js";export{e as default};

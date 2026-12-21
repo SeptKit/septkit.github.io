@@ -1,0 +1,1 @@
+import{t as e}from"../pound-sterling-mGU5R-g-.js";export{e as default};

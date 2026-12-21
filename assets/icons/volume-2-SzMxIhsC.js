@@ -1,0 +1,1 @@
+import{t as e}from"../volume-2-Bw1CZeIA.js";export{e as default};

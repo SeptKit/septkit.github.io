@@ -1,0 +1,1 @@
+import{t as e}from"../corner-right-up-BupmlINZ.js";export{e as default};

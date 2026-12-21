@@ -1,0 +1,1 @@
+import{t as e}from"../beef-off-7NJ4_htg.js";export{e as default};

@@ -1,0 +1,1 @@
+import{t as e}from"../ellipsis-COz2yIeA.js";export{e as default};

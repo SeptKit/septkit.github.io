@@ -1,0 +1,1 @@
+import{t as e}from"../beef-4NTR_EWE.js";export{e as default};

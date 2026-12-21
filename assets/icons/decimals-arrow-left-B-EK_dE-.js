@@ -1,0 +1,1 @@
+import{t as e}from"../decimals-arrow-left-B01p8-Dt.js";export{e as default};

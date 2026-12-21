@@ -1,0 +1,1 @@
+import{t as e}from"../mail-x-CEkRBGvF.js";export{e as default};

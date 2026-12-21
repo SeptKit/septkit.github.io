@@ -1,0 +1,1 @@
+import{t as e}from"../lamp-desk-CZahIwOo.js";export{e as default};

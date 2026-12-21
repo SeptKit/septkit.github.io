@@ -1,0 +1,1 @@
+import{t as e}from"../hand-platter-CjOw2dus.js";export{e as default};

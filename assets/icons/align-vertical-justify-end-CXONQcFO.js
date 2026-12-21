@@ -1,0 +1,1 @@
+import{t as e}from"../align-vertical-justify-end-BuZtl83L.js";export{e as default};

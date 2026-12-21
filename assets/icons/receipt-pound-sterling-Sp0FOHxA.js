@@ -1,0 +1,1 @@
+import{t as e}from"../receipt-pound-sterling-BiHd501W.js";export{e as default};

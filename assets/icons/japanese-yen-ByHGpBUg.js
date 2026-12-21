@@ -1,0 +1,1 @@
+import{t as e}from"../japanese-yen-B1bFC0YU.js";export{e as default};

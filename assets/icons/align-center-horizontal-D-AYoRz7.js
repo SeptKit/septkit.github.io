@@ -1,0 +1,1 @@
+import{t as e}from"../align-center-horizontal-Dwa8rM4k.js";export{e as default};

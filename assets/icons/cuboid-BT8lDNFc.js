@@ -1,0 +1,1 @@
+import{t as e}from"../cuboid-VM-U5zDh.js";export{e as default};

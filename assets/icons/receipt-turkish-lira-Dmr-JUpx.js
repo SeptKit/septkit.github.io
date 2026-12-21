@@ -1,0 +1,1 @@
+import{t as e}from"../receipt-turkish-lira-BuUW7ioH.js";export{e as default};

@@ -1,0 +1,1 @@
+import{t as e}from"../badge-swiss-franc-D9TYZwRV.js";export{e as default};

@@ -1,0 +1,1 @@
+import{t as e}from"../clipboard-D_Pp3PHS.js";export{e as default};

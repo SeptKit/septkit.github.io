@@ -1,0 +1,1 @@
+import{t as e}from"../heading-1-C-Ez0bqU.js";export{e as default};

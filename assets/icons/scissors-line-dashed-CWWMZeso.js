@@ -1,0 +1,1 @@
+import{t as e}from"../scissors-line-dashed-DZhma-Zm.js";export{e as default};

@@ -1,0 +1,1 @@
+import{t as e}from"../spell-check-2-DJg2t8Xs.js";export{e as default};

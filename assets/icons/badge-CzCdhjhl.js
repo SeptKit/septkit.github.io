@@ -1,0 +1,1 @@
+import{t as e}from"../badge-D9ZvrI_C.js";export{e as default};

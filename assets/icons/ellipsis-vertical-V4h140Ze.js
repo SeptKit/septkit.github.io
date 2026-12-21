@@ -1,0 +1,1 @@
+import{t as e}from"../ellipsis-vertical-DbeiXNzy.js";export{e as default};

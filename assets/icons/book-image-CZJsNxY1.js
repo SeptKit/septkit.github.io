@@ -1,0 +1,1 @@
+import{t as e}from"../book-image-PWEEDxRM.js";export{e as default};

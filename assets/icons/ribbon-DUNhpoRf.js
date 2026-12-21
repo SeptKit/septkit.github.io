@@ -1,0 +1,1 @@
+import{t as e}from"../ribbon-CNz34cIh.js";export{e as default};

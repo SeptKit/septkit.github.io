@@ -1,0 +1,1 @@
+import{t as e}from"../pointer-off-IfVW8Wri.js";export{e as default};

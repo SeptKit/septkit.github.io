@@ -1,0 +1,1 @@
+import{t as e}from"../mailbox-DuegxcgE.js";export{e as default};

@@ -1,0 +1,1 @@
+import{t as e}from"../square-arrow-down-left-B3HRxAj8.js";export{e as default};

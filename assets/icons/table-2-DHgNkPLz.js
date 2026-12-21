@@ -1,0 +1,1 @@
+import{t as e}from"../table-2-Cm372a7a.js";export{e as default};

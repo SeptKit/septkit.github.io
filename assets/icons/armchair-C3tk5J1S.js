@@ -1,0 +1,1 @@
+import{t as e}from"../armchair-qFfT8iv2.js";export{e as default};

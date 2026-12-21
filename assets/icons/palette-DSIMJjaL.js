@@ -1,0 +1,1 @@
+import{t as e}from"../palette-D-wNzQ7S.js";export{e as default};

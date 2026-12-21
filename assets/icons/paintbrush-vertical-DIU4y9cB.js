@@ -1,0 +1,1 @@
+import{t as e}from"../paintbrush-vertical-CpWPOOf-.js";export{e as default};

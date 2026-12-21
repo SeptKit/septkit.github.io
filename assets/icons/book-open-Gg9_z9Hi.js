@@ -1,0 +1,1 @@
+import{t as e}from"../book-open-CfDB19bV.js";export{e as default};

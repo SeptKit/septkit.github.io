@@ -1,0 +1,1 @@
+import{t as e}from"../arrow-down-right-ML4YMvva.js";export{e as default};

@@ -1,0 +1,1 @@
+import{t as e}from"../frame-BZGaN-kT.js";export{e as default};

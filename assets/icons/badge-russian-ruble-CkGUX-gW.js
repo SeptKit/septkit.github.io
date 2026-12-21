@@ -1,0 +1,1 @@
+import{t as e}from"../badge-russian-ruble-CW1mBzrw.js";export{e as default};

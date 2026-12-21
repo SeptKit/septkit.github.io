@@ -1,0 +1,1 @@
+import{t as e}from"../align-end-horizontal-DkZcsv2y.js";export{e as default};

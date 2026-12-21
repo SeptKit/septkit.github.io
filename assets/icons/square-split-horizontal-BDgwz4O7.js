@@ -1,0 +1,1 @@
+import{t as e}from"../square-split-horizontal-DjFTUCiC.js";export{e as default};

@@ -1,0 +1,1 @@
+import{t as e}from"../squircle-n4XYCBfk.js";export{e as default};

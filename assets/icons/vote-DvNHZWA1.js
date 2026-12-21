@@ -1,0 +1,1 @@
+import{t as e}from"../vote-Be4cEFAe.js";export{e as default};

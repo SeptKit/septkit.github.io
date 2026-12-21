@@ -1,0 +1,1 @@
+import{t as e}from"../magnet-CHul5MKl.js";export{e as default};

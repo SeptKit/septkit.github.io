@@ -1,0 +1,1 @@
+import{t as e}from"../train-front-Boe7592a.js";export{e as default};

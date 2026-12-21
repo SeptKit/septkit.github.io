@@ -1,0 +1,1 @@
+import{t as e}from"../square-chevron-left-2QXJK-Kb.js";export{e as default};

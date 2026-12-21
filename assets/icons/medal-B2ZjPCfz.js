@@ -1,0 +1,1 @@
+import{t as e}from"../medal-B-c_SBqc.js";export{e as default};

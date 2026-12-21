@@ -1,0 +1,1 @@
+import{t as e}from"../sailboat-Cl_2psiw.js";export{e as default};

@@ -1,0 +1,1 @@
+import{t as e}from"../laptop-minimal-BRZ53-s3.js";export{e as default};

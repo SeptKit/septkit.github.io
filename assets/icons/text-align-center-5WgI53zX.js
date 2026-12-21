@@ -1,0 +1,1 @@
+import{t as e}from"../text-align-center-CWjO0XlJ.js";export{e as default};

@@ -1,0 +1,1 @@
+import{t as e}from"../tally-4-C1ro_mTi.js";export{e as default};

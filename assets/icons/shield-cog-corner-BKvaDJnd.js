@@ -1,0 +1,1 @@
+import{t as e}from"../shield-cog-corner-COdRKGtF.js";export{e as default};

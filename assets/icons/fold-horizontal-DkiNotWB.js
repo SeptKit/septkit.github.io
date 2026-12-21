@@ -1,0 +1,1 @@
+import{t as e}from"../fold-horizontal-yZunhP7z.js";export{e as default};

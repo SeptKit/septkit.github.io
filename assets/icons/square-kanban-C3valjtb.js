@@ -1,0 +1,1 @@
+import{t as e}from"../square-kanban-BPjrc3aP.js";export{e as default};

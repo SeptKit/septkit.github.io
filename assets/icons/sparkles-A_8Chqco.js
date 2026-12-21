@@ -1,0 +1,1 @@
+import{t as e}from"../sparkles-GH0oF4pz.js";export{e as default};

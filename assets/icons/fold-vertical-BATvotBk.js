@@ -1,0 +1,1 @@
+import{t as e}from"../fold-vertical-CIh7Qf08.js";export{e as default};

@@ -1,0 +1,1 @@
+import{t as e}from"../hospital-IVZj5XeD.js";export{e as default};

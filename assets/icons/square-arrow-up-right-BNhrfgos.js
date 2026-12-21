@@ -1,0 +1,1 @@
+import{t as e}from"../square-arrow-up-right-DEHI_iiU.js";export{e as default};

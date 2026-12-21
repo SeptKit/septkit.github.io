@@ -1,0 +1,1 @@
+import{t as e}from"../briefcase-business-9q-ITCTn.js";export{e as default};

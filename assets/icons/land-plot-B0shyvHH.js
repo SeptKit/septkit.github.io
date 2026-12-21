@@ -1,0 +1,1 @@
+import{t as e}from"../land-plot-B1uGh7GB.js";export{e as default};

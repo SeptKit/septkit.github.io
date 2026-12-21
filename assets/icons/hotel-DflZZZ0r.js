@@ -1,0 +1,1 @@
+import{t as e}from"../hotel-B00s0wlc.js";export{e as default};

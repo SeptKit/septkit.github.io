@@ -1,0 +1,1 @@
+import{t as e}from"../mail-minus-Cijet8HO.js";export{e as default};

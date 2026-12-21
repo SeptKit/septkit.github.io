@@ -1,0 +1,1 @@
+import{t as e}from"../gift-DqsNaQWO.js";export{e as default};

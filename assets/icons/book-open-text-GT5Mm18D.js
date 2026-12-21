@@ -1,0 +1,1 @@
+import{t as e}from"../book-open-text-ixUe9Z2v.js";export{e as default};

@@ -1,0 +1,1 @@
+import{t as e}from"../table-cells-split-CV7I4AYO.js";export{e as default};

@@ -1,1 +1,0 @@
-import{t as e}from"../move-vertical-BOPaZpRt.js";export{e as default};

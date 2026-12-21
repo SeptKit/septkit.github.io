@@ -1,0 +1,1 @@
+import{t as e}from"../mails-CTiHVmbx.js";export{e as default};

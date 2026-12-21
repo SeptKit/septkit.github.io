@@ -1,0 +1,1 @@
+import{t as e}from"../heading-C21stktY.js";export{e as default};

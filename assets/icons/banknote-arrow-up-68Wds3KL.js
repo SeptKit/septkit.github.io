@@ -1,0 +1,1 @@
+import{t as e}from"../banknote-arrow-up-DFXBepnN.js";export{e as default};

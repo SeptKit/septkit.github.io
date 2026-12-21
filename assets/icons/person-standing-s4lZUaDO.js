@@ -1,0 +1,1 @@
+import{t as e}from"../person-standing-BnipXPsG.js";export{e as default};

@@ -1,0 +1,1 @@
+import{t as e}from"../clipboard-plus-BzKG_6xf.js";export{e as default};

@@ -1,0 +1,1 @@
+import{t as e}from"../square-Bpq4SOd1.js";export{e as default};

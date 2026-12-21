@@ -1,0 +1,1 @@
+import{t as e}from"../towel-rack-6x6a9tHw.js";export{e as default};

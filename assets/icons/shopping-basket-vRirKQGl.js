@@ -1,0 +1,1 @@
+import{t as e}from"../shopping-basket-COYLBK0Z.js";export{e as default};

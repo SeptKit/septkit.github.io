@@ -1,0 +1,1 @@
+import{t as e}from"../move-up-right-D_6KlRcI.js";export{e as default};

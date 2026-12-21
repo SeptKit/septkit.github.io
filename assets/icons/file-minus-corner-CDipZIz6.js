@@ -1,0 +1,1 @@
+import{t as e}from"../file-minus-corner-BX8QzsKW.js";export{e as default};

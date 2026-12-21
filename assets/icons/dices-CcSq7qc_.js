@@ -1,0 +1,1 @@
+import{t as e}from"../dices-C-f6RpoJ.js";export{e as default};

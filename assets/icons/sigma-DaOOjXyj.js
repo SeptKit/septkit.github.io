@@ -1,0 +1,1 @@
+import{t as e}from"../sigma-Cf_Biozn.js";export{e as default};

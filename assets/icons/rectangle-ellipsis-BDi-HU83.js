@@ -1,0 +1,1 @@
+import{t as e}from"../rectangle-ellipsis-DpQq-rUX.js";export{e as default};

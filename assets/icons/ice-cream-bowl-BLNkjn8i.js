@@ -1,0 +1,1 @@
+import{t as e}from"../ice-cream-bowl-CUnAG_yT.js";export{e as default};

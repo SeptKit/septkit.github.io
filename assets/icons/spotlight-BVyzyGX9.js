@@ -1,0 +1,1 @@
+import{t as e}from"../spotlight-BhJz2OJt.js";export{e as default};

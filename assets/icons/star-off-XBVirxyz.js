@@ -1,0 +1,1 @@
+import{t as e}from"../star-off-Bimvr5uI.js";export{e as default};

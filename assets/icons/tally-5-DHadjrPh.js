@@ -1,0 +1,1 @@
+import{t as e}from"../tally-5-D3n2cGZ9.js";export{e as default};

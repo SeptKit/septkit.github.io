@@ -1,0 +1,1 @@
+import{t as e}from"../shopping-bag-B7AMRfME.js";export{e as default};

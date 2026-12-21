@@ -1,0 +1,1 @@
+import{t as e}from"../badge-pound-sterling-DyJXKJkm.js";export{e as default};

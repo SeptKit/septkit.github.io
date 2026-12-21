@@ -1,0 +1,1 @@
+import{t as e}from"../id-card-lanyard-Du9ZhWA7.js";export{e as default};

@@ -1,0 +1,1 @@
+import{t as e}from"../square-sigma-D-NEEJhr.js";export{e as default};

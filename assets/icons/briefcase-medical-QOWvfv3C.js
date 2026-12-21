@@ -1,0 +1,1 @@
+import{t as e}from"../briefcase-medical-mRmPOjHt.js";export{e as default};

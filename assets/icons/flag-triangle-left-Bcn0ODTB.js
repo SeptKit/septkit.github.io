@@ -1,0 +1,1 @@
+import{t as e}from"../flag-triangle-left-BRQ_GWAe.js";export{e as default};

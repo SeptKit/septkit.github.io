@@ -1,0 +1,1 @@
+import{t as e}from"../bed-double-CEib2SaH.js";export{e as default};

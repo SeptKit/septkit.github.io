@@ -1,0 +1,1 @@
+import{t as e}from"../link-2-D61I5ku_.js";export{e as default};

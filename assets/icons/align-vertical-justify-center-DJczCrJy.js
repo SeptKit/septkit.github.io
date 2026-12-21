@@ -1,0 +1,1 @@
+import{t as e}from"../align-vertical-justify-center-BPpjE3rX.js";export{e as default};

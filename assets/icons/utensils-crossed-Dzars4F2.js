@@ -1,0 +1,1 @@
+import{t as e}from"../utensils-crossed-c8su5i9n.js";export{e as default};

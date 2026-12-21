@@ -1,0 +1,1 @@
+import{t as e}from"../bottle-wine-B-KAphVU.js";export{e as default};

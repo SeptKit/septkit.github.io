@@ -1,0 +1,1 @@
+import{t as e}from"../fire-extinguisher-CqEd21fg.js";export{e as default};

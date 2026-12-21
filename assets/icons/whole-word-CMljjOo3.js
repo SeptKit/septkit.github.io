@@ -1,0 +1,1 @@
+import{t as e}from"../whole-word-9ifLwMSE.js";export{e as default};

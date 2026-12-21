@@ -1,0 +1,1 @@
+import{t as e}from"../squares-subtract-C0xzxuG4.js";export{e as default};

@@ -1,0 +1,1 @@
+import{t as e}from"../house-BpzI3EjM.js";export{e as default};

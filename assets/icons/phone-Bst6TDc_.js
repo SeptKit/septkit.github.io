@@ -1,0 +1,1 @@
+import{t as e}from"../phone-2wYt5g7A.js";export{e as default};

@@ -1,0 +1,1 @@
+import{t as e}from"../mic-vocal-CGf6E4Hl.js";export{e as default};

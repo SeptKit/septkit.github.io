@@ -1,0 +1,1 @@
+import{t as e}from"../fish-B2BDyDY3.js";export{e as default};

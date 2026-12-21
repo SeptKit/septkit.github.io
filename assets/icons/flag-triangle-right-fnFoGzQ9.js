@@ -1,0 +1,1 @@
+import{t as e}from"../flag-triangle-right-DtWeRYpX.js";export{e as default};

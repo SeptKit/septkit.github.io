@@ -1,0 +1,1 @@
+import{t as e}from"../utensils-B4EM0WTy.js";export{e as default};

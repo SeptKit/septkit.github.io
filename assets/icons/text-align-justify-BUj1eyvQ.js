@@ -1,0 +1,1 @@
+import{t as e}from"../text-align-justify-CNAy_q-J.js";export{e as default};

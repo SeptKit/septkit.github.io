@@ -1,0 +1,1 @@
+import{t as e}from"../aperture-C4CNJIoY.js";export{e as default};

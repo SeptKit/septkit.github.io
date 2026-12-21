@@ -1,0 +1,1 @@
+import{t as e}from"../receipt-cent-CdQYzRxB.js";export{e as default};

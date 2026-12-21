@@ -1,0 +1,1 @@
+import{t as e}from"../amphora-D38Q-pmn.js";export{e as default};

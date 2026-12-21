@@ -1,0 +1,1 @@
+import{t as e}from"../stretch-vertical-BwkXZfbe.js";export{e as default};

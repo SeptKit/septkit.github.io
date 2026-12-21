@@ -1,0 +1,1 @@
+import{t as e}from"../sun-dim-D2iUFTaG.js";export{e as default};

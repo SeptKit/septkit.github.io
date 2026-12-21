@@ -1,0 +1,1 @@
+import{t as e}from"../heading-5-BxIEUev4.js";export{e as default};
