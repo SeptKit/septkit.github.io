@@ -7,6 +7,12 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## [UNRELEASED]
 
+## [30] - 2026-12-21
+
+### Changed
+
+- Network and Communication views refresh after undo and redo while retaining valid selections.
+
 ## [25] - 2026-12-02
 
 ### Added
