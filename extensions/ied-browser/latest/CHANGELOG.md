@@ -7,6 +7,12 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## [Unreleased]
 
+## [84] - 2026-12-21
+
+### Added
+
+- **Copy IED** and **Copy IED to…** on an IED (right-click in the IED Browser, or Ctrl/Cmd+C on it): **Paste IED** in the toolbar (or Ctrl/Cmd+V) adds a copy at the top of the open file, and Copy IED to… writes it into any SCL file of the project you pick. The review names the copy (P2 becomes P2_1 where P2 is taken, or the name you type in the review: a taken one is numbered too), renews its identifiers, puts it on the same subnetworks without addresses, and opens its links with other IEDs on Drop: keep them to have the copy receive and send the same signals, and Confirm lists what that writes in the other IEDs. The copy stays copied for another paste; Show selects it, in the other file when it went there. An ISD, ICD or IID open cannot copy its IED, and a file the copy cannot come from or go into is refused with the reason before anything is written.
+
 ### Fixed
 
 - The IED list of the IED Browser: an IED added while you were typing its name in the list (for example right after Add IED from ICD) now appears in it. Before, the list could keep saying "No IEDs found" for an IED the project already held, until the browser was reloaded. A slower, older refresh of the list can no longer overwrite a newer one either.
