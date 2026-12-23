@@ -7,6 +7,16 @@ and this project adheres to a simple versioning system, increasing the number by
 
 ## [UNRELEASED]
 
+## [31] - 2026-12-22
+
+### Added
+
+- Notes on dataflows show their dataflow type, sender and subscriber, and the data and signal they carry, next to the notes on elements
+
+### Changed
+
+- Notes on a source or control reference no longer show the signal name with its open or connected state as title. The dataflow card shows sender and subscriber instead (`Unassigned` while one end is open); the signal stays in the data line and the full path with the state in the tooltip
+
 ### Fixed
 
 - Notes added in Structure show up in the sidebar again, and older notes of the same element no longer disappear
